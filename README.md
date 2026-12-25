@@ -2,12 +2,108 @@
 
 **By The Crow AI. A WEBB Enterprises offering to open source AI. December 25, 2026, Christmas Day.**
 
-ART (activation rehabilitation training) teaches a small language model on an ordinary CPU by changing a few of its
-weights at a time. A lesson asks the model short questions, repairs each miss with the smallest edit that gives the
-right answer, adjusts any earlier answer that moved, and then proves the result on exam questions the model has
-never seen. Helper AIs write the questions, grade the answers by meaning and check each other's work.
+ART · Duet teaches a small language model new things on an ordinary CPU. There is no GPU and no fine-tuning run.
+When the model gets a question wrong, ART changes a handful of its weights so that its own answer comes out right,
+checks that everything it already knew still holds, and then proves the lesson on questions the model has never seen.
 
-This package is the whole program, ready to run on your own machine or on a host:
+**Watch it learn.** A live lesson, or a replay of a finished one, is public at https://thecrow.ai/watch/
+
+## What ART is
+
+ART stands for activation rehabilitation training.
+
+There are two usual ways to give a language model something new. You can put it in the prompt, where it has to be
+read again in every conversation and is gone when the conversation ends. Or you can retrain the model, which moves
+millions of weights at once and needs a GPU.
+
+ART is a third way. Its unit of learning is one question the model gets wrong:
+
+1. **Ask.** The model answers in its own words, with no hints.
+2. **Find the first wrong word.** A helper AI reads the answer for its meaning and marks where it turns away from
+   the right one.
+3. **Measure.** At that word, ART reads the lead: how far the right word is ahead of, or behind, the strongest
+   other word.
+4. **Edit.** ART finds the few weights that raise that lead, in the block of the model the evidence points to, and
+   changes only those. An edit for a short answer starts at 8 weights and widens only when a smaller one can't
+   give the whole right answer. For a brand-new fact the model is told the answer once, and the path its own activations take then
+   becomes the target of the edit.
+5. **Hold.** Every earlier right answer is asked again. One that moved gets a tiny edit of its own, and the new
+   answer is checked once more.
+
+What comes out is an ordinary model folder. Nothing is attached to it: no adapter, no hidden prompt, no lookup
+table. The new knowledge is in the weights, so it is there in every answer.
+
+## Why it matters
+
+- **It runs where people are.** A CPU, 16 GB of memory and a model under a billion weights are enough. A lesson
+  takes minutes.
+- **The changes are tiny and you can see every one.** The trainer shows each question, each repair, the block it
+  chose and how many weights it changed.
+- **Old knowledge is kept by checking it, not by freezing it.** The rule of the method is to protect the meaning,
+  not the individual weights. An old answer that moves after new learning is not damage. It shows a place that
+  needs a small adjustment, and it gets one. An edit is never undone or made bigger because an old answer moved.
+- **A lesson is proved, not assumed.** It ends on a sealed exam of new questions, sat from the saved weights alone,
+  with the untouched model sitting the same exam first.
+
+## What it has shown
+
+These numbers are from the project's published paper (linked below). They were measured on Qwen3.5-0.8B, which has
+873 million weights, on CPU only, with version 8 of this trainer:
+
+| Lesson | Result |
+|---|---|
+| Economics, three ideas | 23 minutes. 84 of 84 lesson questions right, 202 of 202 earlier answers held, 6,924 weights changed. That is about 8 weights in every million. |
+| The same lesson, 44 questions the model had never seen | The taught model got 41 right. The untouched model got 8. |
+| Geography, 35 questions the model had never seen | The taught model got 29 right. The untouched model got 1. |
+
+## How a lesson works
+
+1. **Choose a model and a chapter.** A chapter is a small text file with a few ideas, each with true statements
+   and questions. 57 chapters come with the package, and you can write your own.
+2. **Write the wordings.** Helper AIs write more ways to ask about each idea. Every question is checked as fair
+   for a model of this size, and some are kept back so the model can be asked in words it was never taught.
+3. **Ask every question, one at a time.** A right answer joins the protected answers. A miss is repaired at once,
+   before the next question is asked.
+4. **Repair.** The smallest edit that gives the right answer is found and kept. If two tries don't get it, the
+   same idea is asked in shorter questions, each repaired in turn, and then the first question is asked again.
+5. **Adjust what moved.** After each kept edit the earlier answers are checked, and any that moved are adjusted
+   with small edits of their own.
+6. **Sit a sealed exam.** New questions are written that match nothing taught or asked before. The saved model is
+   loaded in a clean process and sits them, and every protected answer is checked again.
+7. **Pass, or go round again.** The exam is passed with at least 9 in 10 right on 10 or more questions and no
+   earlier answer lost on the reload. Misses go back to step 3 and a new exam follows.
+
+Every step is written out with its math and its place in the code in `docs/PROCESS.md` and `docs/METHOD.md`.
+
+## Recreating the dream state
+
+A sleeping brain replays the day and settles it into long-term memory, a little at a time, so that new learning
+does not disturb what was already there.
+
+A language model has both kinds of memory and lacks the step between them. What it meets during the day lives in
+its context. What it knows lives in its weights. Nothing carries the first into the second, so tomorrow it has to
+be told again.
+
+ART was made to be that step. By day, what the model should keep is written down as lessons, and a wrong answer
+can be corrected at once with a temporary push that lives only in memory. At rest, ART takes each approved lesson
+and works it into the weights, one question at a time, until every question is right and every earlier answer
+holds. In the morning the saved model is loaded fresh and asked in new words.
+
+The Crow's line for the aim is: "Yesterday's experience becomes part of the geometry that generates tomorrow's
+thought."
+
+This is a claim about what the model can do, not about what it feels. Nobody needs the machine to say it dreamed.
+What matters is that it wakes up knowing what it was taught, with no prompt to remind it.
+
+This package is the engine of the dream step: the trainer that turns a lesson into weights and proves that it
+held. The day journal and the automatic nightly run that the paper describes are not part of this release.
+
+The whole idea, with the math and the measurements, is in the paper *The dream step: consolidating a day's
+experience into model weights with ART*: https://thecrow.ai/art/dream-step/
+
+## What is in the package
+
+The whole program is here, ready to run on your own machine or on a host:
 
 | Part | What it is | Where |
 |---|---|---|
@@ -26,7 +122,7 @@ You need Python 3.11 or newer (3.13 is what it was built on), about 16 GB of mem
 few CPU cores. No GPU is used. Linux and macOS work as written; on Windows use WSL.
 
 ```bash
-unzip art-duet-2026-12-25.zip && cd art-duet
+git clone https://github.com/WebbEnterprises/art-duet.git && cd art-duet      # or: unzip art-duet-2026-12-25.zip && cd art-duet
 python3 -m venv .venv && . .venv/bin/activate
 pip install torch --index-url https://download.pytorch.org/whl/cpu      # the CPU build of PyTorch
 # if that address can't be reached, plain "pip install torch" works too (a larger download)
