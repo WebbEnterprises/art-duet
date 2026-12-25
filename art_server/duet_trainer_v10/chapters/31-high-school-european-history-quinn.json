@@ -1,0 +1,1609 @@
+{
+ "title": "MMLU 31: High School European History",
+ "level": "second grade",
+ "concepts": [
+  {
+   "id": "athens",
+   "term": "Athens",
+   "forms": [
+    "Athens"
+   ],
+   "rivals": [
+    "Sparta",
+    "Rome"
+   ],
+   "meaning": "Name a famous ancient city of Greece known for voting.",
+   "statements": [
+    "Name a famous ancient city of Greece known for voting.",
+    "Male citizens could vote in which ancient Greek city?",
+    "In which city does the Parthenon stand?"
+   ],
+   "teach": [
+    [
+     "Name a famous ancient city of Greece known for voting.",
+     "Which ancient Greek city do we remember for its votes and its Parthenon?",
+     "What was the name of a great city in ancient Greece with the Parthenon?"
+    ],
+    [
+     "Male citizens could vote in which ancient Greek city?",
+     "Which old Greek city held votes for male citizens?",
+     "Name the ancient Greek city that let its male citizens vote."
+    ],
+    [
+     "In which city does the Parthenon stand?",
+     "The Parthenon is found in which Greek city?",
+     "Name the Greek city where the Parthenon stands."
+    ]
+   ],
+   "lessons": [
+    [
+     "In one ancient Greek city, citizens scratched names on broken pot pieces to vote a leader out of town. Which city was it?",
+     "Which ancient Greek city built the Parthenon?",
+     "Which city is the capital of Greece today and was a great city long ago?"
+    ],
+    [
+     "Citizens voted together in an assembly in which Greek city?",
+     "Which city is named after the goddess Athena?",
+     "A class reads about Socrates and Plato teaching in which Greek city?"
+    ],
+    [
+     "Which city-state had a famous navy and loved art and plays?",
+     "On which city's hill, the Acropolis, stands the Parthenon?",
+     "Which Greek city fought Sparta in the Peloponnesian War?"
+    ],
+    [
+     "Sparta loved soldiers. Which Greek city loved learning and voting?",
+     "Rome was in Italy. Which famous city was in Greece?",
+     "Sparta had two kings. Which city had its people vote on laws?"
+    ]
+   ],
+   "practice": [
+    "What ancient Greek city let its male citizens vote?",
+    "In what Greek city does the Parthenon stand?"
+   ],
+   "sealed": [
+    [
+     "Male citizens could cast votes in this ancient Greek city. Name it.",
+     "The Parthenon stands in which city?"
+    ],
+    [
+     "Which ancient city in Greece is home to the Parthenon?",
+     "In which Greek city did male citizens get to vote?"
+    ],
+    [
+     "Name the old Greek city where men who were citizens voted.",
+     "If you visit the Parthenon, which Greek city are you in?"
+    ],
+    [
+     "What city of ancient Greece is the Parthenon found in?",
+     "Votes were held for male citizens in which ancient Greek city?"
+    ],
+    [
+     "Which Greek city held votes long ago, but only for male citizens?",
+     "The famous Parthenon is in which old Greek city?"
+    ],
+    [
+     "Where does the Parthenon stand? Name the city.",
+     "In which ancient Greek city could a male citizen cast a vote?"
+    ],
+    [
+     "Long ago, which Greek city let men who were citizens vote?",
+     "Which city in Greece has the Parthenon?"
+    ],
+    [
+     "Name the Greek city of the Parthenon.",
+     "Which ancient city of Greece let male citizens vote on things?"
+    ],
+    [
+     "Which ancient Greek city gave its male citizens a vote?",
+     "The Parthenon is a famous building. Which Greek city is it in?"
+    ]
+   ]
+  },
+  {
+   "id": "sparta",
+   "term": "Sparta",
+   "forms": [
+    "Sparta"
+   ],
+   "rivals": [
+    "Athens",
+    "Rome"
+   ],
+   "meaning": "Which powerful Greek city was known for its soldiers?",
+   "statements": [
+    "Which powerful Greek city was known for its soldiers?",
+    "Which Greek city trained boys to become soldiers?",
+    "Which city's king, Leonidas, fought at Thermopylae?"
+   ],
+   "teach": [
+    [
+     "Which powerful Greek city was known for its soldiers?",
+     "Name a strong city of ancient Greece known for war.",
+     "Name a powerful Greek city with a famous army."
+    ],
+    [
+     "Which Greek city trained boys to become soldiers?",
+     "Boys trained as soldiers in which Greek city?",
+     "Name the Greek city where boys were raised to be soldiers."
+    ],
+    [
+     "Which city's king, Leonidas, fought at Thermopylae?",
+     "King Leonidas of which city fought at Thermopylae?",
+     "Leonidas fought at Thermopylae. He was king of which city?"
+    ]
+   ],
+   "lessons": [
+    [
+     "Which Greek city-state trained all its boys to be soldiers?",
+     "Which ancient Greek city was famous for its tough warriors?",
+     "Which city-state was the great land rival of Athens?"
+    ],
+    [
+     "At age seven, boys left home to train for the army in which Greek city?",
+     "300 soldiers held a narrow pass at Thermopylae. Which city were they from?",
+     "Girls ran races and grew strong in which Greek city?"
+    ],
+    [
+     "Which Greek city had two kings at once?",
+     "Which city-state won the Peloponnesian War?",
+     "Which Greek city's name gives us a word for plain and tough living?"
+    ],
+    [
+     "Athens loved learning and art. Which Greek city loved the army?",
+     "Athens had a strong navy. Which city had the strongest army?",
+     "Rome had legions. Which Greek city had fierce soldiers trained from boyhood?"
+    ]
+   ],
+   "practice": [
+    "Which powerful Greek city trained its boys as soldiers?",
+    "King Leonidas fought at Thermopylae. Which city was he king of?"
+   ],
+   "sealed": [
+    [
+     "In which Greek city were boys trained to be soldiers?",
+     "Leonidas was a king of which Greek city?"
+    ],
+    [
+     "Which strong Greek city had a king named Leonidas?",
+     "Boys grew up training as soldiers in which Greek city?"
+    ],
+    [
+     "Name the powerful Greek city where boys trained for war.",
+     "Which Greek city's king fought at Thermopylae?"
+    ],
+    [
+     "What Greek city sent its king Leonidas to fight at Thermopylae?",
+     "Which city of Greece made soldiers out of its boys?"
+    ],
+    [
+     "Which mighty Greek city was ruled by King Leonidas?",
+     "Where in Greece did boys train to become fighters?"
+    ],
+    [
+     "Boys in this Greek city trained to fight. Name the city.",
+     "King Leonidas came from which powerful Greek city?"
+    ],
+    [
+     "Which Greek city was known for its powerful army of trained boys?",
+     "At Thermopylae, the king of which city fought?"
+    ],
+    [
+     "Name the city whose king, Leonidas, fought at Thermopylae.",
+     "In which old Greek city did boys get soldier training?"
+    ],
+    [
+     "Which powerful city of Greece is linked with King Leonidas?",
+     "Boys there were made into soldiers. Which Greek city is it?"
+    ]
+   ]
+  },
+  {
+   "id": "julius_caesar",
+   "term": "Julius Caesar",
+   "forms": [
+    "Julius Caesar",
+    "Caesar"
+   ],
+   "rivals": [
+    "Augustus",
+    "Charlemagne",
+    "Napoleon"
+   ],
+   "meaning": "Which Roman leader commanded armies in Gaul?",
+   "statements": [
+    "Which Roman leader commanded armies in Gaul?",
+    "Who crossed the Rubicon with his soldiers?",
+    "Who was killed by senators in 44 BC?"
+   ],
+   "teach": [
+    [
+     "Which Roman leader commanded armies in Gaul?",
+     "Roman armies in Gaul had which leader?",
+     "Name the leader of the Roman armies in Gaul."
+    ],
+    [
+     "Who crossed the Rubicon with his soldiers?",
+     "Which Roman leader took troops across the Rubicon?",
+     "Name the Roman who crossed the Rubicon with troops."
+    ],
+    [
+     "Who was killed by senators in 44 BC?",
+     "Which Roman did the senators kill in 44 BC?",
+     "Name the Roman leader that senators killed in 44 BC."
+    ]
+   ],
+   "lessons": [
+    [
+     "Which Roman general crossed the Rubicon River and took power?",
+     "Which Roman leader was killed on the Ides of March in 44 BC?",
+     "Which Roman general conquered Gaul?"
+    ],
+    [
+     "The month of July is named after which Roman leader?",
+     "A class acts out a play where Brutus stabs a Roman leader. Who is the leader?",
+     "Which Roman said 'I came, I saw, I conquered'?"
+    ],
+    [
+     "Which Roman leader made a calendar with 365 days and a leap year?",
+     "Which general was named dictator for life in Rome?",
+     "Who was the great-uncle of the first Roman emperor?"
+    ],
+    [
+     "Augustus is honored by August. Who is honored by July?",
+     "Charlemagne ruled the Franks. Which general ruled Rome before the emperors?",
+     "Augustus died peacefully as emperor. Which leader was stabbed in the Senate?"
+    ]
+   ],
+   "practice": [
+    "Who led Roman armies in Gaul?",
+    "Which Roman leader was killed by senators in 44 BC?"
+   ],
+   "sealed": [
+    [
+     "Who crossed the Rubicon with his troops?",
+     "Senators killed which Roman leader in 44 BC?"
+    ],
+    [
+     "Which Roman general fought with his armies in Gaul?",
+     "Who took his soldiers across the Rubicon?"
+    ],
+    [
+     "In 44 BC, senators killed which Roman?",
+     "Name the Roman who led armies in the land of Gaul."
+    ],
+    [
+     "Which leader marched his troops over the Rubicon?",
+     "Who was killed by Roman senators in 44 BC?"
+    ],
+    [
+     "Name the Roman general who led armies into Gaul.",
+     "Which Roman crossed the Rubicon River with soldiers?"
+    ],
+    [
+     "Who was the Roman leader that senators killed in 44 BC?",
+     "Roman armies in Gaul were led by whom?"
+    ],
+    [
+     "Name the man who crossed the Rubicon with an army.",
+     "Which Roman did senators kill in the year 44 BC?"
+    ],
+    [
+     "Which Roman led armies to fight in Gaul?",
+     "Who brought his troops across the Rubicon?"
+    ],
+    [
+     "Name the Roman leader killed by senators in 44 BC.",
+     "Who led the armies of Rome in Gaul?"
+    ]
+   ]
+  },
+  {
+   "id": "augustus",
+   "term": "Augustus",
+   "forms": [
+    "Augustus",
+    "Caesar Augustus",
+    "Augustus Caesar"
+   ],
+   "rivals": [
+    "Julius Caesar",
+    "Charlemagne",
+    "Napoleon"
+   ],
+   "meaning": "Who was Rome's first emperor?",
+   "statements": [
+    "Who was Rome's first emperor?",
+    "Which emperor had the earlier name Octavian?",
+    "Whose rule began a long period of Roman peace?"
+   ],
+   "teach": [
+    [
+     "Who was Rome's first emperor?",
+     "Name the first emperor of Rome.",
+     "Which man was the first Roman emperor?"
+    ],
+    [
+     "Which emperor had the earlier name Octavian?",
+     "Octavian was an earlier name for which emperor?",
+     "What was Octavian's name as Rome's emperor?"
+    ],
+    [
+     "Whose rule began a long period of Roman peace?",
+     "Which emperor's rule started a long Roman peace?",
+     "A long time of peace in Rome began under which ruler?"
+    ]
+   ],
+   "lessons": [
+    [
+     "Rome used to be ruled by elected leaders. Then one man became its very first emperor and ruled for over 40 years. Who was he?",
+     "Which Roman ruled as emperor starting in 27 BC?",
+     "Who began the long Roman peace, the Pax Romana?"
+    ],
+    [
+     "Which ruler gave his name to the eighth month of our year?",
+     "Which Roman ruler, first called Octavian, became emperor?",
+     "A class reads that Rome was turned from brick to marble by its first emperor. Who was he?"
+    ],
+    [
+     "Which ruler was Julius Caesar's adopted son and heir?",
+     "Which Roman beat Mark Antony and Cleopatra?",
+     "Who ruled Rome when Jesus was born?"
+    ],
+    [
+     "Julius Caesar was a general and dictator. Who was the first emperor?",
+     "July is for Julius Caesar. Which ruler is August for?",
+     "Charlemagne was an emperor of the Franks. Who was the first Roman emperor?"
+    ]
+   ],
+   "practice": [
+    "Who was the first emperor of Rome?",
+    "Octavian later became known by what name?"
+   ],
+   "sealed": [
+    [
+     "Which ruler was first to be Rome's emperor?",
+     "Whose rule started a long time of Roman peace?"
+    ],
+    [
+     "Octavian was the earlier name of which emperor?",
+     "Who was Rome's very first emperor?"
+    ],
+    [
+     "A long period of peace in Rome began with whose rule?",
+     "Which Roman emperor used to be called Octavian?"
+    ],
+    [
+     "Name the first Roman emperor.",
+     "Before he was emperor, his name was Octavian. Who was he?"
+    ],
+    [
+     "Which emperor's rule began a long Roman peace?",
+     "Rome had its first emperor. What was his name?"
+    ],
+    [
+     "What name did Octavian have as emperor?",
+     "Whose rule as emperor brought Rome a long peace?"
+    ],
+    [
+     "Who ruled as the first emperor of Rome?",
+     "Name the emperor who was once called Octavian."
+    ],
+    [
+     "Rome enjoyed a long peace that started under which emperor?",
+     "Who was the first man to rule Rome as emperor?"
+    ],
+    [
+     "Octavian is an earlier name for which Roman ruler?",
+     "Which first emperor began a long period of peace in Rome?"
+    ]
+   ]
+  },
+  {
+   "id": "charlemagne",
+   "term": "Charlemagne",
+   "forms": [
+    "Charlemagne",
+    "Charles the Great"
+   ],
+   "rivals": [
+    "Augustus",
+    "Napoleon",
+    "Julius Caesar"
+   ],
+   "meaning": "Who ruled the Franks?",
+   "statements": [
+    "Who ruled the Franks?",
+    "Who united much of western Europe?",
+    "Whom did the pope crown emperor in 800?"
+   ],
+   "teach": [
+    [
+     "Who ruled the Franks?",
+     "The Franks had which ruler?",
+     "Name the ruler of the Franks."
+    ],
+    [
+     "Who united much of western Europe?",
+     "Which ruler united a large part of western Europe?",
+     "Name the king who united much of western Europe."
+    ],
+    [
+     "Whom did the pope crown emperor in 800?",
+     "The pope made which ruler emperor in 800?",
+     "Name the ruler crowned emperor by the pope in 800."
+    ]
+   ],
+   "lessons": [
+    [
+     "Which king of the Franks was crowned emperor in the year 800?",
+     "Which ruler joined much of western Europe into one empire around 800 AD?",
+     "Which king did the Pope crown on Christmas Day in 800?"
+    ],
+    [
+     "A class reads about a tall king who built schools so monks could copy books. Who was he?",
+     "Which ruler is called the father of Europe?",
+     "Which king of the Franks loved learning but found writing hard?"
+    ],
+    [
+     "Which ruler's capital was Aachen?",
+     "Which Frankish king ruled what is now France and Germany?",
+     "Who was the most famous ruler of the early Middle Ages in Europe?"
+    ],
+    [
+     "Augustus was the first Roman emperor. Who was crowned emperor in 800?",
+     "Napoleon was a French emperor in the 1800s. Who was the Frankish emperor in 800?",
+     "Julius Caesar conquered Gaul. Which later king ruled the Franks there?"
+    ]
+   ],
+   "practice": [
+    "Who was the ruler of the Franks?",
+    "The pope crowned which king emperor in 800?"
+   ],
+   "sealed": [
+    [
+     "Which king united much of western Europe?",
+     "In the year 800, the pope crowned whom as emperor?"
+    ],
+    [
+     "Name the king who ruled the Franks.",
+     "Who brought much of western Europe together under one rule?"
+    ],
+    [
+     "Who was crowned emperor by the pope in 800?",
+     "The Franks were ruled by which king?"
+    ],
+    [
+     "Much of western Europe was united by which ruler?",
+     "Which king of the Franks did the pope make emperor in 800?"
+    ],
+    [
+     "Who ruled over the people called the Franks?",
+     "Name the ruler the pope crowned as emperor in the year 800."
+    ],
+    [
+     "Which ruler joined together a large part of western Europe?",
+     "Who was king of the Franks?"
+    ],
+    [
+     "In 800, which ruler got an emperor's crown from the pope?",
+     "Name the leader who united much of western Europe."
+    ],
+    [
+     "Which Frankish ruler united much of western Europe?",
+     "Who received the crown of emperor from the pope in 800?"
+    ],
+    [
+     "The Franks had which famous ruler?",
+     "Which ruler was made emperor by the pope in 800?"
+    ]
+   ]
+  },
+  {
+   "id": "magna_carta",
+   "term": "Magna Carta",
+   "forms": [
+    "Magna Carta",
+    "the Magna Carta",
+    "Great Charter"
+   ],
+   "rivals": [
+    "Treaty of Versailles",
+    "95 Theses",
+    "Bill of Rights"
+   ],
+   "meaning": "What was sealed in England in 1215?",
+   "statements": [
+    "What was sealed in England in 1215?",
+    "In what charter did King John agree to limits on his power?",
+    "Which charter protected certain rights of free men?"
+   ],
+   "teach": [
+    [
+     "What was sealed in England in 1215?",
+     "Which English charter dates from 1215?",
+     "Name the charter sealed in England in 1215."
+    ],
+    [
+     "In what charter did King John agree to limits on his power?",
+     "King John agreed to limit his power in which charter?",
+     "Name the charter where King John agreed to have his power limited."
+    ],
+    [
+     "Which charter protected certain rights of free men?",
+     "Certain rights of free men were guarded by which charter?",
+     "Name the charter that protected rights of free men."
+    ]
+   ],
+   "lessons": [
+    [
+     "What paper in 1215 limited the power of the king of England?",
+     "What document did English nobles make King John agree to?",
+     "What paper first said even the king must obey the law?"
+    ],
+    [
+     "At Runnymede meadow in 1215, a king put his seal on a famous paper. What was it?",
+     "A class learns about a Latin-named paper from England that means 'great paper'. What is it?",
+     "Barons angry at high taxes forced King John to accept which document?"
+    ],
+    [
+     "Which old English document helped inspire the US Constitution?",
+     "Which 1215 paper said free men have the right to a fair trial?",
+     "Which English document is about 800 years old and protects rights?"
+    ],
+    [
+     "The Declaration of Independence is American. What 1215 rights paper is English?",
+     "The Treaty of Versailles ended a war. What paper limited King John?",
+     "Charlemagne was an emperor. What paper put limits on an English king?"
+    ]
+   ],
+   "practice": [
+    "What English charter was sealed in 1215?",
+    "In which document did King John accept limits on his power?"
+   ],
+   "sealed": [
+    [
+     "Which charter protected some rights of free men in England?",
+     "What document was sealed in England in 1215?"
+    ],
+    [
+     "In 1215, King John agreed to which charter?",
+     "Name the English charter that protected rights of free men."
+    ],
+    [
+     "Which document from 1215 put limits on King John's power?",
+     "What charter did England seal in the year 1215?"
+    ],
+    [
+     "Certain rights of free men were protected by what charter?",
+     "King John accepted limits on his power in which charter?"
+    ],
+    [
+     "Name the document sealed in England in 1215.",
+     "What charter guarded some rights of free men?"
+    ],
+    [
+     "Which charter made King John agree to limits on his power?",
+     "England sealed a famous charter in 1215. What is it called?"
+    ],
+    [
+     "What English document protected the rights of certain free men?",
+     "Name the charter in which King John accepted limits."
+    ],
+    [
+     "Which charter was sealed in England in 1215?",
+     "Limits on a king's power were agreed to by King John in what document?"
+    ],
+    [
+     "What is the name of the charter that protected free men's rights?",
+     "In which charter did King John agree to have less power?"
+    ]
+   ]
+  },
+  {
+   "id": "black_death",
+   "term": "Black Death",
+   "forms": [
+    "Black Death",
+    "the Black Death",
+    "Black Plague",
+    "bubonic plague"
+   ],
+   "rivals": [
+    "Renaissance",
+    "Industrial Revolution",
+    "French Revolution"
+   ],
+   "meaning": "What plague outbreak struck Europe long ago?",
+   "statements": [
+    "What plague outbreak struck Europe long ago?",
+    "What reached Europe in the late 1340s?",
+    "What plague killed millions of people?"
+   ],
+   "teach": [
+    [
+     "What plague outbreak struck Europe long ago?",
+     "Name a deadly outbreak of plague in Europe's past.",
+     "Which plague outbreak is famous in history?"
+    ],
+    [
+     "What reached Europe in the late 1340s?",
+     "Which plague came to Europe in the late 1340s?",
+     "Name the outbreak that reached Europe in the late 1340s."
+    ],
+    [
+     "What plague killed millions of people?",
+     "Which outbreak killed millions?",
+     "Name the plague outbreak that killed millions."
+    ]
+   ],
+   "lessons": [
+    [
+     "What terrible sickness killed about a third of Europe in the 1300s?",
+     "What plague spread across Europe from 1347 to 1351?",
+     "What deadly disease was spread by fleas on rats in the Middle Ages?"
+    ],
+    [
+     "Whole villages in Europe emptied when a plague came in 1348. What was that plague called?",
+     "A class reads that people got dark swellings and fever in a great plague of the 1300s. What was it called?",
+     "Ships brought sick rats to Italy in 1347, starting what disaster?"
+    ],
+    [
+     "Which pandemic led to fewer workers and higher pay in Europe afterward?",
+     "Which plague came along trade routes from Asia to Europe?",
+     "Which disaster of the Middle Ages killed tens of millions of people?"
+    ],
+    [
+     "The Renaissance was a rebirth. What great plague came before it?",
+     "The Magna Carta was a paper. What was the plague of 1347?",
+     "The Industrial Revolution brought machines. What brought death across Europe in the 1300s?"
+    ]
+   ],
+   "practice": [
+    "What plague outbreak killed millions of people?",
+    "Which deadly sickness reached Europe in the late 1340s?"
+   ],
+   "sealed": [
+    [
+     "What outbreak of plague reached Europe in the late 1340s?",
+     "Name the outbreak that killed millions of people in Europe."
+    ],
+    [
+     "Millions of people died in which plague outbreak?",
+     "In the late 1340s, what deadly plague came to Europe?"
+    ],
+    [
+     "Which sickness spread to Europe in the late 1340s and killed millions?",
+     "What was the name of a terrible plague outbreak?"
+    ],
+    [
+     "What deadly outbreak killed millions?",
+     "Which plague arrived in Europe in the late 1340s?"
+    ],
+    [
+     "Name the plague outbreak that reached Europe late in the 1340s.",
+     "Which outbreak took the lives of millions of people?"
+    ],
+    [
+     "What terrible sickness came to Europe in the late 1340s?",
+     "A plague outbreak killed millions. What was it called?"
+    ],
+    [
+     "Which outbreak of disease killed millions of people?",
+     "What plague got to Europe in the late 1340s?"
+    ],
+    [
+     "Name a famous plague outbreak in Europe.",
+     "What sickness reached Europe near the end of the 1340s?"
+    ],
+    [
+     "Which plague outbreak caused millions of deaths?",
+     "In the late 1340s, Europe was reached by what outbreak?"
+    ]
+   ]
+  },
+  {
+   "id": "renaissance",
+   "term": "Renaissance",
+   "forms": [
+    "Renaissance",
+    "the Renaissance"
+   ],
+   "rivals": [
+    "Protestant Reformation",
+    "Industrial Revolution",
+    "Black Death"
+   ],
+   "meaning": "Which period began in Italian cities?",
+   "statements": [
+    "Which period began in Italian cities?",
+    "Which period brought fresh interest in ancient Greece and Rome?",
+    "In which period did Leonardo da Vinci work?"
+   ],
+   "teach": [
+    [
+     "Which period began in Italian cities?",
+     "What period started in the cities of Italy?",
+     "Name the period that began in Italian cities."
+    ],
+    [
+     "Which period brought fresh interest in ancient Greece and Rome?",
+     "Fresh interest in ancient Greece and Rome came in what period?",
+     "Name the period that brought fresh interest in ancient Greece and Rome."
+    ],
+    [
+     "In which period did Leonardo da Vinci work?",
+     "Leonardo da Vinci worked in what period?",
+     "Name the period in which artists like Leonardo da Vinci worked."
+    ]
+   ],
+   "lessons": [
+    [
+     "What was the rebirth of art and learning in Europe, starting in Italy?",
+     "What period from about 1400 to 1600 brought new art and ideas to Europe?",
+     "What French word meaning 'rebirth' names a time of great art?"
+    ],
+    [
+     "Leonardo da Vinci painted the Mona Lisa during which period?",
+     "Michelangelo painted the Sistine Chapel ceiling during which time?",
+     "A class studies painters from Florence around 1500. What period is that?"
+    ],
+    [
+     "Which age brought back interest in old Greek and Roman ideas?",
+     "Painters like Leonardo da Vinci made bright new art when old Greek and Roman ideas came back. What was that time called?",
+     "Which time came between the Middle Ages and modern times in Europe?"
+    ],
+    [
+     "The Black Death was a plague. What age of art came after it?",
+     "The Reformation changed religion. What changed art and learning?",
+     "The Industrial Revolution was about machines. What was about painting and new ideas?"
+    ]
+   ],
+   "practice": [
+    "What period began in the cities of Italy?",
+    "Leonardo da Vinci worked during which period?"
+   ],
+   "sealed": [
+    [
+     "Which period brought new interest in ancient Greece and Rome?",
+     "In which period did Leonardo da Vinci make art?"
+    ],
+    [
+     "What time of new ideas started in Italian cities?",
+     "People became curious about ancient Greece and Rome again in which period?"
+    ],
+    [
+     "Leonardo da Vinci was an artist of which period?",
+     "Which period got its start in cities in Italy?"
+    ],
+    [
+     "Name the period of fresh interest in ancient Greece and Rome.",
+     "Which period had artists like Leonardo da Vinci?"
+    ],
+    [
+     "Italian cities were where which period began?",
+     "What period turned people's interest back to ancient Greece and Rome?"
+    ],
+    [
+     "Which period is Leonardo da Vinci part of?",
+     "Name the period that began in Italy's cities."
+    ],
+    [
+     "In what period did people take fresh interest in old Greece and Rome?",
+     "Artists such as Leonardo worked in which period?"
+    ],
+    [
+     "What period first started in Italian cities?",
+     "Name the period when Leonardo da Vinci worked."
+    ],
+    [
+     "Ancient Greece and Rome got fresh attention in which period?",
+     "Which period is famous for Leonardo da Vinci?"
+    ]
+   ]
+  },
+  {
+   "id": "gutenberg",
+   "term": "Johannes Gutenberg",
+   "forms": [
+    "Johannes Gutenberg",
+    "Gutenberg"
+   ],
+   "rivals": [
+    "Martin Luther",
+    "Leonardo da Vinci",
+    "Charlemagne"
+   ],
+   "meaning": "Which famous printer worked in Mainz?",
+   "statements": [
+    "Which famous printer worked in Mainz?",
+    "Who helped spread printing with movable metal type?",
+    "Who printed a famous Bible in the 1450s?"
+   ],
+   "teach": [
+    [
+     "Which famous printer worked in Mainz?",
+     "Name the printer who worked in Mainz.",
+     "Mainz is where which printer worked?"
+    ],
+    [
+     "Who helped spread printing with movable metal type?",
+     "Which man helped spread movable metal type printing in Europe?",
+     "Name the man who helped spread printing with movable metal type."
+    ],
+    [
+     "Who printed a famous Bible in the 1450s?",
+     "Which printer made a famous Bible in the 1450s?",
+     "Name the printer of a famous Bible from the 1450s."
+    ]
+   ],
+   "lessons": [
+    [
+     "Who invented the printing press with movable type in Europe?",
+     "Which German made it fast to print books around 1450?",
+     "Who printed a famous Bible with metal letters in the 1450s?"
+    ],
+    [
+     "Before him, monks copied books by hand. Who made a machine to print them?",
+     "A class sees an old Bible printed in Mainz. Who printed it?",
+     "Which inventor's work let many more people own books?"
+    ],
+    [
+     "Who used little metal letters that could be moved and used again?",
+     "Which man from Mainz, Germany, changed how books were made?",
+     "Whose press helped Martin Luther's ideas spread fast?"
+    ],
+    [
+     "Martin Luther wrote ideas. Who invented the press that printed them?",
+     "Leonardo da Vinci painted. Who printed books with movable type?",
+     "Charlemagne had monks copy books by hand. Who made printing quick?"
+    ]
+   ],
+   "practice": [
+    "Who was a printer who worked in Mainz?",
+    "A famous Bible from the 1450s was printed by which man?"
+   ],
+   "sealed": [
+    [
+     "Who helped spread printing with movable metal type in Europe?",
+     "Which printer worked in the city of Mainz?"
+    ],
+    [
+     "A famous Bible was printed in the 1450s by whom?",
+     "Who made printing with movable metal type spread in Europe?"
+    ],
+    [
+     "Name the man who worked in Mainz and printed books.",
+     "Who printed a well-known Bible in the 1450s?"
+    ],
+    [
+     "Movable metal type for printing spread in Europe with help from whom?",
+     "Mainz was the city where which printer worked?"
+    ],
+    [
+     "Who printed the famous Bible of the 1450s?",
+     "Name the printer who helped bring movable metal type to Europe."
+    ],
+    [
+     "Which German printer worked in Mainz?",
+     "In the 1450s, who printed a Bible that became famous?"
+    ],
+    [
+     "Who helped printing with metal letters spread across Europe?",
+     "Name the man who printed a famous Bible in the 1450s."
+    ],
+    [
+     "Which printer from Mainz is famous?",
+     "Printing with movable metal type spread in Europe thanks to whom?"
+    ],
+    [
+     "Who is known for a famous printed Bible from the 1450s?",
+     "Name the printer who did his work in Mainz."
+    ]
+   ]
+  },
+  {
+   "id": "martin_luther",
+   "term": "Martin Luther",
+   "forms": [
+    "Martin Luther",
+    "Luther"
+   ],
+   "rivals": [
+    "Johannes Gutenberg",
+    "Charlemagne",
+    "Napoleon"
+   ],
+   "meaning": "Which famous monk was German?",
+   "statements": [
+    "Which famous monk was German?",
+    "Who challenged church practices in his 95 Theses?",
+    "Whose ideas helped start the Protestant Reformation?"
+   ],
+   "teach": [
+    [
+     "Which famous monk was German?",
+     "Name the German monk who challenged the church.",
+     "Who was the famous monk from Germany?"
+    ],
+    [
+     "Who challenged church practices in his 95 Theses?",
+     "Which monk challenged church practices in the 95 Theses?",
+     "Name the man who wrote the 95 Theses."
+    ],
+    [
+     "Whose ideas helped start the Protestant Reformation?",
+     "Which monk's ideas helped start the Protestant Reformation?",
+     "Name the monk whose ideas helped start the Protestant Reformation."
+    ]
+   ],
+   "lessons": [
+    [
+     "Which German monk posted 95 Theses in 1517?",
+     "Who started the Protestant Reformation?",
+     "Which monk spoke out against the church selling forgiveness?"
+    ],
+    [
+     "A monk nailed a list of arguments to a church door in Wittenberg. Who was he?",
+     "Which man put the Bible into German so ordinary people could read it?",
+     "A class reads about a monk who would not take back his words at the Diet of Worms. Who was he?"
+    ],
+    [
+     "Which German teacher said faith alone saves a person?",
+     "Which monk was thrown out of the Catholic Church in 1521?",
+     "Which German wrote the hymn 'A Mighty Fortress Is Our God'?"
+    ],
+    [
+     "Gutenberg made the press. Who wrote the 95 Theses?",
+     "The Reformation was the movement. Who started it?",
+     "Henry VIII later broke from Rome too. Which German monk broke away first?"
+    ]
+   ],
+   "practice": [
+    "Which German monk wrote the 95 Theses?",
+    "The Protestant Reformation grew from whose ideas?"
+   ],
+   "sealed": [
+    [
+     "Who was the German monk who challenged church practices?",
+     "The Protestant Reformation began with help from whose ideas?"
+    ],
+    [
+     "In the 95 Theses, who challenged the practices of the church?",
+     "Name the German monk whose ideas changed the church."
+    ],
+    [
+     "Whose ideas helped begin the Protestant Reformation?",
+     "Which monk from Germany wrote the 95 Theses?"
+    ],
+    [
+     "Name the monk who challenged church practices in his 95 Theses.",
+     "Who was a monk in Germany whose ideas started big changes?"
+    ],
+    [
+     "Which German monk's ideas helped start the Protestant Reformation?",
+     "Who wrote the 95 Theses to question church practices?"
+    ],
+    [
+     "Name a famous German monk.",
+     "The ideas of which man helped start the Protestant Reformation?"
+    ],
+    [
+     "Who questioned church practices in the 95 Theses?",
+     "Which monk lived in Germany and wrote against church practices?"
+    ],
+    [
+     "Who helped get the Protestant Reformation started?",
+     "Name the writer of the 95 Theses."
+    ],
+    [
+     "Which German monk is famous for the 95 Theses?",
+     "Name the man whose ideas helped start the Protestant Reformation."
+    ]
+   ]
+  },
+  {
+   "id": "protestant_reformation",
+   "term": "Protestant Reformation",
+   "forms": [
+    "Protestant Reformation",
+    "Reformation",
+    "the Reformation"
+   ],
+   "rivals": [
+    "Renaissance",
+    "Industrial Revolution",
+    "French Revolution"
+   ],
+   "meaning": "Which movement challenged the Catholic Church's power?",
+   "statements": [
+    "Which movement challenged the Catholic Church's power?",
+    "Which movement spread in Europe in the 1500s?",
+    "Which movement led to new Christian churches?"
+   ],
+   "teach": [
+    [
+     "Which movement challenged the Catholic Church's power?",
+     "Name the movement that challenged the authority of the Catholic Church.",
+     "The Catholic Church's authority was challenged by what movement?"
+    ],
+    [
+     "Which movement spread in Europe in the 1500s?",
+     "What movement spread across Europe in the 1500s?",
+     "Name the movement that spread through Europe in the 1500s."
+    ],
+    [
+     "Which movement led to new Christian churches?",
+     "What movement led to the start of new Christian churches?",
+     "New Christian churches were the result of what movement?"
+    ]
+   ],
+   "lessons": [
+    [
+     "What movement in the 1500s split the Christian church in Europe?",
+     "What change began when Martin Luther posted the 95 Theses?",
+     "What movement made new Protestant churches apart from the Catholic Church?"
+    ],
+    [
+     "In the 1500s, many towns in Germany left the Pope's church. What movement was that?",
+     "A class learns how Christians in Europe split into Catholics and Protestants. What was that movement?",
+     "Church services began in German and English, not Latin. What movement caused that?"
+    ],
+    [
+     "Which 1500s movement did John Calvin help lead?",
+     "Which movement was helped by printed Bibles and pamphlets?",
+     "Which movement led to the Lutheran church?"
+    ],
+    [
+     "Martin Luther was the man. What was the movement he started?",
+     "The Renaissance changed art. What changed religion in the 1500s?",
+     "The French Revolution changed government. What changed the church?"
+    ]
+   ],
+   "practice": [
+    "What movement challenged the authority of the Catholic Church?",
+    "Which movement spread in Europe in the 1500s and led to new churches?"
+   ],
+   "sealed": [
+    [
+     "Which movement brought about new Christian churches?",
+     "What spread across Europe in the 1500s and questioned the Catholic Church?"
+    ],
+    [
+     "The authority of the Catholic Church was challenged by which movement?",
+     "New Christian churches came out of what movement?"
+    ],
+    [
+     "What movement spread through Europe during the 1500s?",
+     "Which movement questioned the power of the Catholic Church?"
+    ],
+    [
+     "Name the movement that led to new Christian churches.",
+     "In the 1500s, what religious movement spread in Europe?"
+    ],
+    [
+     "Which movement pushed back against the Catholic Church's authority?",
+     "New Christian churches formed because of which movement?"
+    ],
+    [
+     "What movement of the 1500s spread across Europe?",
+     "Name the movement that challenged the Catholic Church."
+    ],
+    [
+     "Which religious movement started new Christian churches?",
+     "In Europe, which movement spread during the 1500s?"
+    ],
+    [
+     "What challenged the Catholic Church's authority in the 1500s?",
+     "Which movement gave rise to new Christian churches?"
+    ],
+    [
+     "Martin Luther's ideas helped start which movement?",
+     "Name the movement that spread in Europe in the 1500s."
+    ]
+   ]
+  },
+  {
+   "id": "industrial_revolution",
+   "term": "Industrial Revolution",
+   "forms": [
+    "Industrial Revolution",
+    "the Industrial Revolution"
+   ],
+   "rivals": [
+    "French Revolution",
+    "Renaissance",
+    "Protestant Reformation"
+   ],
+   "meaning": "What began in Britain with new machines?",
+   "statements": [
+    "What began in Britain with new machines?",
+    "During which period did machines take over many hand tasks?",
+    "In what period did factories draw workers into cities?"
+   ],
+   "teach": [
+    [
+     "What began in Britain with new machines?",
+     "Which change in making things began in Britain?",
+     "Name the great change that began in Britain."
+    ],
+    [
+     "During which period did machines take over many hand tasks?",
+     "Many tasks once done by hand were taken over by machines in what period?",
+     "Name the period when machines took over many hand tasks."
+    ],
+    [
+     "In what period did factories draw workers into cities?",
+     "Workers were drawn into cities by factories during what period?",
+     "Which period had factories drawing workers into cities?"
+    ]
+   ],
+   "lessons": [
+    [
+     "What was the big change from hand tools to machines and factories?",
+     "What time began in Britain in the 1700s with steam engines and mills?",
+     "What period moved people from farms to factory towns?"
+    ],
+    [
+     "Cloth started being made by big machines in factories instead of at home. What time was this?",
+     "Trains with steam engines began to roll across Britain in which period?",
+     "A class reads about children working in cotton mills in the 1800s. What period was it?"
+    ],
+    [
+     "James Watt's better steam engine helped drive which big change?",
+     "Which period made coal and iron very important?",
+     "Which change made cities grow fast as factories opened?"
+    ],
+    [
+     "The French Revolution changed government. What changed how things were made?",
+     "The Renaissance was about art. What was about machines?",
+     "The Black Death killed many. What brought factories and trains?"
+    ]
+   ],
+   "practice": [
+    "What big change began in Britain with machines and factories?",
+    "During which change did machines take over many tasks done by hand?"
+   ],
+   "sealed": [
+    [
+     "In which period did factories draw workers into cities?",
+     "What change began in Britain and put machines to work?"
+    ],
+    [
+     "Machines began doing many hand jobs during what period?",
+     "Which great change started in Britain?"
+    ],
+    [
+     "Workers moved into cities for factory jobs during what period?",
+     "When machines replaced handwork, what period was it?"
+    ],
+    [
+     "Name the period that began in Britain.",
+     "Factories pulled workers into cities during which change?"
+    ],
+    [
+     "What period saw machines take over work done by hand?",
+     "Which change in how things were made started in Britain?"
+    ],
+    [
+     "During what period did factories draw people into cities to work?",
+     "Name the change that began in Britain with new machines."
+    ],
+    [
+     "What is the name of the period when machines did work people once did by hand?",
+     "Which revolution began in Britain?"
+    ],
+    [
+     "Name the period when factories pulled workers into cities.",
+     "Which change brought machines to do many hand tasks?"
+    ],
+    [
+     "Britain is where which great change began?",
+     "Cities grew as factories drew in workers during which period?"
+    ]
+   ]
+  },
+  {
+   "id": "french_revolution",
+   "term": "French Revolution",
+   "forms": [
+    "French Revolution",
+    "the French Revolution"
+   ],
+   "rivals": [
+    "Industrial Revolution",
+    "Napoleon Bonaparte",
+    "Protestant Reformation"
+   ],
+   "meaning": "Which revolution began in 1789?",
+   "statements": [
+    "Which revolution began in 1789?",
+    "In which revolution did crowds in Paris storm the Bastille?",
+    "In which revolution did France end its monarchy?"
+   ],
+   "teach": [
+    [
+     "Which revolution began in 1789?",
+     "What revolution got started in 1789?",
+     "Name the revolution that started in 1789."
+    ],
+    [
+     "In which revolution did crowds in Paris storm the Bastille?",
+     "Crowds stormed the Bastille in Paris during which revolution?",
+     "Name the revolution when Paris crowds stormed the Bastille."
+    ],
+    [
+     "In which revolution did France end its monarchy?",
+     "In 1792, France ended its monarchy during what revolution?",
+     "Name the revolution in which the French monarchy ended in 1792."
+    ]
+   ],
+   "lessons": [
+    [
+     "What uprising in France began in 1789?",
+     "What revolt ended the king's rule in France?",
+     "What time in France had the cry 'Liberty, Equality, Fraternity'?"
+    ],
+    [
+     "On July 14, 1789, people stormed the Bastille prison. What began?",
+     "French people celebrate Bastille Day to remember what?",
+     "King Louis XVI and Marie Antoinette lost their throne in which event?"
+    ],
+    [
+     "Which revolt brought the Declaration of the Rights of Man?",
+     "Which uprising came just after the American one, in 1789?",
+     "Which period in France was followed by Napoleon taking power?"
+    ],
+    [
+     "The American Revolution began in 1775. What revolution began in France in 1789?",
+     "The Industrial Revolution was about machines. Which revolution toppled a French king?",
+     "Napoleon came after. What uprising came before him in France?"
+    ]
+   ],
+   "practice": [
+    "What revolution began in 1789?",
+    "During which revolution did Paris crowds storm the Bastille?"
+   ],
+   "sealed": [
+    [
+     "In which revolution did France end its monarchy in 1792?",
+     "What revolution started in the year 1789?"
+    ],
+    [
+     "Paris crowds stormed the Bastille during what revolution?",
+     "Which revolution ended the rule of kings in France in 1792?"
+    ],
+    [
+     "Name the revolution that began in 1789.",
+     "In what revolution did crowds attack the Bastille?"
+    ],
+    [
+     "France got rid of its monarchy in 1792 during which revolution?",
+     "Which revolution began in France in 1789?"
+    ],
+    [
+     "The Bastille was stormed by Paris crowds in which revolution?",
+     "Name the revolution in which France ended its monarchy."
+    ],
+    [
+     "What revolution in France started in 1789?",
+     "Which revolution saw people in Paris storm the Bastille?"
+    ],
+    [
+     "Name the revolution that ended the French monarchy in 1792.",
+     "What revolution had crowds storming the Bastille?"
+    ],
+    [
+     "Which revolution began in the year 1789?",
+     "During what revolution did France stop having a king in 1792?"
+    ],
+    [
+     "Name the revolution in which Paris crowds stormed the Bastille.",
+     "Which revolution ended France's monarchy?"
+    ]
+   ]
+  },
+  {
+   "id": "napoleon",
+   "term": "Napoleon",
+   "forms": [
+    "Napoleon",
+    "Napoleon Bonaparte",
+    "Bonaparte"
+   ],
+   "rivals": [
+    "Charlemagne",
+    "Julius Caesar",
+    "Augustus"
+   ],
+   "meaning": "Who became French emperor in 1804?",
+   "statements": [
+    "Who became French emperor in 1804?",
+    "Who led an army into Russia in 1812?",
+    "Who lost his final battle at Waterloo?"
+   ],
+   "teach": [
+    [
+     "Who became French emperor in 1804?",
+     "Which man became emperor of France in 1804?",
+     "Name the man who became French emperor in 1804."
+    ],
+    [
+     "Who led an army into Russia in 1812?",
+     "Which emperor led his army into Russia in 1812?",
+     "Name the French emperor who led an army into Russia in 1812."
+    ],
+    [
+     "Who lost his final battle at Waterloo?",
+     "Which emperor lost his last battle at Waterloo?",
+     "Name the emperor who lost his final battle at Waterloo."
+    ]
+   ],
+   "lessons": [
+    [
+     "Which French general made himself emperor in 1804?",
+     "Who lost the Battle of Waterloo in 1815?",
+     "Which emperor conquered much of Europe in the early 1800s?"
+    ],
+    [
+     "A general from the island of Corsica crowned himself emperor of France. Who was he?",
+     "A class reads about a French emperor sent away to the island of Elba. Who was he?",
+     "Which French leader sold Louisiana to the United States in 1803?"
+    ],
+    [
+     "Who gave France a set of laws called the Civil Code?",
+     "Which emperor's army froze while retreating from Russia in 1812?",
+     "Who died in exile on the island of St. Helena?"
+    ],
+    [
+     "Charlemagne was crowned in 800. Which French emperor crowned himself in 1804?",
+     "The French Revolution came first. Which general rose to power after it?",
+     "Julius Caesar was a Roman general. Who was the famous French general and emperor?"
+    ]
+   ],
+   "practice": [
+    "Who became emperor of France in 1804?",
+    "Waterloo was the last battle of which emperor?"
+   ],
+   "sealed": [
+    [
+     "Who took a French army into Russia in 1812?",
+     "In 1804, who became the French emperor?"
+    ],
+    [
+     "Which French emperor lost at Waterloo?",
+     "Who marched an army into Russia in 1812?"
+    ],
+    [
+     "Name the man who became emperor of France in 1804.",
+     "Whose final battle was lost at Waterloo?"
+    ],
+    [
+     "In 1812, which French leader led his army into Russia?",
+     "Who was crowned French emperor in 1804?"
+    ],
+    [
+     "Which emperor's last battle was at Waterloo?",
+     "Name the leader who took an army into Russia in 1812."
+    ],
+    [
+     "France got a new emperor in 1804. Who was he?",
+     "Who was beaten in his final battle at Waterloo?"
+    ],
+    [
+     "Which emperor led an army into Russia in the year 1812?",
+     "Name the French emperor who lost at Waterloo."
+    ],
+    [
+     "Who became French emperor in the year 1804?",
+     "At Waterloo, who lost his final battle?"
+    ],
+    [
+     "Name the emperor who led an army into Russia.",
+     "Which French emperor took power in 1804?"
+    ]
+   ]
+  },
+  {
+   "id": "berlin_wall",
+   "term": "Berlin Wall",
+   "forms": [
+    "Berlin Wall",
+    "the Berlin Wall"
+   ],
+   "rivals": [
+    "Treaty of Versailles",
+    "Bastille",
+    "Parthenon"
+   ],
+   "meaning": "Which wall divided a German city?",
+   "statements": [
+    "Which wall divided a German city?",
+    "Which wall did East Germany build in 1961?",
+    "Which wall had border crossings open in November 1989?"
+   ],
+   "teach": [
+    [
+     "Which wall divided a German city?",
+     "What wall split a German city?",
+     "Name the wall that divided a German city."
+    ],
+    [
+     "Which wall did East Germany build in 1961?",
+     "East Germany built what wall in 1961?",
+     "Name the wall that East Germany built in 1961."
+    ],
+    [
+     "Which wall had border crossings open in November 1989?",
+     "In November 1989, border crossings opened in what wall?",
+     "Name the wall whose border crossings were opened in November 1989."
+    ]
+   ],
+   "lessons": [
+    [
+     "What wall split the city of Berlin from 1961 to 1989?",
+     "What wall divided East and West Berlin?",
+     "What wall fell in 1989 as the Cold War was ending?"
+    ],
+    [
+     "People danced and chipped off pieces of a city wall in Germany in 1989. What wall?",
+     "Families were kept apart by a guarded wall in a German city. What wall?",
+     "A class sees a piece of painted concrete from a wall in Germany. What wall was it?"
+    ],
+    [
+     "Which wall did President Reagan ask Gorbachev to 'tear down'?",
+     "Which wall was built by East Germany to stop people leaving?",
+     "Checkpoint Charlie was a gate through which wall?"
+    ],
+    [
+     "The Great Wall guarded China. Which wall split a German city?",
+     "The Treaty of Versailles ended a war in 1919. What wall fell in 1989?",
+     "The Iron Curtain was an idea. What real wall stood in Germany?"
+    ]
+   ],
+   "practice": [
+    "What wall divided a German city?",
+    "What did East Germany build in 1961?"
+   ],
+   "sealed": [
+    [
+     "Border crossings through which wall opened in November 1989?",
+     "Which wall split a German city in two?"
+    ],
+    [
+     "In 1961, East Germany built what wall?",
+     "Name the wall that divided a city in Germany."
+    ],
+    [
+     "In November 1989, which wall had its border crossings opened?",
+     "Which wall did East Germany put up in 1961?"
+    ],
+    [
+     "A German city was divided by which wall?",
+     "In November 1989, crossings opened through what wall?"
+    ],
+    [
+     "Name the wall built by East Germany in 1961.",
+     "What wall kept the two halves of a German city apart?"
+    ],
+    [
+     "Which wall's border crossings opened in late 1989?",
+     "What wall did East Germany build to divide a city?"
+    ],
+    [
+     "Name the wall whose crossings opened in November 1989.",
+     "Which wall cut a German city in half?"
+    ],
+    [
+     "East Germany built which wall in the year 1961?",
+     "What wall split a city in Germany?"
+    ],
+    [
+     "What wall opened its border crossings in November 1989?",
+     "Name the wall East Germany built in 1961."
+    ]
+   ]
+  },
+  {
+   "id": "treaty_of_versailles",
+   "term": "Treaty of Versailles",
+   "forms": [
+    "Treaty of Versailles",
+    "Versailles Treaty",
+    "Versailles"
+   ],
+   "rivals": [
+    "Magna Carta",
+    "Berlin Wall",
+    "95 Theses"
+   ],
+   "meaning": "Which treaty was signed in 1919?",
+   "statements": [
+    "Which treaty was signed in 1919?",
+    "What treaty set peace terms for Germany after World War I?",
+    "The Hall of Mirrors is where which treaty was signed?"
+   ],
+   "teach": [
+    [
+     "Which treaty was signed in 1919?",
+     "What treaty did leaders sign in 1919?",
+     "Name the treaty that was signed in 1919."
+    ],
+    [
+     "What treaty set peace terms for Germany after World War I?",
+     "Peace terms for Germany after World War I were set by which treaty?",
+     "Name the treaty that set peace terms for Germany after World War I."
+    ],
+    [
+     "The Hall of Mirrors is where which treaty was signed?",
+     "What treaty had its signing in the Hall of Mirrors?",
+     "Name the treaty whose signing was held in the Hall of Mirrors."
+    ]
+   ],
+   "lessons": [
+    [
+     "What treaty ended World War I with Germany in 1919?",
+     "What 1919 peace treaty blamed Germany for World War I?",
+     "What treaty after World War I made Germany pay for the war?"
+    ],
+    [
+     "Leaders met in a palace near Paris in 1919 to end the Great War. What treaty did they sign?",
+     "A class learns which treaty made Germany give up land and shrink its army. What treaty?",
+     "U.S. President Woodrow Wilson sailed to France to help write which peace treaty after World War I?"
+    ],
+    [
+     "Which treaty created the League of Nations?",
+     "Which harsh treaty helped cause anger in Germany before World War II?",
+     "Which treaty was signed on June 28, 1919?"
+    ],
+    [
+     "The Magna Carta limited a king. What treaty ended World War I?",
+     "The Berlin Wall fell in 1989. What peace treaty came in 1919?",
+     "The Industrial Revolution brought factories. Which treaty brought peace after World War I?"
+    ]
+   ],
+   "practice": [
+    "What treaty was signed in 1919?",
+    "Which treaty set peace terms for Germany after World War I?"
+   ],
+   "sealed": [
+    [
+     "Which treaty was signed in the Hall of Mirrors?",
+     "What 1919 treaty gave Germany its peace terms?"
+    ],
+    [
+     "After World War I, which treaty set the terms of peace for Germany?",
+     "Name the treaty signed in 1919."
+    ],
+    [
+     "The Hall of Mirrors was the place for signing which treaty?",
+     "Which treaty was signed in the year 1919?"
+    ],
+    [
+     "Name the treaty that set Germany's peace terms after World War I.",
+     "In what treaty's signing was the Hall of Mirrors used?"
+    ],
+    [
+     "What treaty was signed in 1919 after World War I?",
+     "Which treaty did leaders sign in the Hall of Mirrors?"
+    ],
+    [
+     "Germany got peace terms after World War I in which treaty?",
+     "Name the treaty signed in the Hall of Mirrors."
+    ],
+    [
+     "In 1919, which treaty was signed?",
+     "What treaty laid out peace terms for Germany when World War I ended?"
+    ],
+    [
+     "Which peace treaty was signed in the Hall of Mirrors?",
+     "Name the 1919 treaty with Germany."
+    ],
+    [
+     "Which treaty set peace terms for Germany in 1919?",
+     "In which treaty did the signing happen in the Hall of Mirrors?"
+    ]
+   ]
+  }
+ ]
+}

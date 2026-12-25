@@ -1,0 +1,845 @@
+{
+ "title": "MMLU 1: Anatomy",
+ "level": "second grade",
+ "concepts": [
+  {
+   "id": "fibula-place",
+   "term": "lower leg",
+   "forms": [
+    "lower leg",
+    "leg"
+   ],
+   "rivals": [
+    "forearm",
+    "arm"
+   ],
+   "meaning": "In what part of the body is the fibula found?",
+   "statements": [
+    "In what part of the body is the fibula found?",
+    "The fibula runs beside the tibia. Where in the body are they?",
+    "The fibula lies between the knee and the ankle. What is that body part called?",
+    "The fibula is a long bone beside the tibia. Which body part is it in?",
+    "What body part goes from the knee to the ankle and includes the fibula?"
+   ],
+   "teach": [
+    [
+     "In what part of the body is the fibula found?",
+     "The fibula belongs to which part of the body?"
+    ],
+    [
+     "The fibula runs beside the tibia. Where in the body are they?",
+     "The fibula and the tibia are side by side in which part of the body?"
+    ],
+    [
+     "The fibula lies between the knee and the ankle. What is that body part called?",
+     "Which part of the body has the fibula, from the knee down to the ankle?"
+    ],
+    [
+     "The fibula is a long bone beside the tibia. Which body part is it in?",
+     "The long bone next to the tibia is the fibula. Where is it?"
+    ],
+    [
+     "What body part goes from the knee to the ankle and includes the fibula?",
+     "From the knee to the ankle: the fibula is in that part. What is it called?"
+    ]
+   ],
+   "lessons": [],
+   "practice": [
+    "Where in the body is the fibula?",
+    "The fibula is a bone in which part of the body?"
+   ],
+   "sealed": [
+    [
+     "Which body part holds the fibula?",
+     "The fibula runs between the knee and the ankle. What part of the body is that?"
+    ],
+    [
+     "Where can you find the fibula bone?",
+     "A doctor points to the fibula. What part of the body is the doctor pointing to?"
+    ],
+    [
+     "The fibula sits next to the tibia. In what part of the body?",
+     "Name the part of the body where the fibula is."
+    ],
+    [
+     "The fibula bone is found where?",
+     "If you hurt your fibula, what part of your body is hurt?"
+    ],
+    [
+     "Tell me the body part that contains the fibula.",
+     "What part of the body is the fibula a bone of?"
+    ],
+    [
+     "Which part of your body has the fibula in it?",
+     "A picture shows the fibula. Which body part is in the picture?"
+    ],
+    [
+     "The fibula is a long bone. Which body part is it inside?",
+     "Point to your fibula. What part of the body are you pointing at?"
+    ],
+    [
+     "What body part would an X-ray of the fibula show?",
+     "Your fibula is a bone of your what?"
+    ],
+    [
+     "The fibula and the tibia are both bones of which body part?",
+     "Between the knee and the ankle is the fibula. Name that body part."
+    ]
+   ]
+  },
+  {
+   "id": "ulna-place",
+   "term": "forearm",
+   "forms": [
+    "forearm",
+    "lower arm",
+    "arm"
+   ],
+   "rivals": [
+    "lower leg",
+    "leg"
+   ],
+   "meaning": "In what part of the body is the ulna found?",
+   "statements": [
+    "In what part of the body is the ulna found?",
+    "The ulna runs beside the radius. Where in the body are they?",
+    "The ulna lies between the elbow and the wrist. What is that body part called?",
+    "The ulna is a long bone beside the radius. Which body part is it in?",
+    "What body part goes from the elbow to the wrist and includes the ulna?"
+   ],
+   "teach": [
+    [
+     "In what part of the body is the ulna found?",
+     "The ulna belongs to which part of the body?"
+    ],
+    [
+     "The ulna runs beside the radius. Where in the body are they?",
+     "The ulna and the radius are side by side in which part of the body?"
+    ],
+    [
+     "The ulna lies between the elbow and the wrist. What is that body part called?",
+     "Which part of the body has the ulna, from the elbow down to the wrist?"
+    ],
+    [
+     "The ulna is a long bone beside the radius. Which body part is it in?",
+     "The long bone next to the radius is the ulna. Where is it?"
+    ],
+    [
+     "What body part goes from the elbow to the wrist and includes the ulna?",
+     "From the elbow to the wrist: the ulna is in that part. What is it called?"
+    ]
+   ],
+   "lessons": [],
+   "practice": [
+    "Where in the body is the ulna?",
+    "The ulna is a bone in which part of the body?"
+   ],
+   "sealed": [
+    [
+     "Which body part holds the ulna?",
+     "The ulna runs between the elbow and the wrist. What part of the body is that?"
+    ],
+    [
+     "Where can you find the ulna bone?",
+     "A doctor points to the ulna. What part of the body is the doctor pointing to?"
+    ],
+    [
+     "The ulna sits next to the radius. In what part of the body?",
+     "Name the part of the body where the ulna is."
+    ],
+    [
+     "The ulna bone is found where?",
+     "If you hurt your ulna, what part of your body is hurt?"
+    ],
+    [
+     "Tell me the body part that contains the ulna.",
+     "What part of the body is the ulna a bone of?"
+    ],
+    [
+     "Which part of your body has the ulna in it?",
+     "A picture shows the ulna. Which body part is in the picture?"
+    ],
+    [
+     "The ulna is a long bone. Which body part is it inside?",
+     "Point to your ulna. What part of the body are you pointing at?"
+    ],
+    [
+     "What body part would an X-ray of the ulna show?",
+     "Your ulna is a bone of your what?"
+    ],
+    [
+     "The ulna and the radius are both bones of which body part?",
+     "Between the elbow and the wrist is the ulna. Name that body part."
+    ]
+   ]
+  },
+  {
+   "id": "tibia",
+   "term": "tibia",
+   "forms": [
+    "tibia"
+   ],
+   "rivals": [
+    "fibula"
+   ],
+   "meaning": "What is the broad bone of the lower leg called?",
+   "statements": [
+    "What is the broad bone of the lower leg called?",
+    "Most of the weight in the lower leg goes through which bone?",
+    "Which bone is on the inner side of the lower leg?",
+    "The bump on the inner ankle belongs to which bone?",
+    "The shinbone is another name for which bone?"
+   ],
+   "teach": [
+    [
+     "What is the broad bone of the lower leg called?",
+     "The lower leg has a broad bone. What is its name?"
+    ],
+    [
+     "Most of the weight in the lower leg goes through which bone?",
+     "Which bone of the lower leg holds up most of your weight?"
+    ],
+    [
+     "Which bone is on the inner side of the lower leg?",
+     "The inside of the lower leg has which bone?"
+    ],
+    [
+     "The bump on the inner ankle belongs to which bone?",
+     "Which bone forms the inner ankle bump?"
+    ],
+    [
+     "The shinbone is another name for which bone?",
+     "What is the proper name of the shinbone?"
+    ]
+   ],
+   "lessons": [],
+   "practice": [
+    "Which bone is the broad bone of the lower leg?",
+    "The shinbone goes by what other name?"
+   ],
+   "sealed": [
+    [
+     "Which lower leg bone carries most of the weight?",
+     "What bone is on the inner side of the lower leg?"
+    ],
+    [
+     "The inner ankle bump is part of which bone?",
+     "Name the big, wide bone of the lower leg."
+    ],
+    [
+     "What is the larger of the two lower leg bones called?",
+     "The shinbone has a science name. What is it?"
+    ],
+    [
+     "Which bone bears most of the body's weight in the lower leg?",
+     "What bone makes the bump on the inside of your ankle?"
+    ],
+    [
+     "Which bone lies on the inside of the lower leg?",
+     "What do scientists call the shinbone?"
+    ],
+    [
+     "Which lower leg bone is the wide one?",
+     "Your shin has a bone called the shinbone. What is its other name?"
+    ],
+    [
+     "Which bone in the lower leg takes most of the load?",
+     "The bump on the inside of the ankle is the end of which bone?"
+    ],
+    [
+     "Of the two lower leg bones, which is the broad one?",
+     "Which bone runs down the inner side of the lower leg?"
+    ],
+    [
+     "What is the name of the bone people call the shinbone?",
+     "Most of your weight goes down which lower leg bone?"
+    ]
+   ]
+  },
+  {
+   "id": "fibula",
+   "term": "fibula",
+   "forms": [
+    "fibula"
+   ],
+   "rivals": [
+    "tibia"
+   ],
+   "meaning": "What is the slender bone of the lower leg called?",
+   "statements": [
+    "What is the slender bone of the lower leg called?",
+    "Which lower leg bone bears much less weight than the bone beside it?",
+    "Which bone is on the outer side of the lower leg?",
+    "The bump on the outer ankle belongs to which bone?",
+    "What thin bone runs next to the shinbone?"
+   ],
+   "teach": [
+    [
+     "What is the slender bone of the lower leg called?",
+     "The lower leg has a slender bone. What is its name?"
+    ],
+    [
+     "Which lower leg bone bears much less weight than the bone beside it?",
+     "Which bone of the lower leg holds up only a little weight?"
+    ],
+    [
+     "Which bone is on the outer side of the lower leg?",
+     "The outside of the lower leg has which bone?"
+    ],
+    [
+     "The bump on the outer ankle belongs to which bone?",
+     "Which bone forms the outer ankle bump?"
+    ],
+    [
+     "What thin bone runs next to the shinbone?",
+     "Beside the shinbone there is a thin bone. What is it called?"
+    ]
+   ],
+   "lessons": [],
+   "practice": [
+    "Which bone is the slender bone of the lower leg?",
+    "Which bone runs down the outer side of the lower leg?"
+   ],
+   "sealed": [
+    [
+     "The outer ankle bump is part of which bone?",
+     "What is the thin bone that runs beside the shinbone?"
+    ],
+    [
+     "Which lower leg bone carries much less weight?",
+     "Name the thin bone of the lower leg."
+    ],
+    [
+     "What is the smaller of the two lower leg bones called?",
+     "What bone is on the outside of the lower leg?"
+    ],
+    [
+     "What bone makes the bump on the outside of your ankle?",
+     "Which bone in the lower leg is the skinny one?"
+    ],
+    [
+     "Which bone lies next to the tibia in the lower leg?",
+     "The lower leg has a broad bone and a slender bone. What is the slender one called?"
+    ],
+    [
+     "Which lower leg bone is the thin one?",
+     "The bump on the outside of the ankle is the end of which bone?"
+    ],
+    [
+     "Which bone in the lower leg takes very little of the load?",
+     "Which bone goes down the outer edge of the lower leg?"
+    ],
+    [
+     "Of the two lower leg bones, which is the slender one?",
+     "Next to the shinbone sits a thin bone. What is that bone named?"
+    ],
+    [
+     "Which lower leg bone is beside the big shinbone and much thinner?",
+     "The outer ankle bump belongs to which lower leg bone?"
+    ]
+   ]
+  },
+  {
+   "id": "gallbladder",
+   "term": "gallbladder",
+   "forms": [
+    "gallbladder",
+    "gall bladder"
+   ],
+   "rivals": [
+    "liver"
+   ],
+   "meaning": "Which organ stores bile until it is needed?",
+   "statements": [
+    "Which organ stores bile until it is needed?",
+    "Which organ takes water out of bile?",
+    "What is the small sac that holds bile called?",
+    "After a fatty meal, which organ contracts and lets out bile?",
+    "Which organ serves as a reservoir for bile?"
+   ],
+   "teach": [
+    [
+     "Which organ stores bile until it is needed?",
+     "Bile waits in which organ until the body needs it?"
+    ],
+    [
+     "Which organ takes water out of bile?",
+     "Which organ keeps bile in a strong, concentrated form?"
+    ],
+    [
+     "What is the small sac that holds bile called?",
+     "Bile is held in a small sac. Name that sac."
+    ],
+    [
+     "After a fatty meal, which organ contracts and lets out bile?",
+     "Which organ releases its stored bile when you eat fatty food?"
+    ],
+    [
+     "Which organ serves as a reservoir for bile?",
+     "The body's bile reservoir is which organ?"
+    ]
+   ],
+   "lessons": [],
+   "practice": [
+    "Which organ stores bile?",
+    "What small sac holds bile until it is needed?"
+   ],
+   "sealed": [
+    [
+     "Where is bile stored in the body?",
+     "Which organ squeezes out bile after a fatty meal?"
+    ],
+    [
+     "What organ keeps bile until the body needs it?",
+     "Bile is made in the liver. Where is it kept?"
+    ],
+    [
+     "Name the organ that is a storage sac for bile.",
+     "Which organ holds bile and makes it stronger by taking out water?"
+    ],
+    [
+     "What is the body's storage place for bile?",
+     "After the liver makes bile, which organ saves it for later?"
+    ],
+    [
+     "Which organ is the reservoir for bile?",
+     "What little organ lets out stored bile when you eat fat?"
+    ],
+    [
+     "Which organ is a small sac for bile?",
+     "Which organ pulls water out of bile to make it concentrated?"
+    ],
+    [
+     "Where does bile wait until a meal needs it?",
+     "Which organ tightens and pushes out bile after you eat fat?"
+    ],
+    [
+     "Which organ acts as the holding tank for bile?",
+     "Bile is kept in concentrated form in which organ?"
+    ],
+    [
+     "What organ stores the bile that the liver makes?",
+     "Name the little sac that keeps bile."
+    ]
+   ]
+  },
+  {
+   "id": "liver",
+   "term": "liver",
+   "forms": [
+    "liver"
+   ],
+   "rivals": [
+    "gallbladder",
+    "gall bladder"
+   ],
+   "meaning": "Which organ makes bile to help digest fats?",
+   "statements": [
+    "Which organ makes bile to help digest fats?",
+    "Which organ produces bile before it travels through the bile ducts?",
+    "Which large organ supplies bile to the storage sac?",
+    "Which organ forms new bile throughout the day?",
+    "Cells in which organ make new bile salts from cholesterol?"
+   ],
+   "teach": [
+    [
+     "Which organ makes bile to help digest fats?",
+     "Bile that helps digest fat is made by which organ?"
+    ],
+    [
+     "Which organ produces bile before it travels through the bile ducts?",
+     "Bile travels through the bile ducts. Which organ made it?"
+    ],
+    [
+     "Which large organ supplies bile to the storage sac?",
+     "The storage sac gets its bile from which large organ?"
+    ],
+    [
+     "Which organ forms new bile throughout the day?",
+     "New bile is formed all day by which organ?"
+    ],
+    [
+     "Cells in which organ make new bile salts from cholesterol?",
+     "Bile salts are made from cholesterol in which organ?"
+    ]
+   ],
+   "lessons": [],
+   "practice": [
+    "Which organ makes bile?",
+    "What large organ produces bile to help digest fats?"
+   ],
+   "sealed": [
+    [
+     "Where is bile made in the body?",
+     "Which organ sends bile to the gallbladder?"
+    ],
+    [
+     "What organ forms new bile all day long?",
+     "Bile is stored in the gallbladder. Where is it made?"
+    ],
+    [
+     "Name the organ that makes bile.",
+     "Which organ's cells make bile salts from cholesterol?"
+    ],
+    [
+     "Bile comes from which organ?",
+     "Before bile goes into the bile ducts, which organ produces it?"
+    ],
+    [
+     "Which big organ supplies bile for digesting fat?",
+     "What organ creates bile?"
+    ],
+    [
+     "Which organ is the maker of bile?",
+     "Which organ makes bile salts out of cholesterol?"
+    ],
+    [
+     "Which large organ sends bile to its storage sac?",
+     "What organ keeps forming bile through the whole day?"
+    ],
+    [
+     "Bile for digesting fats is produced in which organ?",
+     "The bile ducts carry bile that was produced by which organ?"
+    ],
+    [
+     "Which organ produces the bile that the gallbladder stores?",
+     "In which organ do cells turn cholesterol into bile salts?"
+    ]
+   ]
+  },
+  {
+   "id": "duodenum",
+   "term": "duodenum",
+   "forms": [
+    "duodenum"
+   ],
+   "rivals": [
+    "ileum",
+    "jejunum"
+   ],
+   "meaning": "Bile enters the small intestine in which section?",
+   "statements": [
+    "Bile enters the small intestine in which section?",
+    "The common bile duct carries bile to which section of the small intestine?",
+    "Which section of the small intestine is first, just beyond the stomach?",
+    "Food leaving the stomach first mixes with bile where?",
+    "Which section receives bile near the beginning of the small intestine?"
+   ],
+   "teach": [
+    [
+     "Bile enters the small intestine in which section?",
+     "In which section of the small intestine does bile come in?"
+    ],
+    [
+     "The common bile duct carries bile to which section of the small intestine?",
+     "Where does the common bile duct deliver bile?"
+    ],
+    [
+     "Which section of the small intestine is first, just beyond the stomach?",
+     "Just beyond the stomach is the first section of the small intestine. What is it called?"
+    ],
+    [
+     "Food leaving the stomach first mixes with bile where?",
+     "Where does food from the stomach first meet bile?"
+    ],
+    [
+     "Which section receives bile near the beginning of the small intestine?",
+     "Near the start of the small intestine, which section gets bile?"
+    ]
+   ],
+   "lessons": [],
+   "practice": [
+    "Where does bile enter the small intestine?",
+    "What is the first section of the small intestine called?"
+   ],
+   "sealed": [
+    [
+     "Which part of the small intestine comes right after the stomach?",
+     "The common bile duct delivers bile to which part of the small intestine?"
+    ],
+    [
+     "Food leaving the stomach first mixes with bile in which part of the small intestine?",
+     "Name the first part of the small intestine."
+    ],
+    [
+     "What part of the small intestine receives bile?",
+     "Which section of the small intestine is just past the stomach?"
+    ],
+    [
+     "The small intestine starts with which section?",
+     "Into which part of the small intestine does bile flow?"
+    ],
+    [
+     "What is the beginning section of the small intestine called?",
+     "Bile meets food in the first part of the small intestine. What is that part called?"
+    ],
+    [
+     "What is the name of the small intestine's first section?",
+     "Which section of the small intestine gets bile from the common bile duct?"
+    ],
+    [
+     "Right after the stomach comes which section of the small intestine?",
+     "Bile first enters the small intestine at which section?"
+    ],
+    [
+     "Which section of the small intestine is where food first mixes with bile?",
+     "What do we call the part of the small intestine next to the stomach?"
+    ],
+    [
+     "The first stretch of the small intestine has what name?",
+     "Which section takes in bile at the start of the small intestine?"
+    ]
+   ]
+  },
+  {
+   "id": "ileum",
+   "term": "ileum",
+   "forms": [
+    "ileum"
+   ],
+   "rivals": [
+    "duodenum",
+    "jejunum"
+   ],
+   "meaning": "Most bile salts are reabsorbed in the last part of which section?",
+   "statements": [
+    "Most bile salts are reabsorbed in the last part of which section?",
+    "Which section of the small intestine recovers most bile salts for reuse?",
+    "Which section of the small intestine is last, just before the large intestine?",
+    "Bile salts pass through the wall of which section on their way back to the liver?",
+    "The end of which section is the main site of bile salt recovery?"
+   ],
+   "teach": [
+    [
+     "Most bile salts are reabsorbed in the last part of which section?",
+     "Where in the small intestine are most bile salts taken back in?"
+    ],
+    [
+     "Which section of the small intestine recovers most bile salts for reuse?",
+     "Bile salts are recovered to be used again by which section?"
+    ],
+    [
+     "Which section of the small intestine is last, just before the large intestine?",
+     "Just before the large intestine is the last section of the small intestine. What is it called?"
+    ],
+    [
+     "Bile salts pass through the wall of which section on their way back to the liver?",
+     "On the way back to the liver, bile salts cross the wall of which section?"
+    ],
+    [
+     "The end of which section is the main site of bile salt recovery?",
+     "The main site for getting bile salts back is the end of which section?"
+    ]
+   ],
+   "lessons": [],
+   "practice": [
+    "Where are most bile salts reabsorbed?",
+    "What do we call the last section of the small intestine?"
+   ],
+   "sealed": [
+    [
+     "Which part of the small intestine comes just before the large intestine?",
+     "Which part of the small intestine takes bile salts back so they can be used again?"
+    ],
+    [
+     "Name the last part of the small intestine.",
+     "Bile salts go back toward the liver through the wall of which part of the small intestine?"
+    ],
+    [
+     "What part of the small intestine recovers bile salts?",
+     "Which section of the small intestine is right before the large intestine?"
+    ],
+    [
+     "The small intestine ends with which section?",
+     "In which part of the small intestine are bile salts absorbed again?"
+    ],
+    [
+     "What is the final section of the small intestine called?",
+     "Bile salts are recycled at the end of the small intestine. What is that part called?"
+    ],
+    [
+     "What is the name of the small intestine's last section?",
+     "Which section of the small intestine gets back most of the bile salts?"
+    ],
+    [
+     "Right before the large intestine comes which section of the small intestine?",
+     "Most bile salts are taken up again in which section of the small intestine?"
+    ],
+    [
+     "Which section of the small intestine is the main place for bile salt recovery?",
+     "What do we call the part of the small intestine next to the large intestine?"
+    ],
+    [
+     "The last stretch of the small intestine has what name?",
+     "Bile salts head back to the liver from which section of the small intestine?"
+    ]
+   ]
+  },
+  {
+   "id": "osteoblast",
+   "term": "osteoblast",
+   "forms": [
+    "osteoblast"
+   ],
+   "rivals": [
+    "osteoclast"
+   ],
+   "meaning": "Which cell builds new bone?",
+   "statements": [
+    "Which cell builds new bone?",
+    "Which cell makes the matrix that turns hard and becomes bone?",
+    "Which cell can fill a small hollow with fresh bone tissue?",
+    "Which cell produces collagen as part of bone formation?",
+    "Which cell has bone formation as its main job?"
+   ],
+   "teach": [
+    [
+     "Which cell builds new bone?",
+     "New bone is built by which cell?"
+    ],
+    [
+     "Which cell makes the matrix that turns hard and becomes bone?",
+     "The matrix that hardens into bone is made by which cell?"
+    ],
+    [
+     "Which cell can fill a small hollow with fresh bone tissue?",
+     "A small hollow in bone gets filled with fresh bone by which cell?"
+    ],
+    [
+     "Which cell produces collagen as part of bone formation?",
+     "Collagen for new bone is produced by which cell?"
+    ],
+    [
+     "Which cell has bone formation as its main job?",
+     "The main job of which cell is forming bone?"
+    ]
+   ],
+   "lessons": [],
+   "practice": [
+    "What kind of cell builds new bone?",
+    "Which cell makes the matrix that hardens into bone?"
+   ],
+   "sealed": [
+    [
+     "Which bone cell has the job of making bone?",
+     "What cell fills a small hollow with fresh bone?"
+    ],
+    [
+     "Name the cell that forms new bone.",
+     "Which cell makes collagen to build bone?"
+    ],
+    [
+     "What is the bone-building cell called?",
+     "Bone formation is the main job of which cell?"
+    ],
+    [
+     "Which cell adds new bone tissue?",
+     "What type of cell lays down new bone?"
+    ],
+    [
+     "Which cell is the bone maker?",
+     "A cell that builds up bone is called what?"
+    ],
+    [
+     "Which cell is in charge of building bone?",
+     "Which bone cell makes collagen?"
+    ],
+    [
+     "What do we call a cell that forms bone?",
+     "Which cell lays down the matrix that becomes hard bone?"
+    ],
+    [
+     "New bone tissue is made by what kind of cell?",
+     "Which cell fills in a little hollow with new bone?"
+    ],
+    [
+     "Which cell's main work is bone formation?",
+     "What is the name of the cell that makes bone?"
+    ]
+   ]
+  },
+  {
+   "id": "osteoclast",
+   "term": "osteoclast",
+   "forms": [
+    "osteoclast"
+   ],
+   "rivals": [
+    "osteoblast"
+   ],
+   "meaning": "Which cell breaks down bone?",
+   "statements": [
+    "Which cell breaks down bone?",
+    "Which cell removes bone matrix when bone is remodeled?",
+    "Which cell releases acid and enzymes that make a pit in bone?",
+    "Which cell dissolves bone mineral and digests the matrix under it?",
+    "Which cell has bone resorption as its main job?"
+   ],
+   "teach": [
+    [
+     "Which cell breaks down bone?",
+     "Bone is broken down by which cell?"
+    ],
+    [
+     "Which cell removes bone matrix when bone is remodeled?",
+     "During remodeling, bone matrix is removed by which cell?"
+    ],
+    [
+     "Which cell releases acid and enzymes that make a pit in bone?",
+     "A pit in bone is made with acid and enzymes by which cell?"
+    ],
+    [
+     "Which cell dissolves bone mineral and digests the matrix under it?",
+     "Bone mineral gets dissolved by which cell?"
+    ],
+    [
+     "Which cell has bone resorption as its main job?",
+     "The main job of which cell is bone resorption?"
+    ]
+   ],
+   "lessons": [],
+   "practice": [
+    "What kind of cell breaks down bone?",
+    "Which cell removes bone matrix during remodeling?"
+   ],
+   "sealed": [
+    [
+     "Which bone cell has the job of dissolving bone?",
+     "What cell makes a pit in bone with acid and enzymes?"
+    ],
+    [
+     "Name the cell that takes bone away.",
+     "Which cell dissolves bone mineral?"
+    ],
+    [
+     "What is the bone-removing cell called?",
+     "Bone resorption is the main job of which cell?"
+    ],
+    [
+     "Which cell eats away old bone tissue?",
+     "What type of cell breaks bone down?"
+    ],
+    [
+     "Which cell is the bone breaker?",
+     "A cell that breaks down bone is called what?"
+    ],
+    [
+     "Which cell is in charge of breaking bone down?",
+     "Which bone cell lets out acid and enzymes?"
+    ],
+    [
+     "What do we call a cell that removes bone?",
+     "Which cell takes away bone matrix during remodeling?"
+    ],
+    [
+     "Old bone is dissolved by what kind of cell?",
+     "Which cell digs a pit in bone?"
+    ],
+    [
+     "Which cell's main work is bone resorption?",
+     "What is the name of the cell that breaks down bone?"
+    ]
+   ]
+  }
+ ]
+}

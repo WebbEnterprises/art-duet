@@ -40,7 +40,7 @@ for R in LESSON SEALED GRADER OVERSEER BUILDER; do
   export ART_ROLE_${R}_MODEL=standin
 done
 python tools/fetch_model.py          # once; about 2 GB
-bash start.sh
+HOST=127.0.0.1 bash start.sh     # HOST keeps it to this computer; without it start.sh listens on every address
 ```
 
 **Terminal 3: one short lesson**
@@ -55,9 +55,9 @@ lesson took about 9 minutes. The summary's line that starts "passed:" is the res
 later exam had too few questions only means the stand-in ran out of ways to word new ones; a real helper
 doesn't. While it runs, open
 http://127.0.0.1:8000/watch/ to see the same lesson on the public page, and
-http://127.0.0.1:8000/duet-trainer-v9/ (after signing in) to see it in the trainer.
+http://127.0.0.1:8000/duet-trainer-v10/ (after signing in) to see it in the trainer.
 
-Options of the driver: `--site`, `--password` (or `ART_PASSWORD`), `--trainer duet-trainer-v9`, `--model NAME`,
+Options of the driver: `--site`, `--password` (or `ART_PASSWORD`), `--trainer duet-trainer-v10`, `--model NAME`,
 `--chapter 03-water-full-quinn.json`, `--ideas 2`, `--minutes 90`, `--poll 5`, `--must-pass`.
 
 Exit codes: 0 the lesson ended normally, 1 it could not start, 2 it failed, 3 it was paused or stopped,

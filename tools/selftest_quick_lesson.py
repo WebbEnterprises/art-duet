@@ -64,13 +64,13 @@ WAITING = [view("queued", "waiting for a worker", status="waiting")] * 2
 
 class Pretend:
     """What the pretend site is set to do in one test, and what it saw."""
-    def __init__(self, slug="duet-trainer-v9", script=PASSING, models=None, origin=None, base=""):
+    def __init__(self, slug="duet-trainer-v10", script=PASSING, models=None, origin=None, base=""):
         self.slug, self.script, self.origin, self.base = slug, script, origin, base; self.step = 0; self.posted = None; self.headers = None; self.cookie_seen = False; self.logins = 0
         self.models = [dict(id="Qwen3.5-0.8B", name="Qwen3.5-0.8B", kind="uploaded", problem=None), dict(id="half-there", name="half-there", kind="uploaded", problem="still downloading")] if models is None else models
 
     def info(self):
         prefs = dict(settings=dict(DEFAULTS), agents={j: "helper" for j in JOBS}, model=None, chapters=[], agent_models={}, prompts={})
-        return dict(title="Duet Trainer v9", version=9, forks=dict(art=dict(name="ART Trainer", line="", how="", models=self.models, prefs=prefs), tideline=dict(name="Tideline", line="", how="", models=[], prefs=prefs)), checking=False, chapters=CHAPTERS,
+        return dict(title="Duet Trainer v10", version=10, forks=dict(art=dict(name="ART Trainer", line="", how="", models=self.models, prefs=prefs), tideline=dict(name="Tideline", line="", how="", models=[], prefs=prefs)), checking=False, chapters=CHAPTERS,
                     agents=[dict(id="helper", name="Helper", service="A service", model="standin", models=["standin"], ready=True)], jobs={j: dict(name=j, does="", prompt="") for j in JOBS}, no_limit=1_000_000, limits=LIMITS, help={}, choices=CHOICES)
 
     def create(self, b):
@@ -121,7 +121,7 @@ def handler(P):
             if p is None: return self.send(404, dict(detail="Not Found"))
             if p.startswith("/api/") and not self.signed_in(): return self.send(401, dict(error="sign in first"))
             if p == api + "/info": P.cookie_seen = True; return self.send(200, P.info())
-            if p == api + "/runs": return self.send(200, dict(runs=[], busy=[dict(id="OTHER", name="Another lesson", engine="duet_trainer_v9", minutes=12)], versions={}))
+            if p == api + "/runs": return self.send(200, dict(runs=[], busy=[dict(id="OTHER", name="Another lesson", engine="duet_trainer_v10", minutes=12)], versions={}))
             if p == api + "/runs/RUN":
                 v = P.script[min(P.step, len(P.script) - 1)]; P.step += 1; return self.send(200, v)
             self.send(404, dict(detail="Not Found"))

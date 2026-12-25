@@ -231,7 +231,7 @@ def main(argv=None):
     ap = argparse.ArgumentParser(description="Run one short lesson on a running server and print what happened.")
     ap.add_argument("--site", default="http://127.0.0.1:8000", help="address of the site (default http://127.0.0.1:8000)")
     ap.add_argument("--password", default=None, help="the site's password (default: the environment's ART_PASSWORD)")
-    ap.add_argument("--trainer", default="duet-trainer-v9", help="the trainer page's name in the address (default duet-trainer-v9)")
+    ap.add_argument("--trainer", default="duet-trainer-v10", help="the trainer page's name in the address (default duet-trainer-v10)")
     ap.add_argument("--model", default=None, help="name of a model folder on the site (default: the first ready one the trainer lists)")
     ap.add_argument("--chapter", default=None, help=f"chapter file name (default {DEFAULT_CHAPTER})")
     ap.add_argument("--ideas", type=int, default=2, help="how many ideas the short lesson teaches (default 2)")

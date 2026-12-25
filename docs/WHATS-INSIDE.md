@@ -15,8 +15,10 @@ art-duet/
     jobs.py, queue_guard.py   the one queue that starts each lesson as its own process
     runs.py, data.py, settings.py, roles.py, vault.py, keys.py, sources.py, prep.py, export.py, worker.py
     engine/                   loading a model on CPU, asking it, reading its blocks
-    duet_trainer_v9/          the trainer: the math (method.py, allblocks.py), a lesson (one.py, chapter.py),
+    duet_trainer_v10/         the trainer: the math (method.py, allblocks.py), a lesson (one.py, chapter.py),
+                              short and long answers in one lesson (kinds.py),
                               the helpers (agents.py, reading.py, fair.py), its page (ui/) and 57 chapters
+    duet_trainer_v9/          the version before it, kept as it was, with its own page and lessons
     watch/                    the public Watch it learn page and its read-only feed
     assets/                   home page, sign-in page, app page, icons
   prompts/                    what each helper is told

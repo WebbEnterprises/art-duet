@@ -1,0 +1,1633 @@
+{
+ "title": "MMLU 33: High School Government and Politics",
+ "level": "second grade",
+ "concepts": [
+  {
+   "id": "constitution",
+   "term": "Constitution",
+   "forms": [
+    "Constitution",
+    "the Constitution",
+    "US Constitution",
+    "Constitution of the United States"
+   ],
+   "rivals": [
+    "Bill of Rights",
+    "amendment",
+    "First Amendment"
+   ],
+   "meaning": "What sets the basic rules of US government?",
+   "statements": [
+    "What sets the basic rules of US government?",
+    "What document creates three branches?",
+    "Which document's written changes are called amendments?"
+   ],
+   "teach": [
+    [
+     "What sets the basic rules of US government?",
+     "The basic rules of US government are set by what document?",
+     "Name the document that sets the basic rules of US government."
+    ],
+    [
+     "What document creates three branches?",
+     "Three branches are created by which document?",
+     "Name the document that creates three branches of government."
+    ],
+    [
+     "Which document's written changes are called amendments?",
+     "Written changes called amendments are made to what document?",
+     "Name the document whose written changes are called amendments."
+    ]
+   ],
+   "lessons": [
+    [
+     "What is the highest law of the United States?",
+     "What document set up the US government in 1787?",
+     "What paper begins with 'We the People'?"
+    ],
+    [
+     "Your class writes rules for how the class will run. For the whole country, what paper does that?",
+     "Every new president promises to protect which document?",
+     "A class visits the paper signed in Philadelphia in 1787. What is it?"
+    ],
+    [
+     "Which document created the three branches of government?",
+     "Which document has 27 amendments?",
+     "James Madison is called the father of which document?"
+    ],
+    [
+     "The Declaration broke from Britain. What later document set up the government?",
+     "The Bill of Rights is the first ten amendments. What whole document were they added to?",
+     "A law comes from Congress. What is the supreme law above all laws?"
+    ]
+   ],
+   "practice": [
+    "What document sets the basic rules of US government?",
+    "Which document creates the three branches of government?"
+   ],
+   "sealed": [
+    [
+     "Written changes to which document are called amendments?",
+     "What sets the basic rules for the US government?"
+    ],
+    [
+     "Three branches of government were created by what document?",
+     "Which document holds the basic rules of American government?"
+    ],
+    [
+     "Name the document whose written changes are amendments.",
+     "What document made three branches of government?"
+    ],
+    [
+     "The basic rules of the US government come from what document?",
+     "Amendments are written changes to which document?"
+    ],
+    [
+     "Which document set up three branches of government?",
+     "Name the paper that sets the basic rules of US government."
+    ],
+    [
+     "What is changed by amendments?",
+     "Which document gives the US government its basic rules?"
+    ],
+    [
+     "The three branches come from which document?",
+     "Name the document that sets the main rules of US government."
+    ],
+    [
+     "Which document has written changes known as amendments?",
+     "What founding document creates three branches?"
+    ],
+    [
+     "What document lays down the basic rules of the US government?",
+     "Name the document that creates three branches."
+    ]
+   ]
+  },
+  {
+   "id": "bill_of_rights",
+   "term": "Bill of Rights",
+   "forms": [
+    "Bill of Rights",
+    "the Bill of Rights"
+   ],
+   "rivals": [
+    "Constitution",
+    "First Amendment",
+    "amendment"
+   ],
+   "meaning": "Which name is given to the first ten amendments?",
+   "statements": [
+    "Which name is given to the first ten amendments?",
+    "What part of the Constitution protects many freedoms?",
+    "What became part of the Constitution in 1791?"
+   ],
+   "teach": [
+    [
+     "Which name is given to the first ten amendments?",
+     "The first ten amendments to the US Constitution are called what?",
+     "Name the first ten amendments to the US Constitution."
+    ],
+    [
+     "What part of the Constitution protects many freedoms?",
+     "Many freedoms are protected by what part of the Constitution?",
+     "Name the part of the Constitution that protects many freedoms."
+    ],
+    [
+     "What became part of the Constitution in 1791?",
+     "In 1791, what became part of the Constitution?",
+     "Name what became part of the Constitution in 1791."
+    ]
+   ],
+   "lessons": [
+    [
+     "The original Constitution set up the government. Which part, added soon after, listed what the government could NOT do to people?",
+     "What part of the Constitution lists basic freedoms like speech and religion?",
+     "What list of rights was added to the Constitution in 1791?"
+    ],
+    [
+     "A class learns about the ten amendments that protect people's freedoms. What are they called together?",
+     "Your right to a fair trial is in which first group of amendments?",
+     "James Madison wrote the first ten changes to the Constitution. What are they called?"
+    ],
+    [
+     "Which list includes free speech, a free press and the right to a jury?",
+     "Which ten amendments were promised to get the Constitution approved?",
+     "Which part of the Constitution protects people from unfair searches?"
+    ],
+    [
+     "The Constitution is the whole plan. What are its first ten amendments?",
+     "The First Amendment is just one. What are all of the first ten called?",
+     "An amendment is one change. What do we call the first ten changes together?"
+    ]
+   ],
+   "practice": [
+    "What are the first ten amendments to the US Constitution called?",
+    "Which group of amendments was added to the Constitution in 1791?"
+   ],
+   "sealed": [
+    [
+     "Which part of the Constitution protects many freedoms?",
+     "Name the first ten amendments to the Constitution."
+    ],
+    [
+     "In 1791, what was added to the Constitution?",
+     "What do we call the first ten changes to the US Constitution?"
+    ],
+    [
+     "Many freedoms are protected by which group of amendments?",
+     "Which part of the Constitution was added in 1791?"
+    ],
+    [
+     "The first ten amendments together are called what?",
+     "What protects many freedoms and became law in 1791?"
+    ],
+    [
+     "Name the part of the Constitution added in 1791.",
+     "Which ten amendments protect many freedoms?"
+    ],
+    [
+     "What is the name for the Constitution's first ten amendments?",
+     "Which group of amendments guards many of our freedoms?"
+    ],
+    [
+     "Which list of rights joined the Constitution in 1791?",
+     "The first ten amendments have what name?"
+    ],
+    [
+     "What group of amendments protects many freedoms?",
+     "Name what became part of the US Constitution in 1791."
+    ],
+    [
+     "What do the first ten amendments make up?",
+     "In the year 1791, which ten amendments joined the Constitution?"
+    ]
+   ]
+  },
+  {
+   "id": "first_amendment",
+   "term": "First Amendment",
+   "forms": [
+    "First Amendment",
+    "the First Amendment",
+    "1st Amendment",
+    "Amendment One",
+    "Amendment 1"
+   ],
+   "rivals": [
+    "Bill of Rights",
+    "Constitution",
+    "amendment"
+   ],
+   "meaning": "Which amendment protects freedom of speech?",
+   "statements": [
+    "Which amendment protects freedom of speech?",
+    "Which amendment protects the free exercise of religion?",
+    "Which amendment also protects peaceful assembly and the press?"
+   ],
+   "teach": [
+    [
+     "Which amendment protects freedom of speech?",
+     "Freedom of speech is protected by which amendment?",
+     "Name the amendment that protects freedom of speech."
+    ],
+    [
+     "Which amendment protects the free exercise of religion?",
+     "The free exercise of religion is protected by which amendment?",
+     "Name the amendment that protects the free exercise of religion."
+    ],
+    [
+     "Which amendment also protects peaceful assembly and the press?",
+     "Peaceful assembly and the press are protected by which amendment?",
+     "Name the amendment that protects peaceful assembly and the press."
+    ]
+   ],
+   "lessons": [
+    [
+     "Jada stands on a box in the park and says the city should plant more trees. Which amendment protects her right to say it?",
+     "Your right to worship as you choose is protected by which amendment?",
+     "Which amendment protects a free press?"
+    ],
+    [
+     "A kid writes a letter to the newspaper saying the town needs a new park. Which amendment protects that speech?",
+     "People gather peacefully in the town square to share their views. Which amendment protects that?",
+     "A newspaper prints a story the mayor does not like. Which amendment protects the paper?"
+    ],
+    [
+     "Which amendment protects the right to petition the government?",
+     "Which amendment lets people practice any religion or none?",
+     "Which amendment is the very first in the Bill of Rights?"
+    ],
+    [
+     "The Bill of Rights is ten amendments. Which one protects free speech?",
+     "The Second Amendment is about arms. Which amendment is about speech and religion?",
+     "The Fifth Amendment is about trials. Which amendment covers the right to gather peacefully?"
+    ]
+   ],
+   "practice": [
+    "Which amendment keeps people free to say what they think?",
+    "Which amendment protects the right to meet peacefully?"
+   ],
+   "sealed": [
+    [
+     "Which amendment protects the freedom to practice religion?",
+     "Freedom of the press is protected by which amendment?"
+    ],
+    [
+     "Name the amendment that protects free speech.",
+     "Which amendment lets people gather in peace?"
+    ],
+    [
+     "Which amendment protects people's right to worship freely?",
+     "What amendment keeps speech free?"
+    ],
+    [
+     "The press is free because of which amendment?",
+     "Name the amendment that protects religion."
+    ],
+    [
+     "Which amendment guards your right to speak freely?",
+     "Peaceful assembly is protected by which amendment?"
+    ],
+    [
+     "What amendment protects the free exercise of religion?",
+     "Which amendment protects newspapers and the press?"
+    ],
+    [
+     "Freedom of speech comes from which amendment?",
+     "Name the amendment that protects peaceful gatherings."
+    ],
+    [
+     "Which amendment lets people practice their religion freely?",
+     "What amendment protects the press and peaceful meetings?"
+    ],
+    [
+     "Name the amendment that keeps speech free in America.",
+     "Which amendment protects both religion and speech?"
+    ]
+   ]
+  },
+  {
+   "id": "amendment",
+   "term": "amendment",
+   "forms": [
+    "amendment",
+    "amendments",
+    "amend",
+    "amended",
+    "amending"
+   ],
+   "rivals": [
+    "Bill of Rights",
+    "veto",
+    "Constitution"
+   ],
+   "meaning": "What changes a written rule or document?",
+   "statements": [
+    "What changes a written rule or document?",
+    "What is the way to change the US Constitution called?",
+    "What changes to the US Constitution do states help approve?"
+   ],
+   "teach": [
+    [
+     "What changes a written rule or document?",
+     "A change to a written rule or document is called what?",
+     "Name the change made to a written rule or document."
+    ],
+    [
+     "What is the way to change the US Constitution called?",
+     "The US Constitution can be changed by what?",
+     "Name the change that can be made to the US Constitution."
+    ],
+    [
+     "What changes to the US Constitution do states help approve?",
+     "States help approve which changes to the US Constitution?",
+     "Name the changes to the US Constitution that states help approve."
+    ]
+   ],
+   "lessons": [
+    [
+     "What is a change or addition to the Constitution called?",
+     "What do we call a new part added to the Constitution?",
+     "What is the word for an official change to a law or constitution?"
+    ],
+    [
+     "Your class adds a new rule to its class rules. For the Constitution, a new added rule is called what?",
+     "The 19th change to the Constitution gave women the vote. What is such a change called?",
+     "The 13th one of these ended slavery. What kind of change to the Constitution is it?"
+    ],
+    [
+     "The Constitution has 27 of these. What are they?",
+     "Three-fourths of the states must approve what kind of change to the Constitution?",
+     "What do we call each of the first ten changes in the Bill of Rights?"
+    ],
+    [
+     "The Constitution is the main document. What is one change added to it?",
+     "The Bill of Rights is the first ten. What is each single change called?",
+     "A veto stops a bill. What is a change to the Constitution called?"
+    ]
+   ],
+   "practice": [
+    "What do we call a change to a written rule or document?",
+    "The US Constitution can be changed by adding what?"
+   ],
+   "sealed": [
+    [
+     "States help approve what kind of change to the US Constitution?",
+     "What is a written change to a document called?"
+    ],
+    [
+     "How can the US Constitution be changed? Name the kind of change.",
+     "What do states help approve for the US Constitution?"
+    ],
+    [
+     "Name a formal change made to a written rule.",
+     "Which kind of change to the Constitution needs states to help approve it?"
+    ],
+    [
+     "A written document gets changed by what?",
+     "What is the way the US Constitution can be changed?"
+    ],
+    [
+     "What change to the Constitution do states help approve?",
+     "Name the change that alters a written rule."
+    ],
+    [
+     "The Constitution is changed through what?",
+     "What word means a change to a written document?"
+    ],
+    [
+     "States take part in approving what changes to the Constitution?",
+     "What is it called when a written rule gets changed?"
+    ],
+    [
+     "What is one change to the US Constitution called?",
+     "Which kind of change do states help approve?"
+    ],
+    [
+     "Name the kind of change that can alter the US Constitution.",
+     "A change to a document's written rules is called what?"
+    ]
+   ]
+  },
+  {
+   "id": "legislative_branch",
+   "term": "legislative branch",
+   "forms": [
+    "legislative branch",
+    "legislative",
+    "legislature",
+    "the legislature"
+   ],
+   "rivals": [
+    "executive branch",
+    "judicial branch",
+    "Supreme Court"
+   ],
+   "meaning": "Which branch makes laws?",
+   "statements": [
+    "Which branch makes laws?",
+    "In the United States, which branch includes both houses of Congress?",
+    "Which branch votes on bills?"
+   ],
+   "teach": [
+    [
+     "Which branch makes laws?",
+     "What branch makes the laws?",
+     "Name the branch of government that makes laws."
+    ],
+    [
+     "In the United States, which branch includes both houses of Congress?",
+     "Both houses of Congress make up which branch?",
+     "Name the branch that includes both houses of Congress."
+    ],
+    [
+     "Which branch votes on bills?",
+     "Bills are voted on in which branch?",
+     "Name the branch that votes on bills."
+    ]
+   ],
+   "lessons": [
+    [
+     "Like a team that writes the rules for a new game, which branch of the US government writes and passes bills?",
+     "What is the law-making branch of the US government?",
+     "Which of the three branches is Congress?"
+    ],
+    [
+     "Your class votes to make new class rules. In the government, which branch makes the rules?",
+     "Senators and representatives work in which branch?",
+     "A new law about school lunches is written and voted on by which branch?"
+    ],
+    [
+     "Article I of the Constitution sets up which branch?",
+     "Which branch can declare war and set taxes?",
+     "Which branch can override a veto?"
+    ],
+    [
+     "The executive branch carries out laws. Which branch makes them?",
+     "The judicial branch judges laws. Which branch writes them?",
+     "The president leads one branch. Which branch is made up of Congress?"
+    ]
+   ],
+   "practice": [
+    "Which branch of government makes laws?",
+    "Which branch includes both houses of Congress?"
+   ],
+   "sealed": [
+    [
+     "Which branch of government casts votes on bills?",
+     "What branch of government writes the laws?"
+    ],
+    [
+     "Both houses of Congress are part of which branch?",
+     "Name the branch that makes laws."
+    ],
+    [
+     "What branch votes on bills to make them laws?",
+     "In the United States, which branch has both houses of Congress?"
+    ],
+    [
+     "The job of making laws belongs to which branch?",
+     "Bills are voted on by which branch?"
+    ],
+    [
+     "Name the branch made up of both houses of Congress.",
+     "Which branch has the power to make laws?"
+    ],
+    [
+     "What branch of government votes on bills?",
+     "Congress, with both houses, forms which branch?"
+    ],
+    [
+     "Laws are made by which branch of government?",
+     "Name the branch where bills get voted on."
+    ],
+    [
+     "Which branch holds both houses of Congress in America?",
+     "What branch makes the nation's laws?"
+    ],
+    [
+     "Which branch takes votes on bills?",
+     "Name the lawmaking branch of government."
+    ]
+   ]
+  },
+  {
+   "id": "executive_branch",
+   "term": "executive branch",
+   "forms": [
+    "executive branch",
+    "executive",
+    "the executive"
+   ],
+   "rivals": [
+    "legislative branch",
+    "judicial branch",
+    "Congress"
+   ],
+   "meaning": "Which branch carries out laws?",
+   "statements": [
+    "Which branch carries out laws?",
+    "Which branch does the president lead?",
+    "Which branch does the Cabinet help?"
+   ],
+   "teach": [
+    [
+     "Which branch carries out laws?",
+     "What branch carries out laws?",
+     "Laws are carried out by which branch?"
+    ],
+    [
+     "Which branch does the president lead?",
+     "The president leads what branch in America?",
+     "Name the branch led by the president."
+    ],
+    [
+     "Which branch does the Cabinet help?",
+     "The Cabinet helps with the work of which branch?",
+     "Name the branch whose work the Cabinet helps with."
+    ]
+   ],
+   "lessons": [
+    [
+     "After a law about clean water is passed, which branch sends workers to make sure factories obey it?",
+     "The national parks, the FBI and the army are run by which branch, headed by the leader elected every four years?",
+     "What branch enforces the laws of the nation?"
+    ],
+    [
+     "Your class leader makes sure everyone follows the class rules. In the government, which branch does that?",
+     "The president, vice president and cabinet are in which branch?",
+     "Which branch runs the army through the commander in chief?"
+    ],
+    [
+     "The second article of the Constitution creates which branch?",
+     "Which branch can veto a bill?",
+     "The State Department is part of which branch?"
+    ],
+    [
+     "The legislative branch makes laws. Which branch carries them out?",
+     "The judicial branch is the courts. Which branch has the president?",
+     "Congress is one branch. Which branch has the White House?"
+    ]
+   ],
+   "practice": [
+    "Which branch of government carries out laws?",
+    "The president leads which branch of government?"
+   ],
+   "sealed": [
+    [
+     "Which branch does the Cabinet help with its work?",
+     "What branch puts the laws into action?"
+    ],
+    [
+     "Name the branch that the president leads.",
+     "Which branch carries out the laws?"
+    ],
+    [
+     "The Cabinet helps which branch carry out laws?",
+     "What branch is headed by the president?"
+    ],
+    [
+     "Which branch enforces the laws?",
+     "Name the branch that the Cabinet helps."
+    ],
+    [
+     "What branch makes sure laws are carried out?",
+     "In America, the president is the leader of which branch?"
+    ],
+    [
+     "Which branch has the Cabinet to help with its work?",
+     "Name the branch that carries laws out."
+    ],
+    [
+     "What branch does the president lead in America?",
+     "Which branch gets help from the Cabinet?"
+    ],
+    [
+     "Name the branch of government that carries out laws.",
+     "Which branch is led by the president?"
+    ],
+    [
+     "The Cabinet works with which branch?",
+     "Which branch's job is to carry out laws?"
+    ]
+   ]
+  },
+  {
+   "id": "judicial_branch",
+   "term": "judicial branch",
+   "forms": [
+    "judicial branch",
+    "judicial",
+    "judiciary",
+    "the judiciary"
+   ],
+   "rivals": [
+    "legislative branch",
+    "executive branch",
+    "Congress"
+   ],
+   "meaning": "Which branch interprets laws?",
+   "statements": [
+    "Which branch interprets laws?",
+    "Which branch includes federal courts?",
+    "Which branch does the Supreme Court lead?"
+   ],
+   "teach": [
+    [
+     "Which branch interprets laws?",
+     "What branch interprets laws?",
+     "Laws are interpreted by which branch?"
+    ],
+    [
+     "Which branch includes federal courts?",
+     "In the United States, federal courts are part of what branch?",
+     "Name the branch that includes federal courts."
+    ],
+    [
+     "Which branch does the Supreme Court lead?",
+     "The Supreme Court leads what branch?",
+     "Name the branch that is led by the Supreme Court."
+    ]
+   ],
+   "lessons": [
+    [
+     "In the US government, which branch is in charge of interpreting laws?",
+     "Which branch is made of the courts?",
+     "Ms. Lee's class rule says 'no running,' but is fast walking allowed? In government, which branch settles questions like this about what a law means?"
+    ],
+    [
+     "Two kids argue about a game rule and ask a referee to decide. In government, which branch is like the referee?",
+     "Judges work in which branch?",
+     "A court decides if a law is fair. Which branch is that?"
+    ],
+    [
+     "Which branch did the Constitution's third article create?",
+     "Every federal judge, from small courtrooms up to the nine justices, belongs to which branch?",
+     "Which branch can say a law breaks the Constitution?"
+    ],
+    [
+     "Lawmakers write laws in one branch. Which branch hears cases about them?",
+     "The executive branch has the president. Which branch has the judges?",
+     "Congress writes laws. Which branch explains what they mean?"
+    ]
+   ],
+   "practice": [
+    "Which branch of government interprets laws?",
+    "The Supreme Court leads which branch?"
+   ],
+   "sealed": [
+    [
+     "Federal courts are part of which branch?",
+     "What branch explains what the laws mean?"
+    ],
+    [
+     "Which branch is led by the Supreme Court?",
+     "Name the branch that interprets laws."
+    ],
+    [
+     "What branch includes the federal courts?",
+     "Which branch decides what laws mean?"
+    ],
+    [
+     "The Supreme Court is at the head of which branch?",
+     "Name the branch made up of federal courts."
+    ],
+    [
+     "Which branch's job is to interpret the laws?",
+     "What branch does the Supreme Court lead?"
+    ],
+    [
+     "In the United States, which branch has the federal courts?",
+     "Name the branch that the Supreme Court leads."
+    ],
+    [
+     "What branch of government interprets the laws?",
+     "Which branch includes the courts of the nation?"
+    ],
+    [
+     "Name the branch led by the Supreme Court.",
+     "Which branch figures out the meaning of laws?"
+    ],
+    [
+     "Which branch has federal courts in it?",
+     "The Supreme Court heads what branch of government?"
+    ]
+   ]
+  },
+  {
+   "id": "congress",
+   "term": "Congress",
+   "forms": [
+    "Congress",
+    "US Congress",
+    "the Congress"
+   ],
+   "rivals": [
+    "Senate",
+    "House of Representatives",
+    "Supreme Court"
+   ],
+   "meaning": "What makes federal laws in America?",
+   "statements": [
+    "What makes federal laws in America?",
+    "Which lawmaking group has two houses?",
+    "Whose members meet at the US Capitol?"
+   ],
+   "teach": [
+    [
+     "What makes federal laws in America?",
+     "Federal laws in America are made by what?",
+     "Name the body that makes federal laws in America."
+    ],
+    [
+     "Which lawmaking group has two houses?",
+     "What body of government has two houses?",
+     "Name the lawmaking body that has two houses."
+    ],
+    [
+     "Whose members meet at the US Capitol?",
+     "Members of what body meet at the US Capitol?",
+     "Name the body whose members meet at the US Capitol."
+    ]
+   ],
+   "lessons": [
+    [
+     "What is the law-making body of the United States?",
+     "What do we call the Senate and the House together?",
+     "What group of elected people makes US laws?"
+    ],
+    [
+     "Your state sends senators and representatives to Washington, D.C. to make laws. What body do they join?",
+     "Lawmakers meet in the Capitol building. What is that law-making body called?",
+     "A bill must pass both chambers of what body to become a law?"
+    ],
+    [
+     "What body can declare war?",
+     "What body has 535 voting members?",
+     "Which body has the power to make money and collect taxes?"
+    ],
+    [
+     "The Senate is one part. What is the whole law-making body called?",
+     "The president signs laws. What body passes them?",
+     "The Supreme Court judges laws. Which body writes them?"
+    ]
+   ],
+   "practice": [
+    "What group makes federal laws in America?",
+    "Which lawmaking body has two houses?"
+   ],
+   "sealed": [
+    [
+     "Lawmakers of which body meet at the US Capitol?",
+     "What body makes the nation's federal laws?"
+    ],
+    [
+     "Name the lawmaking body made of two houses.",
+     "Which group meets at the US Capitol building?"
+    ],
+    [
+     "Federal laws in America are made by what group?",
+     "What has two houses, the Senate and the House?"
+    ],
+    [
+     "Members of which body gather at the US Capitol?",
+     "Name the group that makes federal laws."
+    ],
+    [
+     "What lawmaking group has a Senate and a House?",
+     "Which body meets in the US Capitol?"
+    ],
+    [
+     "Which group's job is to make federal laws?",
+     "The US Capitol is where members of what meet?"
+    ],
+    [
+     "What body is split into two houses?",
+     "Name the group that meets at the US Capitol."
+    ],
+    [
+     "Who makes America's federal laws?",
+     "Which body of lawmakers has two houses?"
+    ],
+    [
+     "Name the group of lawmakers that meets at the Capitol.",
+     "Federal laws are passed by which body?"
+    ]
+   ]
+  },
+  {
+   "id": "senate",
+   "term": "Senate",
+   "forms": [
+    "Senate",
+    "the Senate",
+    "US Senate"
+   ],
+   "rivals": [
+    "House of Representatives",
+    "Congress",
+    "Supreme Court"
+   ],
+   "meaning": "Which house is the upper house of Congress?",
+   "statements": [
+    "Which house is the upper house of Congress?",
+    "Two members come from each state to which house?",
+    "Whose members serve six-year terms in Congress?"
+   ],
+   "teach": [
+    [
+     "Which house is the upper house of Congress?",
+     "What is the upper house of Congress?",
+     "Name the upper house of Congress."
+    ],
+    [
+     "Two members come from each state to which house?",
+     "Which house gets two members from each state?",
+     "Name the house where every state is given two members."
+    ],
+    [
+     "Whose members serve six-year terms in Congress?",
+     "Members of which house serve six-year terms?",
+     "Name the house whose members serve six-year terms."
+    ]
+   ],
+   "lessons": [
+    [
+     "Which part of Congress has two members from each state?",
+     "Which part of Congress has 100 members?",
+     "When the House charges an official with wrongdoing, which part of Congress holds the trial?"
+    ],
+    [
+     "Every state, big or small, sends two people here. What part of Congress is it?",
+     "A senator works in which part of Congress?",
+     "Your state elects two lawmakers who serve six years. Which part of Congress do they join?"
+    ],
+    [
+     "Which part of Congress approves treaties?",
+     "Which part of Congress confirms Supreme Court judges?",
+     "The vice president leads which part of Congress?"
+    ],
+    [
+     "The House has 435 members. Which part of Congress has 100?",
+     "The House depends on population. Which part gives every state two seats?",
+     "Representatives serve in the House. Senators serve in what?"
+    ]
+   ],
+   "practice": [
+    "What is the upper house of Congress called?",
+    "Every state gets two members in which part of Congress?"
+   ],
+   "sealed": [
+    [
+     "In which house do members serve terms of six years?",
+     "Which is the upper house of Congress?"
+    ],
+    [
+     "Which part of Congress gets two members from every state?",
+     "What house of Congress is the upper one?"
+    ],
+    [
+     "Six-year terms are served by members of what?",
+     "Every state sends two members to which house?"
+    ],
+    [
+     "Which house of Congress is called the upper house?",
+     "In which part of Congress do members serve six years?"
+    ],
+    [
+     "Name the house where each state has two members.",
+     "What is the upper chamber of Congress?"
+    ],
+    [
+     "Which house of Congress has six-year terms?",
+     "Two members from each state sit in which house?"
+    ],
+    [
+     "The upper house of Congress is called what?",
+     "Name the house whose members serve terms of six years."
+    ],
+    [
+     "Which house gets exactly two members from each state?",
+     "What part of Congress sits above the other as the upper house?"
+    ],
+    [
+     "Name the part of Congress with six-year terms.",
+     "Which house of Congress has two members per state?"
+    ]
+   ]
+  },
+  {
+   "id": "house_of_representatives",
+   "term": "House of Representatives",
+   "forms": [
+    "House of Representatives",
+    "the House",
+    "House",
+    "US House",
+    "House of Reps"
+   ],
+   "rivals": [
+    "Senate",
+    "Congress",
+    "Supreme Court"
+   ],
+   "meaning": "Which chamber is the lower chamber of Congress?",
+   "statements": [
+    "Which chamber is the lower chamber of Congress?",
+    "In which chamber does population help decide each state's share of seats?",
+    "Whose members serve two-year terms in Congress?"
+   ],
+   "teach": [
+    [
+     "Which chamber is the lower chamber of Congress?",
+     "What is the lower chamber of Congress?",
+     "Name the chamber that is the lower chamber of Congress."
+    ],
+    [
+     "In which chamber does population help decide each state's share of seats?",
+     "Each state's share of seats depends on population in what chamber?",
+     "Name the chamber where population helps decide a state's share of seats."
+    ],
+    [
+     "Whose members serve two-year terms in Congress?",
+     "Members of which chamber serve two-year terms?",
+     "Name the chamber whose members serve two-year terms."
+    ]
+   ],
+   "lessons": [
+    [
+     "Which part of Congress seats 435 lawmakers?",
+     "Every ten years the country counts its people, and some states gain or lose seats in which part of Congress?",
+     "Which chamber of Congress is sometimes called the lower one?"
+    ],
+    [
+     "Big states like California send many lawmakers here. Which part of Congress is it?",
+     "Your area elects one representative for two years. Which part of Congress do they join?",
+     "The Speaker leads which part of Congress?"
+    ],
+    [
+     "Which part of Congress must start all tax bills?",
+     "Which part of Congress can impeach a president?",
+     "Which part of Congress has members who serve two-year terms?"
+    ],
+    [
+     "The Senate has two per state. Which part of Congress is based on population?",
+     "The Senate has 100 members. Which chamber has 435?",
+     "Senators serve six years. Which chamber's members serve only two?"
+    ]
+   ],
+   "practice": [
+    "What is the lower chamber of Congress called?",
+    "In which chamber does population help decide each state's seats?"
+   ],
+   "sealed": [
+    [
+     "In which chamber do members serve two-year terms?",
+     "Name the lower chamber of Congress."
+    ],
+    [
+     "Which chamber of Congress gives more seats to states with more people?",
+     "What is the lower part of Congress?"
+    ],
+    [
+     "Two-year terms are served by members of what chamber?",
+     "A state's population helps set its seats in which chamber?"
+    ],
+    [
+     "Which chamber of Congress is the lower one?",
+     "In which chamber do members serve for two years?"
+    ],
+    [
+     "Name the chamber where seats depend on a state's population.",
+     "What is the name of the lower chamber of Congress?"
+    ],
+    [
+     "Which chamber of Congress has two-year terms?",
+     "Population decides the share of seats in which chamber?"
+    ],
+    [
+     "The lower chamber of Congress is called what?",
+     "Name the chamber whose members serve terms of two years."
+    ],
+    [
+     "Which chamber's seats are shared out by population?",
+     "What chamber of Congress sits below the Senate?"
+    ],
+    [
+     "Name the part of Congress with two-year terms.",
+     "In which chamber does a big state get more seats?"
+    ]
+   ]
+  },
+  {
+   "id": "president",
+   "term": "president",
+   "forms": [
+    "president",
+    "the president",
+    "US president",
+    "President of the United States"
+   ],
+   "rivals": [
+    "Congress",
+    "Supreme Court",
+    "Senate",
+    "chief justice"
+   ],
+   "meaning": "Who heads the executive branch?",
+   "statements": [
+    "Who heads the executive branch?",
+    "Which official's term lasts four years?",
+    "Who can sign bills into law?"
+   ],
+   "teach": [
+    [
+     "Who heads the executive branch?",
+     "Which official heads the US executive branch?",
+     "Name the official who heads the US executive branch."
+    ],
+    [
+     "Which official's term lasts four years?",
+     "Whose term in office lasts four years?",
+     "Name the official whose term lasts four years."
+    ],
+    [
+     "Who can sign bills into law?",
+     "Which official can sign a bill into law?",
+     "Name the official who can sign a bill into law."
+    ]
+   ],
+   "lessons": [
+    [
+     "Who rides in Air Force One and gives the State of the Union speech each year?",
+     "Who is the head of the United States government and military?",
+     "Who is the US leader elected every four years?"
+    ],
+    [
+     "The leader who lives in the White House is called what?",
+     "Who is the commander in chief of the army?",
+     "On Inauguration Day, who takes an oath to protect the Constitution?"
+    ],
+    [
+     "Who can sign a bill into law or veto it?",
+     "Who must be at least 35 years old and born a US citizen to lead the country?",
+     "Who picks the cabinet and names Supreme Court judges?"
+    ],
+    [
+     "Congress makes laws. Who signs them?",
+     "The cabinet gives advice. Who is the top person in the executive branch?",
+     "The Chief Justice leads the courts. Who leads the whole country?"
+    ]
+   ],
+   "practice": [
+    "Who heads the US executive branch?",
+    "Which official can sign bills into law?"
+   ],
+   "sealed": [
+    [
+     "Whose term lasts four years?",
+     "Who is the head of the executive branch?"
+    ],
+    [
+     "Which official signs bills to make them laws?",
+     "Who serves a four-year term as head of the executive branch?"
+    ],
+    [
+     "Name the leader of the executive branch.",
+     "A bill can become law when which official signs it?"
+    ],
+    [
+     "Which official has a term of four years?",
+     "Who leads the US executive branch?"
+    ],
+    [
+     "Who can turn a bill into a law by signing it?",
+     "Name the official who serves four-year terms."
+    ],
+    [
+     "The executive branch is headed by whom?",
+     "Whose signature can make a bill into law?"
+    ],
+    [
+     "Which leader serves a term of four years?",
+     "Name the official who can sign bills into law."
+    ],
+    [
+     "Who is in charge of the executive branch?",
+     "Which official's term is four years long?"
+    ],
+    [
+     "Bills get signed into law by which official?",
+     "Who is the top leader of the executive branch?"
+    ]
+   ]
+  },
+  {
+   "id": "supreme_court",
+   "term": "Supreme Court",
+   "forms": [
+    "Supreme Court",
+    "the Supreme Court",
+    "US Supreme Court"
+   ],
+   "rivals": [
+    "Congress",
+    "Senate",
+    "judicial branch"
+   ],
+   "meaning": "Which court is the highest US court?",
+   "statements": [
+    "Which court is the highest US court?",
+    "Which court's members are called justices?",
+    "Which court does a chief justice lead?"
+   ],
+   "teach": [
+    [
+     "Which court is the highest US court?",
+     "What is the highest court in the US?",
+     "Name the highest US court."
+    ],
+    [
+     "Which court's members are called justices?",
+     "The members called justices belong to what court?",
+     "Name the court whose members are justices."
+    ],
+    [
+     "Which court does a chief justice lead?",
+     "What court is led by a chief justice?",
+     "Name the court that a chief justice leads."
+    ]
+   ],
+   "lessons": [
+    [
+     "Which court's decisions must every other court in America follow?",
+     "What court has nine justices?",
+     "Which court has the final say on what the Constitution means?"
+    ],
+    [
+     "Nine judges in black robes decide the biggest cases. What court is it?",
+     "A case starts in a small court and goes all the way to the top. Which court is the top?",
+     "Thurgood Marshall was a justice on which court?"
+    ],
+    [
+     "Which court decided Brown v. Board of Education?",
+     "Which court meets in a marble building with columns in Washington, D.C.?",
+     "Which court's Chief Justice is the top judge of the nation?"
+    ],
+    [
+     "Congress makes laws. What court is highest in judging them?",
+     "A local court handles small cases. Which court is highest?",
+     "The president leads one branch. What court is at the top of the judicial branch?"
+    ]
+   ],
+   "practice": [
+    "What is the highest court in the United States?",
+    "Members of which court are called justices?"
+   ],
+   "sealed": [
+    [
+     "Which court is led by a chief justice?",
+     "What court is the top court in America?"
+    ],
+    [
+     "The justices are members of which court?",
+     "Name the highest court in the US."
+    ],
+    [
+     "What court has a chief justice as its leader?",
+     "Which US court is above all the others?"
+    ],
+    [
+     "Name the court whose members are called justices.",
+     "Which court is the highest in the land?"
+    ],
+    [
+     "A chief justice leads which court?",
+     "What is America's highest court?"
+    ],
+    [
+     "Which court do the justices sit on?",
+     "Name the top court of the United States."
+    ],
+    [
+     "What court is headed by the chief justice?",
+     "Which court has members known as justices?"
+    ],
+    [
+     "Name the court led by a chief justice.",
+     "What court ranks highest in the United States?"
+    ],
+    [
+     "Justices serve on which court?",
+     "Which court is the highest in America?"
+    ]
+   ]
+  },
+  {
+   "id": "veto",
+   "term": "veto",
+   "forms": [
+    "veto",
+    "vetoes",
+    "vetoed",
+    "vetoing",
+    "presidential veto"
+   ],
+   "rivals": [
+    "amendment",
+    "checks and balances",
+    "override"
+   ],
+   "meaning": "What is a formal rejection of a bill?",
+   "statements": [
+    "What is a formal rejection of a bill?",
+    "What is it when the US president sends a bill back with objections?",
+    "Congress can override what with enough votes?"
+   ],
+   "teach": [
+    [
+     "What is a formal rejection of a bill?",
+     "A formal rejection of a bill is called what?",
+     "Name the formal rejection of a bill."
+    ],
+    [
+     "What is it when the US president sends a bill back with objections?",
+     "The US president sending a bill back with objections is called what?",
+     "Name the action when the US president sends a bill back with objections."
+    ],
+    [
+     "Congress can override what with enough votes?",
+     "With enough votes, Congress can override what decision?",
+     "Name the decision that Congress can override with enough votes."
+    ]
+   ],
+   "lessons": [
+    [
+     "What is it called when the president says no to a bill?",
+     "What is the president's power to reject a law passed by Congress?",
+     "What word means refusing to sign a bill into law?"
+    ],
+    [
+     "Congress passes a bill, but the president will not sign it and sends it back. What is that?",
+     "Your class votes for no homework on Fridays, but the principal says no. In government, that kind of no is called what?",
+     "A governor refuses to sign a state bill. What is that called?"
+    ],
+    [
+     "Congress can override what with a two-thirds vote?",
+     "Which power is a check the president has on Congress?",
+     "What Latin word means 'I forbid'?"
+    ],
+    [
+     "Signing a bill makes it law. What is refusing to sign called?",
+     "An amendment changes the Constitution. What stops a bill?",
+     "An override beats it. What is the president's no to a bill called?"
+    ]
+   ],
+   "practice": [
+    "What is a formal rejection of a bill called?",
+    "When the president sends a bill back with objections, what is that called?"
+   ],
+   "sealed": [
+    [
+     "Congress can override what decision with enough votes?",
+     "What word names the formal rejection of a bill?"
+    ],
+    [
+     "The president rejects a bill and sends it back. What is that called?",
+     "What can Congress override if it has enough votes?"
+    ],
+    [
+     "Name the formal way to reject a bill.",
+     "With enough votes, Congress can undo which decision by the president?"
+    ],
+    [
+     "What is it called when the president sends a bill back with objections?",
+     "Which rejection of a bill can Congress override?"
+    ],
+    [
+     "A bill is formally turned down. What is that action called?",
+     "When the president refuses to sign a bill and sends it back, what is it?"
+    ],
+    [
+     "What can be overridden by Congress with enough votes?",
+     "Name the president's formal rejection of a bill."
+    ],
+    [
+     "What do we call it when a bill is formally rejected?",
+     "The president returns a bill with objections. Name this action."
+    ],
+    [
+     "Which decision of the president can Congress override?",
+     "What is the name for formally saying no to a bill?"
+    ],
+    [
+     "Sending a bill back with objections is called what?",
+     "What can Congress cancel out with enough votes?"
+    ]
+   ]
+  },
+  {
+   "id": "federalism",
+   "term": "federalism",
+   "forms": [
+    "federalism",
+    "federal system"
+   ],
+   "rivals": [
+    "checks and balances",
+    "Constitution",
+    "Electoral College"
+   ],
+   "meaning": "What divides power between national and state governments?",
+   "statements": [
+    "What divides power between national and state governments?",
+    "In what system does each level have its own powers?",
+    "In what system are some powers shared?"
+   ],
+   "teach": [
+    [
+     "What divides power between national and state governments?",
+     "Power is divided between national and state governments by what?",
+     "Name the system that divides power between national and state governments."
+    ],
+    [
+     "In what system does each level have its own powers?",
+     "Both levels of government have their own powers under what system?",
+     "Name the system that gives each of two levels its own powers."
+    ],
+    [
+     "In what system are some powers shared?",
+     "Shared powers between levels are part of which system?",
+     "Name the system in which both levels share some powers."
+    ]
+   ],
+   "lessons": [
+    [
+     "What is the sharing of power between the national government and state governments?",
+     "What do we call a system where power is split between the whole country and the states?",
+     "What principle gives some powers to Washington and some to the states?"
+    ],
+    [
+     "Your state runs its schools while the nation runs the post office. What is this sharing called?",
+     "States make driver's license rules, and the nation prints money. What idea is that?",
+     "A state has a governor and the country has a president, each with their own powers. What is that sharing called?"
+    ],
+    [
+     "Which principle in the Constitution divides power by levels of government?",
+     "The Tenth Amendment protects state powers as part of what idea?",
+     "Which idea means the national and state governments each have their own powers?"
+    ],
+    [
+     "Checks and balances split power among branches. What splits power between nation and states?",
+     "Separation of powers is across branches. Power shared between levels is called what?",
+     "The Electoral College picks a president. What idea divides power between the nation and states?"
+    ]
+   ],
+   "practice": [
+    "What system splits power between national and state governments?",
+    "Under which system do both national and state governments have their own powers?"
+   ],
+   "sealed": [
+    [
+     "In which system are some powers shared by national and state governments?",
+     "What do we call splitting power between the nation and the states?"
+    ],
+    [
+     "Name the system where state and national governments each have powers.",
+     "Which system has some powers shared between levels of government?"
+    ],
+    [
+     "Power is divided between the national and state governments in what system?",
+     "Both levels of government have their own powers in which system?"
+    ],
+    [
+     "What system lets the states and the nation share some powers?",
+     "Name the division of power between national and state governments."
+    ],
+    [
+     "Under what system does each level of government have its own powers?",
+     "Which idea divides power between the states and the national government?"
+    ],
+    [
+     "Name the system in which some powers belong to both levels.",
+     "What splits power between state and national governments?"
+    ],
+    [
+     "Which system gives both national and state governments their own powers?",
+     "What is the sharing of some powers between levels of government called?"
+    ],
+    [
+     "What divides government power between the nation and the states?",
+     "Name the system where national and state governments share some powers."
+    ],
+    [
+     "Which system splits power across national and state levels?",
+     "Under which system are some powers held by both levels?"
+    ]
+   ]
+  },
+  {
+   "id": "checks_and_balances",
+   "term": "checks and balances",
+   "forms": [
+    "checks and balances",
+    "checks and balance",
+    "check and balance",
+    "checks and balances system"
+   ],
+   "rivals": [
+    "federalism",
+    "veto",
+    "Constitution"
+   ],
+   "meaning": "What lets branches limit each other?",
+   "statements": [
+    "What lets branches limit each other?",
+    "A president vetoing a bill from Congress is part of which system?",
+    "Congress overriding a veto with enough votes is part of which system?"
+   ],
+   "teach": [
+    [
+     "What lets branches limit each other?",
+     "Which system lets branches limit each other?",
+     "Name the system that lets branches limit each other."
+    ],
+    [
+     "A president vetoing a bill from Congress is part of which system?",
+     "Which system lets a president veto a bill from Congress?",
+     "Name the system that lets a president veto a bill from Congress."
+    ],
+    [
+     "Congress overriding a veto with enough votes is part of which system?",
+     "Which system lets Congress override a veto with enough votes?",
+     "Name the system that lets Congress override a veto with enough votes."
+    ]
+   ],
+   "lessons": [
+    [
+     "What system lets each branch limit the other branches?",
+     "What keeps any one branch of government from getting too strong?",
+     "What do we call the way the branches watch over each other?"
+    ],
+    [
+     "On the playground, each team captain can stop the other from cheating. In government, that idea is called what?",
+     "The president can veto, Congress can override and courts can strike down laws. What system is that?",
+     "Each branch keeps the others in line. What is this system called?"
+    ],
+    [
+     "The Senate must approve judges the president picks. This is part of what system?",
+     "Which system lets courts say a law is unconstitutional?",
+     "Which system is like a seesaw keeping the branches even?"
+    ],
+    [
+     "Congress passes a law, the president can veto it, and a court can strike it down. What is this idea of each part watching the others called?",
+     "A veto is one tool. What is the whole system of branches limiting branches?",
+     "Separation of powers makes three branches. What lets those branches stop each other?"
+    ]
+   ],
+   "practice": [
+    "What lets the branches of government limit each other?",
+    "The president vetoing a bill from Congress is part of what system?"
+   ],
+   "sealed": [
+    [
+     "Congress overriding a veto is an example of what system?",
+     "Which system lets each branch limit the others?"
+    ],
+    [
+     "Name the system that keeps any one branch from getting too strong.",
+     "A president's veto of a bill from Congress shows which system at work?"
+    ],
+    [
+     "When Congress overrides a veto with enough votes, what system is working?",
+     "What do we call the way branches limit one another?"
+    ],
+    [
+     "Which system allows a president to veto bills from Congress?",
+     "Name the system where branches can limit each other."
+    ],
+    [
+     "Overriding a veto with enough votes is part of which system?",
+     "What system lets the branches keep each other in line?"
+    ],
+    [
+     "Branches limiting each other is called what?",
+     "The president can block a bill from Congress with a veto. Which system is this?"
+    ],
+    [
+     "What system gives Congress a way to override a veto?",
+     "Name the system that lets each branch check the others."
+    ],
+    [
+     "Which system lets the president say no to bills from Congress?",
+     "What is the name of the system where branches limit each other's power?"
+    ],
+    [
+     "Congress can beat a veto with enough votes because of what system?",
+     "Which system lets the three branches limit each other?"
+    ]
+   ]
+  },
+  {
+   "id": "electoral_college",
+   "term": "Electoral College",
+   "forms": [
+    "Electoral College",
+    "the Electoral College"
+   ],
+   "rivals": [
+    "Congress",
+    "Senate",
+    "House of Representatives"
+   ],
+   "meaning": "What is the US system of presidential electors?",
+   "statements": [
+    "What is the US system of presidential electors?",
+    "In which system do electors cast their votes for president and vice president?",
+    "Which system gives states different numbers of electors?"
+   ],
+   "teach": [
+    [
+     "What is the US system of presidential electors?",
+     "The US system of presidential electors is called what?",
+     "Name the US system of presidential electors."
+    ],
+    [
+     "In which system do electors cast their votes for president and vice president?",
+     "Electors cast their votes for the president in what system?",
+     "Name the system where electors vote for president and vice president."
+    ],
+    [
+     "Which system gives states different numbers of electors?",
+     "States get different numbers of electors in what system?",
+     "Name the system in which states hold different numbers of electors."
+    ]
+   ],
+   "lessons": [
+    [
+     "What group of electors officially chooses the US president?",
+     "What system gives each state votes for president based on its seats in Congress?",
+     "What body needs 270 votes to pick a president?"
+    ],
+    [
+     "Voters pick a candidate, but electors from each state cast the official vote. What is the system?",
+     "A candidate wins a state and gets all its electors in most states. What system is that part of?",
+     "On election night, maps show 270 votes to win. What system are those votes in?"
+    ],
+    [
+     "Which system has 538 electors?",
+     "Which system can let a candidate win without the most votes nationwide?",
+     "Which group of people chosen in each state casts the official votes for president?"
+    ],
+    [
+     "The popular vote is people's direct votes. What group of electors picks the president?",
+     "Congress makes laws. What group chooses the president?",
+     "The Supreme Court is a court. What group of electors votes for president?"
+    ]
+   ],
+   "practice": [
+    "What is the US system of presidential electors called?",
+    "Electors cast votes for president as part of what system?"
+   ],
+   "sealed": [
+    [
+     "In which system does each state have its own number of electors?",
+     "What system uses electors to choose the president?"
+    ],
+    [
+     "Electors vote for president and vice president in what system?",
+     "Name the US system of electors for president."
+    ],
+    [
+     "Which system gives each state its own number of electors?",
+     "What is the name of the system of presidential electors?"
+    ],
+    [
+     "Name the system where electors cast votes for the vice president too.",
+     "Each state has a different number of electors in which system?"
+    ],
+    [
+     "What system has electors who vote for the president?",
+     "Name the system where states get different numbers of electors."
+    ],
+    [
+     "Which US system is made up of presidential electors?",
+     "In what system do electors vote for both president and vice president?"
+    ],
+    [
+     "What do we call the group of electors who pick the president?",
+     "Which system gives states unequal numbers of electors?"
+    ],
+    [
+     "Name the system in which electors choose the vice president too.",
+     "What system has a different count of electors for each state?"
+    ],
+    [
+     "How does the US choose a president through electors? Name the system.",
+     "Which system lets electors cast votes for president?"
+    ]
+   ]
+  }
+ ]
+}

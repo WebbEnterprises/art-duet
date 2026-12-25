@@ -1,0 +1,1633 @@
+{
+ "title": "MMLU 55: Clinical Knowledge",
+ "level": "second grade",
+ "concepts": [
+  {
+   "id": "stethoscope",
+   "term": "stethoscope",
+   "forms": [
+    "stethoscope",
+    "stethoscopes"
+   ],
+   "rivals": [
+    "otoscope",
+    "thermometer",
+    "blood pressure cuff"
+   ],
+   "meaning": "Which tool helps someone listen inside the body?",
+   "statements": [
+    "Which tool helps someone listen inside the body?",
+    "Which tool can pick up the sound of a heartbeat?",
+    "Which tool do clinicians use to hear breathing?"
+   ],
+   "teach": [
+    [
+     "Which tool helps someone listen inside the body?",
+     "A clinician wants to listen inside your body. Which tool helps?",
+     "Name the tool used for listening to sounds inside the body."
+    ],
+    [
+     "Which tool can pick up the sound of a heartbeat?",
+     "A doctor hears your heart beating through a tool. What is the tool?",
+     "Name the tool that picks up heartbeats."
+    ],
+    [
+     "Which tool do clinicians use to hear breathing?",
+     "A clinician listens to your breathing with a tool. What is it?",
+     "Name the tool clinicians use to hear a person breathe."
+    ]
+   ],
+   "lessons": [
+    [
+     "At a checkup, the doctor puts two earpieces in her ears and presses a round metal disk on your chest to listen to your heartbeat. What is this tool called?",
+     "The doctor listens to your heartbeat through tubes and a round chest piece. What is this tool called?",
+     "What is the tool doctors use to listen to the heart and lungs?"
+    ],
+    [
+     "The doctor says, Take a deep breath, while listening to your lungs through a tube with earpieces. What tool is she using?",
+     "A tool with earpieces that lets a doctor hear your breathing is called what?",
+     "What do we call the listening tool that hangs around many doctors' necks?"
+    ],
+    [
+     "A vet presses a round disk on a dog's chest and listens through earpieces to its heart. What tool is the vet using?",
+     "Listening to a dog's heart through earpieces and a chest piece uses what tool?",
+     "What tool lets a doctor or vet hear sounds inside the body?"
+    ],
+    [
+     "A thermometer measures how hot your body is. The tool that lets a doctor listen to your heart is called what?",
+     "An otoscope lets a doctor look in your ears. The tool for listening to your chest is called what?",
+     "Not a tool for looking, but a tool for listening to the heart and lungs. What is it called?"
+    ]
+   ],
+   "practice": [
+    "What tool lets a doctor listen to sounds inside you?",
+    "What tool does a doctor press on your chest to hear your heart?"
+   ],
+   "sealed": [
+    [
+     "What does a doctor use to hear your heart beat?",
+     "Sounds inside the body can be heard with which tool?"
+    ],
+    [
+     "Which tool lets a nurse hear your lungs as you breathe?",
+     "A doctor listens to your chest. What tool goes in the doctor's ears?"
+    ],
+    [
+     "What tool helps a clinician hear breathing sounds?",
+     "Which listening tool picks up the beat of the heart?"
+    ],
+    [
+     "Name the listening tool that hangs around a doctor's neck.",
+     "A nurse wants to hear your heartbeat. Which tool does the nurse use?"
+    ],
+    [
+     "What do clinicians use to listen to breathing?",
+     "Which tool helps a person listen inside someone's body?"
+    ],
+    [
+     "Heartbeats can be heard through which doctor's tool?",
+     "To hear air moving in your chest, what tool does a doctor use?"
+    ],
+    [
+     "What is the doctor's tool for listening inside the chest?",
+     "Which tool lets someone hear the heart and the breath?"
+    ],
+    [
+     "A doctor says breathe deep and listens with a tool. What tool?",
+     "What tool picks up the thump of a heartbeat?"
+    ],
+    [
+     "Which tool would a doctor use to listen to your breathing?",
+     "Name the tool for listening to heartbeats and breathing."
+    ]
+   ]
+  },
+  {
+   "id": "thermometer",
+   "term": "thermometer",
+   "forms": [
+    "thermometer",
+    "thermometers"
+   ],
+   "rivals": [
+    "stethoscope",
+    "blood pressure cuff",
+    "fever"
+   ],
+   "meaning": "Which tool measures temperature?",
+   "statements": [
+    "Which tool measures temperature?",
+    "Which tool can show how warm a body is?",
+    "Some of these tools show numbers on a screen to give a temperature. What are they?"
+   ],
+   "teach": [
+    [
+     "Which tool measures temperature?",
+     "You want to know a temperature. Which tool measures it?",
+     "Name the tool that measures temperature."
+    ],
+    [
+     "Which tool can show how warm a body is?",
+     "How warm is your body? Which tool can show that?",
+     "Name the tool that shows how warm a body is."
+    ],
+    [
+     "Some of these tools show numbers on a screen to give a temperature. What are they?",
+     "Which temperature tool may show numbers on a screen?",
+     "Name the tool whose digital models show the temperature as numbers on a screen."
+    ]
+   ],
+   "lessons": [
+    [
+     "Mia feels hot, so Mom puts a small tool under her tongue to check her body temperature. What is the tool called?",
+     "A tool you put under your tongue to see how hot your body is is called a what?",
+     "What is the tool that measures temperature called?"
+    ],
+    [
+     "The nurse touches a small device to Ben's forehead and it reads 98.6 degrees. What did she use?",
+     "A device that reads 98.6 degrees from your forehead is a what?",
+     "What do we call a device that tells how hot or cold something is?"
+    ],
+    [
+     "Dad checks if the baby has a fever with a tool he puts in her ear. What tool is it?",
+     "A small tool placed in the ear to check for fever is a kind of what?",
+     "What tool do you use to find out if someone has a fever?"
+    ],
+    [
+     "A stethoscope listens to the heart. The tool that measures body temperature is called what?",
+     "Fever is the high body temperature. The tool that measures it is called what?",
+     "Not a tool for listening, but a tool for measuring how hot you are. What is it called?"
+    ]
+   ],
+   "practice": [
+    "What tool tells you how hot or cold something is?",
+    "What tool goes under your tongue to check if you are warm?"
+   ],
+   "sealed": [
+    [
+     "What tool do you use to take a temperature?",
+     "Which tool shows how warm a person's body is?"
+    ],
+    [
+     "A parent checks a sick child for heat with a tool. What tool?",
+     "Which tool gives a temperature reading?"
+    ],
+    [
+     "What tool can show a temperature as numbers on a little screen?",
+     "Name the tool that tells how warm your body is."
+    ],
+    [
+     "Which tool is used to check body temperature?",
+     "To find out how warm a body is, what tool do you use?"
+    ],
+    [
+     "What tool measures how hot a body is?",
+     "A nurse puts a tool in your ear to check your heat. What is it?"
+    ],
+    [
+     "Which tool reads temperature?",
+     "What tool can tell if a body is warmer than usual?"
+    ],
+    [
+     "Name the tool for taking a body's temperature.",
+     "Some of these tools have a screen with numbers. Which temperature tool is it?"
+    ],
+    [
+     "What do you use to measure temperature?",
+     "Which tool tells you how warm or cool a body is?"
+    ],
+    [
+     "What tool checks how warm you are when you feel sick?",
+     "A digital one shows numbers on a screen. What tool measures temperature this way?"
+    ]
+   ]
+  },
+  {
+   "id": "otoscope",
+   "term": "otoscope",
+   "forms": [
+    "otoscope",
+    "otoscopes",
+    "ear scope"
+   ],
+   "rivals": [
+    "stethoscope",
+    "eye chart",
+    "thermometer"
+   ],
+   "meaning": "Which tool helps a clinician look inside an ear?",
+   "statements": [
+    "Which tool helps a clinician look inside an ear?",
+    "Which ear tool has a small light on it?",
+    "Which tool can help show the eardrum?"
+   ],
+   "teach": [
+    [
+     "Which tool helps a clinician look inside an ear?",
+     "A clinician wants to see inside your ear. Which tool helps?",
+     "Name the tool used to look inside an ear."
+    ],
+    [
+     "Which ear tool has a small light on it?",
+     "A tool for looking in ears has a tiny light. What is the tool?",
+     "Name the ear tool that shines a small light."
+    ],
+    [
+     "Which tool can help show the eardrum?",
+     "The eardrum can be seen with the help of which tool?",
+     "Name the tool that helps a clinician see the eardrum."
+    ]
+   ],
+   "lessons": [
+    [
+     "Leo's ear hurts, so the doctor looks inside it with a small tool that has a light and a cone tip. What is the tool called?",
+     "A small lighted tool with a cone tip used to look inside ears is called what?",
+     "What is the lighted tool doctors use to look inside the ear?"
+    ],
+    [
+     "The doctor shines a little light into Ana's ear to check for redness behind the eardrum. What tool is she using?",
+     "A tool that shines light into your ear so the doctor can see your eardrum is called what?",
+     "What do we call the tool used to check the eardrum?"
+    ],
+    [
+     "At every checkup, the doctor gently pulls your ear back and peeks in with a lighted tool. What is the tool called?",
+     "Peeking into the ear canal with a lighted tool uses what?",
+     "What tool lets a doctor see inside the ear canal?"
+    ],
+    [
+     "A stethoscope is for listening to the chest. The lighted tool for looking inside the ear is called what?",
+     "An eye chart tests how well you see. The tool that lets a doctor look in your ear is called what?",
+     "Not a tool for listening, but a tool with a light for looking in ears. What is it called?"
+    ]
+   ],
+   "practice": [
+    "What tool does a doctor use to peek into your ear?",
+    "What tool with a light helps a doctor see your eardrum?"
+   ],
+   "sealed": [
+    [
+     "What tool lets a doctor see deep inside your ear?",
+     "Which tool shines a little light into an ear?"
+    ],
+    [
+     "A doctor checks your ear with a small lit tool. What is it?",
+     "Which tool helps a doctor look at the eardrum?"
+    ],
+    [
+     "Name the tool for looking into ears.",
+     "What tool has a tiny light for checking ears?"
+    ],
+    [
+     "To see an eardrum, what tool does a clinician use?",
+     "What ear tool does a doctor hold up to your ear?"
+    ],
+    [
+     "Which tool is used to check inside the ear?",
+     "A tool lights up the inside of an ear. What is it called?"
+    ],
+    [
+     "What do doctors use to look in your ears?",
+     "Which tool lets a nurse see your eardrum?"
+    ],
+    [
+     "Your ear hurts, so the doctor looks inside with a tool. Which tool?",
+     "What tool with a small light helps look in an ear?"
+    ],
+    [
+     "What tool helps show the inside of an ear?",
+     "Name the tool a clinician uses to see an eardrum."
+    ],
+    [
+     "Which lighted tool is made for ears?",
+     "What is the ear-checking tool called?"
+    ]
+   ]
+  },
+  {
+   "id": "eye_chart",
+   "term": "eye chart",
+   "forms": [
+    "eye chart",
+    "vision chart",
+    "Snellen chart",
+    "letter chart",
+    "eye test chart",
+    "sight chart"
+   ],
+   "rivals": [
+    "otoscope",
+    "thermometer",
+    "stethoscope"
+   ],
+   "meaning": "What helps check how clearly a person sees?",
+   "statements": [
+    "What helps check how clearly a person sees?",
+    "Which chart in a clinic can have rows of letters?",
+    "On which chart do symbols often shrink further down the page?"
+   ],
+   "teach": [
+    [
+     "What helps check how clearly a person sees?",
+     "Which chart checks how well someone can see?",
+     "Name the thing that checks how clearly a person sees."
+    ],
+    [
+     "Which chart in a clinic can have rows of letters?",
+     "A clinic chart is covered in rows of letters. What is it?",
+     "Name the chart that may show rows of letters."
+    ],
+    [
+     "On which chart do symbols often shrink further down the page?",
+     "Letters get smaller as you go down this chart. What is it?",
+     "Name the chart where symbols shrink lower on the page."
+    ]
+   ],
+   "lessons": [
+    [
+     "At the school nurse's office, Sam stands back and reads rows of letters that get smaller and smaller on a poster. What is that poster called?",
+     "A poster with rows of letters that get smaller, used to check how well you see, is called what?",
+     "What is the poster used to test how well a person can see?"
+    ],
+    [
+     "The poster has a big E at the top, and each row of letters below is smaller. What is it called?",
+     "A poster that starts with a big E and has smaller letters below is called what?",
+     "What do we call the poster of shrinking letters used in vision tests?"
+    ],
+    [
+     "Mom covers one eye and reads the smallest row of letters she can on the wall at the eye doctor. What is she reading?",
+     "Reading the smallest row of letters you can on a wall poster at the eye doctor tests your vision with what?",
+     "What is the wall poster eye doctors use to check sight?"
+    ],
+    [
+     "An otoscope looks inside the ear. The poster of letters used to test how well you see is called what?",
+     "A thermometer checks temperature. The poster with rows of letters that checks your sight is called what?",
+     "Not a tool for ears, but a poster for checking eyesight. What is it called?"
+    ]
+   ],
+   "practice": [
+    "What do you read from across the room to test your eyes?",
+    "What chart has big letters at the top and tiny ones at the bottom?"
+   ],
+   "sealed": [
+    [
+     "What do you read at a clinic to check your sight?",
+     "Which chart has rows of letters for a vision check?"
+    ],
+    [
+     "The letters shrink line by line on this chart. What is it?",
+     "What is used to see how clearly you can see?"
+    ],
+    [
+     "Name the chart you read to test how well you see.",
+     "Which chart shows letters that get tinier down the page?"
+    ],
+    [
+     "What helps a nurse find out how clearly a child sees?",
+     "A chart has rows of letters, big to small. What is it?"
+    ],
+    [
+     "Which chart is used for a sight test?",
+     "You cover one eye and read letters on a wall. What are you reading?"
+    ],
+    [
+     "What chart checks if you might need glasses?",
+     "Symbols get smaller on each row of what chart?"
+    ],
+    [
+     "Which wall chart tests your sight?",
+     "What chart has a big letter at the top?"
+    ],
+    [
+     "Name the chart with lines of letters for checking sight.",
+     "What helps check how sharp a person's sight is?"
+    ],
+    [
+     "Which chart is read from far away to check seeing?",
+     "Rows of shrinking letters are on which chart?"
+    ]
+   ]
+  },
+  {
+   "id": "bp_cuff",
+   "term": "blood pressure cuff",
+   "forms": [
+    "blood pressure cuff",
+    "cuff",
+    "pressure cuff",
+    "arm cuff",
+    "BP cuff",
+    "sphygmomanometer"
+   ],
+   "rivals": [
+    "thermometer",
+    "stethoscope",
+    "blood pressure"
+   ],
+   "meaning": "What wraps around an arm to check blood pressure?",
+   "statements": [
+    "What wraps around an arm to check blood pressure?",
+    "What fills with air during a blood pressure check?",
+    "Which band helps measure pressure in the arteries?"
+   ],
+   "teach": [
+    [
+     "What wraps around an arm to check blood pressure?",
+     "Which band is wrapped around your arm at a checkup?",
+     "Name the band that wraps around an arm during a pressure check."
+    ],
+    [
+     "What fills with air during a blood pressure check?",
+     "During a check, a band on your arm fills up with air. What is it?",
+     "Name the band that puffs up with air during a check."
+    ],
+    [
+     "Which band helps measure pressure in the arteries?",
+     "Pressure in your arteries is measured with the help of what?",
+     "Name the arm band that helps measure artery pressure."
+    ]
+   ],
+   "lessons": [
+    [
+     "The nurse wraps a band around Grandma's upper arm, pumps it up so it squeezes, then slowly lets the air out. What is this band called?",
+     "A band around the upper arm that squeezes to measure the force of blood is called what?",
+     "What tool wraps around the arm to measure blood pressure?"
+    ],
+    [
+     "At the store pharmacy, Dad puts his arm into a band that gets tight, and a screen shows two numbers like 120 over 80. What is the band called?",
+     "A tight band on the arm that shows numbers like 120 over 80 is called what?",
+     "What do we call the arm band that checks blood pressure?"
+    ],
+    [
+     "The nurse squeezes a rubber bulb to pump air into a band on Mia's arm. What tool is she using?",
+     "A band on the arm that fills with air from a rubber bulb is called what?",
+     "What is the inflatable arm band used to take blood pressure?"
+    ],
+    [
+     "Blood pressure is the force of blood in your blood vessels. The arm band that measures it is called what?",
+     "A thermometer measures temperature. The squeezing band on your arm that measures blood force is called what?",
+     "Not the number, but the arm band tool that measures it. What is it called?"
+    ]
+   ],
+   "practice": [
+    "What squeezes your arm tight when a nurse checks your blood pressure?",
+    "What arm band puffs up with air at the doctor's office?"
+   ],
+   "sealed": [
+    [
+     "What goes around your arm and gets tight at a checkup?",
+     "Which band is pumped full of air to check blood pressure?"
+    ],
+    [
+     "A nurse wraps a band on your arm and pumps air in. What is the band?",
+     "What helps measure the pressure inside arteries?"
+    ],
+    [
+     "Name the band that squeezes the arm during a check.",
+     "What wraps on your upper arm for a blood pressure check?"
+    ],
+    [
+     "Which band fills with air around your arm?",
+     "What tool helps check the push of blood in arteries?"
+    ],
+    [
+     "What wraps around a person's arm to measure blood pressure?",
+     "Air is pumped into a band on your arm. What is that band?"
+    ],
+    [
+     "What do nurses wrap on your arm to check pressure?",
+     "Which band gets puffy and tight around an arm?"
+    ],
+    [
+     "What arm band helps find blood pressure?",
+     "During a check, what fills with air on your arm?"
+    ],
+    [
+     "Which band hugs your arm and measures pressure?",
+     "What helps a clinic measure pressure in arteries?"
+    ],
+    [
+     "What tight band is used for a blood pressure check?",
+     "Name the band that is wrapped on an arm and pumped with air."
+    ]
+   ]
+  },
+  {
+   "id": "pulse",
+   "term": "pulse",
+   "forms": [
+    "pulse",
+    "pulses",
+    "pulse rate",
+    "heart rate"
+   ],
+   "rivals": [
+    "blood pressure",
+    "respiratory rate",
+    "fever"
+   ],
+   "meaning": "What beat can be felt in an artery?",
+   "statements": [
+    "What beat can be felt in an artery?",
+    "A wave goes through your arteries with every heartbeat. What is it called?",
+    "What beat can you feel at your wrist?"
+   ],
+   "teach": [
+    [
+     "What beat can be felt in an artery?",
+     "You press on an artery and feel a beat. What is the beat called?",
+     "Name the beat that can be felt in an artery."
+    ],
+    [
+     "A wave goes through your arteries with every heartbeat. What is it called?",
+     "What do we feel as the wave each heartbeat sends through the arteries?",
+     "Name the wave that each heartbeat sends through the arteries."
+    ],
+    [
+     "What beat can you feel at your wrist?",
+     "Put two fingers on your wrist. What beat do you feel?",
+     "Name the beat that can be felt at the wrist."
+    ]
+   ],
+   "lessons": [
+    [
+     "The nurse presses two fingers on Ben's wrist and counts the beats she feels for one minute. What is she counting?",
+     "Beats you can feel in your wrist, made by your heart pumping, are called your what?",
+     "What is the beat you feel in your wrist or neck each time the heart pumps called?"
+    ],
+    [
+     "After running at recess, Lily puts her fingers on her neck and feels fast beats. What is she feeling?",
+     "Fast beats felt in your neck after running are your what?",
+     "What do we call the throb in an artery that matches each heartbeat?"
+    ],
+    [
+     "The doctor counts 80 beats in one minute at Dad's wrist. What is the number of beats per minute called?",
+     "Counting 80 beats per minute at the wrist measures the what?",
+     "What is the number of heartbeats per minute felt at the wrist called?"
+    ],
+    [
+     "Blood pressure is how hard blood pushes. The number of beats you feel at your wrist each minute is called what?",
+     "Respiratory rate counts breaths. Counting beats at the wrist measures your what?",
+     "Not breaths, but heartbeats felt at the wrist. What are they called?"
+    ]
+   ],
+   "practice": [
+    "What do you feel throbbing when you touch your wrist?",
+    "What does a nurse count by pressing on your wrist?"
+   ],
+   "sealed": [
+    [
+     "What beat can you find on your wrist?",
+     "What do we call the throb felt in an artery?"
+    ],
+    [
+     "Every heartbeat makes a wave in the arteries. What is that wave called?",
+     "A nurse holds your wrist and counts beats. What is being counted?"
+    ],
+    [
+     "What can you feel beating in your neck after running?",
+     "Name the beat felt where an artery is near the skin."
+    ],
+    [
+     "What beat do you check by touching your wrist?",
+     "Which beat travels through the arteries with each heartbeat?"
+    ],
+    [
+     "What gets faster in your wrist when you exercise?",
+     "What is the beat in an artery called?"
+    ],
+    [
+     "Name the throb you feel at your wrist.",
+     "What wave does the heart send through arteries with each beat?"
+    ],
+    [
+     "Fingers on the wrist can feel what?",
+     "A beat can be felt in an artery. What is it called?"
+    ],
+    [
+     "What do doctors feel for at your wrist?",
+     "What is the beat that moves through arteries each time the heart pumps?"
+    ],
+    [
+     "Which beat do you count at the wrist?",
+     "What steady beat can be felt in arteries?"
+    ]
+   ]
+  },
+  {
+   "id": "blood_pressure",
+   "term": "blood pressure",
+   "forms": [
+    "blood pressure",
+    "BP"
+   ],
+   "rivals": [
+    "pulse",
+    "blood pressure cuff",
+    "respiratory rate"
+   ],
+   "meaning": "What is the push of blood against artery walls?",
+   "statements": [
+    "What is the push of blood against artery walls?",
+    "Which health reading often has two numbers?",
+    "What can a clinic measure with an arm cuff?"
+   ],
+   "teach": [
+    [
+     "What is the push of blood against artery walls?",
+     "Blood pushes on the walls of arteries. What is that push called?",
+     "Name the push of blood against the walls of arteries."
+    ],
+    [
+     "Which health reading often has two numbers?",
+     "A reading like 120 over 80 has two numbers. What is it measuring?",
+     "Name the health reading that often has two numbers."
+    ],
+    [
+     "What can a clinic measure with an arm cuff?",
+     "A nurse puts a cuff on your arm to measure something. What?",
+     "Name what a clinic measures using an arm cuff."
+    ]
+   ],
+   "lessons": [
+    [
+     "The nurse squeezes a band on Grandpa's arm and reads 120 over 80. What do these two numbers measure?",
+     "Numbers like 120 over 80 tell how hard the blood pushes on the walls of your arteries. What is this called?",
+     "What is the force of blood pushing against the walls of the arteries called?"
+    ],
+    [
+     "The doctor tells Uncle Joe that his blood is pushing too hard on his blood vessels and he should eat less salt. What is too high?",
+     "Eating less salt can help when blood pushes too hard on the vessel walls. What is too high?",
+     "What do we call how strongly blood pushes as the heart pumps it?"
+    ],
+    [
+     "A health check reads two numbers, the top for when the heart squeezes and the bottom for when it rests. What is being measured?",
+     "Two numbers, one for when the heart squeezes and one for when it rests, measure what?",
+     "What is measured with two numbers, such as 110 over 70?"
+    ],
+    [
+     "Pulse is the number of beats each minute. How hard the blood pushes on artery walls is called what?",
+     "Not how fast the heart beats, but how hard the blood pushes. What is it called?",
+     "Respiratory rate counts breaths. The pushing force of blood in the arteries is called what?"
+    ]
+   ],
+   "practice": [
+    "What does a nurse check with a squeezing arm band?",
+    "What is the force of blood pushing on the walls of arteries?"
+   ],
+   "sealed": [
+    [
+     "Blood presses on the walls of arteries. What is this called?",
+     "What reading is written as one number over another?"
+    ],
+    [
+     "An arm cuff is used to check what?",
+     "Which reading tells how hard blood pushes on artery walls?"
+    ],
+    [
+     "What is 120 over 80 a reading of?",
+     "How hard blood pushes in the arteries is called what?"
+    ],
+    [
+     "Which reading has a top number and a bottom number?",
+     "A cuff on your arm checks your what?"
+    ],
+    [
+     "What do we call the force of blood against artery walls?",
+     "Name the reading that a clinic takes with an arm cuff."
+    ],
+    [
+     "Which reading usually comes as two numbers?",
+     "Blood pushing on artery walls makes what?"
+    ],
+    [
+     "What does an arm cuff help a nurse find?",
+     "What is the push of blood inside arteries called?"
+    ],
+    [
+     "Name the two-number reading taken at a checkup.",
+     "The push of blood on artery walls is called your what?"
+    ],
+    [
+     "What reading can be high or low and has two numbers?",
+     "Which push of blood does a clinic check with a cuff?"
+    ]
+   ]
+  },
+  {
+   "id": "respiratory_rate",
+   "term": "respiratory rate",
+   "forms": [
+    "respiratory rate",
+    "breathing rate",
+    "respiration rate",
+    "breath rate",
+    "rate of breathing"
+   ],
+   "rivals": [
+    "pulse",
+    "blood pressure",
+    "heart rate"
+   ],
+   "meaning": "What counts breaths in a set time?",
+   "statements": [
+    "What counts breaths in a set time?",
+    "What is often given as breaths per minute?",
+    "In counting breathing, one breath means in and out. What count is this?"
+   ],
+   "teach": [
+    [
+     "What counts breaths in a set time?",
+     "A nurse counts your breaths for a set time. What is being measured?",
+     "Name the count of breaths in a set time."
+    ],
+    [
+     "What is often given as breaths per minute?",
+     "Something is written as breaths per minute. What is it?",
+     "Name the measure often given in breaths per minute."
+    ],
+    [
+     "In counting breathing, one breath means in and out. What count is this?",
+     "Breathing in and out counts as one breath for what measure?",
+     "Name the count where in and out together make one breath."
+    ]
+   ],
+   "lessons": [
+    [
+     "The nurse watches Sam's chest go up and down and counts 20 breaths in one minute. What is she measuring?",
+     "Counting how many breaths a person takes in one minute measures their what?",
+     "What is the number of breaths a person takes each minute called?"
+    ],
+    [
+     "After running, Ana breathes in and out much faster. What number goes up?",
+     "Breathing faster after running raises the number of breaths per minute. What is that number called?",
+     "What do we call how many times a person breathes in one minute?"
+    ],
+    [
+     "A newborn baby takes about 40 breaths a minute, and a grown-up takes about 12 to 20. What is this number called?",
+     "About 12 to 20 breaths a minute for a grown-up is a normal what?",
+     "What is the count of breaths per minute called?"
+    ],
+    [
+     "Pulse counts heartbeats. Counting how many breaths a person takes each minute measures what?",
+     "Not beats at the wrist, but breaths in a minute. What is that number called?",
+     "Blood pressure is how hard blood pushes. The number of breaths per minute is called what?"
+    ]
+   ],
+   "practice": [
+    "What tells how many breaths a person takes each minute?",
+    "A nurse watches your chest go up and down and counts. What is counted?"
+   ],
+   "sealed": [
+    [
+     "How many breaths you take in a minute is called what?",
+     "Which count tells how fast someone breathes?"
+    ],
+    [
+     "A nurse counts your breaths for one minute. What is that number?",
+     "What is measured in breaths each minute?"
+    ],
+    [
+     "Name the count of breaths over a set time.",
+     "Which vital sign counts in-and-out breaths?"
+    ],
+    [
+     "What do we call the number of breaths taken each minute?",
+     "Counting breaths for a minute gives what?"
+    ],
+    [
+     "Which count goes up when you breathe fast?",
+     "What tells the breaths taken per minute?"
+    ],
+    [
+     "Name the number of breaths in one minute.",
+     "One in and one out is one breath. What count uses this?"
+    ],
+    [
+     "What is the speed of a person's breathing called?",
+     "Which count does a nurse get by watching a chest rise?"
+    ],
+    [
+     "What do you find by counting breaths in a set time?",
+     "Breaths counted each minute make up what?"
+    ],
+    [
+     "Which vital sign is a count of breaths?",
+     "How often a person breathes in a minute is called what?"
+    ]
+   ]
+  },
+  {
+   "id": "fever",
+   "term": "fever",
+   "forms": [
+    "fever",
+    "a fever",
+    "high fever",
+    "pyrexia",
+    "high temperature"
+   ],
+   "rivals": [
+    "symptom",
+    "thermometer",
+    "pulse"
+   ],
+   "meaning": "Body temperature rises above its usual range. What is that called?",
+   "statements": [
+    "Body temperature rises above its usual range. What is that called?",
+    "What can happen to body heat during an illness?",
+    "What can a temperature reading help show?"
+   ],
+   "teach": [
+    [
+     "Body temperature rises above its usual range. What is that called?",
+     "What do we call a body temperature that is higher than usual?",
+     "Name it when body temperature goes above the usual range."
+    ],
+    [
+     "What can happen to body heat during an illness?",
+     "During an illness, a body may get too warm. What is this called?",
+     "Name the hot body change that can happen when someone is ill."
+    ],
+    [
+     "What can a temperature reading help show?",
+     "A temperature reading helps a nurse spot what?",
+     "Name what a temperature reading can help reveal."
+    ]
+   ],
+   "lessons": [
+    [
+     "Mia's body temperature is 102 degrees, and she feels hot and shivery. Normal is about 98.6. What does she have?",
+     "A body temperature well above the normal 98.6 degrees is called a what?",
+     "What is a body temperature higher than normal called?"
+    ],
+    [
+     "When germs get in, the body often heats up to help fight them. What is this rise in body heat called?",
+     "Your body warming up above normal to fight germs is called a what?",
+     "What do we call a rise in body temperature, often from an infection?"
+    ],
+    [
+     "Dad feels Ben's forehead and says, You are very warm. The reading says 101 degrees. What does Ben have?",
+     "A reading of 101 degrees on a sick child means the child has a what?",
+     "What is a temperature of about 100.4 degrees Fahrenheit or more called?"
+    ],
+    [
+     "A thermometer is the tool. A body temperature above normal that it can show is called a what?",
+     "A cough is one sign of illness. A body temperature that is too hot is called a what?",
+     "Not the tool, but the too-hot body temperature. What is it called?"
+    ]
+   ],
+   "practice": [
+    "What do you have when your body is hotter than normal?",
+    "What can make a sick child feel hot to touch?"
+   ],
+   "sealed": [
+    [
+     "Your body is warmer than usual. What do you have?",
+     "What does a thermometer help find when you are sick?"
+    ],
+    [
+     "What is it called when you are sick and too hot?",
+     "Being warmer than your usual range means you have a what?"
+    ],
+    [
+     "Name the rise in body heat that comes with illness.",
+     "Which problem can a temperature reading show?"
+    ],
+    [
+     "When body temperature goes up past normal, what is it?",
+     "A flu can give you a hot forehead. What is that?"
+    ],
+    [
+     "What do we call body heat above the normal range?",
+     "What may a sick person run when their temperature climbs?"
+    ],
+    [
+     "Which warm feeling often comes when you are ill?",
+     "A reading of 102 degrees means you have what?"
+    ],
+    [
+     "What is a temperature that is too high called?",
+     "Name the sign a thermometer can show when someone is sick."
+    ],
+    [
+     "When your temperature is above normal, what do you have?",
+     "Illness can bring on a hot body. What is it called?"
+    ],
+    [
+     "What can a thermometer reading tell you that you have?",
+     "Which body change means it is hotter than its usual range?"
+    ]
+   ]
+  },
+  {
+   "id": "symptom",
+   "term": "symptom",
+   "forms": [
+    "symptom",
+    "symptoms"
+   ],
+   "rivals": [
+    "diagnosis",
+    "fever",
+    "medical history"
+   ],
+   "meaning": "A person feels or notices a change in the body. What is that change called?",
+   "statements": [
+    "A person feels or notices a change in the body. What is that change called?",
+    "Pain is one example of what?",
+    "What do people describe to health workers?"
+   ],
+   "teach": [
+    [
+     "A person feels or notices a change in the body. What is that change called?",
+     "What is a change that a person feels or notices?",
+     "Name a change a person feels or notices when unwell."
+    ],
+    [
+     "Pain is one example of what?",
+     "A headache is a kind of pain. Pain is a what?",
+     "Pain is a common one. What is it an example of?"
+    ],
+    [
+     "What do people describe to health workers?",
+     "You tell a nurse how you feel. What are you describing?",
+     "Name what people tell health workers about how they feel."
+    ]
+   ],
+   "lessons": [
+    [
+     "Lily tells the doctor she has a sore throat and a headache. What is each thing she feels that shows she is sick called?",
+     "A sore throat and a headache are each a what, a sign that something is wrong in the body?",
+     "What is something a sick person feels or notices, like a headache, called?"
+    ],
+    [
+     "Coughing, sneezing and a runny nose are signs of a cold. What is each sign called?",
+     "Each sign of a cold, like sneezing, is called a what?",
+     "What do we call a sign of illness that the patient feels or notices?"
+    ],
+    [
+     "Grandpa tells the nurse he feels dizzy and tired. What are these feelings called in medicine?",
+     "Feeling dizzy and tired are each called what by doctors?",
+     "What is a change in how the body feels that may mean an illness?"
+    ],
+    [
+     "A diagnosis is the name of the illness the doctor decides on. A sign you feel, like a sore throat, is called a what?",
+     "Not the doctor's answer about the illness, but a sign you feel, like a stomachache. What is it called?",
+     "Medical history is your past health. A headache you feel today because you are sick is called a what?"
+    ]
+   ],
+   "practice": [
+    "A sore throat is a sign you feel. What is it called?",
+    "What do you tell the doctor about when you feel sick?"
+   ],
+   "sealed": [
+    [
+     "What is a change you notice when you feel unwell?",
+     "A tummy ache is one. What is it?"
+    ],
+    [
+     "What do you describe to a nurse when you feel sick?",
+     "A cough you notice is called what?"
+    ],
+    [
+     "Name a change a sick person can feel.",
+     "Pain is a common what?"
+    ],
+    [
+     "What do patients tell health workers about?",
+     "Feeling dizzy is an example of what?"
+    ],
+    [
+     "Which word means something you feel that shows you might be sick?",
+     "A runny nose that you notice is called a what?"
+    ],
+    [
+     "What do we call pain when a patient reports it?",
+     "You tell the doctor your head hurts. What are you sharing?"
+    ],
+    [
+     "Name what a person feels or notices that is different in the body.",
+     "Itching is one kind of what?"
+    ],
+    [
+     "A stomach ache is an example of a what?",
+     "What does a doctor ask you to describe?"
+    ],
+    [
+     "Which word means a change you notice in how you feel?",
+     "Feeling tired and achy are both what?"
+    ]
+   ]
+  },
+  {
+   "id": "diagnosis",
+   "term": "diagnosis",
+   "forms": [
+    "diagnosis",
+    "diagnoses",
+    "diagnose",
+    "diagnosed"
+   ],
+   "rivals": [
+    "symptom",
+    "medical history",
+    "fever"
+   ],
+   "meaning": "What is the name given to a health problem after checking it?",
+   "statements": [
+    "What is the name given to a health problem after checking it?",
+    "A clinician uses clues to identify a health problem. What is the result called?",
+    "What do test results help a doctor make when finding an illness?"
+   ],
+   "teach": [
+    [
+     "What is the name given to a health problem after checking it?",
+     "After a check, the health problem gets a name. What is that name called?",
+     "Name the label a health problem gets after it is checked."
+    ],
+    [
+     "A clinician uses clues to identify a health problem. What is the result called?",
+     "Clues help a clinician name the problem. What do they reach?",
+     "Name what a clinician makes by using clues to identify a problem."
+    ],
+    [
+     "What do test results help a doctor make when finding an illness?",
+     "What can test results help a doctor reach?",
+     "Name what test results help a clinician decide."
+    ]
+   ],
+   "lessons": [
+    [
+     "Ana has a sore throat and fever. The doctor does a test and says, You have strep throat. What is the doctor's answer called?",
+     "When the doctor figures out and names your illness, that answer is called a what?",
+     "What is the name a doctor gives to an illness after checking a patient?"
+    ],
+    [
+     "After looking at the picture of Leo's bone, the doctor says, Your wrist is broken. What is this finding called?",
+     "The doctor's conclusion that the wrist is broken is called a what?",
+     "What do we call the doctor's decision about what is wrong with a patient?"
+    ],
+    [
+     "The doctor listens, checks and runs tests, then says, This is an ear infection. What did the doctor make?",
+     "Figuring out what illness a person has from signs and tests is making a what?",
+     "What is identifying an illness from its signs called?"
+    ],
+    [
+     "A symptom is a sign you feel. The doctor's answer about which illness you have is called a what?",
+     "Not the sore throat itself, but the doctor naming it strep throat. What is that called?",
+     "Medical history is your past health. The doctor's conclusion about today's illness is called a what?"
+    ]
+   ],
+   "practice": [
+    "What does a doctor give when they say what is wrong with you?",
+    "The doctor says you have the flu. What is that called?"
+   ],
+   "sealed": [
+    [
+     "What is it called when a doctor names your illness?",
+     "Clues and checks lead a doctor to what?"
+    ],
+    [
+     "Which word means naming a health problem after looking at it?",
+     "A doctor uses test results to make a what?"
+    ],
+    [
+     "What does a doctor work out from your signs and tests?",
+     "Saying you have strep throat is giving a what?"
+    ],
+    [
+     "Name the decision about what illness someone has.",
+     "After a checkup, what does the doctor tell you about the problem?"
+    ],
+    [
+     "What do you call the name of a health problem a clinician finds?",
+     "Lab tests help a doctor reach a what?"
+    ],
+    [
+     "What is a doctor's answer to what is wrong?",
+     "Like a detective, a doctor uses clues to make a what?"
+    ],
+    [
+     "Which word names the result of identifying an illness?",
+     "What does a clinician give after checking a health problem?"
+    ],
+    [
+     "A doctor decides you have a broken bone. What is that called?",
+     "What do clues from a check help a clinician make?"
+    ],
+    [
+     "What is the name for figuring out a patient's illness?",
+     "Test results and clues together give a what?"
+    ]
+   ]
+  },
+  {
+   "id": "medical_history",
+   "term": "medical history",
+   "forms": [
+    "medical history",
+    "history",
+    "health history",
+    "past medical history"
+   ],
+   "rivals": [
+    "diagnosis",
+    "symptom",
+    "x-ray"
+   ],
+   "meaning": "What describes a person's past health?",
+   "statements": [
+    "What describes a person's past health?",
+    "What can list a person's earlier illnesses?",
+    "Past operations can be part of a person's what?"
+   ],
+   "teach": [
+    [
+     "What describes a person's past health?",
+     "A record tells about someone's health in the past. What is it called?",
+     "Name what describes a person's past health."
+    ],
+    [
+     "What can list a person's earlier illnesses?",
+     "Earlier illnesses are part of a person's what?",
+     "Name the record that can include illnesses from before."
+    ],
+    [
+     "Past operations can be part of a person's what?",
+     "A surgery you had years ago goes in your what?",
+     "Name the account of past health that can include operations."
+    ]
+   ],
+   "lessons": [
+    [
+     "At a new doctor, Mom fills out a form about past illnesses, surgeries, allergies and medicines. What is this record of past health called?",
+     "A record of a person's past illnesses, surgeries and allergies is called their what?",
+     "What is the record of a person's past health called?"
+    ],
+    [
+     "The doctor asks, Have you ever had asthma or broken a bone? Any allergies? What is the doctor learning about?",
+     "Questions about past illnesses, broken bones and allergies help the doctor learn your what?",
+     "What do we call information about a patient's past illnesses and treatments?"
+    ],
+    [
+     "The nurse asks if heart problems run in the family and what shots Mia had as a baby. What is she gathering?",
+     "Past shots and family health problems are part of a patient's what?",
+     "What is the story of a person's health over their life called in medicine?"
+    ],
+    [
+     "A symptom is what you feel today. The record of your past illnesses and allergies is called your what?",
+     "A diagnosis is today's answer. The list of your past health problems and surgeries is called your what?",
+     "Not today's illness, but your past health record. What is it called?"
+    ]
+   ],
+   "practice": [
+    "What does a doctor ask about when they want to know your past illnesses?",
+    "What is the story of a patient's health over the years?"
+   ],
+   "sealed": [
+    [
+     "What tells a doctor about your health in the past?",
+     "Your earlier sicknesses are listed in your what?"
+    ],
+    [
+     "Name the record of a person's past health.",
+     "An old operation becomes part of your what?"
+    ],
+    [
+     "What does a new doctor ask for to learn about your past health?",
+     "Illnesses you had before belong in your what?"
+    ],
+    [
+     "Which record shows a person's health from earlier years?",
+     "A doctor writes down your past surgeries in your what?"
+    ],
+    [
+     "What is the account of past illnesses and operations?",
+     "Having chickenpox as a kid goes into your what?"
+    ],
+    [
+     "What describes how healthy a person was in the past?",
+     "Which record holds earlier illnesses?"
+    ],
+    [
+     "Name the record of a patient's past operations and illnesses.",
+     "A form asks about your past health. What is the form gathering?"
+    ],
+    [
+     "What lists the surgeries a person has had?",
+     "Past health problems make up a person's what?"
+    ],
+    [
+     "What does a doctor review to learn about earlier illnesses?",
+     "Earlier operations are written in your what?"
+    ]
+   ]
+  },
+  {
+   "id": "x_ray",
+   "term": "X-ray",
+   "forms": [
+    "X-ray",
+    "x-ray",
+    "xray",
+    "radiograph",
+    "X-ray picture"
+   ],
+   "rivals": [
+    "ultrasound",
+    "MRI",
+    "cast"
+   ],
+   "meaning": "What can show bones inside the body?",
+   "statements": [
+    "What can show bones inside the body?",
+    "Which picture uses a form of radiation?",
+    "In which pictures can teeth show up clearly?"
+   ],
+   "teach": [
+    [
+     "What can show bones inside the body?",
+     "A picture shows the bones inside your arm. What made it?",
+     "Name the picture that can show bones inside the body."
+    ],
+    [
+     "Which picture uses a form of radiation?",
+     "A form of radiation makes this picture of the inside of the body. What is it?",
+     "Name the picture made with a form of radiation."
+    ],
+    [
+     "In which pictures can teeth show up clearly?",
+     "A dentist takes a picture that shows your teeth clearly. What is it?",
+     "Name the picture where teeth show up clearly."
+    ]
+   ],
+   "lessons": [
+    [
+     "Ben fell off his bike and his arm hurts. The doctor takes a picture that shows his bones in white to see if one is broken. What picture is this?",
+     "A picture that shows bones in white to check for a break is called a what?",
+     "What is the picture that uses invisible rays to show the bones inside the body?"
+    ],
+    [
+     "At the dentist, Lily bites on a small card, and a machine takes a picture of the inside of her teeth. What picture is this?",
+     "A dentist's picture that shows the inside of teeth and roots is called a what?",
+     "What do we call a picture of bones or teeth made with invisible rays?"
+    ],
+    [
+     "The technician puts a heavy lead apron on Grandpa before taking a picture of his chest bones and lungs. What picture is it?",
+     "A picture taken through the body while you wear a lead apron is called a what?",
+     "What imaging test uses a small amount of radiation to show bones?"
+    ],
+    [
+     "An ultrasound uses sound waves. A picture that uses invisible rays to show bones in white is called a what?",
+     "An MRI uses big magnets. A quick picture of bones using rays is called a what?",
+     "Not a sound wave picture, but a ray picture of bones. What is it called?"
+    ]
+   ],
+   "practice": [
+    "What picture does a doctor take to see if a bone is broken?",
+    "What kind of picture shows the bones of your hand?"
+   ],
+   "sealed": [
+    [
+     "What picture shows a broken bone?",
+     "Which picture uses radiation to see inside you?"
+    ],
+    [
+     "A dentist checks your teeth with what kind of picture?",
+     "Name the picture of bones made with radiation."
+    ],
+    [
+     "What can a doctor use to see your bones?",
+     "Which kind of picture makes teeth show up well?"
+    ],
+    [
+     "What picture shows your skeleton?",
+     "Radiation makes which kind of body picture?"
+    ],
+    [
+     "Name the picture that shows bones and teeth.",
+     "What picture is taken when you might have a broken arm?"
+    ],
+    [
+     "Which scan uses radiation to picture bones?",
+     "What makes bones look white on a picture?"
+    ],
+    [
+     "What type of picture shows the bones in a leg?",
+     "Your teeth are pictured at the dentist. What picture is it?"
+    ],
+    [
+     "Which body picture is made with a kind of radiation?",
+     "What picture lets a doctor see inside to the bone?"
+    ],
+    [
+     "Teeth show clearly on what kind of picture?",
+     "Which picture would show a crack in a bone?"
+    ]
+   ]
+  },
+  {
+   "id": "ultrasound",
+   "term": "ultrasound",
+   "forms": [
+    "ultrasound",
+    "sonogram",
+    "sonography",
+    "ultrasound scan"
+   ],
+   "rivals": [
+    "X-ray",
+    "MRI",
+    "stethoscope"
+   ],
+   "meaning": "Which scan uses sound waves to make pictures?",
+   "statements": [
+    "Which scan uses sound waves to make pictures?",
+    "Which scan uses sound too high for people to hear?",
+    "Echoes help form a picture in which scan?"
+   ],
+   "teach": [
+    [
+     "Which scan uses sound waves to make pictures?",
+     "Sound waves make pictures of the inside of the body. What is this scan?",
+     "Name the scan that makes pictures with sound waves."
+    ],
+    [
+     "Which scan uses sound too high for people to hear?",
+     "The sound in this scan is too high to hear. What is the scan?",
+     "Name the scan whose sound is too high for human ears."
+    ],
+    [
+     "Echoes help form a picture in which scan?",
+     "Which scan builds a picture of the body from echoes?",
+     "Name the scan that uses echoes to make a body picture."
+    ]
+   ],
+   "lessons": [
+    [
+     "Mom lies down, and the doctor moves a wand with cool gel over her belly to see the baby growing inside on a screen. What test is this?",
+     "A test that uses sound waves and gel on the belly to see a baby before it is born is called what?",
+     "What test uses sound waves to make pictures of the inside of the body?"
+    ],
+    [
+     "A doctor moves a gel-covered wand over a patient's side to see the kidneys on a screen using sound waves. What test is this?",
+     "Seeing the kidneys on a screen with sound waves and a gel-covered wand is what test?",
+     "What do we call an imaging test that uses high-pitched sound waves we cannot hear?"
+    ],
+    [
+     "The screen shows a fuzzy black and white moving picture of a baby's heart beating, made with sound waves. What test made it?",
+     "A moving black and white picture made with sound waves is from what test?",
+     "What imaging test uses sound waves and no radiation?"
+    ],
+    [
+     "An X-ray uses invisible rays to show bones. A test that uses sound waves to see a baby inside the belly is called what?",
+     "Not a ray picture and not a magnet scan, but a sound wave picture. What is it called?",
+     "An MRI uses a big magnet tube. A test with a wand, gel and sound waves is called what?"
+    ]
+   ],
+   "practice": [
+    "What scan lets parents see a baby before it is born?",
+    "What uses sound you cannot hear to see inside the body?"
+   ],
+   "sealed": [
+    [
+     "What scan makes pictures from sound waves?",
+     "Which scan uses echoes to see inside you?"
+    ],
+    [
+     "A gel goes on the belly before what sound scan?",
+     "Name the scan with sound too high for us to hear."
+    ],
+    [
+     "Which scan bounces sound off the inside of the body?",
+     "What scan shows a baby growing inside its mother?"
+    ],
+    [
+     "Name the picture made with sound waves.",
+     "Which scan uses sound that ears cannot hear?"
+    ],
+    [
+     "What scan listens for echoes to make a picture?",
+     "Which body scan uses sound instead of radiation?"
+    ],
+    [
+     "Sound waves make what kind of body picture?",
+     "What scan uses very high sound to picture organs?"
+    ],
+    [
+     "Echoes of sound make pictures in which scan?",
+     "What scan sends silent sound into the body?"
+    ],
+    [
+     "Name the scan that turns echoes into a picture.",
+     "What scan uses sound we cannot hear to see inside?"
+    ],
+    [
+     "Which picture of the body is made with sound?",
+     "High sound and echoes make which scan?"
+    ]
+   ]
+  },
+  {
+   "id": "mri",
+   "term": "MRI",
+   "forms": [
+    "MRI",
+    "MRI scan",
+    "magnetic resonance imaging"
+   ],
+   "rivals": [
+    "X-ray",
+    "ultrasound",
+    "cast"
+   ],
+   "meaning": "Which scan uses a strong magnet?",
+   "statements": [
+    "Which scan uses a strong magnet?",
+    "Which magnet scan also uses radio waves?",
+    "Which scan can make detailed pictures of organs?"
+   ],
+   "teach": [
+    [
+     "Which scan uses a strong magnet?",
+     "A scan works with a very strong magnet. What is the scan?",
+     "Name the scan that uses a strong magnet."
+    ],
+    [
+     "Which magnet scan also uses radio waves?",
+     "Radio waves are used in which scan, along with a magnet?",
+     "Name the scan that uses radio waves and a magnet."
+    ],
+    [
+     "Which scan can make detailed pictures of organs?",
+     "Detailed pictures of organs come from which magnet scan?",
+     "Name the magnet scan that shows organs in detail."
+    ]
+   ],
+   "lessons": [
+    [
+     "Grandma lies very still inside a big, loud tube machine that uses strong magnets to make detailed pictures of her brain. What test is this?",
+     "A test in a big loud tube that uses strong magnets to make pictures of the inside of the body is called what?",
+     "What scan uses strong magnets and radio waves to make detailed pictures of the body?"
+    ],
+    [
+     "Before the scan, the nurse asks Dad to take off his watch and belt because the machine has a giant magnet. What scan is it?",
+     "A scan where you must remove metal because of a giant magnet is called what?",
+     "What do we call a scan that uses a powerful magnet instead of X-rays?"
+    ],
+    [
+     "A soccer player hurt her knee. The doctor orders a magnet scan to see the soft parts inside, like ligaments. What scan is it?",
+     "A magnet scan that shows soft tissues like knee ligaments is called what?",
+     "What scan shows soft body parts in great detail using magnets?"
+    ],
+    [
+     "An X-ray uses rays and is quick. A long scan in a loud tube using strong magnets is called what?",
+     "Not sound waves and not rays, but a big magnet scan. What is it called?",
+     "An ultrasound uses a wand and gel. A test where you lie in a loud magnet tube is called what?"
+    ]
+   ],
+   "practice": [
+    "What big scanner uses a magnet to take pictures inside you?",
+    "What scan uses magnets and radio waves?"
+   ],
+   "sealed": [
+    [
+     "What scan has a powerful magnet in it?",
+     "Which scan shows organs in great detail?"
+    ],
+    [
+     "You lie in a tube with a strong magnet for a scan. What scan is it?",
+     "Name the scan that uses radio waves to picture organs."
+    ],
+    [
+     "Which scan needs a strong magnet and radio waves?",
+     "What scan makes clear, detailed pictures of the brain?"
+    ],
+    [
+     "Name the magnet scan.",
+     "What scan should you not wear metal in?"
+    ],
+    [
+     "What scan uses a magnet instead of radiation?",
+     "Which scan gives detailed organ pictures?"
+    ],
+    [
+     "Radio waves and a magnet make what scan?",
+     "What loud tube scan takes detailed pictures?"
+    ],
+    [
+     "What scan pulls with a huge magnet to see inside?",
+     "Which scan is best for detailed pictures of organs?"
+    ],
+    [
+     "What scan uses radio waves inside a magnet?",
+     "Name the scan that makes detailed pictures of organs."
+    ],
+    [
+     "Which scan uses a magnet to see inside the body?",
+     "Organs show in fine detail on which scan?"
+    ]
+   ]
+  },
+  {
+   "id": "cast",
+   "term": "cast",
+   "forms": [
+    "cast",
+    "plaster cast"
+   ],
+   "rivals": [
+    "X-ray",
+    "blood pressure cuff",
+    "MRI"
+   ],
+   "meaning": "What hard cover holds a body part still?",
+   "statements": [
+    "What hard cover holds a body part still?",
+    "What can fit around a broken arm?",
+    "Some of these hard covers are made of plaster. What are they?"
+   ],
+   "teach": [
+    [
+     "What hard cover holds a body part still?",
+     "A hard cover keeps a body part from moving. What is it?",
+     "Name the hard cover that holds a body part still."
+    ],
+    [
+     "What can fit around a broken arm?",
+     "A broken arm is wrapped in a hard cover. What is it?",
+     "Name the hard cover that fits around a broken arm."
+    ],
+    [
+     "Some of these hard covers are made of plaster. What are they?",
+     "Which hard cover for a broken bone can be made of plaster?",
+     "Name the hard cover sometimes made of plaster."
+    ]
+   ],
+   "lessons": [
+    [
+     "Leo broke his arm. The doctor wraps it in a hard shell so the bone stays still while it heals. What is the hard shell called?",
+     "A hard covering that holds a broken bone still while it heals is called a what?",
+     "What is the hard wrap put on a broken bone to keep it still called?"
+    ],
+    [
+     "Friends write their names on Mia's hard leg wrap after she broke her leg. What is the wrap called?",
+     "A hard wrap on a broken leg that friends can sign is called a what?",
+     "What do we call the stiff covering doctors put on broken bones?"
+    ],
+    [
+     "After six weeks, the doctor cuts off the hard shell from Ben's wrist with a special saw because the bone has healed. What was removed?",
+     "A hard shell that is cut off when a broken bone has healed is called a what?",
+     "What is made of plaster or fiberglass to protect a healing broken bone?"
+    ],
+    [
+     "An X-ray shows the broken bone. The hard shell that holds it still while it heals is called a what?",
+     "A sling holds an arm up. A hard covering that keeps a broken bone from moving is called a what?",
+     "Not the picture of the bone, but the hard wrap that protects it while healing. What is it called?"
+    ]
+   ],
+   "practice": [
+    "What do friends sign when you break your arm?",
+    "What hard shell keeps a broken bone from moving?"
+   ],
+   "sealed": [
+    [
+     "What hard wrap helps a broken bone heal?",
+     "Which hard cover keeps a leg still?"
+    ],
+    [
+     "A doctor puts a hard cover on your broken wrist. What is it?",
+     "What can be made of plaster to hold a bone still?"
+    ],
+    [
+     "Name the hard cover for a broken arm.",
+     "What keeps a hurt body part from moving?"
+    ],
+    [
+     "What stiff cover goes on a broken leg?",
+     "Plaster can be used to make what?"
+    ],
+    [
+     "What hard covering holds a broken bone in place?",
+     "Which hard cover stops an arm from moving?"
+    ],
+    [
+     "What do you wear for weeks after breaking a bone?",
+     "Name the stiff cover made of plaster."
+    ],
+    [
+     "What hard cover is put on a broken arm?",
+     "A body part must stay still. What hard cover helps?"
+    ],
+    [
+     "What hard shell goes around a broken ankle?",
+     "Which hard cover can be plaster?"
+    ],
+    [
+     "What keeps a broken arm still while it heals?",
+     "What stiff cover is wrapped around a broken bone?"
+    ]
+   ]
+  }
+ ]
+}

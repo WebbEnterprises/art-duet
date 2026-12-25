@@ -2,12 +2,13 @@
 
 ## The admin view: the trainer
 
-Address: `/duet-trainer-v9/`. It is behind the sign-in, and so is the app page at `/app`.
+Address: `/duet-trainer-v10/`. Version 9 stays at `/duet-trainer-v9/`, and a link on the page opens it. It is behind the sign-in, and so is the app page at `/app`.
 
 **Start a lesson.** Two boxes at the top are all a first lesson needs: the model and the chapter. Beside them:
 
-- **Answers: Short or Long.** Short teaches the name of an idea; Long teaches it to explain the idea in a
-  sentence or two.
+- **Answers: Short, Long, or Short, then Long.** Short teaches the name of an idea. Long teaches it to explain
+  the idea in a sentence or two. Short, then Long teaches the name first and then the explanation built on it,
+  with both in the same exam. The choice can be changed while a lesson works, from the next question on.
 - **Repairs: Strategic or Grouped.** Strategic fixes one question at a time. Grouped may fix several wordings of
   one idea with one edit.
 - **Check general knowledge first.** Asks everyday questions before the lesson, so the trainer can see that they

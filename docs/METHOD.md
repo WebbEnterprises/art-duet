@@ -1,8 +1,8 @@
 # METHOD: the math of ART
 
-ART (activation rehabilitation training) teaches a small language model by changing a few of its weights directly, on CPU, and then checking that the answers it already gave still hold. This file describes the math as the code does it. The trainer is the module `art_server/duet_trainer_v9/` (page title "Duet Trainer v9"). The companion file `PROCESS.md` describes the order of work around the math.
+ART (activation rehabilitation training) teaches a small language model by changing a few of its weights directly, on CPU, and then checking that the answers it already gave still hold. This file describes the math as the code does it. The trainer is the module `art_server/duet_trainer_v10/` (page title "Duet Trainer v10"); version 9 is beside it. The companion file `PROCESS.md` describes the order of work around the math.
 
-Every constant below is given with the place it lives, written as `file: name`. Paths without a folder are inside `art_server/duet_trainer_v9/`. Formulas are plain text.
+Every constant below is given with the place it lives, written as `file: name`. Paths without a folder are inside `art_server/duet_trainer_v10/`, the newest trainer. Version 9 is beside it in `art_server/duet_trainer_v9/` with the same files; where version 10 works differently, the text says so. Formulas are plain text.
 
 Contents
 
@@ -472,6 +472,7 @@ Cases that apply only when the rows are old answers themselves (`old=True`) or u
 - **Held rows in the same solve.** When the rows being repaired are old answers themselves (`old=True`), or unused wordings choose the size, an answer that the edit moved is added to `hold` and the size is solved again from `snap`, so the solve finds a way round it. If the new answer and the held ones do not fit, the same block gets up to `ROOM = 2` bigger sizes at once and the result is cut down again (`roomy`).
 - **Wordings that choose the size** (`choose`). In a lesson that teaches ideas together, each clean size is scored on wordings that were not taught. The size with the best score stays. It stops when all are right, or after two sizes with nothing better.
 - **Patience** (`enough`, `SOON = 3`, `PATIENCE = 1.0`). The search for a clean edit does not go on for longer than the answer itself took (at least 45 seconds). After that, a right edit that moved at most 3 old answers is kept. After twice that, one that moved up to 15.
+- **Old answers as the rows** (`old=True`, version 10). When the rows are old answers being brought back, the smallest edit that does it is kept too if it moves at most `SOON = 3` others and none of `firm` (section 13). Those few are returned in `broke` and come next.
 - **Repairing old answers.** With `old=True` an edit is kept only if it leaves fewer answers wrong than before, so the work always gets shorter.
 
 When an edit is kept (`keep`): the block's weights are set, `Desk.last = (block, the weights before this edit)` is remembered for section 13, and the stored states are carried forward (`Desk.settle_in`).
@@ -499,31 +500,38 @@ The group lesson uses the same idea as its first step, with one shared push per 
 
 Rule: **an old answer that moves is adjusted. It is never a reason for a bigger edit.** The smallest edit that gives the new answer stays. The moved answer gets its own small edit. Then the new answer is checked again.
 
-`method.py: adjust(D, ids, hold, sizes=ADJUST)`:
+Every edit remembers what it moved (`method.py: moved_by`): for each moved answer, the block of that edit and that block's weights from just before it. That is the answer's own right path. `right_before` gives it back later, also when other edits were made in between.
 
-- **Where:** the block the last edit was made in (`Desk.last[0]`).
+`method.py: adjust(D, ids, hold, sizes=ADJUST, firm=None)`:
+
+- **Where:** the block of the edit that moved these answers (the one most of them share). It may not be the last edit made.
 - **Sizes:** `method.py: ADJUST = (8, 32, 128, 512)`. **It starts at 8 weights.**
 - **Aim:** the moved answer's own stored reply. Its row is the taught row of this solve.
-- **Which weights:** for one moved answer, `Tiny.right_path` (9.2) with the weights from before the edit that moved it. For several together, the ordinary order.
+- **Which weights:** for one moved answer, the first try is along its own way back: `Tiny.right_path` (9.2) with the weights from before the edit that moved it. For several together, the ordinary order.
 - **Held in the same solve:** the new answers the last edit taught (`chapter.py: Chapter.beside`, up to 12 rows), with a floor of 0.3. So bringing the old answer back cannot take the new one away.
 - A size that cannot reach on a straight line (7.7) is passed over.
-- At each size, up to 4 tries: solve; quick check; if a new answer would move, hold it too and solve again (unless more than 15 would have to be held).
+- At each size, up to 4 tries: solve; quick check; if another answer would move, hold it too and solve again (unless more than 15 would have to be held).
 - From the first size above 8 that works, weights are cut away again (section 8).
-- The full check decides. **It is kept only when nothing new moves.**
-- With a `clock` it gives up after that many seconds. `chapter.py: GO = 40` seconds for several answers together.
+- The full check decides. An adjustment that moves nothing else is kept at once.
+- **A small adjustment that moves a few others is kept too.** What the smallest working adjustment would move is held once in the same solve. When that does not fit, the small one is kept as it is if it moves at most `SOON = 3` others and none of `firm`. Those few are returned in `broke`, remembered with their own right path, and adjusted next.
+- **`firm`** is what an adjustment may not move: the answer that was just taught, and every old answer that already came back since the last new answer was taught (`chapter.py: Chapter.mend`, `stay`). So each answer comes back once and the work always ends.
+- With a `clock` it gives up after that many seconds, and keeps the small adjustment if it has one. `chapter.py: GO = 40` seconds for several answers together.
 
-`chapter.py: Chapter.mend` runs the order of repairs for moved answers:
+`chapter.py: Chapter.mend` runs the order of repairs for moved answers, in rounds:
 
-1. In the first round only: `adjust` on up to 6 moved answers together (for at most `GO = 40` seconds), then on each one alone.
+1. `adjust` on up to 6 moved answers together (for at most `GO = 40` seconds), then on each one alone.
 2. `pull_back` (section 14) for each one still wrong, up to 6.
-3. One joint `tiny_edit` with `old=True` for up to 6 that are left, at any size, with the new answers held.
-4. Steps 2 and 3 repeat, for at most 6 rounds (3 in the quick form used right after a single repair). It ends sooner after two rounds in a row with nothing gained; the second of those skips the block of the last edit.
+3. One joint `tiny_edit` with `old=True` for up to 6 that are left, at any size, with the new answers held. If they do not come back together, each gets its own edit in the next round.
+4. After every kept step the answers that came back join `firm`, and what the step moved comes next. An answer that its own edit did not bring back is not tried the same way a second time (`gave_up`); it waits for the next taught answer or the next lesson step.
+5. At most 12 rounds. It ends sooner after three rounds in a row with nothing gained (two in the quick form used right after a single repair).
 
 Before any of this, the moved answers are asked again in full (`Chapter.recheck`). A long old answer that now says the same in other words is read by a helper agent first (`Chapter.meant`) and is not repaired if it is still right.
 
 What is still wrong after that is carried over, named on the page, and tried again later. It is not hidden and the edit that caused it is not undone.
 
 After each kept adjustment the question that was just taught is asked again (`one.py: One.settle`).
+
+Version 9 differs in three places: it always works in the block of the last edit, it keeps an adjustment only when nothing new moves, and it tries the joint adjustment in the first round only, for at most 6 rounds.
 
 ## 14. Pulling one old answer back
 
@@ -543,7 +551,8 @@ So `dW x = part * d` on the rows `R`: the output at that token goes `part` of th
 - `part` is tried at 0.25, then 0.5, then 1.
 - `per` comes from the widths: `width // len(R)` columns per row.
 - A pull that would move any single weight by more than `WEIGHT_CAP = 0.08` is skipped.
-- It is kept only when the answer comes back (exact lead above zero), the quick check finds nothing new, and the full check finds fewer wrong answers than before and none new.
+- `W0` is the weights from just before the edit that moved this answer (`right_before`), in that edit's block.
+- It is kept when the answer comes back (exact lead above zero) and the checks find nothing new moved, or at most `SOON = 3` others and none of `firm` (section 13). Those are returned in `broke` and adjusted next. Version 9 keeps a pull only when nothing new moves.
 
 ## 15. The group lesson (Grouped)
 
@@ -661,6 +670,7 @@ With `answers = "long"` the model explains in a sentence or two instead of namin
 - **What is taught**: the grader's corrected reply once it has been read again and approved, or one of the lesson's own true sentences (`one.py: One.facts`).
 - **Group lesson**: every row gets a push of its own (`own=True`), because explanations of one idea share the idea but not the words. No unused wordings are scored at each size.
 - **Reading a long reply during a solve** (`Desk.said`): one teacher-forced pass finds where it leaves the right answer; only 6 tokens are generated from there.
+- **Short, then Long** (`answers = "both"`, version 10, `kinds.py`): every idea is held as two halves, its name and its explanation, each with its own questions. A question, its protected answer and its repair keep the kind they were asked in. The steps are in `PROCESS.md`, section 25.
 
 ## 18. Writing into the weights, storage dtype, saving
 

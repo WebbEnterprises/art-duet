@@ -1,0 +1,1612 @@
+{
+ "title": "MMLU 7: Astronomy",
+ "level": "second grade",
+ "concepts": [
+  {
+   "id": "gravity",
+   "term": "gravity",
+   "forms": [
+    "gravity",
+    "gravitation",
+    "gravitational pull",
+    "gravitational force"
+   ],
+   "rivals": [
+    "magnetism",
+    "friction",
+    "rotation",
+    "revolution"
+   ],
+   "meaning": "Objects with mass are attracted toward one another. What does that?",
+   "statements": [
+    "Objects with mass are attracted toward one another. What does that?",
+    "What does the Sun have that keeps the planets moving around it?",
+    "A falling rock is pulled toward the center of Earth. What pulls it?"
+   ],
+   "teach": [
+    [
+     "Objects with mass are attracted toward one another. What does that?",
+     "Objects with mass are drawn toward each other by which force?",
+     "Name the thing that attracts objects with mass toward one another."
+    ],
+    [
+     "What does the Sun have that keeps the planets moving around it?",
+     "The planets keep moving around the Sun. What of the Sun's keeps them doing that?",
+     "Something from the Sun keeps the planets going around it. Name it."
+    ],
+    [
+     "A falling rock is pulled toward the center of Earth. What pulls it?",
+     "Which force pulls a rock toward Earth's center as it falls?",
+     "A rock falls toward the center of Earth. Name what is pulling it."
+    ]
+   ],
+   "lessons": [
+    [
+     "You drop an apple and it falls to the ground. What pull makes it fall?",
+     "A ball you toss up always comes back down. What pull brings it down?",
+     "When you jump, you land back on the ground. What pull brings you down?"
+    ],
+    [
+     "A magnet pulls only on some metals. But Earth pulls on everything, even a feather. What is Earth's pull on everything called?",
+     "A fridge magnet sticks to the door, but a rubber ball does not. Yet the ball still falls to the floor. What pull makes it fall?",
+     "Magnets pull on iron nails but not on paper. Paper still floats down to the floor. What pull brings the paper down?"
+    ],
+    [
+     "Friction slows a sliding box. A different force pulls the box down onto the floor. What is that downward pull called?",
+     "Rubbing your hands makes them warm because of friction. What different pull keeps your feet on the ground?",
+     "A sled slows down on rough snow because of friction. What pull makes the sled go down the hill in the first place?"
+    ],
+    [
+     "The Sun's pull keeps Earth from flying off into space. What is that pull called?",
+     "The Moon stays near Earth because Earth pulls on it. What is that pull called?",
+     "Planets stay near the Sun and do not drift away. What pull from the Sun holds them?"
+    ]
+   ],
+   "practice": [
+    "What attracts objects with mass toward one another?",
+    "What pulls a falling rock toward the center of Earth?"
+   ],
+   "sealed": [
+    [
+     "Two objects with mass are drawn toward each other. What is drawing them?",
+     "Why do the planets keep moving around the Sun? Name what holds them there."
+    ],
+    [
+     "Something pulls a falling rock toward Earth's center. What is that something called?",
+     "Things that have mass attract one another. What is this attraction called?"
+    ],
+    [
+     "The Sun keeps the planets moving around it with its what?",
+     "A rock is falling. What pulls it toward the center of Earth?"
+    ],
+    [
+     "What do we call the attraction between objects that have mass?",
+     "Which pull from the Sun keeps the planets traveling around it?"
+    ],
+    [
+     "Toward the center of Earth is where a falling rock gets pulled. By what?",
+     "Something draws every object with mass toward other objects with mass. What is it?"
+    ],
+    [
+     "What keeps the planets moving around the Sun?",
+     "Name the pull that brings a falling rock toward the center of Earth."
+    ],
+    [
+     "Which word names the attraction that objects with mass have for one another?",
+     "Planets stay on the move around the Sun because of the Sun's what?"
+    ],
+    [
+     "Why does a falling rock move toward the center of Earth? Name the cause.",
+     "Objects with mass move toward one another because of what?"
+    ],
+    [
+     "Name what the Sun uses to keep its planets moving around it.",
+     "When a rock falls, what is pulling it toward the middle of Earth?"
+    ]
+   ]
+  },
+  {
+   "id": "orbit",
+   "term": "orbit",
+   "forms": [
+    "orbit",
+    "orbital path"
+   ],
+   "rivals": [
+    "revolution",
+    "rotation",
+    "axis"
+   ],
+   "meaning": "An object follows a path around another body in space. What is that path called?",
+   "statements": [
+    "An object follows a path around another body in space. What is that path called?",
+    "Earth's path around the Sun is nearly circular. What is that path called?",
+    "What do we call the oval path a satellite can follow around a planet?"
+   ],
+   "teach": [
+    [
+     "An object follows a path around another body in space. What is that path called?",
+     "Which word means the path an object takes around another body in space?",
+     "Name the path that an object follows around another body in space."
+    ],
+    [
+     "Earth's path around the Sun is nearly circular. What is that path called?",
+     "Earth follows a nearly circular path around the Sun. Name that path.",
+     "What do we call the nearly circular path Earth takes around the Sun?"
+    ],
+    [
+     "What do we call the oval path a satellite can follow around a planet?",
+     "A satellite goes around a planet on an oval path. Name the path.",
+     "Around a planet, a satellite can follow a path shaped like an oval. What is this path?"
+    ]
+   ],
+   "lessons": [
+    [
+     "Earth travels around the Sun on an oval path. What is that path called?",
+     "The Moon goes around Earth on a curved path. What is that path called?",
+     "A satellite follows a loop around Earth again and again. What is its path called?"
+    ],
+    [
+     "Spinning in place is one thing. The round path a planet follows around the Sun is another. What is that path called?",
+     "Earth spins, and Earth also travels a big loop around the Sun. What is the name of that loop path?",
+     "A merry-go-round spins in place. A horse runs a loop around the field. In space, what is the loop path around another body called?"
+    ],
+    [
+     "Earth's trip around the Sun is its revolution. What is the oval path it travels on called?",
+     "The Moon makes one trip around Earth each month. What is the curved path it follows called?",
+     "If you drew the line a planet follows around the Sun, what would that drawn path be called?"
+    ],
+    [
+     "Swing a ball on a string in a circle over your head. The circle the ball follows is like what path in space?",
+     "Spin a ball on a string so it goes around your hand. In space, what is a path like that called?",
+     "A ball on a string loops around your hand again and again. What space word names a loop path like that?"
+    ]
+   ],
+   "practice": [
+    "What is the path an object follows around another body in space called?",
+    "A satellite can follow an oval path around a planet. What is that path called?"
+   ],
+   "sealed": [
+    [
+     "In space, an object follows a path around another body. What do we call the path?",
+     "Around the Sun, Earth follows a path that is nearly a circle. What is the path called?"
+    ],
+    [
+     "Which word names the oval path of a satellite around a planet?",
+     "What name is given to the path one object follows around another body in space?"
+    ],
+    [
+     "Which word names Earth's nearly circular path around the Sun?",
+     "A satellite can follow an oval what around a planet?"
+    ],
+    [
+     "The path of an object around another body in space has a name. What is it?",
+     "The path Earth follows around the Sun is almost a circle. What is this path?"
+    ],
+    [
+     "The path a satellite follows around a planet can be oval. What is such a path called?",
+     "One object in space goes around another body along a path. Name that path."
+    ],
+    [
+     "Earth has a nearly circular what around the Sun?",
+     "Name the oval path that a satellite can follow around a planet."
+    ],
+    [
+     "What do we call the path that an object in space follows around another body?",
+     "Nearly circular is the shape of Earth's what around the Sun?"
+    ],
+    [
+     "An oval path can carry a satellite around a planet. What is the path's name?",
+     "An object's path around another body in space is known as its what?"
+    ],
+    [
+     "Earth goes around the Sun on a nearly circular path. What is the name for that path?",
+     "When a satellite follows an oval path around a planet, what is that path called?"
+    ]
+   ]
+  },
+  {
+   "id": "rotation",
+   "term": "rotation",
+   "forms": [
+    "rotation",
+    "rotate",
+    "rotating",
+    "rotates",
+    "spin",
+    "spinning",
+    "spins"
+   ],
+   "rivals": [
+    "revolution",
+    "revolve",
+    "revolving",
+    "orbit"
+   ],
+   "meaning": "A body turns around its own axis. What is that motion called?",
+   "statements": [
+    "A body turns around its own axis. What is that motion called?",
+    "What motion of Earth brings daylight and darkness to different places?",
+    "In 24 hours, Earth makes about one what?"
+   ],
+   "teach": [
+    [
+     "A body turns around its own axis. What is that motion called?",
+     "Which word means a body turning around its own axis?",
+     "Name the motion of a body turning around its own axis."
+    ],
+    [
+     "What motion of Earth brings daylight and darkness to different places?",
+     "Daylight and darkness come to different places on Earth. Which motion of Earth brings them?",
+     "Earth brings daylight and darkness to different places by doing what?"
+    ],
+    [
+     "In 24 hours, Earth makes about one what?",
+     "Earth takes about 24 hours to make one what?",
+     "About 24 hours is the time Earth needs for one what?"
+    ]
+   ],
+   "lessons": [
+    [
+     "Earth turning on its axis makes the Sun rise and set. What is that turning called?"
+    ],
+    [
+     "Earth does two things: it turns in place, and it travels around the Sun. What is the turning in place called?"
+    ],
+    [
+     "A dancer twirls in one spot. A runner laps the track. For a planet, what is the twirling in one spot called?"
+    ],
+    [
+     "Shine a flashlight on a ball and turn the ball slowly. One side gets light, then the other. What is this turning called?"
+    ]
+   ],
+   "practice": [
+    "What is the turning of a body around its own axis called?",
+    "Earth makes about one of what in 24 hours?"
+   ],
+   "sealed": [
+    [
+     "When a body turns around on its own axis, what is the motion called?",
+     "Which of Earth's motions brings daylight and darkness to different places?"
+    ],
+    [
+     "What does Earth make about one of every 24 hours?",
+     "A body in space turns around its own axis. What do we call this?"
+    ],
+    [
+     "Different places get daylight and darkness because of Earth's what?",
+     "Earth finishes about one of these in 24 hours. What is it?"
+    ],
+    [
+     "What name is given to a body's turning around its own axis?",
+     "Name the motion of Earth that brings daylight and darkness to different places."
+    ],
+    [
+     "Each 24 hours, Earth completes about one what?",
+     "Turning around its own axis is which motion of a body?"
+    ],
+    [
+     "Why do different places on Earth get daylight and darkness? Name the motion.",
+     "Name the motion Earth makes about once in 24 hours."
+    ],
+    [
+     "What do we call it when a body turns around its own axis?",
+     "Daylight reaches some places and darkness reaches others. Which motion of Earth causes this?"
+    ],
+    [
+     "It takes Earth about 24 hours to make one of these. Name it.",
+     "A body keeps turning around its own axis. Name this motion."
+    ],
+    [
+     "Earth's what brings daylight and darkness to different places?",
+     "Which motion does Earth make about one time in 24 hours?"
+    ]
+   ]
+  },
+  {
+   "id": "revolution",
+   "term": "revolution",
+   "forms": [
+    "revolution",
+    "revolve",
+    "revolving",
+    "revolves"
+   ],
+   "rivals": [
+    "rotation",
+    "rotate",
+    "rotating",
+    "spinning"
+   ],
+   "meaning": "One body goes around another body. What is that motion called?",
+   "statements": [
+    "One body goes around another body. What is that motion called?",
+    "Earth going once around the Sun takes a year. What is that motion called?",
+    "In about 27 days, the Moon makes a what around Earth?"
+   ],
+   "teach": [
+    [
+     "One body goes around another body. What is that motion called?",
+     "Which word means the motion of one body going around another?",
+     "Name the motion of one body going around another."
+    ],
+    [
+     "Earth going once around the Sun takes a year. What is that motion called?",
+     "One of what by Earth around the Sun takes a year?",
+     "It takes Earth a year to make one what around the Sun?"
+    ],
+    [
+     "In about 27 days, the Moon makes a what around Earth?",
+     "The Moon takes about 27 days to make one what around Earth?",
+     "About 27 days is the time the Moon needs for one what around Earth?"
+    ]
+   ],
+   "lessons": [
+    [
+     "Earth goes all the way around the Sun once a year. What is that going-around motion called?",
+     "It takes Earth one year to travel around the Sun one time. What is the motion of going around another body called?",
+     "Your birthday comes once each time Earth goes around the Sun. What is the going-around motion called?"
+    ],
+    [
+     "Earth spins once a day and circles the Sun once a year. What is the once-a-year trip around the Sun called?",
+     "Earth turns in place and also travels around the Sun. What is the traveling-around motion called?",
+     "One Earth motion is a spin that makes day and night. The other is going around the Sun, which makes a year. What is the going-around motion called?"
+    ],
+    [
+     "You can spin in place, or you can walk all the way around a tree. In space, what is going around another body called?",
+     "A merry-go-round spins in place. A kid running around the merry-go-round is doing something else. In space, what is that going-around motion called?",
+     "Spinning is one motion. Moving around something else is another. What is moving around another body called?"
+    ],
+    [
+     "The Moon goes around Earth about once a month. What is that going-around motion called?",
+     "Each month the Moon makes one trip around Earth. What is the motion of going around another body called?",
+     "The Moon circles Earth in about a month. What is that circling motion called?"
+    ]
+   ],
+   "practice": [
+    "What is the motion of one body going around another called?",
+    "The Moon makes one of what around Earth in about 27 days?"
+   ],
+   "sealed": [
+    [
+     "When one body goes around another, what is the motion called?",
+     "A year is the time Earth needs for one what around the Sun?"
+    ],
+    [
+     "What does the Moon make around Earth in about 27 days, measured against the stars?",
+     "One body moves around a second body. What do we call this motion?"
+    ],
+    [
+     "Earth makes one of these around the Sun in a year. What is it?",
+     "Measured against the stars, the Moon makes one of these around Earth in about 27 days. What is it?"
+    ],
+    [
+     "What name is given to the motion of one body going around another one?",
+     "Name the motion around the Sun that takes Earth a year to do once."
+    ],
+    [
+     "Name the motion the Moon makes around Earth in about 27 days.",
+     "Going around another body is which kind of motion?"
+    ],
+    [
+     "In a year, Earth completes one what around the Sun?",
+     "It takes the Moon about 27 days to make one of these around Earth. Name it."
+    ],
+    [
+     "What do we call it when one body goes around another body?",
+     "Earth takes a year to go once around the Sun. Name this motion."
+    ],
+    [
+     "Which motion of the Moon around Earth takes about 27 days relative to the stars?",
+     "A body keeps going around another body. Name this motion."
+    ],
+    [
+     "Which motion of Earth around the Sun takes a year to happen one time?",
+     "Relative to the stars, the Moon finishes one what around Earth in about 27 days?"
+    ]
+   ]
+  },
+  {
+   "id": "solar_eclipse",
+   "term": "solar eclipse",
+   "forms": [
+    "solar eclipse",
+    "eclipse of the sun",
+    "sun eclipse"
+   ],
+   "rivals": [
+    "lunar eclipse",
+    "lunar",
+    "eclipse of the moon"
+   ],
+   "meaning": "The Moon blocks our view of part or all of the Sun. What is this event called?",
+   "statements": [
+    "The Moon blocks our view of part or all of the Sun. What is this event called?",
+    "The Moon's shadow falls on Earth during what event?",
+    "Only at new moon can this event occur. What is it?"
+   ],
+   "teach": [
+    [
+     "The Moon blocks our view of part or all of the Sun. What is this event called?",
+     "Which event happens when the Moon blocks our view of the Sun?",
+     "Name the event in which the Moon blocks our view of part or all of the Sun."
+    ],
+    [
+     "The Moon's shadow falls on Earth during what event?",
+     "During which event does the Moon's shadow fall on Earth?",
+     "The shadow of the Moon falls on Earth. What event is taking place?"
+    ],
+    [
+     "Only at new moon can this event occur. What is it?",
+     "Which event is able to occur only at new moon?",
+     "Name the event that can occur only at new moon."
+    ]
+   ],
+   "lessons": [
+    [
+     "In the daytime, the Moon slides in front of the Sun and the sky gets dark. What is this called?",
+     "The Moon blocks the Sun and it gets dark at noon. What event is this?",
+     "People wear special glasses to watch the Moon cover the Sun. What is this event called?"
+    ],
+    [
+     "In one kind of eclipse the Moon blocks the Sun; in the other, Earth's shadow covers the Moon. What is it called when the Moon blocks the Sun?",
+     "One eclipse happens in the day, the other at night. What is the daytime one, when the Moon hides the Sun, called?",
+     "A red-looking Moon at night is one kind of eclipse. When the Moon hides the Sun in the day, what kind of eclipse is that?"
+    ],
+    [
+     "One eclipse happens only at full moon. The other happens only at new moon, when the Moon is between Earth and the Sun. What is the new moon eclipse called?",
+     "At new moon, the Moon can line up and cover the Sun. What is that called?",
+     "When the Moon is between the Sun and Earth and blocks the sunlight, what eclipse is that?"
+    ],
+    [
+     "Hold a ball between a flashlight and your eyes, and the ball hides the light. In the sky, what is it called when the Moon hides the Sun like that?",
+     "Your friend's head blocks the movie screen. When the Moon blocks the Sun's light like that, what is it called?",
+     "Put a coin in front of a lamp so it covers the light. When the Moon covers the Sun the same way, what is that called?"
+    ]
+   ],
+   "practice": [
+    "What occurs when the Moon blocks our view of part or all of the Sun?",
+    "What event can occur only at new moon?"
+   ],
+   "sealed": [
+    [
+     "Our view of the Sun is blocked by the Moon. What do we call this?",
+     "Name the event during which the Moon's shadow falls on Earth."
+    ],
+    [
+     "New moon is the only time this event can occur. What event is it?",
+     "When the Moon blocks part or all of the Sun from our view, what is occurring?"
+    ],
+    [
+     "When the Moon's shadow falls on Earth, what is happening?",
+     "An event can occur only when the Moon is new. Which one?"
+    ],
+    [
+     "What do we call it when the Moon blocks our view of the Sun?",
+     "Earth has the Moon's shadow falling on it. Which event is this?"
+    ],
+    [
+     "What can take place at new moon and at no other time?",
+     "The Moon gets in the way and blocks our view of the Sun. Name this event."
+    ],
+    [
+     "What event puts the Moon's shadow on Earth?",
+     "At new moon, and only then, which event can occur?"
+    ],
+    [
+     "Part or all of the Sun is hidden from us by the Moon. What is that called?",
+     "The Moon casts its shadow onto Earth during what?"
+    ],
+    [
+     "The only time for this event is new moon. Name the event.",
+     "What is the name for the Moon blocking our view of some or all of the Sun?"
+    ],
+    [
+     "In which event does the shadow of the Moon land on Earth?",
+     "Which event in the sky can occur at new moon only?"
+    ]
+   ]
+  },
+  {
+   "id": "lunar_eclipse",
+   "term": "lunar eclipse",
+   "forms": [
+    "lunar eclipse",
+    "eclipse of the moon",
+    "moon eclipse"
+   ],
+   "rivals": [
+    "solar eclipse",
+    "solar",
+    "eclipse of the sun"
+   ],
+   "meaning": "The Moon passes through Earth's shadow. What is this event called?",
+   "statements": [
+    "The Moon passes through Earth's shadow. What is this event called?",
+    "Earth lies between the Sun and Moon during what event?",
+    "Only at full moon can this event happen. What is it?"
+   ],
+   "teach": [
+    [
+     "The Moon passes through Earth's shadow. What is this event called?",
+     "Which event happens as the Moon passes through the shadow of Earth?",
+     "Name the event in which the Moon passes through Earth's shadow."
+    ],
+    [
+     "Earth lies between the Sun and Moon during what event?",
+     "During which event does Earth lie between the Sun and the Moon?",
+     "Earth is lying between the Sun and Moon. What event is taking place?"
+    ],
+    [
+     "Only at full moon can this event happen. What is it?",
+     "Which event is able to happen only at full moon?",
+     "Name the event that can happen only at full moon."
+    ]
+   ],
+   "lessons": [
+    [
+     "At night, the full Moon slowly turns dark and reddish. What event is this?",
+     "Earth's shadow falls on the Moon and the Moon looks red. What is this called?",
+     "The full Moon slides into Earth's shadow. What is this event called?"
+    ],
+    [
+     "When the Moon blocks the Sun, that is one kind of eclipse. When Earth's shadow covers the Moon, what kind of eclipse is that?",
+     "One eclipse happens in the day, the other at night. What is the nighttime one, when the Moon goes dark, called?"
+    ],
+    [
+     "At full moon, Earth can get between the Sun and the Moon. What is it called when Earth's shadow darkens the Moon?",
+     "When Earth is in the middle, blocking sunlight from reaching the Moon, what eclipse is that?"
+    ],
+    [
+     "Shine a flashlight at a big ball, and a small ball behind it goes into the big ball's shadow. In the sky, what is it called when the Moon goes into Earth's shadow?",
+     "Your hand's shadow covers a toy on the table. When Earth's shadow covers the Moon like that, what is it called?",
+     "A kid steps into the shadow of a tree. When the Moon moves into Earth's shadow, what is that called?"
+    ]
+   ],
+   "practice": [
+    "What happens when the Moon passes through Earth's shadow?",
+    "What event can happen only at full moon?"
+   ],
+   "sealed": [
+    [
+     "Earth's shadow has the Moon passing through it. What do we call this?",
+     "Name the event during which Earth lies between the Sun and Moon."
+    ],
+    [
+     "Full moon is the only time this event can happen. What event is it?",
+     "When the Moon moves through Earth's shadow, what is happening?"
+    ],
+    [
+     "When Earth lies between the Sun and the Moon, what event is happening?",
+     "An event can happen only when the Moon is full. Which one?"
+    ],
+    [
+     "What do we call it when the Moon passes through the shadow of Earth?",
+     "The Sun is on one side of Earth and the Moon is on the other. Which event is this?"
+    ],
+    [
+     "What can take place at full moon and at no other time?",
+     "The Moon goes into Earth's shadow and passes through it. Name this event."
+    ],
+    [
+     "What event has Earth lying between the Sun and Moon?",
+     "At full moon, and only then, which event can happen?"
+    ],
+    [
+     "Passing through Earth's shadow, the Moon is in what event?",
+     "Earth sits between the Sun and the Moon during what?"
+    ],
+    [
+     "The only time for this event is full moon. Name the event.",
+     "What is the name for the Moon passing through Earth's shadow?"
+    ],
+    [
+     "In which event is Earth found between the Sun and Moon?",
+     "Which event in the sky can happen at full moon only?"
+    ]
+   ]
+  },
+  {
+   "id": "comet",
+   "term": "comet",
+   "forms": [
+    "comet"
+   ],
+   "rivals": [
+    "asteroid",
+    "meteor",
+    "nebula"
+   ],
+   "meaning": "A small icy body travels around the Sun. What is it called?",
+   "statements": [
+    "A small icy body travels around the Sun. What is it called?",
+    "Warmth near the Sun releases gas and dust from what kind of body?",
+    "A glowing head and long tails can develop on what body?"
+   ],
+   "teach": [
+    [
+     "A small icy body travels around the Sun. What is it called?",
+     "Which word names a small icy body traveling around the Sun?",
+     "Name the small icy body that travels around the Sun."
+    ],
+    [
+     "Warmth near the Sun releases gas and dust from what kind of body?",
+     "Near the Sun, warmth releases gas and dust from this body. What is it?",
+     "Gas and dust are released from which body by warmth near the Sun?"
+    ],
+    [
+     "A glowing head and long tails can develop on what body?",
+     "Which body in space can grow a glowing head and long tails?",
+     "Name the body that can develop a glowing head and long tails."
+    ]
+   ],
+   "lessons": [
+    [
+     "A fuzzy ball of ice with a long glowing tail comes near the Sun. What is it?",
+     "It is like a dirty snowball in space, and it grows a tail near the Sun. What is it called?",
+     "Through a backyard telescope you see a fuzzy head with a long tail. What icy object is it?"
+    ],
+    [
+     "An asteroid is rocky and has no tail. What small icy body grows long tails near the Sun?",
+     "One small space body is a plain rock. The other is icy and grows a glowing tail. What is the icy one with a tail called?",
+     "Rocky lumps in the belt by Mars have no tails. What icy body makes a bright tail when it comes close to the Sun?"
+    ],
+    [
+     "A meteor is a quick streak that lasts a second. What icy object can hang in the sky for weeks with a long tail?",
+     "A shooting star zips by fast. What icy visitor with a glowing tail can be seen night after night?",
+     "A meteor burns up in our air in a flash. What icy body far out in space grows a tail near the Sun?"
+    ],
+    [
+     "Halley's is a famous one that comes back about every 76 years with a long tail. What kind of object is it?",
+     "As it gets close to the Sun, its ice warms up and makes a tail that points away from the Sun. What is it?",
+     "At the planetarium you see a picture of an icy body with two long tails. What is it called?"
+    ]
+   ],
+   "practice": [
+    "What do we call a small icy body that travels around the Sun?",
+    "What body can develop a glowing head and long tails?"
+   ],
+   "sealed": [
+    [
+     "It is small, it is icy, and it travels around the Sun. What is it?",
+     "Name the body that gives off gas and dust in the warmth near the Sun."
+    ],
+    [
+     "It can develop a glowing head and long tails. What is it?",
+     "What kind of small body is icy and travels around the Sun?"
+    ],
+    [
+     "What body has gas and dust released from it by warmth near the Sun?",
+     "A body has a glowing head and long tails. What do we call it?"
+    ],
+    [
+     "A small body made of ice travels around the Sun. What is its name?",
+     "The Sun's warmth releases gas and dust from a body that comes near. Name that body."
+    ],
+    [
+     "Long tails and a glowing head can form on which kind of body?",
+     "Traveling around the Sun is a small icy body. What do we call it?"
+    ],
+    [
+     "Gas and dust come off this body when it is warmed near the Sun. What is it?",
+     "What is the name of a body that can get a glowing head and long tails?"
+    ],
+    [
+     "What is the name for a small, icy body that goes around the Sun?",
+     "Which body lets go of gas and dust as it warms near the Sun?"
+    ],
+    [
+     "This body can develop long tails and a head that glows. Name it.",
+     "Small and icy, this body travels around the Sun. Name it."
+    ],
+    [
+     "When warmth near the Sun releases gas and dust from a body, what is that body?",
+     "You see a body with a glowing head and long tails. What is it?"
+    ]
+   ]
+  },
+  {
+   "id": "asteroid",
+   "term": "asteroid",
+   "forms": [
+    "asteroid"
+   ],
+   "rivals": [
+    "comet",
+    "meteor",
+    "planet"
+   ],
+   "meaning": "A small rocky or metallic body moves around the Sun. What is it called?",
+   "statements": [
+    "A small rocky or metallic body moves around the Sun. What is it called?",
+    "Many of what small bodies travel between Mars and Jupiter?",
+    "Their own gravity cannot make most of them round because they are too small. What are they?"
+   ],
+   "teach": [
+    [
+     "A small rocky or metallic body moves around the Sun. What is it called?",
+     "Which word names a small body of rock or metal moving around the Sun?",
+     "Name the small rocky or metallic body that moves around the Sun."
+    ],
+    [
+     "Many of what small bodies travel between Mars and Jupiter?",
+     "Between Mars and Jupiter, many small bodies travel. What are they called?",
+     "Which small bodies travel in large numbers between Mars and Jupiter?"
+    ],
+    [
+     "Their own gravity cannot make most of them round because they are too small. What are they?",
+     "Which bodies are mostly too small for their own gravity to make them round?",
+     "Name the bodies that are mostly too small to be made round by their own gravity."
+    ]
+   ],
+   "lessons": [
+    [
+     "A big rock floats in space between Mars and Jupiter. What is it called?",
+     "Many space rocks circle the Sun in a belt between Mars and Jupiter. What is each rock called?",
+     "It is a lump of rock and metal in space, too small to be a planet. What is it called?"
+    ],
+    [
+     "A comet is icy and grows a tail. What small rocky body has no tail?",
+     "One small space body is icy with a tail; the other is plain rock or metal. What is the rocky one called?",
+     "This space object stays rocky and dull even near the Sun, with no glowing tail. What is it?"
+    ],
+    [
+     "A planet is big and round. What do we call a much smaller rocky body that goes around the Sun?",
+     "Earth is a planet. What is a small rocky chunk, shaped like a potato, that goes around the Sun?",
+     "It goes around the Sun like a planet, but it is just a small lumpy rock. What is it called?"
+    ],
+    [
+     "Scientists sent a spacecraft to land on a small rocky body and bring back dust. What kind of body was it?",
+     "Many scientists think a big space rock hit Earth long ago and ended the dinosaurs. What kind of space rock was it?",
+     "In the belt between Mars and Jupiter, there are millions of what kind of rocks?"
+    ]
+   ],
+   "practice": [
+    "What do we call a small rocky or metallic body that moves around the Sun?",
+    "Most of what bodies are too small for their own gravity to make them round?"
+   ],
+   "sealed": [
+    [
+     "It is small, it is rocky or metallic, and it moves around the Sun. What is it?",
+     "Name the small bodies that travel, many of them, between Mars and Jupiter."
+    ],
+    [
+     "Most of these are too small for gravity to make them round. What are they?",
+     "What kind of small body is rocky or metallic and moves around the Sun?"
+    ],
+    [
+     "Many of these travel between Mars and Jupiter. What are they?",
+     "What rocky bodies are usually too small for their own gravity to pull them round?"
+    ],
+    [
+     "A small body made of rock or metal moves around the Sun. What is its name?",
+     "What are the many small bodies that travel between Mars and Jupiter?"
+    ],
+    [
+     "Most are too small to be rounded by their own gravity. Which rocky bodies are these?",
+     "Moving around the Sun is a small rocky or metallic body. What do we call it?"
+    ],
+    [
+     "Mars and Jupiter have many small bodies traveling between them. What are those bodies?",
+     "Too small for their own gravity to make them round: which bodies does this describe?"
+    ],
+    [
+     "What is the name for a small, rocky body that goes around the Sun?",
+     "What kind of body is found in great numbers traveling between Mars and Jupiter?"
+    ],
+    [
+     "Being too small, most of them are not made round by their own gravity. What are they?",
+     "Small and rocky or metallic, this body moves around the Sun. Name it."
+    ],
+    [
+     "Traveling between Mars and Jupiter are many small rocky bodies. Name them.",
+     "What do we call bodies that are mostly too small for their own gravity to round them?"
+    ]
+   ]
+  },
+  {
+   "id": "galaxy",
+   "term": "galaxy",
+   "forms": [
+    "galaxy",
+    "galaxies"
+   ],
+   "rivals": [
+    "nebula",
+    "universe",
+    "constellation"
+   ],
+   "meaning": "Stars, gas, dust and other matter are held together by gravity in a vast system. What is it called?",
+   "statements": [
+    "Stars, gas, dust and other matter are held together by gravity in a vast system. What is it called?",
+    "Our solar system belongs to the Milky Way. What kind of system is the Milky Way?",
+    "It may have spiral arms or a smooth oval shape. What is it?"
+   ],
+   "teach": [
+    [
+     "Stars, gas, dust and other matter are held together by gravity in a vast system. What is it called?",
+     "Which word names a vast system of stars, gas and dust held together by gravity?",
+     "Name the vast system of stars, gas, dust and other matter that gravity holds together."
+    ],
+    [
+     "Our solar system belongs to the Milky Way. What kind of system is the Milky Way?",
+     "The Milky Way holds our solar system. What is the Milky Way?",
+     "What is the Milky Way, the vast system our solar system belongs to?"
+    ],
+    [
+     "It may have spiral arms or a smooth oval shape. What is it?",
+     "Spiral arms or a smooth oval shape may be seen in what vast system of stars?",
+     "Name the star system that may have spiral arms or a smooth oval shape."
+    ]
+   ],
+   "lessons": [
+    [
+     "The Milky Way is our huge family of billions of stars. What is a huge group of stars like that called?",
+     "Billions of stars, gas and dust held together by gravity make one enormous star system. What is it called?",
+     "Our Sun is just one star in the Milky Way. What kind of huge star system is the Milky Way?"
+    ],
+    [
+     "A nebula is one cloud of gas and dust. What huge system holds billions of stars together?",
+     "One space object is a single cloud of gas. The other is a huge system with billions of stars. What is the big star system called?",
+     "A cloud where stars are born is small next to what huge collection of billions of stars?"
+    ],
+    [
+     "The universe holds everything. Inside it there are many huge star systems. What is one of those star systems called?",
+     "The Milky Way is not the whole universe. It is one of many huge star systems. What is each one called?",
+     "Andromeda is a huge spiral of billions of stars, far from the Milky Way. What is Andromeda?"
+    ],
+    [
+     "On a dark night, a faint milky band crosses the sky. It is part of our home star system. What kind of system is it?",
+     "A picture shows an enormous pinwheel made of billions of stars. What is it?",
+     "At the planetarium, you see a spiral of stars swirling around a bright middle. What is that spiral of stars called?"
+    ]
+   ],
+   "practice": [
+    "What is a vast system of stars, gas, dust and other matter held together by gravity?",
+    "What may have spiral arms or a smooth oval shape?"
+   ],
+   "sealed": [
+    [
+     "Gravity holds stars, gas, dust and other matter together in one vast system. What is that system?",
+     "Our solar system is part of the Milky Way. The Milky Way is a what?"
+    ],
+    [
+     "Some have spiral arms. Some have a smooth oval shape. What are they?",
+     "What do we call a vast system of stars, gas and dust that gravity holds together?"
+    ],
+    [
+     "The Milky Way is the name of our what?",
+     "Which vast system of stars can have spiral arms?"
+    ],
+    [
+     "A vast system holds stars, gas, dust and other matter. Gravity keeps it together. What is it?",
+     "Our solar system belongs to a vast star system named the Milky Way. What kind of thing is that?"
+    ],
+    [
+     "A vast star system may be a smooth oval or may have spiral arms. What is it called?",
+     "What name is given to a vast system of stars and other matter held together by gravity?"
+    ],
+    [
+     "What do we call something like the Milky Way, which our solar system belongs to?",
+     "What kind of star system may show spiral arms or a smooth oval shape?"
+    ],
+    [
+     "Held together by gravity, this vast system has stars, gas, dust and other matter. Name it.",
+     "The Milky Way is one. Our solar system belongs to it. What is it?"
+    ],
+    [
+     "Spiral arms are found on some of these, and others are smooth ovals. Name them.",
+     "It is a vast system of stars, gas and dust, held together by gravity. What is it?"
+    ],
+    [
+     "Which word tells what the Milky Way is, where our solar system belongs?",
+     "One of these may have a smooth oval shape or spiral arms. What is one called?"
+    ]
+   ]
+  },
+  {
+   "id": "nebula",
+   "term": "nebula",
+   "forms": [
+    "nebula",
+    "nebulae",
+    "nebulas"
+   ],
+   "rivals": [
+    "galaxy",
+    "supernova",
+    "black hole"
+   ],
+   "meaning": "A cloud of gas or dust floats in space. What is it called?",
+   "statements": [
+    "A cloud of gas or dust floats in space. What is it called?",
+    "New stars can form in a cold, dense part of what?",
+    "It can glow, or it can appear dark against the stars behind it. What is it?"
+   ],
+   "teach": [
+    [
+     "A cloud of gas or dust floats in space. What is it called?",
+     "Which word names a cloud of gas or dust in space?",
+     "Name a cloud of gas or dust that is found in space."
+    ],
+    [
+     "New stars can form in a cold, dense part of what?",
+     "In a cold, dense part of what space cloud can new stars form?",
+     "Where can new stars form? Name the cloud with a cold, dense part."
+    ],
+    [
+     "It can glow, or it can appear dark against the stars behind it. What is it?",
+     "Which cloud in space can glow or look dark against the stars behind it?",
+     "Name the space cloud that can glow or appear dark against the stars behind it."
+    ]
+   ],
+   "lessons": [
+    [
+     "A big glowing cloud of gas and dust floats in space. What is it called?",
+     "In a telescope you see a colorful cloud made of gas and dust. What is it?",
+     "Some space clouds of gas and dust glow, and some look dark. What is such a cloud called?"
+    ],
+    [
+     "A galaxy has billions of stars. What is a single cloud of gas and dust in space called?",
+     "One space object is a huge system of stars. The other is a cloud of gas and dust where stars can be born. What is the cloud called?",
+     "It looks fuzzy like a far star system, but it is only a cloud of gas and dust. What is it?"
+    ],
+    [
+     "A supernova is the blast of a star. What is a glowing cloud of gas and dust floating in space called?",
+     "A star explosion is quick, but a cloud of gas and dust can float for a very long time. What is that cloud called?",
+     "A supernova is an explosion, but new stars are born inside a quiet cloud of gas and dust. What is this star nursery called?"
+    ],
+    [
+     "In Orion's sword there is a glowing cloud where stars are forming. What kind of space cloud is it?",
+     "Baby stars form when gas and dust in a space cloud clump together. What is that cloud called?",
+     "A picture shows a dark cloud of dust shaped like a horse's head. What kind of space cloud is it?"
+    ]
+   ],
+   "practice": [
+    "What is a cloud of gas or dust in space called?",
+    "What can glow or appear dark against the stars behind it?"
+   ],
+   "sealed": [
+    [
+     "In space there is a cloud of gas or dust. What do we call it?",
+     "A cold, dense part of this cloud is where new stars can form. What is the cloud?"
+    ],
+    [
+     "Some glow. Some appear dark against the stars behind them. What are these clouds?",
+     "What do we call a space cloud made of gas or dust?"
+    ],
+    [
+     "New stars can form inside a cold, dense part of a space cloud. What is the cloud called?",
+     "A cloud in space appears dark against the stars behind it. What is the cloud called?"
+    ],
+    [
+     "It is a cloud in space, made of gas or dust. What is it?",
+     "Which cloud in space has cold, dense parts where new stars can form?"
+    ],
+    [
+     "A cloud in space is glowing. What do we call that cloud?",
+     "What name is given to a cloud of gas or dust out in space?"
+    ],
+    [
+     "Name the cloud whose cold, dense part can form new stars.",
+     "Against the stars behind it, this cloud can glow or appear dark. What is it?"
+    ],
+    [
+     "Gas or dust forms a cloud in space. What is the cloud called?",
+     "Stars can be born in a cold and dense part of what?"
+    ],
+    [
+     "What kind of cloud may glow or may show up dark against the stars behind it?",
+     "A cloud in space is made of gas or dust. Name it."
+    ],
+    [
+     "What kind of cloud can have new stars forming in a cold, dense part of it?",
+     "Glowing or dark against the stars behind it, this cloud in space is called what?"
+    ]
+   ]
+  },
+  {
+   "id": "red_giant",
+   "term": "red giant",
+   "forms": [
+    "red giant"
+   ],
+   "rivals": [
+    "white dwarf",
+    "supernova",
+    "black hole"
+   ],
+   "meaning": "In a later stage of its life, a star like the Sun becomes very large. Name that stage.",
+   "statements": [
+    "In a later stage of its life, a star like the Sun becomes very large. Name that stage.",
+    "A star's outer layers expand and cool. What does the star become?",
+    "It can shine brightly because it has such a large surface. What kind of star is it?"
+   ],
+   "teach": [
+    [
+     "In a later stage of its life, a star like the Sun becomes very large. Name that stage.",
+     "Which later stage in the life of a star like the Sun has the star grown huge?",
+     "A star like the Sun reaches a later life stage as a huge star. What is that stage called?"
+    ],
+    [
+     "A star's outer layers expand and cool. What does the star become?",
+     "What does a star become as its outer layers expand and cool?",
+     "When the outer layers of a star expand and cool, the star turns into what?"
+    ],
+    [
+     "It can shine brightly because it has such a large surface. What kind of star is it?",
+     "Which star shines brightly thanks to its very large surface?",
+     "Name the kind of star that can shine brightly because of its large surface."
+    ]
+   ],
+   "lessons": [
+    [
+     "When the Sun gets very old, it will swell up huge and turn reddish. What will it become?",
+     "A Sun-like star near the end of its life puffs up very big and red. What is this stage called?",
+     "Late in life, a star like our Sun swells up so much it could swallow the nearby planets. What is it called then?"
+    ],
+    [
+     "A white dwarf is small and hot. What is the big, puffed-up, reddish stage of an old Sun-like star called?",
+     "An old Sun-like star first swells up big and red, then shrinks to a small hot core. What is the big red stage called?",
+     "One late stage is tiny and white-hot; the other is huge and red. What is the huge red stage called?"
+    ],
+    [
+     "A white dwarf is the small leftover core. What is the stage before it, when the star blows up big like a balloon and looks red?",
+     "Before a Sun-like star leaves behind a small, white-hot core, it puffs up huge. What is it called while it is huge and red?",
+     "Not the tiny white-hot leftover, but the swollen red stage that comes first. What is that stage of a Sun-like star called?"
+    ],
+    [
+     "Through a backyard telescope, an old star looks orange-red and very swollen. What kind of star is it?",
+     "A star like the Sun runs low on fuel, cools on the outside, and grows huge. What does it become?",
+     "At the planetarium you learn that our Sun will someday grow big and red. What stage is that?"
+    ]
+   ],
+   "practice": [
+    "A star like the Sun grows very large in a later stage of its life. What is it called then?",
+    "What kind of star can shine brightly because it has such a large surface?"
+   ],
+   "sealed": [
+    [
+     "Later in its life, a star like the Sun swells into a huge star. What do we call it?",
+     "Name what a star becomes when its outer layers expand and cool."
+    ],
+    [
+     "A star has such a large surface that it can shine brightly. What kind of star is this?",
+     "What do we call the later life stage when a star like the Sun is huge?"
+    ],
+    [
+     "As its outer layers expand and cool, a star becomes a what?",
+     "Because its surface is so large, this star can shine brightly. What is it called?"
+    ],
+    [
+     "Name the later stage of life in which a star like the Sun has expanded.",
+     "The outer layers of a star are expanding and cooling. What is the star becoming?"
+    ],
+    [
+     "Having such a large surface lets which kind of star shine brightly?",
+     "A star like the Sun has expanded in a later stage of its life. What is the star now?"
+    ],
+    [
+     "Expanding, cooling outer layers turn a star into what?",
+     "What do we call a star that can shine brightly because its surface is so large?"
+    ],
+    [
+     "What is the name for a star like the Sun in its later, expanded stage of life?",
+     "Which kind of star forms as a star's outer layers expand and cool?"
+    ],
+    [
+     "Such a large surface helps this star shine brightly. Name the star.",
+     "A star like the Sun turns into a huge kind of star later in its life. Which kind?"
+    ],
+    [
+     "Outer layers that expand and cool make a star into which kind of star?",
+     "A very large surface is why this kind of star can shine brightly. Which kind?"
+    ]
+   ]
+  },
+  {
+   "id": "white_dwarf",
+   "term": "white dwarf",
+   "forms": [
+    "white dwarf"
+   ],
+   "rivals": [
+    "red giant",
+    "black hole",
+    "supernova",
+    "neutron star"
+   ],
+   "meaning": "A star like the Sun sheds its outer layers and leaves a dense core. What is that core called?",
+   "statements": [
+    "A star like the Sun sheds its outer layers and leaves a dense core. What is that core called?",
+    "What can pack much of a star's mass into a body about as wide as Earth?",
+    "It slowly cools as it loses its remaining heat. Which dense star core is it?"
+   ],
+   "teach": [
+    [
+     "A star like the Sun sheds its outer layers and leaves a dense core. What is that core called?",
+     "Which word names the dense core left when a star like the Sun sheds its outer layers?",
+     "Name the dense core that is left after a star like the Sun sheds its outer layers."
+    ],
+    [
+     "What can pack much of a star's mass into a body about as wide as Earth?",
+     "Much of a star's mass is packed into a body about as wide as Earth. What is that body?",
+     "Which star core packs much of a star's mass into a body about as wide as Earth?"
+    ],
+    [
+     "It slowly cools as it loses its remaining heat. Which dense star core is it?",
+     "Which dense core of a star slowly cools while it loses its remaining heat?",
+     "Name the dense star core that slowly cools as it loses its remaining heat."
+    ]
+   ],
+   "lessons": [
+    [
+     "After a Sun-like star puffs off its outer layers, a small, hot, very heavy core is left. What is it called?",
+     "A tiny star about the size of Earth, but super heavy and white-hot, is left after a Sun-like star dies. What is it?",
+     "When the Sun is done, a small white-hot leftover core will slowly cool. What will it be called?"
+    ],
+    [
+     "A red giant is huge and puffed up. What is the small, hot core left behind afterward called?",
+     "An old Sun-like star swells up big and red, then shrinks to a tiny hot core. What is the tiny core called?",
+     "One late stage is big and red; the other is small and white-hot. What is the small white-hot one called?"
+    ],
+    [
+     "A black hole traps even light. What small, heavy leftover star still shines white and slowly cools?",
+     "A very big star can end as a black hole, but a Sun-like star ends as a small, glowing hot core. What is that core called?",
+     "You cannot see light from a black hole, but you can see this small, white-hot leftover star. What is it called?"
+    ],
+    [
+     "A spoonful of this tiny leftover star would weigh more than a car. What is the tiny, heavy star called?",
+     "It is the size of Earth, glows white, and cools down slowly over a very long time. What is it?",
+     "Sirius has a tiny, faint, white-hot partner star left over from an old star. What kind of star is it?"
+    ]
+   ],
+   "practice": [
+    "What is the dense core left after a star like the Sun sheds its outer layers?",
+    "What kind of star core slowly cools as it loses its remaining heat?"
+   ],
+   "sealed": [
+    [
+     "After a star like the Sun sheds its outer layers, a dense core is left. What is it?",
+     "Name the body, about as wide as Earth, that can hold much of a star's mass."
+    ],
+    [
+     "A dense star core loses its remaining heat and slowly cools. What is it called?",
+     "What do we call the dense core a star like the Sun leaves behind after shedding its outer layers?"
+    ],
+    [
+     "It is about as wide as Earth but can hold much of a star's mass. What is it?",
+     "Losing its remaining heat, this dense star core slowly cools. What is it?"
+    ],
+    [
+     "The outer layers of a star like the Sun are shed. What is the dense core left behind called?",
+     "A body about as wide as Earth can pack in much of a star's mass. What is it called?"
+    ],
+    [
+     "What do we call the leftover star core that slowly cools as its remaining heat is lost?",
+     "A dense core remains once a star like the Sun has shed its outer layers. Name it."
+    ],
+    [
+     "About as wide as Earth, this body can hold much of the mass of a star. Name it.",
+     "Its remaining heat slowly leaves, and this dense star core cools. Name it."
+    ],
+    [
+     "What name is given to the dense leftover core of a star like the Sun?",
+     "What do we call a star core about as wide as Earth that packs in much of a star's mass?"
+    ],
+    [
+     "Slowly cooling as its remaining heat is lost, this dense core of a star is called what?",
+     "Once its outer layers are shed, a star like the Sun leaves a dense core known as what?"
+    ],
+    [
+     "Much of the mass of a star can fit in this Earth-wide body. What is it?",
+     "What dense star core cools off slowly by losing the heat it has left?"
+    ]
+   ]
+  },
+  {
+   "id": "supernova",
+   "term": "supernova",
+   "forms": [
+    "supernova",
+    "supernovae",
+    "supernovas"
+   ],
+   "rivals": [
+    "black hole",
+    "nebula",
+    "red giant",
+    "white dwarf"
+   ],
+   "meaning": "A star explodes with extreme power. What is that explosion called?",
+   "statements": [
+    "A star explodes with extreme power. What is that explosion called?",
+    "A massive star can end its life in what when its core collapses?",
+    "Elements from a star are scattered far into space. What event can do that?"
+   ],
+   "teach": [
+    [
+     "A star explodes with extreme power. What is that explosion called?",
+     "Which word names an extremely powerful explosion of a star?",
+     "Name the extremely powerful explosion of a star."
+    ],
+    [
+     "A massive star can end its life in what when its core collapses?",
+     "The core of a massive star collapses. In what explosion can the star end its life?",
+     "When its core collapses, a massive star can end its life in a what?"
+    ],
+    [
+     "Elements from a star are scattered far into space. What event can do that?",
+     "Which star event can scatter elements far into space?",
+     "Name the event that can scatter a star's elements far into space."
+    ]
+   ],
+   "lessons": [
+    [
+     "A huge star blows up in a giant explosion, shining brighter than billions of stars. What is this called?",
+     "A big star ends its life with an enormous blast. What is the blast called?",
+     "Long ago, people saw a new bright star appear, even in the day sky. It was a star exploding. What is that explosion called?"
+    ],
+    [
+     "A black hole is a leftover where gravity traps light. What is the giant explosion of a big star called?",
+     "When a big star dies, first there is a huge blast, and sometimes a black hole is left. What is the huge blast called?",
+     "One is an explosion that throws stuff out; the other pulls everything in. What is the explosion called?"
+    ],
+    [
+     "A nebula is a cloud of gas and dust. What is the star explosion that can make such a cloud called?",
+     "The Crab cloud in space is what is left after a star blew up. What was the blast called?",
+     "A cloud of gas just floats, but this is a sudden, giant blast of a big star. What is it?"
+    ],
+    [
+     "Elements like gold and iron get thrown into space when a big star explodes. What is the explosion called?",
+     "A star suddenly shines super bright for a few weeks, then fades, because it blew up. What is that called?",
+     "At the planetarium, a show of a big star bursting apart lights up the dome. What is the bursting star called?"
+    ]
+   ],
+   "practice": [
+    "What is an extremely powerful explosion of a star called?",
+    "What can scatter elements from a star far into space?"
+   ],
+   "sealed": [
+    [
+     "A star blows up in an extremely powerful explosion. What do we call it?",
+     "Name the explosion that can end the life of a massive star when its core collapses."
+    ],
+    [
+     "A star's elements get scattered far into space. By what event?",
+     "What do we call it when a star has an extremely powerful explosion?"
+    ],
+    [
+     "How can a massive star end its life when its core collapses? Name the explosion.",
+     "Far into space go elements from a star. What can scatter them there?"
+    ],
+    [
+     "An extremely powerful explosion happens to a star. What is its name?",
+     "Its core collapses, and a massive star's life can end. Which explosion ends it?"
+    ],
+    [
+     "What kind of event can throw elements from a star far out into space?",
+     "What name is given to the extremely powerful explosion of a star?"
+    ],
+    [
+     "What explosion can end a massive star's life as the star's core collapses?",
+     "Elements from a star can be spread far into space by what?"
+    ],
+    [
+     "When a star explodes with extreme power, what is the event called?",
+     "The life of a massive star can end with which explosion when the core collapses?"
+    ],
+    [
+     "This event can scatter elements from a star far into space. What is it?",
+     "The explosion of a star can be extremely powerful. Name such an explosion."
+    ],
+    [
+     "Core collapse can end a massive star's life in what kind of explosion?",
+     "Which explosion can scatter elements from a star far into space?"
+    ]
+   ]
+  },
+  {
+   "id": "black_hole",
+   "term": "black hole",
+   "forms": [
+    "black hole"
+   ],
+   "rivals": [
+    "supernova",
+    "white dwarf",
+    "nebula",
+    "neutron star"
+   ],
+   "meaning": "Gravity prevents even light from escaping one region of space. What is that region called?",
+   "statements": [
+    "Gravity prevents even light from escaping one region of space. What is that region called?",
+    "An event horizon is the boundary of what?",
+    "What region of space can form when a very massive star collapses?"
+   ],
+   "teach": [
+    [
+     "Gravity prevents even light from escaping one region of space. What is that region called?",
+     "Which region of space has gravity that keeps even light from escaping past a boundary?",
+     "Name the region of space where gravity stops even light from escaping past a boundary."
+    ],
+    [
+     "An event horizon is the boundary of what?",
+     "What has a boundary called its event horizon?",
+     "The event horizon is the name of the boundary around which region of space?"
+    ],
+    [
+     "What region of space can form when a very massive star collapses?",
+     "A very massive star collapses. What region can that form?",
+     "Name the region that the collapse of a very massive star can form."
+    ]
+   ],
+   "lessons": [
+    [
+     "In this place in space, gravity is so strong that not even light can get out. What is it?",
+     "Nothing can escape from it, not even a flashlight beam. What is it called?",
+     "It pulls so hard that light falls in and never comes back out. What is it?"
+    ],
+    [
+     "A supernova is a big star's explosion. What can be left behind that traps even light?",
+     "One throws stuff out in a blast; the other pulls everything in, even light. What is the one that pulls everything in?",
+     "After a very big star blows up, what dark leftover can pull so hard that light cannot escape?"
+    ],
+    [
+     "A white dwarf still glows. What leftover from a very big star gives off no light, because light cannot escape it?",
+     "A Sun-like star leaves a glowing hot core. A very big star can leave something so heavy that light cannot leave. What is it?",
+     "One leftover star shines white; the other is dark because its pull traps light. What is the dark one?"
+    ],
+    [
+     "Scientists took a picture of a dark circle with a glowing ring around it, where light cannot get out. What is it?",
+     "At the middle of the Milky Way there is a super heavy thing that even light cannot escape. What is it?",
+     "If a spaceship got too close to it, not even its lights could shine back out. What is it?"
+    ]
+   ],
+   "practice": [
+    "What is a region of space where gravity prevents even light from escaping?",
+    "The collapse of a very massive star can form what region of space?"
+   ],
+   "sealed": [
+    [
+     "In one region of space, even light cannot escape past a boundary. What is the region called?",
+     "Name the thing whose boundary is called an event horizon."
+    ],
+    [
+     "When a very massive star collapses, it can form a region called a what?",
+     "What do we call a region of space that even light cannot escape because of gravity?"
+    ],
+    [
+     "Its boundary is called the event horizon. What is it?",
+     "Which region of space can be formed by the collapse of a very massive star?"
+    ],
+    [
+     "Even light is held in by gravity in this region of space. What is it?",
+     "Which region of space has an event horizon as its boundary?"
+    ],
+    [
+     "What region of space can come from the collapse of a very massive star?",
+     "Not even light can get out past the boundary of this region. Name the region."
+    ],
+    [
+     "A boundary called the event horizon belongs to what?",
+     "Collapse of a very massive star can make which kind of region in space?"
+    ],
+    [
+     "What name is given to a region where gravity keeps light from escaping past a boundary?",
+     "If a region's boundary is called its event horizon, what is the region?"
+    ],
+    [
+     "A very massive star can collapse to form what kind of region?",
+     "Gravity will not let even light escape from one region of space. What is the region?"
+    ],
+    [
+     "Where would you find a boundary called an event horizon? Name the region.",
+     "Formed by the collapse of a very massive star, this region is called what?"
+    ]
+   ]
+  },
+  {
+   "id": "redshift",
+   "term": "redshift",
+   "forms": [
+    "redshift",
+    "red shift",
+    "redshifted",
+    "red shifted"
+   ],
+   "rivals": [
+    "parallax",
+    "blueshift",
+    "blue shift"
+   ],
+   "meaning": "Features in a light spectrum move toward longer wavelengths. What is this called?",
+   "statements": [
+    "Features in a light spectrum move toward longer wavelengths. What is this called?",
+    "A star moving away from us can show a what in its light?",
+    "What does the expansion of space produce in light from distant galaxies?"
+   ],
+   "teach": [
+    [
+     "Features in a light spectrum move toward longer wavelengths. What is this called?",
+     "Which word names the move of spectrum features toward longer wavelengths?",
+     "Name the change that moves features in a light spectrum toward longer wavelengths."
+    ],
+    [
+     "A star moving away from us can show a what in its light?",
+     "What can the light of a star show when the star is moving away from us?",
+     "A star is moving away from us. What can its light show?"
+    ],
+    [
+     "What does the expansion of space produce in light from distant galaxies?",
+     "Space expands. What does that produce in light from distant galaxies?",
+     "Name what the expansion of space produces in the light of distant galaxies."
+    ]
+   ],
+   "lessons": [
+    [
+     "Light from a star moving away from us gets stretched and looks redder. What is this called?",
+     "A far star system is zooming away, so its light is stretched toward red. What is that called?",
+     "When something moves away, its light waves get longer and redder. What is this called?"
+    ],
+    [
+     "Parallax is about seeing from two places. What is it called when light from something moving away gets redder?",
+     "One way uses a near star's jump as Earth moves; the other uses a star's light turning redder as it moves away. What is the redder-light one called?",
+     "Holding up your thumb at arm's length is for nearby stars. What is it called when a star's light is stretched redder because it is moving away?"
+    ],
+    [
+     "Light from something coming toward us looks bluer. What is it called when light from something going away looks redder?",
+     "A star coming closer gives bluer light; a star going away gives redder light. What is the going-away, redder one called?",
+     "If a star system's light is stretched out and redder, not squished and bluer, what is that called?"
+    ],
+    [
+     "A train whistle sounds lower as the train goes away. Light does something like that and looks redder. What is that called for light?",
+     "A race car's sound drops as it zooms away. When a star's light gets redder as it moves away, what is that called?",
+     "An ice cream truck's song sounds lower as it drives off. For light from a star moving away, what is the reddening called?"
+    ]
+   ],
+   "practice": [
+    "What moves features in a light spectrum toward longer wavelengths?",
+    "The expansion of space produces what in light from distant galaxies?"
+   ],
+   "sealed": [
+    [
+     "In a light spectrum, features are moved toward longer wavelengths. What do we call that?",
+     "Name what the light of a star moving away from us can show."
+    ],
+    [
+     "Light from distant galaxies shows a change produced by the expansion of space. What is it?",
+     "What do we call the shift of features in a light spectrum toward longer wavelengths?"
+    ],
+    [
+     "Light from a star that moves away from us can show which change?",
+     "Which change in light from distant galaxies comes from the expansion of space?"
+    ],
+    [
+     "Toward longer wavelengths is where features in a light spectrum move. Name this change.",
+     "Which change in its light can a star moving away from us show?"
+    ],
+    [
+     "In light from distant galaxies, the expansion of space produces a what?",
+     "The features of a light spectrum slide toward longer wavelengths. What is that called?"
+    ],
+    [
+     "When a star moves away from us, its light can show what?",
+     "As space expands, light from distant galaxies gets which change?"
+    ],
+    [
+     "What is the name for spectrum features moving toward longer wavelengths?",
+     "Moving away from us, a star can show what in its spectrum?"
+    ],
+    [
+     "Expanding space puts what into the light from distant galaxies?",
+     "When features in a spectrum of light move to longer wavelengths, what is it called?"
+    ],
+    [
+     "What change can we see in light from a star that is moving away from us?",
+     "What happens to light from distant galaxies because space is expanding? Name the change."
+    ]
+   ]
+  },
+  {
+   "id": "parallax",
+   "term": "parallax",
+   "forms": [
+    "parallax",
+    "stellar parallax"
+   ],
+   "rivals": [
+    "redshift",
+    "red shift",
+    "rotation"
+   ],
+   "meaning": "A change in viewpoint causes an apparent change in position. What is that called?",
+   "statements": [
+    "A change in viewpoint causes an apparent change in position. What is that called?",
+    "What do astronomers measure by viewing nearby stars from different points along Earth's path?",
+    "For the same change in viewpoint, a nearer star has more of what than a farther star?"
+   ],
+   "teach": [
+    [
+     "A change in viewpoint causes an apparent change in position. What is that called?",
+     "Which word names an apparent change in position that comes from a change in viewpoint?",
+     "Name the apparent change in position caused by a change in viewpoint."
+    ],
+    [
+     "What do astronomers measure by viewing nearby stars from different points along Earth's path?",
+     "Astronomers view nearby stars from different points along Earth's path. What are they measuring?",
+     "Viewing nearby stars from different points on Earth's path lets astronomers measure what?"
+    ],
+    [
+     "For the same change in viewpoint, a nearer star has more of what than a farther star?",
+     "What is larger for a nearer star than for a farther star when the viewpoint changes the same?",
+     "Name what is larger for a nearer star than a farther star, for the same change in viewpoint."
+    ]
+   ],
+   "lessons": [
+    [
+     "Hold your thumb up at arm's length. Close one eye, then the other. Your thumb seems to jump. What is that called?",
+     "Look at a pencil with one eye, then the other. It seems to move against the wall behind it. What is this called?",
+     "Your finger seems to hop sideways when you switch eyes. What is this effect called?"
+    ],
+    [
+     "Redshift is about light getting redder. What is it called when a near star seems to move against far stars as Earth goes around the Sun?",
+     "One way uses a star's redder light; the other uses how a near star seems to jump when seen from two places. What is the seeing-from-two-places one called?",
+     "Not light changing color, but a nearby star seeming to shift when seen from two spots. What is that called?"
+    ],
+    [
+     "Redshift tells if a star is moving away. What is it called when a near star seems to move a little because we look in January and again in July?",
+     "Not reddened light, but a close star that seems to shift against far stars from opposite sides of Earth's trip. What is that called?",
+     "Redshift is about color. What is it called when nearer stars seem to shift more than far ones when seen from two places?"
+    ],
+    [
+     "From a car window, nearby trees seem to zip past while far mountains barely move. What is this effect called?",
+     "Riding in a car, a close fence post seems to move fast against the far hills. What is this called?",
+     "From a train, nearby poles seem to slide past far-off hills. What is this effect called?"
+    ]
+   ],
+   "practice": [
+    "What is an apparent change in position caused by a change in viewpoint called?",
+    "A nearer star has a larger what than a farther star for the same change in viewpoint?"
+   ],
+   "sealed": [
+    [
+     "Something seems to change position because the viewpoint changed. What is this effect called?",
+     "Name what astronomers measure when they view nearby stars from different points along Earth's path."
+    ],
+    [
+     "With the same change in viewpoint, what does a nearer star show more of than a farther one?",
+     "What do we call it when a thing appears to change position as the viewpoint changes?"
+    ],
+    [
+     "From different points along Earth's path, astronomers view nearby stars to measure what?",
+     "A nearer star shows a larger one than a farther star does. A larger what?"
+    ],
+    [
+     "An object appears to shift position when you change your viewpoint. Name this effect.",
+     "Which effect do astronomers measure by looking at nearby stars from different points on Earth's path?"
+    ],
+    [
+     "Which effect is bigger for a near star than for a far star, given the same change in viewpoint?",
+     "What name is given to an apparent change in position due to a new viewpoint?"
+    ],
+    [
+     "Nearby stars are viewed from different points along Earth's path. What does this measure?",
+     "The nearer the star, the larger this effect for the same change in viewpoint. What effect?"
+    ],
+    [
+     "The viewpoint changes, and a thing's position appears to change. What is this called?",
+     "Astronomers look at a nearby star from two different points on Earth's path. What do they measure?"
+    ],
+    [
+     "A farther star has a smaller what than a nearer star for the same change in viewpoint?",
+     "When a change in viewpoint makes a position seem to change, what is the effect?"
+    ],
+    [
+     "What is measured when nearby stars are viewed from different places along Earth's path?",
+     "Given the same change in viewpoint, nearer stars have a larger what than farther stars?"
+    ]
+   ]
+  }
+ ]
+}

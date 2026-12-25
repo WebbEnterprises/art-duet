@@ -12,7 +12,7 @@ form the trainer posts them, and checks each reply three ways:
 
 The tasks are built from a small chapter written out below, in the chapter format with statements of truth, and
 from the chapters that come with the trainer when their folder is found (--chapters, or ../art_server/
-duet_trainer_v9/chapters beside this file's folder).
+duet_trainer_v10/chapters beside this file's folder).
 
 The trainer's modules cannot be imported without its packages, so these small pure functions are copied here, each
 named with the file it comes from. If one of them changes in the trainer, change it here too:
@@ -20,14 +20,14 @@ named with the file it comes from. If one of them changes in the trainer, change
   normalize                               art_server/data.py
   S_obj, S_str, S_strs, GRADE, REVIEW     art_server/roles.py
   WORDS, WORDS_LONG, EXAM, EASY, DROP, BLIND_READ, READ, READ_LONG, SHORT, SHORT_LONG, the first lines of COMMON
-  and COMMON_LONG                         art_server/duet_trainer_v9/agents.py
+  and COMMON_LONG                         art_server/duet_trainer_v10/agents.py
   fingerprint, gives_away, near, and the filters inside write(), told(), review(), sheeted(), sealed() and exam()
-                                          art_server/duet_trainer_v9/chapter.py
+                                          art_server/duet_trainer_v10/chapter.py
   awkward, EITHER, the text of for_model(), and the first lines of astray() and reads_blind()
-                                          art_server/duet_trainer_v9/fair.py
-  for_a_name, and the checks inside consult()      art_server/duet_trainer_v9/reading.py
-  found, plain, score, SMALL              art_server/duet_trainer_v9/method.py
-  the filter inside more_short()          art_server/duet_trainer_v9/one.py
+                                          art_server/duet_trainer_v10/fair.py
+  for_a_name, and the checks inside consult()      art_server/duet_trainer_v10/reading.py
+  found, plain, score, SMALL              art_server/duet_trainer_v10/method.py
+  the filter inside more_short()          art_server/duet_trainer_v10/one.py
 """
 import argparse, glob, hashlib, json, os, re, sys, threading, urllib.error, urllib.request
 
@@ -513,7 +513,7 @@ def sweep(T, files):
 
 def main():
     ap = argparse.ArgumentParser(description="Self-test of the stand-in helper.")
-    ap.add_argument("--chapters", default=os.environ.get("ART_SELFTEST_CHAPTERS") or os.path.join(HERE, "..", "art_server", "duet_trainer_v9", "chapters"), help="folder with the trainer's chapter files")
+    ap.add_argument("--chapters", default=os.environ.get("ART_SELFTEST_CHAPTERS") or os.path.join(HERE, "..", "art_server", "duet_trainer_v10", "chapters"), help="folder with the trainer's chapter files")
     ap.add_argument("-v", "--verbose", action="store_true", help="print every check, not only the ones that fail")
     a = ap.parse_args(); VERBOSE[0] = a.verbose
     err = sys.stderr; sys.stderr = open(os.devnull, "w")          # the stand-in's own line for every call is not wanted here

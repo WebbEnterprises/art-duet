@@ -1,0 +1,1602 @@
+{
+ "title": "MMLU 27: Global Facts",
+ "level": "second grade",
+ "concepts": [
+  {
+   "id": "asia",
+   "term": "Asia",
+   "forms": [
+    "Asia"
+   ],
+   "rivals": [
+    "Europe",
+    "Africa",
+    "Australia"
+   ],
+   "meaning": "Which continent is the largest by land area?",
+   "statements": [
+    "Which continent is the largest by land area?",
+    "Which continent includes India and China?",
+    "Which continent holds the Himalayas?"
+   ],
+   "teach": [
+    [
+     "Which continent is the largest by land area?",
+     "What is the biggest continent by land?",
+     "Name the continent with the most land area."
+    ],
+    [
+     "Which continent includes India and China?",
+     "India and China are on which continent?",
+     "Name the continent that has China and India."
+    ],
+    [
+     "Which continent holds the Himalayas?",
+     "The Himalayas are on which continent?",
+     "Name the continent where the Himalayas stand."
+    ]
+   ],
+   "lessons": [
+    [
+     "Which continent covers the most land?",
+     "Which continent has the most people?",
+     "What is the largest of the seven continents?"
+    ],
+    [
+     "Mei visits Korea, Vietnam and Thailand on one long trip. Which continent was she on the whole time?",
+     "Pandas live wild in China. Which continent is that?",
+     "A family flies from Japan to India and stays on one continent. Which one?"
+    ],
+    [
+     "Mount Everest stands on which continent?",
+     "Which continent is home to the Himalaya mountains?",
+     "The Great Wall of China is on which continent?"
+    ],
+    [
+     "Europe is west of it and smaller. Which huge continent lies east of Europe?",
+     "Africa has the Sahara. Which continent has China?",
+     "Australia is a small continent. Which is the biggest continent?"
+    ]
+   ],
+   "practice": [
+    "What continent covers the most land?",
+    "Which continent is China part of?"
+   ],
+   "sealed": [
+    [
+     "What is the largest continent?",
+     "India is in which continent?"
+    ],
+    [
+     "Which continent has the Himalaya mountains?",
+     "Name the continent where China is."
+    ],
+    [
+     "Which continent is biggest in land area?",
+     "The world's biggest continent is which one?"
+    ],
+    [
+     "Name the continent home to the Himalayas.",
+     "What continent are China and India both in?"
+    ],
+    [
+     "Which continent has more land than any other?",
+     "What continent contains the Himalayas?"
+    ],
+    [
+     "Name the continent that India is part of.",
+     "Which continent is number one in land size?"
+    ],
+    [
+     "Where are the Himalayas found? Name the continent.",
+     "China belongs to which continent?"
+    ],
+    [
+     "Name the largest continent on Earth.",
+     "India and China share which continent?"
+    ],
+    [
+     "What continent has the most land?",
+     "The Himalayas rise on which continent?"
+    ]
+   ]
+  },
+  {
+   "id": "africa",
+   "term": "Africa",
+   "forms": [
+    "Africa"
+   ],
+   "rivals": [
+    "Asia",
+    "South America",
+    "Europe"
+   ],
+   "meaning": "Which continent has the Sahara Desert?",
+   "statements": [
+    "Which continent has the Sahara Desert?",
+    "Which continent includes Kenya and Egypt?",
+    "Which continent has Madagascar off its southeast coast?"
+   ],
+   "teach": [
+    [
+     "Which continent has the Sahara Desert?",
+     "The Sahara Desert is on which continent?",
+     "Name the continent with the Sahara."
+    ],
+    [
+     "Which continent includes Kenya and Egypt?",
+     "Kenya and Egypt are on which continent?",
+     "Name the continent where Egypt and Kenya are."
+    ],
+    [
+     "Which continent has Madagascar off its southeast coast?",
+     "Madagascar lies off the southeast coast of which continent?",
+     "Name the continent near Madagascar, off its southeast coast."
+    ]
+   ],
+   "lessons": [
+    [
+     "Amara rides a camel over hot sand dunes in Libya and Algeria. Which continent is she crossing?",
+     "Kofi lives in Ghana and writes letters to a pen pal in Ethiopia. Which continent do both kids live on?",
+     "Which continent has the most countries?"
+    ],
+    [
+     "Lions and zebras live wild on the grasslands of which continent?",
+     "A kid in Kenya goes to school on which continent?",
+     "The pyramids of Egypt are on which continent?"
+    ],
+    [
+     "The Nile River flows through which continent?",
+     "Which continent is just south of Europe across the Mediterranean Sea?",
+     "Which continent is second biggest?"
+    ],
+    [
+     "Asia is first in size. Which continent, home of lions and camels, comes second?",
+     "South America has the Amazon. Which continent has the Nile?",
+     "Europe has France. Which continent has Egypt?"
+    ]
+   ],
+   "practice": [
+    "What continent is Egypt in?",
+    "Which continent is the Sahara found on?"
+   ],
+   "sealed": [
+    [
+     "Kenya is in which continent?",
+     "Which continent holds the Sahara?"
+    ],
+    [
+     "The island of Madagascar sits off which continent?",
+     "Name the continent that has Egypt."
+    ],
+    [
+     "Where is the Sahara Desert? Name the continent.",
+     "Which continent is next to Madagascar?"
+    ],
+    [
+     "What continent are Kenya and Egypt in?",
+     "Name the continent where the Sahara Desert lies."
+    ],
+    [
+     "Madagascar is off the southeast of which continent?",
+     "Egypt belongs to which continent?"
+    ],
+    [
+     "Which continent has Kenya in it?",
+     "Name the continent with Madagascar near its southeast shore."
+    ],
+    [
+     "The Sahara stretches across which continent?",
+     "What continent is Kenya part of?"
+    ],
+    [
+     "Which continent do Egypt and Kenya share?",
+     "Name the continent whose southeast coast faces Madagascar."
+    ],
+    [
+     "What continent has the big desert called the Sahara?",
+     "Off which continent's southeast coast is Madagascar?"
+    ]
+   ]
+  },
+  {
+   "id": "europe",
+   "term": "Europe",
+   "forms": [
+    "Europe"
+   ],
+   "rivals": [
+    "Asia",
+    "Africa",
+    "North America"
+   ],
+   "meaning": "Which continent has France and Italy?",
+   "statements": [
+    "Which continent has France and Italy?",
+    "Which continent includes Norway and Sweden?",
+    "Which continent holds the Alps?"
+   ],
+   "teach": [
+    [
+     "Which continent has France and Italy?",
+     "France and Italy are on which continent?",
+     "Name the continent where Italy and France are."
+    ],
+    [
+     "Which continent includes Norway and Sweden?",
+     "Norway and Sweden are on which continent?",
+     "Name the continent with Sweden and Norway."
+    ],
+    [
+     "Which continent holds the Alps?",
+     "The Alps are on which continent?",
+     "Name the continent where the Alps stand."
+    ]
+   ],
+   "lessons": [
+    [
+     "Hans skis in Switzerland, then takes a train to Austria. Which continent is he on?",
+     "Which continent has Germany and Poland?",
+     "Which small continent sits west of Asia, with England and Greece?"
+    ],
+    [
+     "A girl visits the Eiffel Tower in Paris. Which continent is she on?",
+     "A family eats pizza in Rome, Italy. Which continent are they on?",
+     "The Big Ben clock in London is on which continent?"
+    ],
+    [
+     "Which continent, home of Britain and France, lies across the Atlantic from Canada?",
+     "The Alps mountains are in which continent?",
+     "Which continent has the countries of Sweden and Norway?"
+    ],
+    [
+     "Asia has China. Which continent has France?",
+     "Africa has Egypt. Which continent has Greece?",
+     "North America has Canada. Which continent has Spain?"
+    ]
+   ],
+   "practice": [
+    "What continent is France in?",
+    "Which continent are the Alps found on?"
+   ],
+   "sealed": [
+    [
+     "Italy is in which continent?",
+     "Which continent has Norway?"
+    ],
+    [
+     "The Alps mountains are on which continent?",
+     "Name the continent that has France."
+    ],
+    [
+     "Sweden belongs to which continent?",
+     "Which continent has the Alps?"
+    ],
+    [
+     "What continent are France and Italy in?",
+     "Name the continent home to Norway and Sweden."
+    ],
+    [
+     "Where are the Alps? Name the continent.",
+     "Which continent is Italy part of?"
+    ],
+    [
+     "What continent is Sweden in?",
+     "Name the continent where the Alps rise."
+    ],
+    [
+     "France belongs to which continent?",
+     "Which continent do Norway and Sweden share?"
+    ],
+    [
+     "What continent contains the Alps?",
+     "Name the continent with Italy."
+    ],
+    [
+     "Which continent includes France?",
+     "Norway is part of which continent?"
+    ]
+   ]
+  },
+  {
+   "id": "north_america",
+   "term": "North America",
+   "forms": [
+    "North America"
+   ],
+   "rivals": [
+    "South America",
+    "Europe",
+    "Asia"
+   ],
+   "meaning": "Which continent has Canada and Mexico?",
+   "statements": [
+    "Which continent has Canada and Mexico?",
+    "Which continent includes the United States and Guatemala?",
+    "Which continent holds the Great Lakes?"
+   ],
+   "teach": [
+    [
+     "Which continent has Canada and Mexico?",
+     "Canada and Mexico are on which continent?",
+     "Name the continent where Mexico and Canada are."
+    ],
+    [
+     "Which continent includes the United States and Guatemala?",
+     "The United States and Guatemala are on which continent?",
+     "Name the continent with Guatemala and the United States."
+    ],
+    [
+     "Which continent holds the Great Lakes?",
+     "The Great Lakes are on which continent?",
+     "Name the continent where the Great Lakes lie between Canada and the United States."
+    ]
+   ],
+   "lessons": [
+    [
+     "Leo flies from Canada down to Mexico without crossing an ocean. Which continent was he on the whole time?",
+     "Which continent has Canada?",
+     "Which continent is the United States on?"
+    ],
+    [
+     "A child in Florida rides the school bus on which continent?",
+     "A family drives from Texas to Canada without leaving one continent. Which one?",
+     "Bald eagles live wild in Alaska. Which continent is that?"
+    ],
+    [
+     "The Grand Canyon is on which continent?",
+     "Which continent is north of South America and joined to it by a thin strip of land?",
+     "The Rocky Mountains run through which continent?"
+    ],
+    [
+     "South America has Brazil. Which continent has Canada?",
+     "Europe has Italy. Which continent has Mexico?",
+     "The continent below is South America. What is the continent above it called?"
+    ]
+   ],
+   "practice": [
+    "What continent is Canada in?",
+    "Which continent are the Great Lakes found on?"
+   ],
+   "sealed": [
+    [
+     "Mexico is in which continent?",
+     "Which continent has the United States?"
+    ],
+    [
+     "The Great Lakes sit on which continent?",
+     "Name the continent that has Canada."
+    ],
+    [
+     "Guatemala belongs to which continent?",
+     "Which continent has the Great Lakes?"
+    ],
+    [
+     "What continent are Canada and Mexico in?",
+     "Name the continent home to the United States."
+    ],
+    [
+     "Where are the Great Lakes? Name the continent.",
+     "Which continent is Mexico part of?"
+    ],
+    [
+     "What continent is Guatemala in?",
+     "Name the continent where the Great Lakes are."
+    ],
+    [
+     "The United States belongs to which continent?",
+     "Which continent do Canada and the United States share?"
+    ],
+    [
+     "What continent contains the Great Lakes?",
+     "Name the continent with Guatemala."
+    ],
+    [
+     "Which continent includes Mexico?",
+     "Canada is part of which continent?"
+    ]
+   ]
+  },
+  {
+   "id": "south_america",
+   "term": "South America",
+   "forms": [
+    "South America"
+   ],
+   "rivals": [
+    "North America",
+    "Africa",
+    "Australia"
+   ],
+   "meaning": "Which continent has Brazil and Peru?",
+   "statements": [
+    "Which continent has Brazil and Peru?",
+    "Which continent includes Argentina and Chile?",
+    "Which continent has the Amazon rainforest?"
+   ],
+   "teach": [
+    [
+     "Which continent has Brazil and Peru?",
+     "Brazil and Peru are on which continent?",
+     "Name the continent where Peru and Brazil are."
+    ],
+    [
+     "Which continent includes Argentina and Chile?",
+     "Argentina and Chile are on which continent?",
+     "Name the continent with Chile and Argentina."
+    ],
+    [
+     "Which continent has the Amazon rainforest?",
+     "The Amazon rainforest is on which continent?",
+     "Name the continent where the Amazon rainforest grows."
+    ]
+   ],
+   "lessons": [
+    [
+     "Sofia lives in Colombia and visits her grandma in Venezuela. Which continent are both countries on?",
+     "Pink river dolphins and piranhas swim in the giant rainforest river of which continent?",
+     "Which continent has the Andes mountains?"
+    ],
+    [
+     "Sloths and toucans live in jungles on which continent?",
+     "A kid in Brazil plays soccer on which continent?",
+     "Llamas live in the mountains of Peru. Which continent is that?"
+    ],
+    [
+     "Which continent is south of Panama and North America?",
+     "Chile is a long, thin country on which continent?",
+     "Which continent does the Amazon River wind through?"
+    ],
+    [
+     "Canada is in North America. Brazil is on which continent?",
+     "Africa has the Nile. Which continent has the Amazon River?",
+     "The continent above is North America. What is the one below it called?"
+    ]
+   ],
+   "practice": [
+    "What continent is Brazil in?",
+    "Which continent is the Amazon rainforest found on?"
+   ],
+   "sealed": [
+    [
+     "Peru is in which continent?",
+     "Which continent has Argentina?"
+    ],
+    [
+     "The Amazon rainforest covers part of which continent?",
+     "Name the continent that has Brazil."
+    ],
+    [
+     "Chile belongs to which continent?",
+     "Which continent holds the Amazon rainforest?"
+    ],
+    [
+     "What continent are Brazil and Peru in?",
+     "Name the continent home to Argentina and Chile."
+    ],
+    [
+     "Where is the Amazon rainforest? Name the continent.",
+     "Which continent is Peru part of?"
+    ],
+    [
+     "What continent is Argentina in?",
+     "Name the continent with the Amazon rainforest."
+    ],
+    [
+     "Brazil belongs to which continent?",
+     "Which continent do Argentina and Chile share?"
+    ],
+    [
+     "What continent contains the Amazon rainforest?",
+     "Name the continent with Chile."
+    ],
+    [
+     "Which continent includes Brazil?",
+     "Argentina is part of which continent?"
+    ]
+   ]
+  },
+  {
+   "id": "antarctica",
+   "term": "Antarctica",
+   "forms": [
+    "Antarctica"
+   ],
+   "rivals": [
+    "Arctic Ocean",
+    "Australia",
+    "Southern Ocean"
+   ],
+   "meaning": "Which continent surrounds the South Pole?",
+   "statements": [
+    "Which continent surrounds the South Pole?",
+    "Which continent is covered by a vast ice sheet?",
+    "Which continent is the coldest?"
+   ],
+   "teach": [
+    [
+     "Which continent surrounds the South Pole?",
+     "The South Pole is on which continent?",
+     "Name the continent around the South Pole."
+    ],
+    [
+     "Which continent is covered by a vast ice sheet?",
+     "A huge sheet of ice covers which continent?",
+     "Name the continent under a giant ice sheet."
+    ],
+    [
+     "Which continent is the coldest?",
+     "What is the coldest continent on Earth?",
+     "Name the coldest continent."
+    ]
+   ],
+   "lessons": [
+    [
+     "Penguins and scientists live on an icy land at the bottom of the world. Which continent is it?",
+     "Which continent has the South Pole?",
+     "Which continent is almost all covered in ice?"
+    ],
+    [
+     "Emperor penguins live on the ice of which continent?",
+     "Scientists stay in cold research camps there, but no one lives there forever. Which continent?",
+     "Which continent has no countries of its own?"
+    ],
+    [
+     "The Southern Ocean flows all around which continent?",
+     "Which continent is at the very bottom of the globe?",
+     "Which continent is the windiest and driest?"
+    ],
+    [
+     "The Arctic at the top is an ocean. What frozen continent is at the bottom?",
+     "Australia is warm. Which continent, far to the south of it, is icy?",
+     "The North Pole is on sea ice. The South Pole sits on which continent?"
+    ]
+   ],
+   "practice": [
+    "What continent is at the South Pole?",
+    "Which continent is buried under a big ice sheet?"
+   ],
+   "sealed": [
+    [
+     "Where is the South Pole? Name the continent.",
+     "Which continent is coldest of all?"
+    ],
+    [
+     "What continent is covered in a thick sheet of ice?",
+     "Name the continent that holds the South Pole."
+    ],
+    [
+     "The coldest continent is which one?",
+     "Which continent lies all around the South Pole?"
+    ],
+    [
+     "What continent wears a vast ice sheet?",
+     "Name the continent colder than all the others."
+    ],
+    [
+     "Which continent is mostly ice?",
+     "What continent is at the bottom of the world, around the South Pole?"
+    ],
+    [
+     "A vast ice sheet sits on which continent?",
+     "Name the iciest, coldest continent."
+    ],
+    [
+     "The South Pole sits in which continent?",
+     "Which continent has the lowest temperatures?"
+    ],
+    [
+     "What continent is hidden under a great ice sheet?",
+     "Name the continent covered by a vast sheet of ice."
+    ],
+    [
+     "What is the coldest of the seven continents?",
+     "Which continent circles the South Pole?"
+    ]
+   ]
+  },
+  {
+   "id": "australia",
+   "term": "Australia",
+   "forms": [
+    "Australia"
+   ],
+   "rivals": [
+    "Antarctica",
+    "Asia",
+    "South America"
+   ],
+   "meaning": "Which continent is the smallest?",
+   "statements": [
+    "Which continent is the smallest?",
+    "Which continent is also a country with the city of Sydney?",
+    "Which continent has the Great Barrier Reef off its northeast coast?"
+   ],
+   "teach": [
+    [
+     "Which continent is the smallest?",
+     "What is the smallest of the seven continents?",
+     "Name the smallest continent."
+    ],
+    [
+     "Which continent is also a country with the city of Sydney?",
+     "Sydney is a city in which country and continent?",
+     "Name the continent that shares its name with the country of Sydney."
+    ],
+    [
+     "Which continent has the Great Barrier Reef off its northeast coast?",
+     "The Great Barrier Reef lies off which continent?",
+     "Name the continent near the Great Barrier Reef."
+    ]
+   ],
+   "lessons": [
+    [
+     "Which continent is also one whole country?",
+     "If you lined up all seven continents from biggest to littlest, which one would come last?",
+     "Which continent is home to kangaroos?"
+    ],
+    [
+     "Koalas sleep in eucalyptus trees on which continent?",
+     "A kid in Sydney goes to the beach on which continent?",
+     "Emus run across the plains and wombats dig burrows on which continent?"
+    ],
+    [
+     "Which continent lies between the Indian Ocean and the Pacific Ocean, south of Asia?",
+     "Which continent has a huge red rock called Uluru?",
+     "Which continent is sometimes called the land down under?"
+    ],
+    [
+     "Asia is the biggest continent. Which is the smallest?",
+     "Antarctica is icy and far south. Which warmer continent has kangaroos?",
+     "Africa has lions. Which continent has koalas?"
+    ]
+   ],
+   "practice": [
+    "What continent is smallest in the seven-continent model?",
+    "Which country has the city of Sydney?"
+   ],
+   "sealed": [
+    [
+     "Which continent is tiniest of the seven?",
+     "Sydney is in which country?"
+    ],
+    [
+     "The Great Barrier Reef is off the coast of which continent?",
+     "Name the continent that is also a country."
+    ],
+    [
+     "What is the smallest continent on Earth?",
+     "Which continent's northeast coast has the Great Barrier Reef?"
+    ],
+    [
+     "Name the country where Sydney is.",
+     "Which continent is the least in size of all seven?"
+    ],
+    [
+     "What continent is near the Great Barrier Reef?",
+     "Name the smallest of the seven continents."
+    ],
+    [
+     "Which continent is a country too, with Sydney as a city?",
+     "Off which continent's northeast shore is the Great Barrier Reef?"
+    ],
+    [
+     "The city of Sydney is in what country?",
+     "What is the littlest continent?"
+    ],
+    [
+     "Name the continent with the Great Barrier Reef.",
+     "Which continent and country share one name and hold Sydney?"
+    ],
+    [
+     "What continent ranks last in size among seven?",
+     "The Great Barrier Reef is found near which continent?"
+    ]
+   ]
+  },
+  {
+   "id": "pacific",
+   "term": "Pacific Ocean",
+   "forms": [
+    "Pacific Ocean",
+    "Pacific"
+   ],
+   "rivals": [
+    "Atlantic Ocean",
+    "Indian Ocean",
+    "Arctic Ocean"
+   ],
+   "meaning": "Which ocean is the largest on Earth?",
+   "statements": [
+    "Which ocean is the largest on Earth?",
+    "Which ocean lies between Asia and the Americas?",
+    "Which ocean contains the Mariana Trench?"
+   ],
+   "teach": [
+    [
+     "Which ocean is the largest on Earth?",
+     "What is the biggest ocean?",
+     "Name the largest ocean."
+    ],
+    [
+     "Which ocean lies between Asia and the Americas?",
+     "What ocean separates Asia from the Americas?",
+     "Name the ocean between the Americas and Asia."
+    ],
+    [
+     "Which ocean contains the Mariana Trench?",
+     "The Mariana Trench is in which ocean?",
+     "Name the ocean with the Mariana Trench."
+    ]
+   ],
+   "lessons": [
+    [
+     "Which ocean is the biggest?",
+     "Which ocean is the deepest?",
+     "What is the largest ocean on Earth?"
+    ],
+    [
+     "A surfer in California paddles into which ocean?",
+     "Hawaii's islands sit in the middle of which ocean?",
+     "A ship sails from Japan to California. Which ocean does it cross?"
+    ],
+    [
+     "A ship leaves Chile and sails west all the way to New Zealand. Which ocean is it crossing?",
+     "Which ocean is on the west coast of the United States?",
+     "Which ocean covers about a third of the Earth?"
+    ],
+    [
+     "The Atlantic is second biggest. Which ocean is first?",
+     "The Atlantic washes New York. Which ocean washes California?",
+     "The Arctic is the smallest ocean. Which is the largest?"
+    ]
+   ],
+   "practice": [
+    "What ocean covers the most area?",
+    "Which ocean holds the Mariana Trench?"
+   ],
+   "sealed": [
+    [
+     "Which ocean is bigger than all the others?",
+     "Asia is on one side, the Americas on the other. Which ocean is between?"
+    ],
+    [
+     "Where is the Mariana Trench? Name the ocean.",
+     "Name the biggest ocean on Earth."
+    ],
+    [
+     "Which ocean touches both Asia and the Americas?",
+     "The deep Mariana Trench lies in which ocean?"
+    ],
+    [
+     "What ocean is number one in size?",
+     "Name the ocean that sits between Asia and the Americas."
+    ],
+    [
+     "Which ocean has the Mariana Trench in it?",
+     "What ocean is the largest of the five?"
+    ],
+    [
+     "Sail from Asia to the Americas. Which ocean do you cross?",
+     "Name the ocean holding the Mariana Trench."
+    ],
+    [
+     "Which is the world's largest ocean?",
+     "What ocean lies west of the Americas and east of Asia?"
+    ],
+    [
+     "In which ocean would you find the Mariana Trench?",
+     "Name the largest of Earth's oceans."
+    ],
+    [
+     "Which ocean spreads between Asia and the Americas?",
+     "What ocean contains the deep Mariana Trench?"
+    ]
+   ]
+  },
+  {
+   "id": "atlantic",
+   "term": "Atlantic Ocean",
+   "forms": [
+    "Atlantic Ocean",
+    "Atlantic"
+   ],
+   "rivals": [
+    "Pacific Ocean",
+    "Indian Ocean",
+    "Arctic Ocean"
+   ],
+   "meaning": "Which ocean lies between Europe and the Americas?",
+   "statements": [
+    "Which ocean lies between Europe and the Americas?",
+    "Which ocean is east of the United States and west of Portugal?",
+    "Which ocean separates Brazil from western Africa?"
+   ],
+   "teach": [
+    [
+     "Which ocean lies between Europe and the Americas?",
+     "What ocean separates Europe from the Americas?",
+     "Name the ocean between the Americas and Europe."
+    ],
+    [
+     "Which ocean is east of the United States and west of Portugal?",
+     "What ocean lies west of Portugal?",
+     "Name the ocean east of the United States."
+    ],
+    [
+     "Which ocean separates Brazil from western Africa?",
+     "What ocean lies between Brazil and western Africa?",
+     "Name the ocean between western Africa and Brazil."
+    ]
+   ],
+   "lessons": [
+    [
+     "Which ocean is in second place for size?",
+     "Which ocean lies between the Americas on one side and Europe and Africa on the other?",
+     "Which ocean washes the beaches of the US east coast?"
+    ],
+    [
+     "A kid at a beach in New Jersey swims in which ocean?",
+     "The Titanic sank in which ocean?",
+     "A plane flies from New York to London over which ocean?"
+    ],
+    [
+     "Columbus sailed from Spain to the Americas across which ocean?",
+     "Which ocean does the Amazon River flow into?",
+     "Which ocean has the Gulf Stream current?"
+    ],
+    [
+     "The Pacific is on the US west coast. Which ocean is on the east coast?",
+     "The Pacific lies between Asia and America. Which ocean lies between America and Europe?",
+     "The Indian Ocean is east of Africa. Which ocean is west of Africa?"
+    ]
+   ],
+   "practice": [
+    "What ocean do you cross from Europe to the Americas?",
+    "Portugal's west coast faces which ocean?"
+   ],
+   "sealed": [
+    [
+     "Europe is on one side, the Americas on the other. Which ocean is between?",
+     "Which ocean touches the east coast of the United States?"
+    ],
+    [
+     "Brazil and western Africa face each other across which ocean?",
+     "Name the ocean west of Portugal."
+    ],
+    [
+     "Sail from Portugal to the United States. Which ocean do you cross?",
+     "What ocean is between Brazil and Africa?"
+    ],
+    [
+     "Name the ocean that sits between Europe and the Americas.",
+     "Which ocean is just east of the United States?"
+    ],
+    [
+     "What ocean splits Brazil from western Africa?",
+     "Which ocean divides Europe and the Americas?"
+    ],
+    [
+     "Name the ocean on the east side of the United States.",
+     "Which ocean do you cross from Brazil to western Africa?"
+    ],
+    [
+     "What ocean touches both Portugal and the United States?",
+     "Name the ocean separating Brazil and western Africa."
+    ],
+    [
+     "Which ocean is west of Europe and east of the Americas?",
+     "Portugal is east of which ocean?"
+    ],
+    [
+     "Which ocean washes the shores of Brazil and western Africa?",
+     "What ocean is found between Europe and the Americas?"
+    ]
+   ]
+  },
+  {
+   "id": "indian",
+   "term": "Indian Ocean",
+   "forms": [
+    "Indian Ocean",
+    "Indian"
+   ],
+   "rivals": [
+    "Atlantic Ocean",
+    "Pacific Ocean",
+    "Southern Ocean"
+   ],
+   "meaning": "Which ocean lies between eastern Africa and western Australia?",
+   "statements": [
+    "Which ocean lies between eastern Africa and western Australia?",
+    "Which ocean lies south of India?",
+    "Which ocean contains the island of Madagascar?"
+   ],
+   "teach": [
+    [
+     "Which ocean lies between eastern Africa and western Australia?",
+     "What ocean separates eastern Africa from western Australia?",
+     "Name the ocean between western Australia and eastern Africa."
+    ],
+    [
+     "Which ocean lies south of India?",
+     "What ocean is just south of India?",
+     "Name the ocean south of India."
+    ],
+    [
+     "Which ocean contains the island of Madagascar?",
+     "Madagascar is an island in which ocean?",
+     "Name the ocean with Madagascar in it."
+    ]
+   ],
+   "lessons": [
+    [
+     "Which ocean is south of India?",
+     "Which ocean lies between Africa and Australia?",
+     "Which is the third biggest ocean?"
+    ],
+    [
+     "A kid in Sri Lanka swims at the beach in which ocean?",
+     "A ship sails from Africa's east coast toward India. Which ocean is it crossing?",
+     "A ship sails from East Africa to India. Which ocean does it cross?"
+    ],
+    [
+     "Which ocean is named after the country India?",
+     "Which ocean is the warmest of the big oceans?",
+     "Which ocean touches the east coast of Africa?"
+    ],
+    [
+     "Africa has the Atlantic on its west side. What ocean is on its east side?",
+     "The Pacific is east of Australia. Which ocean is west of Australia?",
+     "The Arctic is at the top of the world. Which ocean lies below India?"
+    ]
+   ],
+   "practice": [
+    "What ocean do you cross from eastern Africa to western Australia?",
+    "Which ocean holds Madagascar?"
+   ],
+   "sealed": [
+    [
+     "Eastern Africa is on one side, western Australia on the other. Which ocean is between?",
+     "Which ocean is below India on a map?"
+    ],
+    [
+     "Where is Madagascar? Name the ocean around it.",
+     "Name the ocean between Africa and Australia."
+    ],
+    [
+     "What ocean touches the south of India?",
+     "Which ocean surrounds Madagascar?"
+    ],
+    [
+     "Name the ocean that sits between eastern Africa and western Australia.",
+     "Sail south from India. Which ocean are you on?"
+    ],
+    [
+     "The island Madagascar lies in what ocean?",
+     "Which ocean divides eastern Africa and western Australia?"
+    ],
+    [
+     "Name the ocean that India faces to the south.",
+     "What ocean has the island of Madagascar?"
+    ],
+    [
+     "Which ocean is west of Australia and east of Africa?",
+     "What ocean is found south of India?"
+    ],
+    [
+     "Name the ocean around Madagascar.",
+     "Which ocean do you cross from Kenya to western Australia?"
+    ],
+    [
+     "India's southern coast meets which ocean?",
+     "Madagascar sits in which ocean?"
+    ]
+   ]
+  },
+  {
+   "id": "arctic",
+   "term": "Arctic Ocean",
+   "forms": [
+    "Arctic Ocean",
+    "Arctic"
+   ],
+   "rivals": [
+    "Southern Ocean",
+    "Atlantic Ocean",
+    "Pacific Ocean"
+   ],
+   "meaning": "Which ocean is around the North Pole?",
+   "statements": [
+    "Which ocean is around the North Pole?",
+    "Which ocean is the smallest of the five?",
+    "Which ocean touches northern Russia and northern Canada?"
+   ],
+   "teach": [
+    [
+     "Which ocean is around the North Pole?",
+     "What ocean surrounds the North Pole?",
+     "Name the ocean at the North Pole."
+    ],
+    [
+     "Which ocean is the smallest of the five?",
+     "What is the smallest ocean?",
+     "Name the smallest ocean."
+    ],
+    [
+     "Which ocean touches northern Russia and northern Canada?",
+     "What ocean meets the north coasts of Russia and Canada?",
+     "Name the ocean north of Russia and Canada."
+    ]
+   ],
+   "lessons": [
+    [
+     "Which ocean is the smallest?",
+     "Walruses and narwhals swim in the icy water near the top of the globe. Which ocean is that?",
+     "Which ocean is covered by sea ice for much of the year?"
+    ],
+    [
+     "Polar bears hunt seals on the ice of which ocean?",
+     "In stories, Santa lives at the North Pole. Which ocean is there?",
+     "A ship sails across the top of the world past Canada and Russia. Which ocean is it in?"
+    ],
+    [
+     "Which is the shallowest of all the oceans?",
+     "Which ocean lies north of Alaska?",
+     "Which ocean touches Greenland's north coast?"
+    ],
+    [
+     "The Southern Ocean circles the South Pole. Which cold ocean surrounds the top of the world, where polar bears hunt on the ice?",
+     "The Pacific is the biggest ocean. Which is the smallest?",
+     "Penguins live near the Southern Ocean. Polar bears live near which ocean?"
+    ]
+   ],
+   "practice": [
+    "What ocean is at the top of the world?",
+    "Which ocean is tiniest of the five?"
+   ],
+   "sealed": [
+    [
+     "Where is the North Pole? Name the ocean there.",
+     "Which ocean is smallest of all?"
+    ],
+    [
+     "Northern Canada touches which ocean?",
+     "Name the ocean that circles the North Pole."
+    ],
+    [
+     "What is the littlest of the five oceans?",
+     "Which ocean lies along northern Russia?"
+    ],
+    [
+     "Name the ocean around the North Pole.",
+     "What ocean is the least in size?"
+    ],
+    [
+     "Which ocean touches both northern Canada and northern Russia?",
+     "Name the smallest of Earth's five oceans."
+    ],
+    [
+     "What ocean is found at the North Pole?",
+     "North of Canada lies which ocean?"
+    ],
+    [
+     "Which ocean is far up north, around the pole?",
+     "Name the ocean that touches northern Russia."
+    ],
+    [
+     "Which of the five oceans is smallest?",
+     "What ocean covers the North Pole?"
+    ],
+    [
+     "Name the ocean along the north coast of Canada.",
+     "Which ocean is number five in size?"
+    ]
+   ]
+  },
+  {
+   "id": "southern",
+   "term": "Southern Ocean",
+   "forms": [
+    "Southern Ocean",
+    "Southern",
+    "Antarctic Ocean"
+   ],
+   "rivals": [
+    "Arctic Ocean",
+    "Indian Ocean",
+    "Pacific Ocean"
+   ],
+   "meaning": "Which ocean circles Antarctica?",
+   "statements": [
+    "Which ocean circles Antarctica?",
+    "Which ocean surrounds the continent farthest south?",
+    "Which ocean meets the Atlantic, Pacific and Indian oceans in the far south?"
+   ],
+   "teach": [
+    [
+     "Which ocean circles Antarctica?",
+     "What ocean goes all the way around Antarctica?",
+     "Name the ocean around Antarctica."
+    ],
+    [
+     "Which ocean surrounds the continent farthest south?",
+     "What ocean lies around the southernmost continent?",
+     "Name the ocean around the continent at the bottom of the world."
+    ],
+    [
+     "Which ocean meets the Atlantic, Pacific and Indian oceans in the far south?",
+     "Far in the south, which ocean meets the Atlantic, Pacific and Indian?",
+     "Name the ocean that the Atlantic, Pacific and Indian oceans meet far south."
+    ]
+   ],
+   "lessons": [
+    [
+     "Which ocean flows all around Antarctica?",
+     "Which ocean around the South Pole was the most recent one named by map makers?",
+     "Which ocean circles the bottom of the world?"
+    ],
+    [
+     "Penguins dive for fish in which icy ocean around Antarctica?",
+     "A ship sails south from New Zealand until it reaches icy Antarctica. Which ocean is it in at the end?",
+     "Huge icebergs float near Antarctica in which ocean?"
+    ],
+    [
+     "Which ocean has a strong current that runs all the way around Antarctica?",
+     "Which ocean is the fourth biggest, lying south of the other oceans?",
+     "Which ocean meets the land of the South Pole?"
+    ],
+    [
+     "The Arctic is around the North Pole. Which ocean is around Antarctica?",
+     "Polar bears swim in the far north ocean. Which ocean do emperor penguins swim in?",
+     "The Indian Ocean is south of India. Which ocean is farther south, by the ice?"
+    ]
+   ],
+   "practice": [
+    "What ocean wraps around Antarctica?",
+    "Which ocean joins the Atlantic, Pacific and Indian oceans near Antarctica?"
+   ],
+   "sealed": [
+    [
+     "Antarctica is circled by which ocean?",
+     "Which ocean lies around the continent at the South Pole?"
+    ],
+    [
+     "In the far south, the Atlantic meets which ocean?",
+     "Name the ocean that rings Antarctica."
+    ],
+    [
+     "What ocean surrounds the coldest continent?",
+     "Which ocean touches the Pacific and the Indian oceans far to the south?"
+    ],
+    [
+     "Name the ocean all around Antarctica.",
+     "The continent farthest south is ringed by which ocean?"
+    ],
+    [
+     "Which ocean meets three other oceans in the far south?",
+     "What ocean is found around Antarctica?"
+    ],
+    [
+     "Name the ocean that circles the continent farthest south.",
+     "Three oceans flow into which ocean near Antarctica?"
+    ],
+    [
+     "What ocean hugs the coast of Antarctica?",
+     "Which ocean rings the bottom of the world?"
+    ],
+    [
+     "Name the ocean around the South Pole continent.",
+     "What ocean circles the icy continent of Antarctica?"
+    ],
+    [
+     "Which ocean wraps the southernmost land?",
+     "In the far south, which ocean meets the Pacific?"
+    ]
+   ]
+  },
+  {
+   "id": "sahara",
+   "term": "Sahara",
+   "forms": [
+    "Sahara",
+    "Sahara Desert"
+   ],
+   "rivals": [
+    "Amazon River",
+    "Antarctica",
+    "Africa"
+   ],
+   "meaning": "Which is the largest hot desert on Earth?",
+   "statements": [
+    "Which is the largest hot desert on Earth?",
+    "Which desert stretches across much of northern Africa?",
+    "Which desert covers parts of Algeria, Libya and Egypt?"
+   ],
+   "teach": [
+    [
+     "Which is the largest hot desert on Earth?",
+     "What is the biggest hot desert?",
+     "Name the largest hot desert in the world."
+    ],
+    [
+     "Which desert stretches across much of northern Africa?",
+     "What desert covers much of northern Africa?",
+     "Name the desert across northern Africa."
+    ],
+    [
+     "Which desert covers parts of Algeria, Libya and Egypt?",
+     "Algeria, Libya and Egypt share which desert?",
+     "Name the desert in Algeria, Libya and Egypt."
+    ]
+   ],
+   "lessons": [
+    [
+     "Camels cross a huge sandy desert in northern Africa. What is that desert called?",
+     "Which huge desert covers much of North Africa?",
+     "What is the name of the great sandy desert in Africa?"
+    ],
+    [
+     "Camels carry loads across which big African desert?",
+     "A traveler rides a camel over tall sand dunes in Egypt and Libya. Which desert is that?",
+     "Which desert is about as big as the United States?"
+    ],
+    [
+     "Which desert lies just south of the Mediterranean Sea?",
+     "Which desert in Africa has some of the hottest days on Earth?",
+     "Which desert lies north of the rainforests of middle Africa?"
+    ],
+    [
+     "The Amazon is a river in South America. What is the giant desert in Africa?",
+     "Antarctica is a cold desert. What is the largest hot desert?",
+     "The Nile is a river. What big desert does it flow through in Egypt?"
+    ]
+   ],
+   "practice": [
+    "What hot desert is bigger than all others?",
+    "Which desert reaches into Libya?"
+   ],
+   "sealed": [
+    [
+     "What is the world's largest hot desert?",
+     "Which desert spreads over northern Africa?"
+    ],
+    [
+     "Algeria has part of which big desert?",
+     "Name the biggest hot desert on Earth."
+    ],
+    [
+     "Northern Africa is mostly covered by which desert?",
+     "Which desert stretches into Egypt and Libya?"
+    ],
+    [
+     "Name the hot desert that is largest.",
+     "What desert lies across the north of Africa?"
+    ],
+    [
+     "Which desert can you find in Algeria?",
+     "What hot desert beats all others in size?"
+    ],
+    [
+     "Name the desert of northern Africa.",
+     "Libya and Egypt are partly covered by which desert?"
+    ],
+    [
+     "Which hot desert is number one in size?",
+     "What desert covers much of the north of Africa?"
+    ],
+    [
+     "Name the desert shared by Algeria and Libya.",
+     "Which desert is the largest of the hot deserts?"
+    ],
+    [
+     "What big desert is found in northern Africa?",
+     "Which desert covers part of Egypt?"
+    ]
+   ]
+  },
+  {
+   "id": "amazon_river",
+   "term": "Amazon River",
+   "forms": [
+    "Amazon River",
+    "Amazon"
+   ],
+   "rivals": [
+    "Sahara",
+    "Atlantic Ocean",
+    "South America"
+   ],
+   "meaning": "Which great river flows east across northern Brazil?",
+   "statements": [
+    "Which great river flows east across northern Brazil?",
+    "Which river carries the most water to the sea?",
+    "Which river flows from Peru through Brazil to the Atlantic?"
+   ],
+   "teach": [
+    [
+     "Which great river flows east across northern Brazil?",
+     "What big river runs east through northern Brazil?",
+     "Name the river flowing east across northern Brazil."
+    ],
+    [
+     "Which river carries the most water to the sea?",
+     "What river brings more water to the sea than any other?",
+     "Name the river that carries the most water into the sea."
+    ],
+    [
+     "Which river flows from Peru through Brazil to the Atlantic?",
+     "What river starts in Peru and runs through Brazil?",
+     "Name the river that goes from Peru across Brazil toward the Atlantic."
+    ]
+   ],
+   "lessons": [
+    [
+     "Which river carries the most water in the world?",
+     "What is the biggest river in South America?",
+     "Which river flows through the largest rainforest?"
+    ],
+    [
+     "Pink river dolphins swim in which South American river?",
+     "Piranhas swim in which big river in Brazil?",
+     "A boat trip through the Brazil rainforest follows which river?"
+    ],
+    [
+     "Which river flows east across Brazil into the Atlantic Ocean?",
+     "Which river starts in the Andes mountains of Peru?",
+     "Which river has a rainforest named after it?"
+    ],
+    [
+     "The Nile is the big river of Africa. What is the big river of South America?",
+     "The Sahara is a desert. What is the great river of Brazil?",
+     "The Mississippi is in North America. Which giant river is in South America?"
+    ]
+   ],
+   "practice": [
+    "What river runs across northern Brazil?",
+    "Which river carries the most water of all rivers?"
+   ],
+   "sealed": [
+    [
+     "Which river crosses northern Brazil heading east?",
+     "No river carries more water to the sea than this one. Name it."
+    ],
+    [
+     "What river begins in Peru and flows toward the Atlantic?",
+     "Name the great river of northern Brazil."
+    ],
+    [
+     "Which river pours the most water into the sea?",
+     "What river runs from Peru into Brazil?"
+    ],
+    [
+     "Which big river flows east across Brazil's north?",
+     "Name the river with the most water flowing to the sea."
+    ],
+    [
+     "Which river empties into the Atlantic after crossing Brazil?",
+     "What great river flows eastward in northern Brazil?"
+    ],
+    [
+     "Which river carries more water than any other river?",
+     "Name the river that flows through Peru and Brazil."
+    ],
+    [
+     "What river crosses Brazil toward the Atlantic Ocean?",
+     "Which river moves the most water to the ocean?"
+    ],
+    [
+     "Name the river that starts in Peru.",
+     "Which river flows east through northern Brazil to the sea?"
+    ],
+    [
+     "What river beats all others in water carried to the sea?",
+     "Which river travels from Peru through Brazil?"
+    ]
+   ]
+  },
+  {
+   "id": "everest",
+   "term": "Mount Everest",
+   "forms": [
+    "Mount Everest",
+    "Everest",
+    "Mt Everest",
+    "Mt. Everest"
+   ],
+   "rivals": [
+    "the Alps",
+    "the Himalayas",
+    "Asia"
+   ],
+   "meaning": "Which mountain has the highest peak above sea level?",
+   "statements": [
+    "Which mountain has the highest peak above sea level?",
+    "Which mountain stands on the border of Nepal and China?",
+    "Which is the highest mountain in the Himalayas?"
+   ],
+   "teach": [
+    [
+     "Which mountain has the highest peak above sea level?",
+     "What is the tallest mountain above sea level?",
+     "Name the mountain with the highest peak on Earth."
+    ],
+    [
+     "Which mountain stands on the border of Nepal and China?",
+     "What mountain sits between Nepal and China?",
+     "Name the mountain on the Nepal and China border."
+    ],
+    [
+     "Which is the highest mountain in the Himalayas?",
+     "What is the tallest of the Himalayas?",
+     "Name the highest mountain in the Himalayas."
+    ]
+   ],
+   "lessons": [
+    [
+     "What is the tallest mountain on Earth?",
+     "If every mountain in the world ran a height race, which one would win first place?",
+     "What is the highest peak in the world?"
+    ],
+    [
+     "Climbers carry oxygen tanks to reach the top of which mountain?",
+     "Sherpa guides from Nepal lead climbers up which snowy peak, the highest summit of all?",
+     "A climber stands on the top of the world. Which mountain is that?"
+    ],
+    [
+     "Which mountain is in the Himalayas and is the highest of them?",
+     "Edmund Hillary and Tenzing Norgay first climbed which mountain in 1953?",
+     "Which mountain is about 29,000 feet tall?"
+    ],
+    [
+     "The Sahara is the biggest hot desert. What is the tallest mountain?",
+     "The Pacific is the deepest ocean. What is the highest mountain?",
+     "The Amazon is a giant river. What is the tallest mountain in Asia?"
+    ]
+   ],
+   "practice": [
+    "What mountain reaches higher than any other above sea level?",
+    "Which mountain is on the border between Nepal and China?"
+   ],
+   "sealed": [
+    [
+     "What is the highest mountain on Earth?",
+     "Nepal and China share which mountain on their border?"
+    ],
+    [
+     "Which Himalayan mountain is tallest?",
+     "Name the tallest mountain above sea level."
+    ],
+    [
+     "Which mountain's peak is the highest of all?",
+     "What mountain is on the edge of Nepal and China?"
+    ],
+    [
+     "Name the top mountain of the Himalayas.",
+     "Which mountain stands highest above the sea?"
+    ],
+    [
+     "Climbers in Nepal go up which highest mountain?",
+     "What is the highest peak in the Himalayas called?"
+    ],
+    [
+     "Name the mountain shared by Nepal and China.",
+     "Which mountain is taller than every other?"
+    ],
+    [
+     "What mountain sits on the Nepal-China border?",
+     "Name the mountain with Earth's highest peak."
+    ],
+    [
+     "Which mountain is the highest in the Himalaya range?",
+     "What mountain rises highest above sea level?"
+    ],
+    [
+     "Which mountain stands between Nepal and China?",
+     "The highest point on Earth is the top of which mountain?"
+    ]
+   ]
+  },
+  {
+   "id": "equator",
+   "term": "Equator",
+   "forms": [
+    "Equator",
+    "the Equator"
+   ],
+   "rivals": [
+    "North Pole",
+    "South Pole",
+    "Prime Meridian"
+   ],
+   "meaning": "What is the imaginary line at zero degrees latitude?",
+   "statements": [
+    "What is the imaginary line at zero degrees latitude?",
+    "Which line divides Earth into northern and southern halves?",
+    "Which line circles Earth halfway between the poles?"
+   ],
+   "teach": [
+    [
+     "What is the imaginary line at zero degrees latitude?",
+     "Which line sits at 0 degrees latitude?",
+     "Name the imaginary line at zero latitude."
+    ],
+    [
+     "Which line divides Earth into northern and southern halves?",
+     "What line splits Earth into a north half and a south half?",
+     "Name the line between Earth's northern and southern halves."
+    ],
+    [
+     "Which line circles Earth halfway between the poles?",
+     "What line runs around Earth midway between the poles?",
+     "Name the line halfway between the North and South Poles."
+    ]
+   ],
+   "lessons": [
+    [
+     "What is the pretend line around the middle of the Earth?",
+     "If you cut an orange across its middle into a top half and a bottom half, the cut is like which line on Earth?",
+     "Ana counts the side-to-side lines on her globe, starting from the middle one, called number zero. What is that middle line?"
+    ],
+    [
+     "On a globe, a line runs around the middle like a belt. What is it?",
+     "Places near which line are hot all year?",
+     "The country Ecuador is named after which line?"
+    ],
+    [
+     "Which line goes through Brazil, Kenya and Indonesia?",
+     "Which line is the same distance from the North Pole and the South Pole?",
+     "Which line is the longest line of latitude?"
+    ],
+    [
+     "The North Pole is the top. What line runs around the middle?",
+     "The Arctic is cold at the top. What hot middle line circles the Earth?",
+     "A pole is a point. What line goes around Earth's waist?"
+    ]
+   ],
+   "practice": [
+    "What line is at zero degrees latitude?",
+    "Which line is halfway between the North Pole and South Pole?"
+   ],
+   "sealed": [
+    [
+     "Zero degrees latitude is which line?",
+     "What line cuts Earth into north and south halves?"
+    ],
+    [
+     "Which line goes around the middle of Earth between the poles?",
+     "Name the line at latitude zero."
+    ],
+    [
+     "Which imaginary line splits the north from the south?",
+     "What line is the same distance from both poles?"
+    ],
+    [
+     "Name the imaginary line around Earth's middle.",
+     "Which line has a latitude of zero degrees?"
+    ],
+    [
+     "What line separates the northern half of Earth from the southern half?",
+     "Which line circles the middle of the Earth?"
+    ],
+    [
+     "Name the line that splits Earth into two halves, north and south.",
+     "What line lies midway between the North Pole and the South Pole?"
+    ],
+    [
+     "Which imaginary line has latitude 0?",
+     "Name the line where north and south halves meet."
+    ],
+    [
+     "What is the line at 0 degrees latitude called?",
+     "Which line divides the globe into top and bottom halves?"
+    ],
+    [
+     "Name the line circling Earth halfway between the poles.",
+     "Which line runs around the widest part of Earth?"
+    ]
+   ]
+  }
+ ]
+}

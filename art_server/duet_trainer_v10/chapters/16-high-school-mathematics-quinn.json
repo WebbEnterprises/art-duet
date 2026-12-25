@@ -1,0 +1,1799 @@
+{
+ "title": "MMLU 16: High School Mathematics",
+ "level": "second grade",
+ "concepts": [
+  {
+   "id": "integer",
+   "term": "integer",
+   "forms": [
+    "integer",
+    "integers"
+   ],
+   "rivals": [
+    "fraction",
+    "perfect square",
+    "absolute value"
+   ],
+   "meaning": "A whole number and its negative are both this kind of number. What kind?",
+   "statements": [
+    "A whole number and its negative are both this kind of number. What kind?",
+    "Zero is this kind of number. What kind?",
+    "Minus three and four are examples of what kind of number?"
+   ],
+   "teach": [
+    [
+     "A whole number and its negative are both this kind of number. What kind?",
+     "Which kind of number is a whole number, or the negative of one?",
+     "Name the kind of number that is a whole number or a whole number's negative."
+    ],
+    [
+     "Zero is this kind of number. What kind?",
+     "Which kind of number is zero, along with whole numbers and their negatives?",
+     "Name the kind of number that zero is."
+    ],
+    [
+     "Minus three and four are examples of what kind of number?",
+     "Which kind of number includes minus three and four?",
+     "Name the kind of number that minus three and four both are."
+    ]
+   ],
+   "lessons": [
+    [
+     "A thermometer shows 3 degrees, 0 degrees, and -2 degrees. Whole numbers like these, with no parts, are called what?",
+     "Numbers like -2, 0, and 3 that have no fraction or decimal part are called what?",
+     "What are the whole numbers and their negatives, like -3, 0, and 5, called?"
+    ],
+    [
+     "A kid counts 4 apples, then owes a friend 2, which is -2. Numbers like 4 and -2 are called what?",
+     "Counting numbers, zero, and negative whole numbers together are called what?",
+     "What do we call a number with no fraction part that can be positive, negative, or zero?"
+    ],
+    [
+     "In an elevator the floors are 2, 1, 0, -1 for the basement. What are those floor numbers called?",
+     "Whole floor numbers, even below zero, are called what kind of numbers?",
+     "What is any whole number, positive, negative, or zero, called?"
+    ],
+    [
+     "One half is a fraction. A whole number like 7 or -7 is called what?",
+     "2.5 has a decimal part. A number like 2 or -2 with no parts is called what?",
+     "A fraction is part of a whole. A number like -4, 0, or 9 is called what?"
+    ]
+   ],
+   "practice": [
+    "What do we call the whole numbers together with their negatives?",
+    "Minus eight is a negative whole number. What kind of number is it?"
+   ],
+   "sealed": [
+    [
+     "Whole numbers and their negatives together form what set of numbers?",
+     "The number zero belongs to which set of numbers?"
+    ],
+    [
+     "What kind of number is zero, the same as 1 and minus 1?",
+     "Minus three is one example. Four is another. Examples of what?"
+    ],
+    [
+     "What do minus three and four have in common? Name their kind of number.",
+     "Five is a whole number. Minus five is its negative. Both are what kind of number?"
+    ],
+    [
+     "What kind of number has no part left over and can be negative?",
+     "Zero sits between minus one and one. What kind of number is zero?"
+    ],
+    [
+     "Which set of numbers includes zero in the middle of the number line?",
+     "Four and minus three both belong to which set of numbers?"
+    ],
+    [
+     "Which set holds numbers like minus three, zero and four?",
+     "Which numbers are the whole numbers along with their negatives?"
+    ],
+    [
+     "A number with no part left over, like 2 and minus 2, is called what?",
+     "What do we call zero when we sort it with whole numbers and their negatives?"
+    ],
+    [
+     "Zero counts as one of these numbers. Name them.",
+     "Minus three, four, and minus ten are all what kind of number?"
+    ],
+    [
+     "Count from minus three up to four. Each number you say is what kind?",
+     "What name covers every whole number and every negative whole number?"
+    ]
+   ]
+  },
+  {
+   "id": "fraction",
+   "term": "fraction",
+   "forms": [
+    "fraction",
+    "fractions"
+   ],
+   "rivals": [
+    "integer",
+    "reciprocal",
+    "numerator",
+    "denominator"
+   ],
+   "meaning": "What kind of number can show part of a whole?",
+   "statements": [
+    "What kind of number can show part of a whole?",
+    "In which kind of number does the bar stand for division?",
+    "Three fourths has three on top. What kind of number is it?"
+   ],
+   "teach": [
+    [
+     "What kind of number can show part of a whole?",
+     "Which kind of number shows a part of one whole thing?",
+     "Name the kind of number that can show part of a whole."
+    ],
+    [
+     "In which kind of number does the bar stand for division?",
+     "The bar between the top and bottom stands for division. In what kind of number?",
+     "Name the number written with a bar that means divide."
+    ],
+    [
+     "Three fourths has three on top. What kind of number is it?",
+     "What kind of number is three fourths?",
+     "Name the kind of number that three fourths is."
+    ]
+   ],
+   "lessons": [
+    [
+     "A pizza is cut into 4 slices and you eat 1. One out of 4 slices, written 1/4, is called what?",
+     "1/4 of the pizza shows a part of a whole. What is a number like that called?",
+     "What is a number that shows part of a whole, like 1/2 or 3/4, called?"
+    ],
+    [
+     "A chocolate bar has 8 squares and a kid eats 3. Writing 3/8 is using what?",
+     "3/8 of the bar means 3 parts out of 8. What do we call that kind of number?",
+     "What do we call a number written as one number over another to show parts of a whole?"
+    ],
+    [
+     "A glass is half full. One half, written 1/2, is called what?",
+     "1/2 is one part of two equal parts. What kind of number is it?",
+     "What is a number like 2/3 that names equal parts of something called?"
+    ],
+    [
+     "An integer is a whole number. A number like 3/4 that shows part of a whole is called what?",
+     "7 is a whole number. 1/2 is called what?",
+     "The numerator and denominator are its parts. What is a number like 5/6 called?"
+    ],
+    [
+     "In three fourths, 3 is the numerator and 4 is the denominator. What is the whole thing, 3 over 4, called?",
+     "Three fourths has a numerator of 3 and a denominator of 4. What do we call the whole 3 over 4?",
+     "The numerator is 3 and the denominator is 4. What is the whole number made from both, three fourths, called?"
+    ],
+    [
+     "A pizza has 8 slices and you eat 2. The 8 is the denominator. What is 2 over 8, the part you ate, called?",
+     "You eat 2 of 8 pizza slices. 8 is the denominator. What is the whole 2 over 8 called?",
+     "Out of 8 pizza slices, 2 are gone. The 8 is the denominator. What do we call 2 over 8?"
+    ],
+    [
+     "Six is a whole number. Six over seven has a bar with numbers above and below. What is six over seven called?",
+     "The number 6 is whole. What is 6 over 7, a number written with a bar, called?",
+     "Six stands alone as a whole number. What do we call six sevenths, a part of a whole?"
+    ]
+   ],
+   "practice": [
+    "What kind of number can show part of a whole pie?",
+    "Five eighths is what kind of number?"
+   ],
+   "sealed": [
+    [
+     "Half of a pizza can be written as what kind of number?",
+     "One over two means one divided by two. What is one over two called?"
+    ],
+    [
+     "What kind of number uses a line between two numbers to mean division?",
+     "One half, two thirds and three fourths are all what?"
+    ],
+    [
+     "Three fourths is an example of what?",
+     "A number shows one part out of the whole. What is it called?"
+    ],
+    [
+     "You eat two of eight slices. What kind of number tells how much you ate?",
+     "A line between an upper number and a lower number means divide. What is this number?"
+    ],
+    [
+     "Three over four is three divided by four. What is three over four?",
+     "Three fourths is written as three over four. What kind of number is that?"
+    ],
+    [
+     "Two fifths has two on top. What kind of number is two fifths?",
+     "Which kind of number tells about a piece of a whole?"
+    ],
+    [
+     "What do we write to show some of the parts of a whole?",
+     "What do we call a number like six over two, where the bar means divide?"
+    ],
+    [
+     "Which kind of number turns division into a number with a bar?",
+     "Which kind of number is one third?"
+    ],
+    [
+     "Name what three fourths and one half both are.",
+     "One slice out of four is shown by what kind of number?"
+    ]
+   ]
+  },
+  {
+   "id": "numerator",
+   "term": "numerator",
+   "forms": [
+    "numerator",
+    "numerators",
+    "top number"
+   ],
+   "rivals": [
+    "denominator",
+    "exponent",
+    "coefficient"
+   ],
+   "meaning": "What is the number on top of a fraction called?",
+   "statements": [
+    "What is the number on top of a fraction called?",
+    "What part of a fraction counts how many equal parts we take?",
+    "In three fifths, what is the three called?"
+   ],
+   "teach": [
+    [
+     "What is the number on top of a fraction called?",
+     "Which part of a fraction is on top?",
+     "Name the top part of a fraction."
+    ],
+    [
+     "What part of a fraction counts how many equal parts we take?",
+     "Which part of a fraction tells how many equal parts we have taken?",
+     "Name the part of a fraction that counts the equal parts we take."
+    ],
+    [
+     "In three fifths, what is the three called?",
+     "Three fifths has a three. Which part of the fraction is it?",
+     "Name the part of three fifths that is three."
+    ]
+   ],
+   "lessons": [
+    [
+     "You eat 3 of 8 pizza slices, so you ate 3/8. What is the 3 on top called?",
+     "In 3/8, the number above the line, which counts the slices eaten, is called what?",
+     "What is the number above the line in a fraction called?"
+    ],
+    [
+     "A kid colors 2 of 5 squares, which is 2/5. What is the 2 called?",
+     "In 2/5, the number that counts the colored parts is called what?",
+     "What part of a fraction tells how many parts we have?"
+    ],
+    [
+     "A recipe uses 1/4 cup of sugar. What is the 1 in 1/4 called?",
+     "In 1/4, the number written over the line is called what?",
+     "What is the upper number of a fraction called?"
+    ],
+    [
+     "In 3/4, the 4 is the denominator. What is the 3 called?",
+     "The denominator is below the line. What is the number above the line called?",
+     "In 5/6 the 6 tells how many equal parts the whole has. What is the 5 called?"
+    ],
+    [
+     "In two fifths, the 5 under the bar is the denominator. What is the 2 over the bar called?",
+     "Two fifths has 5 below the bar as its denominator. What is the 2 above the bar called?",
+     "The 5 under the bar in two fifths is the denominator. What do we call the 2 on the upper side?"
+    ],
+    [
+     "A pizza has 8 slices and you eat 3. The 8 slices in all is the denominator. What is the 3 eaten called?",
+     "You eat 3 of 8 pizza slices. 8 is the denominator. What is the 3 called?",
+     "Out of 8 pizza slices, you eat 3. The 8 is the denominator. What do we call the 3 slices eaten?"
+    ],
+    [
+     "Five sixths is a fraction. What is the 5 above the bar of that fraction called?",
+     "The whole thing, five sixths, is a fraction. What do we call its 5, written over the bar?",
+     "Five over six is a fraction. What is the 5 on the upper side of the bar called?"
+    ]
+   ],
+   "practice": [
+    "What do we call the number at the top of a fraction?",
+    "In two thirds, what is the two called?"
+   ],
+   "sealed": [
+    [
+     "In a fraction, what do we call the number above the bar?",
+     "You take three equal slices. Which part of the fraction shows the three?"
+    ],
+    [
+     "Which number in a fraction counts the parts you took?",
+     "In two sevenths, what part of the fraction is the two?"
+    ],
+    [
+     "What is the four called in four ninths?",
+     "The number written over the fraction bar is called what?"
+    ],
+    [
+     "Which part sits at the top of a fraction?",
+     "What tells how many equal pieces we take in a fraction?"
+    ],
+    [
+     "The parts we take are counted by which part of a fraction?",
+     "In one half, the one is called what?"
+    ],
+    [
+     "Five sixths has a five on top. What is the five called?",
+     "What name do we give the upper number in a fraction?"
+    ],
+    [
+     "Look above the bar in a fraction. What is that number called?",
+     "In two of five slices eaten, the two is which part of the fraction?"
+    ],
+    [
+     "Which part of a fraction says how many equal parts are used?",
+     "In seven tenths, which part of the fraction is seven?"
+    ],
+    [
+     "What do we call the three in three eighths?",
+     "Above the line in one half is the 1. What is that part called?"
+    ]
+   ]
+  },
+  {
+   "id": "denominator",
+   "term": "denominator",
+   "forms": [
+    "denominator",
+    "denominators",
+    "bottom number"
+   ],
+   "rivals": [
+    "numerator",
+    "reciprocal",
+    "exponent"
+   ],
+   "meaning": "What is the number on the bottom of a fraction called?",
+   "statements": [
+    "What is the number on the bottom of a fraction called?",
+    "What part of a fraction tells how many equal parts make a whole?",
+    "Which part of a fraction can never be zero?"
+   ],
+   "teach": [
+    [
+     "What is the number on the bottom of a fraction called?",
+     "Which part of a fraction is on the bottom?",
+     "Name the bottom part of a fraction."
+    ],
+    [
+     "What part of a fraction tells how many equal parts make a whole?",
+     "Which part of a fraction says how many equal parts make one whole?",
+     "Name the part of a fraction that tells how many equal parts make a whole."
+    ],
+    [
+     "Which part of a fraction can never be zero?",
+     "What part of a fraction is not allowed to be zero?",
+     "Name the part of a fraction that cannot be zero."
+    ]
+   ],
+   "lessons": [
+    [
+     "A pizza is cut into 8 slices and you eat 3, so 3/8. What is the 8 under the line called?",
+     "In 3/8, the number below the line, which tells how many slices in all, is called what?",
+     "What is the number below the line in a fraction called?"
+    ],
+    [
+     "A kid colors 2 of 5 squares, which is 2/5. What is the 5 called?",
+     "In 2/5, the number that tells how many equal parts the whole has is called what?",
+     "What part of a fraction tells how many equal parts make the whole?"
+    ],
+    [
+     "A recipe uses 1/4 cup of sugar. What is the 4 in 1/4 called?",
+     "In 1/4, the number written under the line is called what?",
+     "What is the lower number of a fraction called?"
+    ],
+    [
+     "In 3/4, the 3 is the numerator. What is the 4 called?",
+     "The numerator is above the line. What is the number below the line called?",
+     "In 5/6 the 5 counts the parts we have. What is the 6 called?"
+    ],
+    [
+     "In two fifths, the 2 over the bar is the numerator. What is the 5 under the bar called?",
+     "Two fifths has 2 above the bar as its numerator. What is the 5 below the bar called?",
+     "The 2 over the bar in two fifths is the numerator. What do we call the 5 on the lower side?"
+    ],
+    [
+     "A pie is cut into 6 slices and you eat 1. The 1 eaten is the numerator. What is the 6 slices in all called?",
+     "You eat 1 of 6 pie slices. 1 is the numerator. What is the 6 called?",
+     "Out of 6 pie slices, you eat 1. The 1 is the numerator. What do we call the 6 slices in all?"
+    ],
+    [
+     "Three tenths is a fraction. What is the 10 below the bar of that fraction called?",
+     "The whole thing, three tenths, is a fraction. What do we call its 10, written under the bar?",
+     "Three over ten is a fraction. What is the 10 that tells how many equal parts called?"
+    ]
+   ],
+   "practice": [
+    "What do we call the number at the bottom of a fraction?",
+    "In two thirds, what is the three called?"
+   ],
+   "sealed": [
+    [
+     "In a fraction, what do we call the number below the bar?",
+     "A pie is cut into eight equal slices. Which part of the fraction shows the eight?"
+    ],
+    [
+     "Which number in a fraction tells how many pieces make the whole?",
+     "We may never put zero on the bottom of a fraction. What is that part called?"
+    ],
+    [
+     "Which number in a fraction must not be zero?",
+     "The number written under the fraction bar is called what?"
+    ],
+    [
+     "Which part sits at the bottom of a fraction?",
+     "What tells how many equal pieces the whole was cut into?"
+    ],
+    [
+     "The number of equal parts in a whole is shown by which part of a fraction?",
+     "Dividing by zero is not allowed. So which part of a fraction cannot be zero?"
+    ],
+    [
+     "What part of a fraction can never hold a zero?",
+     "What name do we give the lower number in a fraction?"
+    ],
+    [
+     "Look below the bar in a fraction. What is that number called?",
+     "In two of five slices eaten, the five is which part of the fraction?"
+    ],
+    [
+     "Which part of a fraction names how many equal parts fill one whole?",
+     "Zero is never allowed in which part of a fraction?"
+    ],
+    [
+     "Which part of a fraction would break if it were zero?",
+     "Below the line in one half is the 2. What is that part called?"
+    ]
+   ]
+  },
+  {
+   "id": "reciprocal",
+   "term": "reciprocal",
+   "forms": [
+    "reciprocal",
+    "reciprocals",
+    "multiplicative inverse"
+   ],
+   "rivals": [
+    "absolute value",
+    "opposite",
+    "square root"
+   ],
+   "meaning": "A number times this gives one. What is this called?",
+   "statements": [
+    "A number times this gives one. What is this called?",
+    "Swap the top and bottom of a nonzero fraction. What do you get?",
+    "Zero does not have one of these. What is it?"
+   ],
+   "teach": [
+    [
+     "A number times this gives one. What is this called?",
+     "What do you multiply a number by to get one? Name it.",
+     "Name the number that times a given number equals one."
+    ],
+    [
+     "Swap the top and bottom of a nonzero fraction. What do you get?",
+     "What do we call a fraction with its top and bottom swapped?",
+     "Name what you get by flipping a nonzero fraction upside down."
+    ],
+    [
+     "Zero does not have one of these. What is it?",
+     "What does zero have none of, since nothing times zero is one?",
+     "Name what every number but zero has, so that the two multiply to one."
+    ]
+   ],
+   "lessons": [
+    [
+     "A kid flips the fraction 2/3 upside down to get 3/2. What is 3/2 called?",
+     "Turning 2/3 over so the top and bottom trade places gives what?",
+     "What is a fraction flipped upside down called?"
+    ],
+    [
+     "The number 4 is 4/1. Flipped, it is 1/4. What is 1/4 called compared to 4?",
+     "4 times 1/4 makes 1. What is 1/4 called for the number 4?",
+     "What do we call the number you multiply by to get 1?"
+    ],
+    [
+     "To divide by 1/2, you can multiply by 2 instead. What is 2 called for 1/2?",
+     "2 is 1/2 flipped over. What is 2 called for 1/2?",
+     "What is one divided by a number called?"
+    ],
+    [
+     "The opposite of 5 is -5. The flip of 5, which is 1/5, is called what?",
+     "Absolute value takes away the minus sign. Flipping a fraction upside down gives the what?",
+     "The numerator and denominator trade places. The new fraction is called what?"
+    ],
+    [
+     "The opposite of 2 is negative 2. What is one half called for 2, since 2 times one half is 1?",
+     "Negative 2 is the opposite of 2. What do we call one half, which times 2 makes 1?",
+     "2 and negative 2 are opposites. What is one half to 2, if their product is 1?"
+    ],
+    [
+     "Two thirds is a fraction. Flip it upside down to get three halves. What is three halves called for two thirds?",
+     "Turn the fraction two thirds upside down and you get three halves. What is three halves called for two thirds?",
+     "Two thirds flipped over becomes three halves. What do we call three halves for two thirds?"
+    ],
+    [
+     "4 plus negative 4 makes 0, so they are opposites. 4 times one fourth makes 1. What is one fourth called for 4?",
+     "Negative 4 is the opposite of 4. One fourth times 4 is 1. What is one fourth called for 4?",
+     "Adding negative 4 to 4 gives 0. Multiplying one fourth by 4 gives 1. What do we call one fourth for 4?"
+    ]
+   ],
+   "practice": [
+    "What do we call the number that times a given number makes one?",
+    "Seven times one seventh is one. What is one seventh to seven?"
+   ],
+   "sealed": [
+    [
+     "Two times one half is one. What is one half to two?",
+     "Two thirds flipped becomes three halves. What is three halves to two thirds?"
+    ],
+    [
+     "Turn three fourths upside down to get four thirds. What is four thirds called?",
+     "Nothing times zero makes one. So zero has no what?"
+    ],
+    [
+     "Which partner number does zero not have?",
+     "Four times one fourth is one. What is one fourth called, compared to four?"
+    ],
+    [
+     "Which partner of a number makes one when the two are multiplied?",
+     "What do you get when the numerator and denominator trade places?"
+    ],
+    [
+     "Flip a fraction so the bottom goes on top. What is the new fraction called?",
+     "Every nonzero number has one, but zero does not. What is it?"
+    ],
+    [
+     "Why can't zero be flipped? Name what it lacks.",
+     "Multiply a number by its what, and you always get one?"
+    ],
+    [
+     "Five times one fifth equals one. One fifth is the what of five?",
+     "One fifth turned upside down is five. What is five to one fifth?"
+    ],
+    [
+     "The top and bottom of a fraction switch places. What do we call the result?",
+     "Zero is the only number without this partner. What partner?"
+    ],
+    [
+     "What is missing for zero, because zero times anything is zero?",
+     "What do we call a number's partner whose product with it is one?"
+    ]
+   ]
+  },
+  {
+   "id": "absolute_value",
+   "term": "absolute value",
+   "forms": [
+    "absolute value",
+    "absolute values"
+   ],
+   "rivals": [
+    "reciprocal",
+    "opposite",
+    "square root"
+   ],
+   "meaning": "What measures how far a number is from zero on a number line?",
+   "statements": [
+    "What measures how far a number is from zero on a number line?",
+    "Minus four has this equal to four. What is it?",
+    "Opposite numbers have the same what?"
+   ],
+   "teach": [
+    [
+     "What measures how far a number is from zero on a number line?",
+     "Which value tells a number's distance from zero?",
+     "Name the distance from zero to a number on a number line."
+    ],
+    [
+     "Minus four has this equal to four. What is it?",
+     "What is four, when we talk about minus four's distance from zero?",
+     "Name what gives four for minus four."
+    ],
+    [
+     "Opposite numbers have the same what?",
+     "What is always the same for a number and its opposite?",
+     "Name what three and minus three share."
+    ]
+   ],
+   "lessons": [
+    [
+     "A kid stands 3 steps left of zero on a number line, at -3. How far from zero, 3, is called what?",
+     "-3 is 3 steps from zero. What is the distance from zero called?",
+     "What is a number's distance from zero, without a minus sign, called?"
+    ],
+    [
+     "It's -5 degrees outside. Ignoring the minus sign, the 5 is called what?",
+     "Dropping the minus sign from -5 gives 5. What is 5 called for -5?",
+     "What do we call how far a number is from zero, always positive or zero?"
+    ],
+    [
+     "Both 7 and -7 are 7 steps from zero. What is 7 called for both of them?",
+     "Two bars around a number, like |-7|, show what?",
+     "What is the size of a number, no matter its sign, called?"
+    ],
+    [
+     "The opposite of 4 is -4. The distance of -4 from zero, which is 4, is called what?",
+     "The reciprocal of 4 is 1/4. How far -4 is from zero is called what?",
+     "An integer can be negative. The distance from zero of a negative integer is called what?"
+    ],
+    [
+     "The opposite of negative 5 is 5. What is the distance of negative 5 from zero called?",
+     "Negative 5 has 5 as its opposite. What do we call how far negative 5 is from zero?",
+     "5 is the opposite of negative 5. What is the number of steps from negative 5 to zero called?"
+    ],
+    [
+     "A thermometer shows 3 below zero. Its opposite is 3 above zero. What is 3, how far it is from zero, called?",
+     "It is negative 3 degrees outside. The opposite is positive 3. What is the distance from zero, 3, called?",
+     "The thermometer reads negative 3; the opposite is 3. What do we call 3, its distance from zero?"
+    ],
+    [
+     "The range of 2, 7, and 9 is 9 minus 2. What do we call how far negative 7 is from zero?",
+     "For 2, 7, and 9, the range is 7. What is 7, the distance of negative 7 from zero, called?",
+     "Biggest minus smallest is the range. What is the distance of negative 7 from zero called?"
+    ]
+   ],
+   "practice": [
+    "What do we call how far a number is from zero?",
+    "Minus three is three steps from zero. What is three for minus three?"
+   ],
+   "sealed": [
+    [
+     "How far a number sits from zero is called its what?",
+     "Minus nine is nine steps from zero. Nine is its what?"
+    ],
+    [
+     "What makes minus two become two?",
+     "Seven and minus seven both give seven for which value?"
+    ],
+    [
+     "Five and minus five are opposites. What do they have that is the same?",
+     "On a number line, count the steps from zero to a number. What have you found?"
+    ],
+    [
+     "What tells the distance between zero and a number?",
+     "For minus seven, which value is seven?"
+    ],
+    [
+     "Minus four is four steps from zero. What is four called here?",
+     "What do a number and its opposite share, since both are equally far from zero?"
+    ],
+    [
+     "Minus eight and eight are each eight from zero. Name what they share.",
+     "Distance from zero on the number line is called what?"
+    ],
+    [
+     "What do we call a number's distance from zero, no matter which side?",
+     "What turns minus ten into ten by dropping the minus sign?"
+    ],
+    [
+     "Minus one has this value equal to one. Name it.",
+     "Which value is equal for two opposite numbers?"
+    ],
+    [
+     "Opposite numbers sit the same distance from zero. So what is equal for them?",
+     "Which measure ignores the sign and keeps only distance from zero?"
+    ]
+   ]
+  },
+  {
+   "id": "exponent",
+   "term": "exponent",
+   "forms": [
+    "exponent",
+    "exponents"
+   ],
+   "rivals": [
+    "coefficient",
+    "base",
+    "square root"
+   ],
+   "meaning": "What is the small raised number in a power called?",
+   "statements": [
+    "What is the small raised number in a power called?",
+    "What tells how many copies of a base to multiply?",
+    "In five cubed, what is the three?"
+   ],
+   "teach": [
+    [
+     "What is the small raised number in a power called?",
+     "Which number is written small and up high in a power?",
+     "Name the small raised number in a power."
+    ],
+    [
+     "What tells how many copies of a base to multiply?",
+     "Which number says how many times to multiply the base by itself?",
+     "Name the number that tells how many copies of the base we multiply."
+    ],
+    [
+     "In five cubed, what is the three?",
+     "Five cubed has a three. What is the three called?",
+     "Name the part of five cubed that is three."
+    ]
+   ],
+   "lessons": [
+    [
+     "A kid writes 2 x 2 x 2 as 2 with a small 3 up high. What is the small 3 called?",
+     "In 2 with a little 3 above it, the 3 tells how many times to multiply 2. What is the 3 called?",
+     "What is the small raised number that tells how many times to multiply a number by itself called?"
+    ],
+    [
+     "5 squared is 5 with a small 2 up top. What is the 2 called?",
+     "The tiny 2 in 5 squared is called what?",
+     "What do we call the power a number is raised to?"
+    ],
+    [
+     "10 with a small 3 means 1,000. What is the small 3 called?",
+     "In 10 to the 3rd, the 3 is called what?",
+     "What is the raised number in a power called?"
+    ],
+    [
+     "The coefficient is the number in front of x. The small number up high, like the 2 in x squared, is called what?",
+     "In 3x squared, 3 is the coefficient. What is the 2 called?",
+     "A square root undoes squaring. The small 2 that shows squaring is called what?"
+    ],
+    [
+     "In 3x, the 3 in front is the coefficient. In x with a small 2 up high, what is that raised 2 called?",
+     "The 3 in front of x in 3x is the coefficient. What is the small 2 written up high on x called?",
+     "3x has a coefficient of 3. What do we call the little raised 2 in x times x?"
+    ],
+    [
+     "In 2 with a small 3 up high, the 2 is the base. What is the small 3 that says multiply 2 three times called?",
+     "2 times 2 times 2 is 2 with a small 3 up high. The 2 is the base. What is the 3 called?",
+     "The base is 2, and a small 3 sits up high beside it. What is that little 3 called?"
+    ],
+    [
+     "5y has a coefficient of 5. y with a small 5 up high means y times itself 5 times. What is that small 5 called?",
+     "The 5 in front in 5y is the coefficient. What is the 5 written small and high on y called?",
+     "5y uses 5 as a coefficient. What is the raised 5 that means multiply y by itself 5 times?"
+    ]
+   ],
+   "practice": [
+    "What do we call the small number raised up in a power?",
+    "In four squared, what is the two called?"
+   ],
+   "sealed": [
+    [
+     "In two to the third, what is the little three up top called?",
+     "Two times two times two uses three copies of two. What shows the three?"
+    ],
+    [
+     "How many copies of the base to multiply is shown by what?",
+     "In six squared, what is the two called?"
+    ],
+    [
+     "Two to the fifth has a five. What is the five?",
+     "A small number sits up and to the right of a base. What is it?"
+    ],
+    [
+     "What do we call the tiny number written above and beside another number?",
+     "Which number counts the copies of a base in a power?"
+    ],
+    [
+     "Four copies of three are multiplied. What number shows the four?",
+     "What is the four in three to the fourth power?"
+    ],
+    [
+     "In ten cubed, which part is three?",
+     "Which part of a power is the small number raised up high?"
+    ],
+    [
+     "The little number up high in ten squared is called what?",
+     "What says how many times the base appears in the product?"
+    ],
+    [
+     "Multiply five by itself twice. Which part of the power shows the count?",
+     "Seven squared has a two. Name that part."
+    ],
+    [
+     "What do we call the three in two cubed?",
+     "Look at the small number lifted above the base. What is it called?"
+    ]
+   ]
+  },
+  {
+   "id": "square_root",
+   "term": "square root",
+   "forms": [
+    "square root",
+    "square roots",
+    "root"
+   ],
+   "rivals": [
+    "perfect square",
+    "exponent",
+    "reciprocal"
+   ],
+   "meaning": "A number times itself gives the original number. What is the first number called?",
+   "statements": [
+    "A number times itself gives the original number. What is the first number called?",
+    "Three times three is nine. What is three of nine?",
+    "What of a square's area gives its side length?"
+   ],
+   "teach": [
+    [
+     "A number times itself gives the original number. What is the first number called?",
+     "What number, times itself, gives back the original number?",
+     "Name the number that times itself makes the original number."
+    ],
+    [
+     "Three times three is nine. What is three of nine?",
+     "Three is what of nine?",
+     "Name what three is for nine."
+    ],
+    [
+     "What of a square's area gives its side length?",
+     "A square has an area. What of the area gives the side length?",
+     "Name what you take of a square's area to find its side."
+    ]
+   ],
+   "lessons": [
+    [
+     "A square garden has 16 square feet of area. Each side is 4 feet. What is 4 called for 16?",
+     "4 times 4 makes 16. What is 4 called for 16?",
+     "What is the number that times itself gives a given number called?"
+    ],
+    [
+     "A kid knows 3 x 3 = 9. What is 3 called for 9?",
+     "When you ask what number times itself makes 9, the answer 3 is called what?",
+     "What do we call the number you square to get another number?"
+    ],
+    [
+     "A square tile has an area of 25. Its side is 5. What is 5 called for 25?",
+     "The side length of a square from its area is called what?",
+     "Which math step takes you from a squared number back to the number you started with?"
+    ],
+    [
+     "A perfect square is a number like 49. The number 7, which times itself makes 49, is called what?",
+     "An exponent of 2 squares a number. What gets you back from 49 to 7?",
+     "36 is a perfect square. What is 6 called for 36?"
+    ],
+    [
+     "9 is a perfect square because 3 times 3 is 9. What is 3 called for 9?",
+     "3 times 3 makes the perfect square 9. What do we call 3 for 9?",
+     "9 is a perfect square made by 3 times 3. What is 3 called for 9?"
+    ],
+    [
+     "16 tiles make a square, 4 on each side. 16 is a perfect square. What is the side, 4, called for 16?",
+     "A square of 16 tiles has 4 tiles on each side. What is 4 called for 16?",
+     "Lay 16 tiles in a square: 4 on each side. 16 is the perfect square. What is 4 called?"
+    ],
+    [
+     "Squaring 5 gives 25. Going back from 25 to 5, what is 5 called for 25?",
+     "5 times itself is 25, so 25 is a perfect square. Working back to 5, what is 5 called for 25?",
+     "25 comes from 5 times 5. What do we call 5 when we start from 25 and go back?"
+    ]
+   ],
+   "practice": [
+    "What do we call a number that times itself gives the original number?",
+    "Six times six is thirty-six. What is six to thirty-six?"
+   ],
+   "sealed": [
+    [
+     "Which number multiplied by itself gives the number you started with?",
+     "Nine has three as its what?"
+    ],
+    [
+     "Since three times three is nine, three is nine's what?",
+     "A square has area nine. What do you take of nine to get the side?"
+    ],
+    [
+     "To find a square's side from its area, what do you take?",
+     "What do we call a number that makes another when multiplied by itself?"
+    ],
+    [
+     "Five times five is twenty-five. What is five of twenty-five?",
+     "What is three called when we think of nine?"
+    ],
+    [
+     "Four is what of sixteen?",
+     "A square garden covers sixteen square feet. What gives its side length?"
+    ],
+    [
+     "Which operation on a square's area tells how long each side is?",
+     "Times itself, this number gives the original. What is it?"
+    ],
+    [
+     "What undoes squaring a number?",
+     "Two times two is four. What is two of four?"
+    ],
+    [
+     "Ten is what of one hundred?",
+     "The side of a square equals what of its area?"
+    ],
+    [
+     "Area twenty-five means side five. Five is what of the area?",
+     "Seven times seven is forty-nine. What is seven to forty-nine?"
+    ]
+   ]
+  },
+  {
+   "id": "perfect_square",
+   "term": "perfect square",
+   "forms": [
+    "perfect square",
+    "perfect squares",
+    "square number",
+    "square numbers"
+   ],
+   "rivals": [
+    "square root",
+    "integer",
+    "constant"
+   ],
+   "meaning": "A whole number made by multiplying an integer by itself is called what?",
+   "statements": [
+    "A whole number made by multiplying an integer by itself is called what?",
+    "Sixteen is four times four. What kind of number is sixteen?",
+    "Which kind of number can make a square array of unit tiles?"
+   ],
+   "teach": [
+    [
+     "A whole number made by multiplying an integer by itself is called what?",
+     "What do we call a whole number that is an integer times itself?",
+     "Name a whole number you get by multiplying an integer by itself."
+    ],
+    [
+     "Sixteen is four times four. What kind of number is sixteen?",
+     "Why is sixteen special? Four times four makes it. What is it?",
+     "Name what sixteen is, since four times four is sixteen."
+    ],
+    [
+     "Which kind of number can make a square array of unit tiles?",
+     "What kind of number of tiles can be laid out as a square?",
+     "Name a number of unit tiles that can form a square array."
+    ]
+   ],
+   "lessons": [
+    [
+     "A kid sets out 9 tiles as a 3 by 3 square. What is 9 called?",
+     "9 is 3 times 3. What kind of number is 9?",
+     "What is a number that is a whole number times itself called?"
+    ],
+    [
+     "16 marbles fit in a 4 by 4 grid with none left over. What is 16 called?",
+     "16 is 4 x 4. What kind of number is 16?",
+     "What do we call a number like 25 or 36 that has a whole-number square root?"
+    ],
+    [
+     "A cookie tray holds 25 cookies in 5 rows of 5. What is 25 called?",
+     "25 comes from 5 times 5. What is 25 called?",
+     "What is the result of squaring a whole number called?"
+    ],
+    [
+     "The square root of 49 is 7. What is 49 called?",
+     "7 is the square root. What is 49, which is 7 x 7, called?",
+     "An exponent of 2 squares a number. What is the answer, like 64, called when you square a whole number?"
+    ],
+    [
+     "3 is the square root of 9. What is 9 called, since 3 times 3 makes it?",
+     "The square root of 9 is 3. What do we call 9, a whole number times itself?",
+     "9 has 3 as its square root. What is 9 called because 3 times 3 equals it?"
+    ],
+    [
+     "25 tiles fill a square, 5 on each side. 5 is the square root. What is 25 called?",
+     "A square of tiles has 5 on each side and 25 in all. The 5 is the square root. What is 25 called?",
+     "Lay 25 tiles in a square with sides of 5. 5 is the square root. What do we call 25?"
+    ],
+    [
+     "8 is not a whole number times itself, but 36 is 6 times 6. What is 36 called?",
+     "No whole number times itself makes 8. 6 times 6 makes 36. What is a number like 36 called?",
+     "8 can't be made by a number times itself. 36 can: 6 times 6. What is 36 called?"
+    ]
+   ],
+   "practice": [
+    "What do we call a whole number that is an integer multiplied by itself?",
+    "Twenty-five is five times five. What kind of number is it?"
+   ],
+   "sealed": [
+    [
+     "Multiply an integer by itself. What kind of whole number do you get?",
+     "Four times four makes sixteen. So sixteen is a what?"
+    ],
+    [
+     "Which kind of number is sixteen?",
+     "Nine tiles make a three by three square. Nine is what kind of number?"
+    ],
+    [
+     "You can arrange this many tiles into a square with no gaps. What kind of number is it?",
+     "Which numbers come from an integer times the same integer?"
+    ],
+    [
+     "One, four, and nine are each an integer times itself. What are they?",
+     "Nine is three times three. What kind of number is nine?"
+    ],
+    [
+     "Thirty-six is six times six. What kind of number is thirty-six?",
+     "Which number of tiles fills a square with equal rows and columns?"
+    ],
+    [
+     "Sixteen tiles fit in a four by four square. What kind of number is sixteen?",
+     "What is a whole number like 25, made from five times five?"
+    ],
+    [
+     "A whole number that equals some integer times itself is called what?",
+     "One hundred equals ten times ten. What kind of number is one hundred?"
+    ],
+    [
+     "What do sixteen and twenty-five have in common, being four times four and five times five?",
+     "What kind of number can be shown as a square grid of tiles?"
+    ],
+    [
+     "Equal rows and equal columns of tiles form a square. What kind of number counts them?",
+     "What kind of number is forty-nine, since seven times seven is forty-nine?"
+    ]
+   ]
+  },
+  {
+   "id": "expression",
+   "term": "expression",
+   "forms": [
+    "expression",
+    "expressions",
+    "algebraic expression"
+   ],
+   "rivals": [
+    "equation",
+    "inequality",
+    "constant"
+   ],
+   "meaning": "What is a mathematical phrase that names a value?",
+   "statements": [
+    "What is a mathematical phrase that names a value?",
+    "What can combine numbers and letters with operations?",
+    "What can we evaluate by putting numbers in for its letters?"
+   ],
+   "teach": [
+    [
+     "What is a mathematical phrase that names a value?",
+     "Which math phrase stands for a value?",
+     "Name the mathematical phrase that names a value."
+    ],
+    [
+     "What can combine numbers and letters with operations?",
+     "Which math phrase mixes numbers, letters and operations?",
+     "Name the math phrase made of numbers and letters joined by operations."
+    ],
+    [
+     "What can we evaluate by putting numbers in for its letters?",
+     "We put numbers in for the letters to evaluate what?",
+     "Name what we evaluate by putting numbers in for its letters."
+    ]
+   ],
+   "lessons": [
+    [
+     "A kid has x apples and gets 3 more, written x + 3. There is no equals sign. What is x + 3 called?",
+     "Numbers, letters, and signs like 2y - 1 with no equals sign make what?",
+     "What is a math phrase with numbers, letters, and operations but no equals sign called?"
+    ],
+    [
+     "The price of n candies at 5 cents each is written 5n. What is 5n called?",
+     "A math phrase like 5n that stands for an amount is called what?",
+     "What do we call a group of numbers and letters joined by signs, with nothing set equal?"
+    ],
+    [
+     "\"Some cookies, take away 2\" is written c - 2. What is c - 2 called?",
+     "c - 2 has no equals sign and no answer yet. What is it called?",
+     "What is a math phrase that can be worked out but is not a full sentence called?"
+    ],
+    [
+     "An equation has an equals sign, like x + 3 = 7. Just x + 3 by itself is called what?",
+     "An inequality uses less than or greater than. A phrase like 4x - 1 with no sign between sides is called what?",
+     "x + 3 = 7 is an equation. What is the left side, x + 3, called?"
+    ],
+    [
+     "x + 3 = 7 has an equals sign, so it is an equation. What is x + 3 alone, with no equals sign, called?",
+     "An equation like x + 3 = 7 has an equals sign. What do we call x + 3 with no equals sign?",
+     "Take away the = 7 from the equation x + 3 = 7. What is the leftover x + 3 called?"
+    ],
+    [
+     "In 4x + 1, the 4 is the coefficient. What is the whole 4x + 1 called?",
+     "The 4 in front of x is the coefficient. What do we call all of 4x + 1 together?",
+     "4x + 1 has a coefficient of 4. What is the whole math phrase 4x + 1 called?"
+    ],
+    [
+     "You have n apples and get 2 more: n + 2. It has no equals sign, so it is not an equation. What is n + 2 called?",
+     "n apples plus 2 more apples is written n + 2, with no equals sign. What is n + 2 called?",
+     "n + 2 tells how many apples you have now. It is not an equation. What do we call n + 2?"
+    ]
+   ],
+   "practice": [
+    "What do we call a math phrase that names a value?",
+    "What is two x plus seven called?"
+   ],
+   "sealed": [
+    [
+     "Two plus three is a math phrase that names five. What is it called?",
+     "Three x plus two joins numbers and a letter. What is it?"
+    ],
+    [
+     "Numbers, letters, and plus signs together make what?",
+     "Put two in for x in x plus one. What did you just evaluate?"
+    ],
+    [
+     "What do we find the value of by putting in numbers for letters?",
+     "What do we call a math phrase that stands for a number?"
+    ],
+    [
+     "A phrase in math gives a value but has no equals sign. What is it?",
+     "What is a plus b called in math?"
+    ],
+    [
+     "Which kind of math phrase can hold letters, numbers, and times signs?",
+     "Swap each letter for a number and work it out. What are you evaluating?"
+    ],
+    [
+     "If y is three, we can find the value of y plus four. What is y plus four?",
+     "Which word means a math phrase naming a value?"
+    ],
+    [
+     "Four times six names a value. What kind of math phrase is it?",
+     "What do we call five n minus one?"
+    ],
+    [
+     "Letters and numbers joined by operations, with no equals sign, form what?",
+     "Which math phrase gets a value when its letters are replaced by numbers?"
+    ],
+    [
+     "Replace a with five in a times two. What kind of phrase did you work out?",
+     "What do we call math words and symbols that name one value?"
+    ]
+   ]
+  },
+  {
+   "id": "equation",
+   "term": "equation",
+   "forms": [
+    "equation",
+    "equations"
+   ],
+   "rivals": [
+    "expression",
+    "inequality",
+    "coefficient"
+   ],
+   "meaning": "What says that two expressions are equal?",
+   "statements": [
+    "What says that two expressions are equal?",
+    "An equals sign joins the two sides of what?",
+    "Solving what can tell us the value of an unknown number?"
+   ],
+   "teach": [
+    [
+     "What says that two expressions are equal?",
+     "Which math sentence states that two expressions are equal?",
+     "Name the math sentence that says two expressions are equal."
+    ],
+    [
+     "An equals sign joins the two sides of what?",
+     "What has two sides joined by an equals sign?",
+     "Name what has an equals sign between its two sides."
+    ],
+    [
+     "Solving what can tell us the value of an unknown number?",
+     "What can we solve to find an unknown number?",
+     "Name what we solve to learn the value of an unknown number."
+    ]
+   ],
+   "lessons": [
+    [
+     "A kid has some apples and gets 3 more to make 7, written x + 3 = 7. What is that called?",
+     "x + 3 = 7 says two sides are the same. What is a math sentence with an equals sign called?",
+     "What is a math sentence that says two things are equal called?"
+    ],
+    [
+     "Two bags weigh the same on a balance, written 2x = 10. What is 2x = 10 called?",
+     "A balanced scale is like a math sentence with an equals sign. What is it called?",
+     "What do we call a math sentence with an equals sign in the middle?"
+    ],
+    [
+     "5 + 5 = 10 is a math sentence. What is it called?",
+     "A math sentence that uses the equals sign is called what?",
+     "What is a statement that two expressions have the same value called?"
+    ],
+    [
+     "An expression like x + 3 has no equals sign. x + 3 = 7 is called what?",
+     "An inequality says x < 5. A math sentence that says x = 5 is called what?",
+     "The y-intercept is where a line meets the y-axis. A line can be written as y = 2x + 1. What is that math sentence called?"
+    ]
+   ],
+   "practice": [
+    "What do we call a math sentence with an equals sign?",
+    "What do we solve to find the value of x?"
+   ],
+   "sealed": [
+    [
+     "Two plus two equals four is what kind of math sentence?",
+     "What math sentence always has an equals sign in the middle?"
+    ],
+    [
+     "Which math sentence uses an equals sign to link its left and right sides?",
+     "We solve x plus three equals seven to find x. What did we solve?"
+    ],
+    [
+     "What do we solve to find a missing number?",
+     "What do we call a statement that two sides have the same value?"
+    ],
+    [
+     "Which math sentence tells us two expressions match in value?",
+     "The equals sign sits between the two sides of what?"
+    ],
+    [
+     "What has a left side, a right side, and an equals sign?",
+     "Solving this tells us what x is. What is it?"
+    ],
+    [
+     "Which math sentence can we solve to find an unknown?",
+     "x plus one equals five is called what?"
+    ],
+    [
+     "What kind of math sentence shows that two things are equal?",
+     "If you see an equals sign joining two sides, what are you looking at?"
+    ],
+    [
+     "What do we call two sides linked by an equals sign?",
+     "You find that n is four by solving what?"
+    ],
+    [
+     "To learn the value of a letter, what do we solve?",
+     "Three times four equals twelve. What is this math sentence called?"
+    ]
+   ]
+  },
+  {
+   "id": "inequality",
+   "term": "inequality",
+   "forms": [
+    "inequality",
+    "inequalities"
+   ],
+   "rivals": [
+    "equation",
+    "expression",
+    "absolute value"
+   ],
+   "meaning": "What compares amounts using signs like less than?",
+   "statements": [
+    "What compares amounts using signs like less than?",
+    "What can describe a limit on a number?",
+    "Many different numbers can satisfy one what?"
+   ],
+   "teach": [
+    [
+     "What compares amounts using signs like less than?",
+     "Which math sentence uses a less than sign to compare amounts?",
+     "Name the math sentence that compares amounts with signs like less than."
+    ],
+    [
+     "What can describe a limit on a number?",
+     "Which math sentence can set a limit on a number?",
+     "Name the math sentence that can describe a limit on a number."
+    ],
+    [
+     "Many different numbers can satisfy one what?",
+     "What can be satisfied by many different numbers?",
+     "Name the math sentence that many different numbers can make true."
+    ]
+   ],
+   "lessons": [
+    [
+     "A ride says you must be more than 40 inches tall, written h > 40. What is h > 40 called?",
+     "h > 40 uses a greater-than sign, not an equals sign. What is it called?",
+     "What is a math sentence that uses less than or greater than called?"
+    ],
+    [
+     "A kid has less than 5 dollars, written m < 5. What is m < 5 called?",
+     "A math sentence with a less-than sign is called what?",
+     "What do we call a math sentence that says one side is bigger or smaller than the other?"
+    ],
+    [
+     "A bag can hold at most 10 pounds, written w ≤ 10. What is that called?",
+     "w ≤ 10 compares two sides that may not be equal. What is it called?",
+     "What is a statement that compares two amounts using <, >, ≤, or ≥ called?"
+    ],
+    [
+     "An equation uses an equals sign. A math sentence that uses a greater-than sign is called what?",
+     "x = 3 is an equation. x > 3 is called what?",
+     "An expression has no sign between sides. A math sentence with a less-than sign is called what?"
+    ],
+    [
+     "x + 2 = 5 uses an equals sign and is an equation. What is x + 2 > 5, with a greater than sign, called?",
+     "An equation like x + 2 = 5 has an equals sign. What do we call x + 2 > 5, which uses a greater than sign?",
+     "Swap the = in x + 2 = 5 for a > sign. What is x + 2 > 5 called?"
+    ],
+    [
+     "To ride, a kid must be taller than 40 inches: h > 40. h = 40 would be an equation. What is h > 40 called?",
+     "A ride needs kids over 40 inches tall, written h > 40. What is h > 40 called?",
+     "h = 40 is an equation. The ride rule taller than 40 inches is h > 40. What do we call h > 40?"
+    ],
+    [
+     "3 = 3 is an equation. What is 3 < 7, with a less than sign, called?",
+     "An equals sign makes 3 = 3 an equation. What do we call 3 < 7, which uses a less than sign?",
+     "3 = 3 uses an equals sign. 3 < 7 says 3 is less than 7. What is 3 < 7 called?"
+    ]
+   ],
+   "practice": [
+    "What do we call a math sentence using a less than sign?",
+    "Two is less than nine. What kind of math sentence is this?"
+   ],
+   "sealed": [
+    [
+     "Three is less than five. What kind of math sentence is that?",
+     "You must be at least four feet tall to ride. What math sentence shows this limit?"
+    ],
+    [
+     "What can show that a number may not go over ten?",
+     "x is less than five is true for 1, 2, 3 and more. What kind of sentence is it?"
+    ],
+    [
+     "Which math sentence can have lots of numbers that make it true?",
+     "What do we call a math sentence with a greater than sign?"
+    ],
+    [
+     "Which math sentence compares two amounts that are not equal?",
+     "A sign says no more than five people. Which math sentence describes this?"
+    ],
+    [
+     "Which kind of math sentence puts a limit on how big a number can be?",
+     "One, two, and three all make it true. What kind of math sentence could it be?"
+    ],
+    [
+     "What can many numbers satisfy at the same time?",
+     "x is less than ten. What is this math sentence called?"
+    ],
+    [
+     "What uses signs like less than and greater than to compare amounts?",
+     "To say n stays under one hundred, we write what?"
+    ],
+    [
+     "What math sentence can show the most a number is allowed to be?",
+     "Lots of answers make this math sentence true. What is it?"
+    ],
+    [
+     "Which kind of math sentence usually has many solutions, not just one?",
+     "Seven is greater than two is what kind of statement?"
+    ]
+   ]
+  },
+  {
+   "id": "coefficient",
+   "term": "coefficient",
+   "forms": [
+    "coefficient",
+    "coefficients"
+   ],
+   "rivals": [
+    "constant",
+    "exponent",
+    "variable"
+   ],
+   "meaning": "What is a factor that multiplies a variable called?",
+   "statements": [
+    "What is a factor that multiplies a variable called?",
+    "In six times x, what is the six called?",
+    "A lone x has one of these equal to one. What is it?"
+   ],
+   "teach": [
+    [
+     "What is a factor that multiplies a variable called?",
+     "Which number multiplies a variable?",
+     "Name the factor that multiplies a variable."
+    ],
+    [
+     "In six times x, what is the six called?",
+     "Six times x has a six. What is the six to x?",
+     "Name what six is in six times x."
+    ],
+    [
+     "A lone x has one of these equal to one. What is it?",
+     "What is one for a lone x?",
+     "Name what a lone x has that equals one."
+    ]
+   ],
+   "lessons": [
+    [
+     "A kid buys 3 packs of gum, written 3g. What is the 3 in front of g called?",
+     "In 3g, the number multiplying the letter is called what?",
+     "What is the number in front of a letter in algebra called?"
+    ],
+    [
+     "Each ticket costs 5 dollars, so t tickets cost 5t. What is the 5 called?",
+     "In 5t, the number that multiplies t is called what?",
+     "What do we call the number that multiplies a variable?"
+    ],
+    [
+     "In 2x + 7, the 2 is next to the x. What is the 2 called?",
+     "The number stuck to x in 2x is called what?",
+     "What is the number part of a term like 4y called?"
+    ],
+    [
+     "In 2x + 7, the 7 stands alone and is the constant. What is the 2 called?",
+     "The exponent is the small raised number. The number in front of the letter is called what?",
+     "In 6x, x is the variable. What is the 6 called?"
+    ],
+    [
+     "In x with a small 2 up high, the 2 is the exponent. In 2x, what is the 2 in front of x called?",
+     "The raised 2 on x is the exponent. What is the 2 written in front of x, like 2x, called?",
+     "An exponent sits up high on x. What do we call the 2 sitting in front of x in 2x?"
+    ],
+    [
+     "In 5y + 3, the 3 alone is the constant. What is the 5 stuck to y called?",
+     "5y + 3 has a constant of 3. What do we call the 5 that multiplies y?",
+     "The 3 by itself in 5y + 3 is the constant. What is the number 5 in front of y called?"
+    ],
+    [
+     "Each box holds 6 pencils, so b boxes is 6b. The b is the variable. What is 6, the number times b, called?",
+     "b boxes of 6 pencils is 6b. b is the variable. What do we call the 6 in front?",
+     "6b means 6 pencils in each of b boxes. The letter b is the variable. What is the 6 called?"
+    ]
+   ],
+   "practice": [
+    "What do we call the number that multiplies a variable?",
+    "In seven x, what is the seven called?"
+   ],
+   "sealed": [
+    [
+     "A number sits in front of a letter and multiplies it. What is it?",
+     "In three y, what is the three called?"
+    ],
+    [
+     "Nine times n has a nine. What is the nine?",
+     "Just x by itself means one times x. What is the one called?"
+    ],
+    [
+     "When x stands alone, what equals one?",
+     "What do we call the number that a variable is multiplied by?"
+    ],
+    [
+     "Which factor goes with a letter and multiplies it?",
+     "What is two in two x?"
+    ],
+    [
+     "In ten times b, which part is ten?",
+     "A plain y has an unseen 1 in front. What is that 1 called?"
+    ],
+    [
+     "The hidden 1 in front of a lone x is called what?",
+     "The number times a variable in a term is called what?"
+    ],
+    [
+     "What multiplies x in a term like four x?",
+     "Five a has a five in front. Name the five."
+    ],
+    [
+     "What do we call eight in eight times x?",
+     "x alone has what equal to one?"
+    ],
+    [
+     "Which part of a lone n is one, even though we do not write it?",
+     "What name is given to a variable's multiplier?"
+    ]
+   ]
+  },
+  {
+   "id": "constant",
+   "term": "constant",
+   "forms": [
+    "constant",
+    "constants",
+    "constant term"
+   ],
+   "rivals": [
+    "coefficient",
+    "variable",
+    "expression"
+   ],
+   "meaning": "What has a fixed value?",
+   "statements": [
+    "What has a fixed value?",
+    "Which term has no changing letter in it?",
+    "In x plus four, what is the four?"
+   ],
+   "teach": [
+    [
+     "What has a fixed value?",
+     "Which kind of quantity keeps a fixed value?",
+     "Name a quantity whose value is fixed."
+    ],
+    [
+     "Which term has no changing letter in it?",
+     "What do we call a term with no changing letter?",
+     "Name the term that has no letter that changes."
+    ],
+    [
+     "In x plus four, what is the four?",
+     "x plus four has a four. What is the four called?",
+     "Name what four is in x plus four."
+    ]
+   ],
+   "lessons": [
+    [
+     "A taxi costs 3 dollars to start plus 2 dollars a mile: 2m + 3. What is the 3 that never changes called?",
+     "In 2m + 3, the number with no letter is called what?",
+     "What is a number in an expression that does not change called?"
+    ],
+    [
+     "A kid gets 5 dollars a week plus 1 dollar per chore: c + 5. What is the 5 called?",
+     "In c + 5, the plain number with no letter attached is called what?",
+     "What do we call a term that is just a number, with no variable?"
+    ],
+    [
+     "In y = 4x + 9, the 9 stays the same no matter what x is. What is 9 called?",
+     "The number that stands alone in 4x + 9 is called what?",
+     "What is a fixed number in an algebra expression called?"
+    ],
+    [
+     "In 2x + 7, the 2 is the coefficient. What is the 7 called?",
+     "A variable can change. A number that stays the same is called what?",
+     "The coefficient multiplies the letter. The number with no letter is called what?"
+    ]
+   ],
+   "practice": [
+    "What kind of number never changes its value?",
+    "In x plus eight, what is the eight called?"
+   ],
+   "sealed": [
+    [
+     "What do we call a number that never changes?",
+     "A term is just a number with no letter. What is it?"
+    ],
+    [
+     "Which term in an expression has no variable?",
+     "In y plus nine, what is the nine called?"
+    ],
+    [
+     "Two x minus seven has a seven with no letter. What is the seven?",
+     "A value stays the same and cannot change. What is it called?"
+    ],
+    [
+     "Which kind of quantity does not change its value?",
+     "What kind of term is only a number, with no x?"
+    ],
+    [
+     "A term without a variable is called what?",
+     "What is three in n plus three?"
+    ],
+    [
+     "In five a plus two, which part is the two?",
+     "Five is always five. What kind of quantity is it?"
+    ],
+    [
+     "What do we call a quantity that stays fixed?",
+     "Which term holds no letter that can change?"
+    ],
+    [
+     "What term stays put because it has no letter in it?",
+     "What do we call the six in x plus six?"
+    ],
+    [
+     "The one in b plus one has no letter. Name it.",
+     "A fixed value in math is called what?"
+    ]
+   ]
+  },
+  {
+   "id": "slope",
+   "term": "slope",
+   "forms": [
+    "slope",
+    "slopes",
+    "gradient",
+    "steepness"
+   ],
+   "rivals": [
+    "y-intercept",
+    "exponent",
+    "coefficient"
+   ],
+   "meaning": "What describes how steep a line is and which way it goes?",
+   "statements": [
+    "What describes how steep a line is and which way it goes?",
+    "Rise divided by run gives a line's what?",
+    "A flat horizontal line has zero what?"
+   ],
+   "teach": [
+    [
+     "What describes how steep a line is and which way it goes?",
+     "Which number tells how steep a line is and its direction?",
+     "Name what tells how steep a line is and which way it goes."
+    ],
+    [
+     "Rise divided by run gives a line's what?",
+     "What is rise divided by run for a line?",
+     "Name what rise over run tells about a line."
+    ],
+    [
+     "A flat horizontal line has zero what?",
+     "What is zero for a flat horizontal line?",
+     "Name what a flat horizontal line has zero of."
+    ]
+   ],
+   "lessons": [
+    [
+     "A slide goes up 2 feet for every 1 foot across. That up-over number is called what?",
+     "How steep a line is, rise over run, is called what?",
+     "What is the measure of how steep a line is called?"
+    ],
+    [
+     "A ramp rises 1 foot for every 4 feet across. What is 1/4 called for the ramp?",
+     "Rise divided by run for a ramp or line is called what?",
+     "What do we call how much a line goes up for each step to the right?"
+    ],
+    [
+     "In y = 3x + 1, the line goes up 3 for each 1 across. What is the 3 called?",
+     "The number in front of x in y = mx + b tells the line's tilt. What is it called?",
+     "What is the m in y = mx + b called?"
+    ],
+    [
+     "The y-intercept is where a line crosses the y-axis. How steep the line is, is called what?",
+     "In y = 2x + 5, 5 is the y-intercept. What is 2 called?",
+     "The constant moves a line up or down. The number that tilts it is called what?"
+    ],
+    [
+     "In y = 2x + 5, the 5 is the y-intercept, where the line crosses the y axis. What is the 2, how fast it climbs, called?",
+     "The y-intercept of y = 2x + 5 is 5. What do we call the 2, which tells how fast the line goes up?",
+     "y = 2x + 5 crosses the y axis at 5, the y-intercept. What is the 2 that tells how steep the line is called?"
+    ],
+    [
+     "Stairs start 1 foot up; that start is the y-intercept. Each step goes up 2 for 3 across. What is rise over run called?",
+     "The stairs begin 1 foot high, the y-intercept. They climb 2 up for each 3 across. What is 2 over 3 called?",
+     "A staircase starts at the y-intercept, 1 foot. Each step rises 2 and runs 3. What do we call rise over run?"
+    ],
+    [
+     "A line crosses the y axis at 4; that is the y-intercept. It goes up 3 for every 1 to the right. What is the 3 called?",
+     "The y-intercept of a line is 4. The line rises 3 each time it moves 1 right. What is that 3 called?",
+     "A line starts at 4 on the y axis, its y-intercept. It climbs 3 for each step right. What is 3 called?"
+    ]
+   ],
+   "practice": [
+    "What tells how steep a line is?",
+    "What do we call rise divided by run?"
+   ],
+   "sealed": [
+    [
+     "A line climbs up fast. What tells how steep it is?",
+     "A line goes up two for every one across. Two over one is its what?"
+    ],
+    [
+     "Divide the rise by the run. What have you found?",
+     "A level line does not go up at all. What is zero for it?"
+    ],
+    [
+     "Which measure equals zero on a flat, sideways line?",
+     "What tells if a line goes up, goes down, and how sharply?"
+    ],
+    [
+     "Which measure shows how tilted a line is?",
+     "What do you get when you divide how far up by how far across?"
+    ],
+    [
+     "Rise is six and run is three, so this equals two. What is it?",
+     "A horizontal line has no rise. What does it have none of?"
+    ],
+    [
+     "What is zero for the line y equals five?",
+     "What do we call how steep a line is?"
+    ],
+    [
+     "A line goes downhill from left to right. What tells its direction and tilt?",
+     "Which measure of a line is rise over run?"
+    ],
+    [
+     "Up three, over one gives three. What is three for that line?",
+     "A flat road on a graph has what equal to zero?"
+    ],
+    [
+     "Which value is zero for any horizontal line?",
+     "Which number describes the tilt of a line?"
+    ]
+   ]
+  },
+  {
+   "id": "y_intercept",
+   "term": "y-intercept",
+   "forms": [
+    "y-intercept",
+    "y intercept",
+    "intercept",
+    "vertical intercept"
+   ],
+   "rivals": [
+    "slope",
+    "coefficient",
+    "constant"
+   ],
+   "meaning": "Where a graph crosses the vertical axis is called what?",
+   "statements": [
+    "Where a graph crosses the vertical axis is called what?",
+    "At which point is the x value zero on a graph?",
+    "In y equals two times x plus three, what has height three?"
+   ],
+   "teach": [
+    [
+     "Where a graph crosses the vertical axis is called what?",
+     "What is the point where a graph crosses the vertical axis?",
+     "Name the point where a graph crosses the vertical axis."
+    ],
+    [
+     "At which point is the x value zero on a graph?",
+     "What point on a graph has x equal to zero?",
+     "Name the point where x is zero on a graph's line."
+    ],
+    [
+     "In y equals two times x plus three, what has height three?",
+     "y equals two times x plus three. Which point is at height three?",
+     "Name the point at height three for y equals two times x plus three."
+    ]
+   ],
+   "lessons": [
+    [
+     "A kid starts with 5 dollars and saves 2 dollars a week: y = 2x + 5. On the graph, where the line starts at 5 on the y-axis is called what?",
+     "The point where a line crosses the up-and-down axis is called what?",
+     "What is the point where a line crosses the y-axis called?"
+    ],
+    [
+     "A plant is 3 inches tall on day 0, then grows. The 3 inches where the line meets the y-axis is called what?",
+     "Where the growth line touches the y-axis at day 0 is called what?",
+     "What do we call the y value of a line when x is 0?"
+    ],
+    [
+     "In y = 4x + 1, the line crosses the y-axis at 1. What is that spot called?",
+     "The b in y = mx + b is the line's what?",
+     "What is the starting value of a line on the y-axis called?"
+    ],
+    [
+     "The slope is how steep a line is. Where the line crosses the y-axis is called what?",
+     "In y = 2x + 5, 2 is the slope. What is 5 called?",
+     "Slope tilts the line. The point where the line crosses the y-axis is called what?"
+    ]
+   ],
+   "practice": [
+    "What do we call where a graph crosses the vertical axis?",
+    "At which point on a line is x zero?"
+   ],
+   "sealed": [
+    [
+     "A line meets the y-axis at one point. What is that point called?",
+     "Set x to zero, and the line gives this point. What is it?"
+    ],
+    [
+     "Which point on a line has an x value of zero?",
+     "In y equals x plus five, what is at height five?"
+    ],
+    [
+     "For y equals four x plus one, which point has height one?",
+     "Which point shows where a graph cuts the up-and-down axis?"
+    ],
+    [
+     "What do we call where a line hits the vertical axis?",
+     "When x is zero, the graph is at what point?"
+    ],
+    [
+     "What point do you find by putting zero in for x?",
+     "In y equals three x minus two, what sits at height minus two?"
+    ],
+    [
+     "y equals x plus seven crosses up at seven. What is that point called?",
+     "The graph crosses the y-axis at three. What is that crossing point?"
+    ],
+    [
+     "Where does a line touch the y-axis? Name that point.",
+     "Where x equals zero, the line is at its what?"
+    ],
+    [
+     "Zero for x gives which special point of a line?",
+     "The plus three in y equals two x plus three gives which point?"
+    ],
+    [
+     "Which point of y equals five x plus six is at height six?",
+     "What is the crossing point on the vertical axis called?"
+    ]
+   ]
+  }
+ ]
+}

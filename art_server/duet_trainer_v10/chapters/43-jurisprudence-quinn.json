@@ -1,0 +1,1638 @@
+{
+ "title": "MMLU 43: Jurisprudence",
+ "level": "second grade",
+ "concepts": [
+  {
+   "id": "jurisprudence",
+   "term": "jurisprudence",
+   "forms": [
+    "jurisprudence",
+    "philosophy of law",
+    "legal philosophy",
+    "legal theory"
+   ],
+   "rivals": [
+    "natural law",
+    "legal positivism",
+    "legal realism",
+    "interpretation"
+   ],
+   "meaning": "What is the study of the nature and purpose of law called?",
+   "statements": [
+    "What is the study of the nature and purpose of law called?",
+    "Someone asks what makes a rule a law. What kind of thinking is that?",
+    "Thinking about what law is and why it matters is called what?"
+   ],
+   "teach": [
+    [
+     "What is the study of the nature and purpose of law called?",
+     "Which word names studying what law is like and what it is for?",
+     "Name the study of the nature and purpose of law."
+    ],
+    [
+     "Someone asks what makes a rule a law. What kind of thinking is that?",
+     "Asking what turns a rule into a law is an example of what?",
+     "Which study asks what makes a rule count as a law?"
+    ],
+    [
+     "Thinking about what law is and why it matters is called what?",
+     "What do we call thinking about why law matters and what it is?",
+     "Name the thinking about what law is and why it matters."
+    ]
+   ],
+   "lessons": [
+    [
+     "A class talks about big questions: What is a law? Why do we follow laws? What makes a law good? What is studying these questions called?",
+     "Thinkers ask what law really is and why people obey it. What do we call this study?",
+     "What is the study of what law is and how it should work called?"
+    ],
+    [
+     "A college class does not learn one law. It learns about the ideas behind all laws. What is this subject called?",
+     "Students in that class think deeply about the nature of law. What is their subject?",
+     "The study of the ideas and reasons behind laws is called what?"
+    ],
+    [
+     "A wise judge writes a book about what makes rules fair and why we have courts at all. What field is that book in?",
+     "The book is about the big ideas behind law, not one case. What is this field called?",
+     "What do we call deep thinking about the meaning and purpose of law?"
+    ],
+    [
+     "A statute is one written law. The study of what law itself is and why we have it is called what?",
+     "A lawyer uses the law in court. A thinker who studies what law even is works in what field?",
+     "One is a single law. The other is the study of all law's ideas. What is the study called?"
+    ]
+   ],
+   "practice": [
+    "What field studies what law is and what it is for?",
+    "A class wonders what makes a rule a real law. What subject is this?"
+   ],
+   "sealed": [
+    [
+     "What subject looks at the nature of law and its purpose?",
+     "Which study wonders why law matters?"
+    ],
+    [
+     "A thinker asks what law really is. What field is the thinker in?",
+     "What is the name for the study of what law is for?"
+    ],
+    [
+     "What study asks why some rules count as laws?",
+     "Thinking deeply about law and its purpose is called what?"
+    ],
+    [
+     "Which field of study is about the nature of law?",
+     "When you ask what makes a rule into a law, what are you doing?"
+    ],
+    [
+     "Name the field that thinks about why law matters.",
+     "What do we call the big study of law's nature and purpose?"
+    ],
+    [
+     "A student studies the purpose of law. What is that study called?",
+     "What word means the study of law itself, what it is and why?"
+    ],
+    [
+     "Which study tries to say what law is?",
+     "Asking what makes a law a law belongs to which study?"
+    ],
+    [
+     "What study explains the purpose of law?",
+     "Name the subject that asks what law is."
+    ],
+    [
+     "People who think about why we have laws study what?",
+     "What is the study of the meaning and aim of law?"
+    ]
+   ]
+  },
+  {
+   "id": "justice",
+   "term": "justice",
+   "forms": [
+    "justice"
+   ],
+   "rivals": [
+    "impartiality",
+    "rule of law",
+    "sanction",
+    "authority"
+   ],
+   "meaning": "What is the ideal of giving people fair treatment under law?",
+   "statements": [
+    "What is the ideal of giving people fair treatment under law?",
+    "A court hears both sides fairly before it decides. What ideal is it serving?",
+    "What is the aim of treating people as they deserve under law?"
+   ],
+   "teach": [
+    [
+     "What is the ideal of giving people fair treatment under law?",
+     "Which word names the ideal of fair treatment for people under law?",
+     "Name the ideal that people get fair treatment under the law."
+    ],
+    [
+     "A court hears both sides fairly before it decides. What ideal is it serving?",
+     "Before deciding, a judge listens fairly to both sides. What ideal does this show?",
+     "Name the ideal shown when both sides get a fair hearing before a decision."
+    ],
+    [
+     "What is the aim of treating people as they deserve under law?",
+     "Treating people as they deserve under the law is the aim of what?",
+     "Name the aim of giving people what they deserve under law."
+    ]
+   ],
+   "lessons": [
+    [
+     "A kid takes another kid's toy. The teacher makes the kid give it back and say sorry. Setting things fair again is called what?",
+     "The toy goes back to its owner and the wrong is fixed. What do we call this?",
+     "What is it called when people get what is fair and wrongs are set right?"
+    ],
+    [
+     "A court makes a thief pay back the money stolen. What does the court want to bring about?",
+     "The person hurt gets the money back. What is the goal of fairness in law called?",
+     "Fair treatment for everyone under the law is called what?"
+    ],
+    [
+     "People march asking that all kids get the same good schools. What are they asking for?",
+     "The marchers want fairness for every child. What do we call that fairness for all?",
+     "What is the big idea of fairness that laws and courts try to reach?"
+    ],
+    [
+     "Impartiality means not taking sides. The goal of a fair result where wrongs are made right is called what?",
+     "A sanction is a fine or jail time. The fairness a court is trying to reach is called what?",
+     "One is the judge not picking sides. The other is the fair result for all. What is the fair result called?"
+    ]
+   ],
+   "practice": [
+    "What ideal says people should be treated fairly by the law?",
+    "Both sides get a fair hearing in court. What ideal is that?"
+   ],
+   "sealed": [
+    [
+     "Which ideal wants the law to treat everyone fairly?",
+     "People get what they deserve under the law. What ideal is met?"
+    ],
+    [
+     "A judge listens to both sides before deciding. What ideal does the judge follow?",
+     "What do we call fair treatment of people under the law?"
+    ],
+    [
+     "What ideal is served when a case is heard fairly from both sides?",
+     "The law should treat people the way they deserve. Name this aim."
+    ],
+    [
+     "What word names the goal of fairness in law?",
+     "Which ideal is about giving fair treatment under law?"
+    ],
+    [
+     "What ideal asks courts to listen fairly to each side?",
+     "Treating people fairly under law is the ideal of what?"
+    ],
+    [
+     "Name the ideal of people being treated as they deserve by law.",
+     "A fair hearing for both sides shows which ideal?"
+    ],
+    [
+     "What is the name of the ideal of fair treatment in law?",
+     "When the law gives people what they deserve, what is done?"
+    ],
+    [
+     "Which ideal do courts serve by hearing every side fairly?",
+     "What ideal means fair treatment for all under the law?"
+    ],
+    [
+     "Name the goal of treating each person as they deserve under law.",
+     "What do people want when they ask the law to be fair to them?"
+    ]
+   ]
+  },
+  {
+   "id": "rule_of_law",
+   "term": "rule of law",
+   "forms": [
+    "rule of law",
+    "the rule of law"
+   ],
+   "rivals": [
+    "justice",
+    "authority",
+    "impartiality",
+    "statute"
+   ],
+   "meaning": "What idea says everyone must follow the law?",
+   "statements": [
+    "What idea says everyone must follow the law?",
+    "A leader must obey the same law as other people. What idea is that?",
+    "What principle says no one is above the law?"
+   ],
+   "teach": [
+    [
+     "What idea says everyone must follow the law?",
+     "Which idea means that all people have to obey the law?",
+     "Name the idea that every person must follow the law."
+    ],
+    [
+     "A leader must obey the same law as other people. What idea is that?",
+     "Which idea holds a leader to the same law as everyone else?",
+     "Name the idea shown when a leader answers to the same law as others."
+    ],
+    [
+     "What principle says no one is above the law?",
+     "Nobody stands above the law. Which principle is this?",
+     "Name the principle that no person is above the law."
+    ]
+   ],
+   "lessons": [
+    [
+     "In a country, the president gets a speeding ticket and must pay it like anyone else. What idea is this?",
+     "Even the leader has to follow the same laws as everyone. What do we call this idea?",
+     "What is the idea that everyone, even leaders, must follow the law?"
+    ],
+    [
+     "The school principal must follow the same school rules as students. In a country, what is this idea called?",
+     "No one is above the rules, not even the person in charge. What is this idea in law?",
+     "The idea that laws, not powerful people, are in charge is called what?"
+    ],
+    [
+     "A rich person breaks the law and goes to court like anyone else. What idea makes that happen?",
+     "Money does not let you skip the law. What do we call this idea?",
+     "What do we call the principle that the law applies to all people equally?"
+    ],
+    [
+     "Authority is the power to make rules. The idea that even people with power must obey the law is called what?",
+     "A statute is one written law. The idea that nobody is above the law is called what?",
+     "One is power to lead. The other says leaders must obey laws too. What is the second called?"
+    ]
+   ],
+   "practice": [
+    "Which idea means that even the most powerful must obey the law?",
+    "The president has to follow the same laws as you. What idea is that?"
+   ],
+   "sealed": [
+    [
+     "What idea says all people must obey the law?",
+     "Even a king must follow the law. What principle is this?"
+    ],
+    [
+     "Which principle puts nobody above the law?",
+     "What do we call the idea that the law applies to everyone?"
+    ],
+    [
+     "A mayor breaks a law and must face it like anyone else. What idea is at work?",
+     "Name the idea that leaders are not above the law."
+    ],
+    [
+     "What principle says the law is for everyone, leaders too?",
+     "Which idea means that every person has to follow the law?"
+    ],
+    [
+     "The same law covers the leader and the people. What is this idea called?",
+     "What principle keeps anyone from being above the law?"
+    ],
+    [
+     "Name the idea that all people, rich and poor, obey the same law.",
+     "Which idea says a leader has no special pass from the law?"
+    ],
+    [
+     "What is it called when no one stands above the law?",
+     "What idea holds leaders to the same laws as others?"
+    ],
+    [
+     "Name the principle that everyone must obey the law.",
+     "A powerful person cannot ignore the law. What principle says so?"
+    ],
+    [
+     "What idea means the law is in charge of every person?",
+     "What do we call the principle that laws bind everyone equally?"
+    ]
+   ]
+  },
+  {
+   "id": "natural_law",
+   "term": "natural law",
+   "forms": [
+    "natural law",
+    "natural law theory"
+   ],
+   "rivals": [
+    "legal positivism",
+    "legal realism",
+    "jurisprudence",
+    "custom"
+   ],
+   "meaning": "What view says basic ideas of right and wrong guide law?",
+   "statements": [
+    "What view says basic ideas of right and wrong guide law?",
+    "Some rules of justice can be found by human reason. Which view believes this?",
+    "Which theory links law to moral truths in human nature?"
+   ],
+   "teach": [
+    [
+     "What view says basic ideas of right and wrong guide law?",
+     "Which view holds that law is guided by principles of right and wrong?",
+     "Name the view that basic right and wrong should guide the law."
+    ],
+    [
+     "Some rules of justice can be found by human reason. Which view believes this?",
+     "Which view says people can use reason to find rules of justice?",
+     "Name the view that human reason can discover some rules of justice."
+    ],
+    [
+     "Which theory links law to moral truths in human nature?",
+     "What theory ties law to moral truths found in human nature?",
+     "Name the theory that connects law with moral truths in human nature."
+    ]
+   ],
+   "lessons": [
+    [
+     "Some thinkers say \"Do not hurt others\" is a rule built into nature, before any king wrote it down. What idea is this?",
+     "This idea says some rules of right and wrong come from nature and reason, not from people. What is it called?",
+     "What is the idea that some moral rules come from nature and human reason and that real laws should follow them?"
+    ],
+    [
+     "A thinker says a very unfair law is not a true law at all. Which idea about law says this?",
+     "This view says laws must match a deeper moral order to count. What is it called?",
+     "The view that human laws should match built-in moral rules is called what?"
+    ],
+    [
+     "Many people believe it is always wrong to kill an innocent person, in every land and time. Which law idea fits that?",
+     "The idea says some rules are the same for all people everywhere. What do we call it?",
+     "What do we call the belief in moral rules that come from human nature itself?"
+    ],
+    [
+     "Legal positivism says a law counts because lawmakers made it. The idea that a law must also be morally good is called what?",
+     "A statute is written by lawmakers. Rules of right and wrong found in nature and reason are called what?",
+     "One idea ties law to morals. The other keeps them apart. What is the one that ties them together called?"
+    ]
+   ],
+   "practice": [
+    "Which view says laws should follow what is truly right?",
+    "A thinker says good laws come from moral truths in people. What view is that?"
+   ],
+   "sealed": [
+    [
+     "What theory says right and wrong should shape law?",
+     "Which view says our reason can find what is just?"
+    ],
+    [
+     "What view links law to the moral truths of human nature?",
+     "Laws should follow basic rules of right and wrong. Which view says this?"
+    ],
+    [
+     "Which theory says some rules of fairness are found by thinking?",
+     "Name the view that law rests on moral truths."
+    ],
+    [
+     "What view says human nature holds moral truths for law?",
+     "Which theory says reason can show us rules of justice?"
+    ],
+    [
+     "What is the view that law should match right and wrong?",
+     "A philosopher says good law comes from human nature. Which theory is this?"
+    ],
+    [
+     "Name the theory that people can reason out some rules of justice.",
+     "Which view says basic moral principles guide law?"
+    ],
+    [
+     "What theory connects good law to moral truth?",
+     "Name the view that right and wrong guide the making of law."
+    ],
+    [
+     "What view says some just rules are found by careful thinking?",
+     "Which theory finds the roots of law in human nature?"
+    ],
+    [
+     "What do we call the view that law should follow moral truths?",
+     "Name the view that reason can find what fair laws should be."
+    ]
+   ]
+  },
+  {
+   "id": "legal_positivism",
+   "term": "legal positivism",
+   "forms": [
+    "legal positivism",
+    "positivism",
+    "positivist"
+   ],
+   "rivals": [
+    "natural law",
+    "legal realism",
+    "jurisprudence"
+   ],
+   "meaning": "What view says a law is valid because of its social sources?",
+   "statements": [
+    "What view says a law is valid because of its social sources?",
+    "Which view says an unfair rule can still be a valid law?",
+    "Which theory separates what law is from what law should be?"
+   ],
+   "teach": [
+    [
+     "What view says a law is valid because of its social sources?",
+     "Which view holds that legal validity comes from social sources?",
+     "Name the view that whether a law counts depends on social sources."
+    ],
+    [
+     "Which view says an unfair rule can still be a valid law?",
+     "A rule is unfair but still legally valid. Which view accepts this?",
+     "Name the view that a law can be valid even when it is unfair."
+    ],
+    [
+     "Which theory separates what law is from what law should be?",
+     "What theory keeps what the law is apart from what it ought to be?",
+     "Name the theory that splits what law is from what it should be."
+    ]
+   ],
+   "lessons": [
+    [
+     "A thinker says, \"A law is a law because the proper lawmakers made it, good or bad.\" Which idea about law is this?",
+     "This idea says a rule counts as law because of where it came from, not because it is fair. What is it called?",
+     "What is the idea that law is whatever the proper lawmakers have made, separate from morals?"
+    ],
+    [
+     "Someone says, \"An unfair law is still a law. We may want to change it, but it is still law.\" What idea is that?",
+     "This view keeps the question \"Is it law?\" apart from \"Is it good?\" What is it called?",
+     "The view that law and morals are separate questions is called what?"
+    ],
+    [
+     "A thinker says to find the law, look at what the lawmakers passed, not at what feels right. Which idea is this?",
+     "This idea says law comes from people in power making rules. What is the idea called?",
+     "What do we call the theory that law is made by humans and need not be moral?"
+    ],
+    [
+     "Natural law says unfair laws are not true laws. The idea that a law is still law if properly made, fair or not, is called what?",
+     "Legal realism looks at what judges do. The idea that law is what proper lawmakers made is called what?",
+     "One view says laws need to be morally good. The other says they just need proper lawmakers. What is the second?"
+    ]
+   ],
+   "practice": [
+    "Which view says a law counts because society made it, not because it is good?",
+    "A thinker says an unfair law is still a law. What view is that?"
+   ],
+   "sealed": [
+    [
+     "What view says laws get their force from social sources?",
+     "Which theory says an unjust rule can still be law?"
+    ],
+    [
+     "Which view separates what the law is from what it ought to be?",
+     "A law counts if the right people made it, even if it is unfair. Which view says this?"
+    ],
+    [
+     "Name the view that legal validity comes from society.",
+     "What theory says unfair laws can still be valid laws?"
+    ],
+    [
+     "What do we call the view that social sources make a law valid?",
+     "Which view says being fair is not what makes something law?"
+    ],
+    [
+     "Name the theory that the law is one thing and the ideal law is another.",
+     "Where a law comes from in society decides if it is valid. Which view is this?"
+    ],
+    [
+     "What view says even a bad rule can be a real law?",
+     "Which theory treats what law is apart from what it should be?"
+    ],
+    [
+     "Name the view that a rule's source in society makes it law.",
+     "An unfair rule passed the proper way is still law. What view holds this?"
+    ],
+    [
+     "What theory looks at where laws come from, not whether they are good?",
+     "Which view studies law as it is, not as it should be?"
+    ],
+    [
+     "Name the view that an unfair rule may still be legally valid.",
+     "Which view says society, not goodness, makes a rule into law?"
+    ]
+   ]
+  },
+  {
+   "id": "legal_realism",
+   "term": "legal realism",
+   "forms": [
+    "legal realism",
+    "realism",
+    "realist"
+   ],
+   "rivals": [
+    "legal positivism",
+    "natural law",
+    "precedent",
+    "common law"
+   ],
+   "meaning": "What study looks at how law works in actual court decisions?",
+   "statements": [
+    "What study looks at how law works in actual court decisions?",
+    "Someone studies what judges really do, not just the written rules. What view is that?",
+    "Which view of law focuses on what happens in practice?"
+   ],
+   "teach": [
+    [
+     "What study looks at how law works in actual court decisions?",
+     "Which study watches how law works when courts really decide cases?",
+     "Name the study of how law works in real court decisions."
+    ],
+    [
+     "Someone studies what judges really do, not just the written rules. What view is that?",
+     "Which view looks past written rules to what judges actually do?",
+     "Name the view that studies what judges truly do beyond the written rules."
+    ],
+    [
+     "Which view of law focuses on what happens in practice?",
+     "What view of law cares about what really happens in practice?",
+     "Name the view of law that looks at practice, not just books."
+    ]
+   ],
+   "lessons": [
+    [
+     "A thinker says, \"To know the law, watch what judges really decide in real cases.\" Which idea is this?",
+     "This idea looks at real court choices, not just the words in law books. What is it called?",
+     "What is the idea that law is really what judges actually do in real cases?"
+    ],
+    [
+     "A thinker notices judges' moods, lives and beliefs shape how they rule. Which idea about law points this out?",
+     "This view says real-life things, not just rules, affect judges' decisions. What is it called?",
+     "The view that real-world forces shape how judges decide is called what?"
+    ],
+    [
+     "Someone says the written rules matter less than how courts really use them. Which idea about law is that?",
+     "This idea cares about law in action, not law on paper. What do we call it?",
+     "What do we call the theory that studies how courts really decide cases?"
+    ],
+    [
+     "Legal positivism looks at what lawmakers wrote. The idea that looks at what judges really do is called what?",
+     "Natural law looks at moral rules. The idea that law is what courts actually decide is called what?",
+     "One focuses on rules on paper. The other on real court choices. What is the second called?"
+    ]
+   ],
+   "practice": [
+    "Which view studies how judges actually decide cases?",
+    "A scholar studies real court decisions to see how law works. What view is that?"
+   ],
+   "sealed": [
+    [
+     "What view says to watch what courts actually decide?",
+     "Which study looks beyond rules on paper to what judges do?"
+    ],
+    [
+     "What view of law focuses on real practice?",
+     "How does law work in actual courtrooms? Which study asks this?"
+    ],
+    [
+     "Name the view that cares about what judges really do.",
+     "Which view says law is what happens in real court decisions?"
+    ],
+    [
+     "What study looks at law in action, in real cases?",
+     "What do we call the view that studies law in practice?"
+    ],
+    [
+     "Which view looks at real decisions instead of just written rules?",
+     "A researcher tracks how judges truly rule. What view is the researcher using?"
+    ],
+    [
+     "Name the study of law as it works in actual courts.",
+     "What view says written rules do not tell the whole story of law?"
+    ],
+    [
+     "Which view of law looks at actual court decisions?",
+     "Name the view that law should be studied by what happens in practice."
+    ],
+    [
+     "What study asks what judges really do with the rules?",
+     "Which view looks at how courts really behave?"
+    ],
+    [
+     "What view studies the practice of law rather than its written words?",
+     "Name the view of law that looks at real outcomes in court."
+    ]
+   ]
+  },
+  {
+   "id": "precedent",
+   "term": "precedent",
+   "forms": [
+    "precedent",
+    "precedents",
+    "legal precedent",
+    "case precedent"
+   ],
+   "rivals": [
+    "common law",
+    "statute",
+    "custom",
+    "interpretation"
+   ],
+   "meaning": "What is a past decision that guides a later case called?",
+   "statements": [
+    "What is a past decision that guides a later case called?",
+    "An old court ruling is used in a similar new dispute. What is the old ruling?",
+    "What do we call a decision that serves as a legal example?"
+   ],
+   "teach": [
+    [
+     "What is a past decision that guides a later case called?",
+     "Which word names an earlier decision used to guide a new case?",
+     "Name a past decision that is used to guide a later case."
+    ],
+    [
+     "An old court ruling is used in a similar new dispute. What is the old ruling?",
+     "A court uses an old ruling to settle a similar new dispute. What is the old ruling called?",
+     "Name an old ruling that is used again in a similar new dispute."
+    ],
+    [
+     "What do we call a decision that serves as a legal example?",
+     "Which word names a court decision that acts as a legal example?",
+     "Name a decision that becomes an example in law."
+    ]
+   ],
+   "lessons": [
+    [
+     "Last year a court decided a dog owner must pay when the dog bites. This year a judge uses that old decision for a new dog case. What is the old decision called?",
+     "The judge follows the earlier ruling in a similar case. What is that earlier ruling called?",
+     "What is an earlier court decision that guides judges in similar later cases?"
+    ],
+    [
+     "A teacher says, \"Last time someone did this, they lost recess, so this time it is the same.\" In courts, what is the earlier choice called?",
+     "Courts look back at what was decided before in the same kind of case. What is that past case called?",
+     "A past ruling that judges follow in similar cases is called what?"
+    ],
+    [
+     "A lawyer tells the judge, \"In a case just like this, ten years ago, the court ruled for the renter.\" What is the lawyer pointing to?",
+     "The old case is used as a guide for the new one. What do we call it?",
+     "What do we call a past decision used as a model for future cases?"
+    ],
+    [
+     "A statute is a law written by lawmakers. An earlier court decision that guides later cases is called what?",
+     "Common law is the whole body of judges' decisions. One earlier decision that guides a new case is called what?",
+     "One is written by lawmakers. The other is a judge's old decision followed again. What is the old decision called?"
+    ]
+   ],
+   "practice": [
+    "A judge looks back at an earlier case to decide a new one. What is the earlier decision called?",
+    "What is an earlier court decision that later cases follow?"
+   ],
+   "sealed": [
+    [
+     "What is an older ruling that helps decide a new case?",
+     "A court follows a decision from years ago. What is that old decision?"
+    ],
+    [
+     "Which word means a ruling that sets an example for later cases?",
+     "What guides judges when a new case is like an old one?"
+    ],
+    [
+     "Name an earlier decision that courts follow later.",
+     "A lawyer points to an old case like this one. What is the lawyer pointing to?"
+    ],
+    [
+     "What is a past ruling that serves as an example for later judges?",
+     "Which word names an old decision used for a similar case?"
+    ],
+    [
+     "A new dispute is settled using an old ruling. What is the old ruling?",
+     "Name a court decision that later courts use as an example."
+    ],
+    [
+     "What do judges call an earlier case that guides them?",
+     "Which kind of decision is followed in later similar cases?"
+    ],
+    [
+     "A ruling from last year guides a case today. What is that ruling?",
+     "What is a legal example set by an earlier decision?"
+    ],
+    [
+     "Name a past ruling that helps settle a new, similar dispute.",
+     "What do we call an earlier ruling that shows how to decide?"
+    ],
+    [
+     "Which word names a decision that later cases look back to?",
+     "An old judgment is used as a guide in a matching case. What is it?"
+    ]
+   ]
+  },
+  {
+   "id": "statute",
+   "term": "statute",
+   "forms": [
+    "statute",
+    "statutes",
+    "statutory law"
+   ],
+   "rivals": [
+    "common law",
+    "custom",
+    "precedent"
+   ],
+   "meaning": "What is a written law passed by a lawmaking body called?",
+   "statements": [
+    "What is a written law passed by a lawmaking body called?",
+    "A state legislature passes a law. What is that law called?",
+    "What is an act made into law by elected lawmakers?"
+   ],
+   "teach": [
+    [
+     "What is a written law passed by a lawmaking body called?",
+     "Which word names a written law made by a group of lawmakers?",
+     "Name a written law that a lawmaking body passes."
+    ],
+    [
+     "A state legislature passes a law. What is that law called?",
+     "Which word names a law that a state legislature passed?",
+     "Name the kind of law a state legislature passes."
+    ],
+    [
+     "What is an act made into law by elected lawmakers?",
+     "Elected lawmakers turn an act into law. What is it called?",
+     "Name an act that elected lawmakers have made into law."
+    ]
+   ],
+   "lessons": [
+    [
+     "Lawmakers vote and pass a written law that says kids must wear bike helmets. What is that written law called?",
+     "The helmet law was written and voted on by lawmakers. What do we call it?",
+     "What is a written law passed by lawmakers called?"
+    ],
+    [
+     "Congress votes on a new law about clean water and it is written down. What is that law called?",
+     "The clean water law came from lawmakers, not from a judge. What kind of law is it?",
+     "A law made by a lawmaking body and written in the law books is called what?"
+    ],
+    [
+     "The town council writes a law that dogs must be on leashes in the park. What is that written law?",
+     "The leash rule was voted on by the town's lawmakers. What do we call it?",
+     "What do we call a law that lawmakers write and pass?"
+    ],
+    [
+     "A precedent comes from a judge's decision. A law written and passed by lawmakers is called what?",
+     "Custom grows from what people have always done. A law voted on and written down by lawmakers is called what?",
+     "One comes from court cases. The other comes from lawmakers voting. What is the voted law called?"
+    ]
+   ],
+   "practice": [
+    "What do we call a law that lawmakers write down and vote to pass?",
+    "Congress passes a written law. What is that law called?"
+   ],
+   "sealed": [
+    [
+     "What is a law written and passed by lawmakers?",
+     "Which word means a law that a legislature has passed?"
+    ],
+    [
+     "Lawmakers vote and a written law is made. What is it called?",
+     "What do we call a written law from a lawmaking body?"
+    ],
+    [
+     "A new law is passed by the state lawmakers. What is it?",
+     "Name a written law made by elected lawmakers."
+    ],
+    [
+     "What is the name for a law passed by a legislature?",
+     "Which kind of law is written down and passed by lawmakers?"
+    ],
+    [
+     "Elected lawmakers pass an act. What does it become?",
+     "What kind of law does a legislature write?"
+    ],
+    [
+     "Name a law passed by a body of lawmakers.",
+     "A written rule passed by Congress is called what?"
+    ],
+    [
+     "Which word names an act passed into law by lawmakers?",
+     "What is a written law that elected officials passed?"
+    ],
+    [
+     "Name the written law a state legislature makes.",
+     "Lawmakers meet and pass a written law. What do we call it?"
+    ],
+    [
+     "What is the word for an act of a lawmaking body?",
+     "Which word names a law that people elected to make laws have passed?"
+    ]
+   ]
+  },
+  {
+   "id": "custom",
+   "term": "custom",
+   "forms": [
+    "custom",
+    "customs",
+    "customary law",
+    "tradition",
+    "traditions"
+   ],
+   "rivals": [
+    "statute",
+    "common law",
+    "precedent"
+   ],
+   "meaning": "What is a lasting practice that people accept as a rule?",
+   "statements": [
+    "What is a lasting practice that people accept as a rule?",
+    "A community treats an old shared practice as binding. What is that practice?",
+    "What rule grows from behavior people repeat and share?"
+   ],
+   "teach": [
+    [
+     "What is a lasting practice that people accept as a rule?",
+     "Which word names a long-lasting practice taken as a rule?",
+     "Name a practice that lasts and is accepted as a rule."
+    ],
+    [
+     "A community treats an old shared practice as binding. What is that practice?",
+     "Which word names an old shared practice a community treats as binding?",
+     "Name an old practice that a community holds everyone to."
+    ],
+    [
+     "What rule grows from behavior people repeat and share?",
+     "Which word names a rule that grows out of repeated shared behavior?",
+     "Name a rule that comes from things people keep doing together."
+    ]
+   ],
+   "lessons": [
+    [
+     "In a village, people have always let the oldest person speak first at meetings. No one wrote it down, but all follow it. What is this called?",
+     "This old practice is followed because it has been done for a very long time. What do we call it?",
+     "What is a way of doing things that people have followed for a long time, which can become a rule?"
+    ],
+    [
+     "Farmers in a valley have always shared the river water in turns. Over time this became an accepted rule. What is it called?",
+     "The water sharing was never voted on, but everyone accepts it. What is that kind of rule called?",
+     "A long-held practice that a community treats as a rule is called what?"
+    ],
+    [
+     "People in a town always line up in order at the well. It came from long habit, not a written law. What is this called?",
+     "The lining up is a rule because people have always done it. What do we call it?",
+     "What do we call an old shared practice that people treat as binding?"
+    ],
+    [
+     "A statute is written by lawmakers. A rule that grows from what people have always done is called what?",
+     "Precedent comes from old court cases. A practice followed for ages by a community is called what?",
+     "One is voted on and written. The other grows from long habit. What is the second called?"
+    ]
+   ],
+   "practice": [
+    "People in a town have always done something, and now it is a rule. What is it?",
+    "What is a habit of a community that people treat as a rule?"
+   ],
+   "sealed": [
+    [
+     "What is an old shared way of doing things that acts as a rule?",
+     "A practice has lasted so long that people follow it as a rule. What is it?"
+    ],
+    [
+     "Which word names a rule that grew from habits people share?",
+     "What do we call a practice a community treats as binding?"
+    ],
+    [
+     "Name a long-held practice that people accept as a rule.",
+     "A village has always shared water one way, and all must follow it. What is that?"
+    ],
+    [
+     "What rule comes from people doing the same thing again and again?",
+     "Which word means a lasting practice that became a rule?"
+    ],
+    [
+     "What is a shared habit that a group must follow?",
+     "Name a rule that grew from repeated behavior in a group."
+    ],
+    [
+     "An old practice binds the whole community. What is it called?",
+     "Which word names a practice that people have kept for a long time as a rule?"
+    ],
+    [
+     "What kind of rule grows from what people keep doing together?",
+     "What do we call an accepted practice that has lasted a long time?"
+    ],
+    [
+     "Name a binding practice that a community has shared for years.",
+     "Repeated shared behavior can grow into which kind of rule?"
+    ],
+    [
+     "What is a practice that people in a group treat as a must?",
+     "Which word means a rule made by long habit, not by lawmakers?"
+    ]
+   ]
+  },
+  {
+   "id": "common_law",
+   "term": "common law",
+   "forms": [
+    "common law",
+    "case law",
+    "judge-made law"
+   ],
+   "rivals": [
+    "statute",
+    "precedent",
+    "custom"
+   ],
+   "meaning": "What law is developed through court decisions?",
+   "statements": [
+    "What law is developed through court decisions?",
+    "Judges shape a rule across many similar cases. What kind of law is that?",
+    "What do we call legal rules built from past rulings?"
+   ],
+   "teach": [
+    [
+     "What law is developed through court decisions?",
+     "Which kind of law grows out of court decisions?",
+     "Name the law that courts develop through their decisions."
+    ],
+    [
+     "Judges shape a rule across many similar cases. What kind of law is that?",
+     "Which kind of law is shaped by judges over many similar cases?",
+     "Name the law that judges shape across many cases that are alike."
+    ],
+    [
+     "What do we call legal rules built from past rulings?",
+     "Which kind of law is built out of past rulings?",
+     "Name the body of legal rules made from past rulings."
+    ]
+   ],
+   "lessons": [
+    [
+     "In England, judges decided cases for hundreds of years, and their decisions became the law. What is this kind of law called?",
+     "These laws were not voted on. They grew from judges' rulings over time. What do we call them?",
+     "What is law that is built from court decisions over time called?"
+    ],
+    [
+     "Many rules about contracts in the United States came from old court cases, not from lawmakers. What kind of law is that?",
+     "The rules grew up case by case in the courts. What is this body of law called?",
+     "A system of law made from judges' past decisions is called what?"
+    ],
+    [
+     "A judge decides a new kind of case. Later judges follow it, and it becomes part of the law. What system is this?",
+     "Law that grows by judges following earlier rulings is called what?",
+     "What do we call the law that comes from courts, not from written statutes?"
+    ],
+    [
+     "A statute is written by lawmakers. The body of law built from judges' decisions is called what?",
+     "A precedent is one old case. The whole system of law made by judges over time is called what?",
+     "One comes from lawmakers voting. The other grows from court rulings. What is the second called?"
+    ]
+   ],
+   "practice": [
+    "What kind of law is made by judges instead of lawmakers?",
+    "Rules grow from many court rulings over time. What kind of law is that?"
+   ],
+   "sealed": [
+    [
+     "Which kind of law comes from court decisions over time?",
+     "What law did judges build case by case?"
+    ],
+    [
+     "Many court rulings add up to a body of law. What is it called?",
+     "What kind of law is shaped by judges, not written by lawmakers?"
+    ],
+    [
+     "Name the law built from past court rulings.",
+     "Which kind of law grows as courts decide more cases?"
+    ],
+    [
+     "What do we call law that develops through rulings in court?",
+     "Judges decide many similar cases, and a rule forms. What kind of law is it?"
+    ],
+    [
+     "Which law is built from what courts decided before?",
+     "Name the kind of law that comes from judges' rulings."
+    ],
+    [
+     "What is law made from many court decisions called?",
+     "Which kind of law do courts develop by deciding cases?"
+    ],
+    [
+     "Legal rules that come from earlier rulings make up what?",
+     "Name the law shaped over time by many judges."
+    ],
+    [
+     "What kind of law is not passed by a legislature but grows in the courts?",
+     "Which body of law is made of past rulings?"
+    ],
+    [
+     "What law forms when judges keep deciding similar cases the same way?",
+     "Name the law that judges develop through their decisions."
+    ]
+   ]
+  },
+  {
+   "id": "legal_right",
+   "term": "legal right",
+   "forms": [
+    "legal right",
+    "legal rights",
+    "right",
+    "rights"
+   ],
+   "rivals": [
+    "legal duty",
+    "authority",
+    "justice"
+   ],
+   "meaning": "What is a claim or freedom that the law protects?",
+   "statements": [
+    "What is a claim or freedom that the law protects?",
+    "A legal rule protects a person's freedom. What does the person have?",
+    "What is something the law says a person is entitled to?"
+   ],
+   "teach": [
+    [
+     "What is a claim or freedom that the law protects?",
+     "Which term names a freedom or claim protected by law?",
+     "Name a claim or freedom that has the law's protection."
+    ],
+    [
+     "A legal rule protects a person's freedom. What does the person have?",
+     "What do we call a person's freedom that a legal rule protects?",
+     "Name the freedom a person has when a legal rule protects it."
+    ],
+    [
+     "What is something the law says a person is entitled to?",
+     "The law says a person is entitled to something. What is that called?",
+     "Name what the law says a person is entitled to have."
+    ]
+   ],
+   "lessons": [
+    [
+     "The law says every child may go to a free public school. What does the law give each child?",
+     "Going to school is something the law protects for every child. What is that called?",
+     "What is something the law says you are allowed to have or do called?"
+    ],
+    [
+     "The law says you may say what you think without being jailed for it. What is this freedom called in law?",
+     "The courts will protect your freedom to speak. What do we call a freedom the law protects?",
+     "A freedom or claim that the law protects is called what?"
+    ],
+    [
+     "When you buy a broken toy, the law lets you get your money back. What does the law give you?",
+     "The law backs your claim to a refund. What is that claim called?",
+     "What do we call a claim that courts will back up?"
+    ],
+    [
+     "A legal duty is something you must do. Something the law says you may have or do is called what?",
+     "A sanction is a fine for breaking a law. A freedom the law protects for you is called what?",
+     "One is a must. The other is a may. What is the may called?"
+    ]
+   ],
+   "practice": [
+    "The law protects your freedom to speak. What do you have?",
+    "What do we call a freedom that the law guards for a person?"
+   ],
+   "sealed": [
+    [
+     "What is a freedom the law protects for you?",
+     "The law says you are entitled to something. What is it?"
+    ],
+    [
+     "Which term names a claim the law will protect?",
+     "You may vote, and the law protects that. What is voting for you?"
+    ],
+    [
+     "Name a freedom that a legal rule protects.",
+     "What do we call something a person is entitled to by law?"
+    ],
+    [
+     "Which term means a protected claim under law?",
+     "What does a person have when the law guards their freedom?"
+    ],
+    [
+     "Name a claim that the law backs up.",
+     "A law protects people's freedom to pray. What is that freedom?"
+    ],
+    [
+     "What is a person entitled to by law called?",
+     "Which term names a freedom that the law will defend?"
+    ],
+    [
+     "The law protects your claim to your own house. What do you hold?",
+     "Name what the law says a person may have or do."
+    ],
+    [
+     "What is the term for a legally protected freedom?",
+     "Which term names an entitlement given by law?"
+    ],
+    [
+     "What do we call a freedom a court will protect?",
+     "Name something the law promises a person is entitled to."
+    ]
+   ]
+  },
+  {
+   "id": "legal_duty",
+   "term": "legal duty",
+   "forms": [
+    "legal duty",
+    "legal duties",
+    "duty",
+    "duties",
+    "obligation",
+    "obligations",
+    "legal obligation"
+   ],
+   "rivals": [
+    "legal right",
+    "sanction",
+    "authority"
+   ],
+   "meaning": "What is an action or restraint required under law?",
+   "statements": [
+    "What is an action or restraint required under law?",
+    "A person must follow a lawful court order. What does the person have?",
+    "What is something a person is legally required to do or avoid?"
+   ],
+   "teach": [
+    [
+     "What is an action or restraint required under law?",
+     "Which term names something the law requires you to do or hold back from?",
+     "Name an action or restraint that the law requires."
+    ],
+    [
+     "A person must follow a lawful court order. What does the person have?",
+     "Having to obey a lawful court order is an example of what?",
+     "Name what a person has when they must follow a lawful court order."
+    ],
+    [
+     "What is something a person is legally required to do or avoid?",
+     "Which term names what the law requires a person to do or not do?",
+     "Name something the law says a person must do or must avoid."
+    ]
+   ],
+   "lessons": [
+    [
+     "The law says parents must send their children to school. What is that must-do called?",
+     "Parents have to do this by law. What do we call something the law requires you to do?",
+     "What is something the law says you must do called?"
+    ],
+    [
+     "The law says drivers must stop at red lights. What is stopping at red lights for drivers?",
+     "Drivers are required by law to stop. What do we call that requirement?",
+     "A thing the law makes a person do is called what?"
+    ],
+    [
+     "The law says people must pay their taxes. What is paying taxes called in law?",
+     "If you do not pay, you break the law. What is a must-do like this called?",
+     "What do we call a must-do set by law?"
+    ],
+    [
+     "Going to the library is your free choice. Paying your taxes is required by law. What is the required one called?",
+     "A sanction is what you get for breaking a law. The thing the law requires you to do in the first place is called what?",
+     "Voting is allowed for grown-ups. Stopping at a red light is required of every driver. What is the required thing called in law?"
+    ]
+   ],
+   "practice": [
+    "The law says you must stop at a red light. What do you have?",
+    "What do we call something the law requires you to do?"
+   ],
+   "sealed": [
+    [
+     "What is a thing the law says you must do?",
+     "A court orders a person to pay, and they must obey. What do they have?"
+    ],
+    [
+     "Which term names what you are legally required to avoid?",
+     "Drivers must stop for school buses by law. What is this for drivers?"
+    ],
+    [
+     "Name a requirement the law puts on a person.",
+     "What do we call an action required by law?"
+    ],
+    [
+     "Which term means a restraint that the law requires?",
+     "A lawful order tells someone to stay away. What does that person now have?"
+    ],
+    [
+     "Name what someone must do because the law requires it.",
+     "What is it called when the law makes you hold back from an action?"
+    ],
+    [
+     "Which term names a must under law?",
+     "Parents must send their kids to school by law. What do parents have?"
+    ],
+    [
+     "What do we call a requirement to obey a lawful court order?",
+     "Name something a person is required by law to avoid."
+    ],
+    [
+     "What is the term for a required action under law?",
+     "Which term names the law telling a person what they must do?"
+    ],
+    [
+     "What does a person have when the law requires them to act?",
+     "Name a required act or restraint set by law."
+    ]
+   ]
+  },
+  {
+   "id": "authority",
+   "term": "authority",
+   "forms": [
+    "authority",
+    "authorities",
+    "legal authority"
+   ],
+   "rivals": [
+    "sanction",
+    "legal right",
+    "rule of law"
+   ],
+   "meaning": "What is the recognized power to make decisions called?",
+   "statements": [
+    "What is the recognized power to make decisions called?",
+    "A judge has lawful power to issue an order. What does the judge have?",
+    "What is the power granted to an official to act?"
+   ],
+   "teach": [
+    [
+     "What is the recognized power to make decisions called?",
+     "Which word names power to make decisions that others recognize?",
+     "Name the recognized power to make decisions."
+    ],
+    [
+     "A judge has lawful power to issue an order. What does the judge have?",
+     "Which word names a judge's lawful power to give an order?",
+     "Name the lawful power a judge uses to issue an order."
+    ],
+    [
+     "What is the power granted to an official to act?",
+     "An official is granted power to act. What is that power called?",
+     "Name the power that is given to an official so they can act."
+    ]
+   ],
+   "lessons": [
+    [
+     "A police officer can tell drivers to stop because the law gives the officer that power. What is that rightful power called?",
+     "People listen to the officer because the officer's power is lawful. What do we call this?",
+     "What is the rightful power to make or enforce rules called?"
+    ],
+    [
+     "A judge can order someone to pay a fine, and people accept it. What does the judge have?",
+     "The judge's power is accepted as lawful. What is this called?",
+     "Lawful power that people accept is called what?"
+    ],
+    [
+     "Only the town council can make town laws. What does the council have that others do not?",
+     "The council's right to make laws is called what?",
+     "What do we call the accepted power to give orders or make laws?"
+    ],
+    [
+     "A legal duty is a must-do. The rightful power to make people follow rules is called what?",
+     "Justice is fairness. The power that is lawfully held to make and enforce rules is called what?",
+     "One is a must for citizens. The other is a power held by officials. What is the power called?"
+    ]
+   ],
+   "practice": [
+    "A police officer has the power to direct traffic. What does the officer have?",
+    "What do we call power that people agree someone has to decide?"
+   ],
+   "sealed": [
+    [
+     "What is accepted power to make decisions?",
+     "A judge can lawfully order a person to appear. What does the judge have?"
+    ],
+    [
+     "Which word means power given to an official?",
+     "A principal may make rules for the school. What does the principal have?"
+    ],
+    [
+     "Name the recognized power to decide things.",
+     "What do we call an official's lawful power to act?"
+    ],
+    [
+     "Which word names the power to issue lawful orders?",
+     "What does a person need to make decisions others must accept?"
+    ],
+    [
+     "Name the power given to someone in office.",
+     "A mayor has the power to sign city orders. What does the mayor have?"
+    ],
+    [
+     "What is the word for recognized power to decide?",
+     "Which word names the power a judge uses to give orders?"
+    ],
+    [
+     "Officials are granted power to act. What is that power?",
+     "Name the lawful power to make a decision."
+    ],
+    [
+     "What do we call power that others accept as rightful?",
+     "Which word means the power to give orders that count?"
+    ],
+    [
+     "A court has power to decide the case. What does it have?",
+     "Name the power an official is given to make choices."
+    ]
+   ]
+  },
+  {
+   "id": "sanction",
+   "term": "sanction",
+   "forms": [
+    "sanction",
+    "sanctions",
+    "penalty",
+    "penalties",
+    "punishment"
+   ],
+   "rivals": [
+    "legal duty",
+    "authority",
+    "rule of law"
+   ],
+   "meaning": "What is a consequence imposed for breaking a rule?",
+   "statements": [
+    "What is a consequence imposed for breaking a rule?",
+    "Someone ignores a court order and must pay a fine. What is the fine?",
+    "What is an official consequence used to enforce a rule?"
+   ],
+   "teach": [
+    [
+     "What is a consequence imposed for breaking a rule?",
+     "Which word names a consequence given for breaking a rule?",
+     "Name a consequence that is imposed when a rule is broken."
+    ],
+    [
+     "Someone ignores a court order and must pay a fine. What is the fine?",
+     "Which word names a fine for ignoring a court order?",
+     "Name what a fine for ignoring a court order is an example of."
+    ],
+    [
+     "What is an official consequence used to enforce a rule?",
+     "Which word names an official consequence that makes people obey a rule?",
+     "Name an official consequence used to make a rule stick."
+    ]
+   ],
+   "lessons": [
+    [
+     "A driver who speeds must pay a $100 fine. What is the fine for breaking the law called?",
+     "The fine is what happens when the law is broken. What do we call this?",
+     "What is a fine, jail time or other result given for breaking a law called?"
+    ],
+    [
+     "A store that sells unsafe toys is fined and must close for a month. What are these called?",
+     "The closing and the fine are what the store gets for breaking the rules. What do we call them?",
+     "A cost or result put on someone for breaking a rule is called what?"
+    ],
+    [
+     "A player who breaks game rules must sit out the next two games. In law, what is this kind of result called?",
+     "Sitting out is the cost of breaking the rule. What is that called?",
+     "What do we call the consequence for disobeying a law?"
+    ],
+    [
+     "A legal duty is what you must do. What happens to you if you fail to do it, like a fine, is called what?",
+     "A statute is the written law. The fine or jail for breaking it is called what?",
+     "One is the rule. The other is what you get for breaking it. What is the second called?"
+    ]
+   ],
+   "practice": [
+    "A person breaks a rule and must pay money. What is that consequence?",
+    "What do we call a consequence given for disobeying a rule?"
+   ],
+   "sealed": [
+    [
+     "What is given to someone for breaking a rule?",
+     "A court makes a person pay for ignoring its order. What is that called?"
+    ],
+    [
+     "Which word means an official consequence for a broken rule?",
+     "What helps enforce a rule by making breaking it costly?"
+    ],
+    [
+     "Name the consequence for breaking a rule.",
+     "A fine is given for ignoring a judge's order. What is it?"
+    ],
+    [
+     "What is the term for a consequence used to enforce a rule?",
+     "Which word names what follows when a rule is broken?"
+    ],
+    [
+     "What do officials impose to make people follow rules?",
+     "Name an official consequence for not obeying."
+    ],
+    [
+     "A team gets a fine for breaking league rules. What is that fine?",
+     "What do we call a cost set by officials for disobeying a rule?"
+    ],
+    [
+     "Which word names the fine for ignoring a court order?",
+     "Name what an official imposes when a rule is broken."
+    ],
+    [
+     "What enforces a rule by giving a consequence?",
+     "Which word means a cost for breaking a rule?"
+    ],
+    [
+     "What is imposed on someone who ignores a lawful order?",
+     "Name the official consequence that backs up a rule."
+    ]
+   ]
+  },
+  {
+   "id": "interpretation",
+   "term": "interpretation",
+   "forms": [
+    "interpretation",
+    "interpretations",
+    "interpreting",
+    "interpret"
+   ],
+   "rivals": [
+    "jurisprudence",
+    "precedent",
+    "legal realism"
+   ],
+   "meaning": "What is working out what a legal text means?",
+   "statements": [
+    "What is working out what a legal text means?",
+    "A court explains what a phrase in a law means. What is it doing?",
+    "What do we call finding the meaning of written rules?"
+   ],
+   "teach": [
+    [
+     "What is working out what a legal text means?",
+     "Which word names figuring out the meaning of a legal text?",
+     "Name the work of finding out what a legal text means."
+    ],
+    [
+     "A court explains what a phrase in a law means. What is it doing?",
+     "Which word names a court explaining the meaning of a phrase in a law?",
+     "Name what a court does when it explains a phrase in a law."
+    ],
+    [
+     "What do we call finding the meaning of written rules?",
+     "Which word names finding what written rules mean?",
+     "Name the job of finding the meaning in written rules."
+    ]
+   ],
+   "lessons": [
+    [
+     "A law says \"No vehicles in the park.\" A judge must decide if a bicycle counts as a vehicle. What is this work called?",
+     "The judge works out what the word vehicle means in this law. What do we call that?",
+     "What is figuring out what the words of a law mean called?"
+    ],
+    [
+     "A rule says \"No pets in the store.\" Workers must decide if a goldfish in a bowl counts. What are they doing?",
+     "They are working out what the rule's words really mean. What do we call that?",
+     "Explaining what a rule or law means is called what?"
+    ],
+    [
+     "Two lawyers argue about what one sentence in a law means, and the judge decides. What is the judge doing?",
+     "The judge settles the meaning of the unclear sentence. What do we call this?",
+     "What do we call deciding the meaning of a law's words?"
+    ],
+    [
+     "A statute is the written law. Working out what its words mean is called what?",
+     "Precedent is an old decision. Deciding what a law's unclear words mean is called what?",
+     "One is the law itself. The other is figuring out what it means. What is the figuring out called?"
+    ]
+   ],
+   "practice": [
+    "A judge decides what the words of a law mean. What is that called?",
+    "What is it called to figure out the meaning of a written rule?"
+   ],
+   "sealed": [
+    [
+     "What is it called to explain what a law's words mean?",
+     "A court tells what a phrase in a law means. What is that?"
+    ],
+    [
+     "Which word means working out what a legal text says?",
+     "What do judges do when the words of a law are unclear? Name it."
+    ],
+    [
+     "Name the work of finding meaning in a written law.",
+     "What do we call deciding what a written rule means?"
+    ],
+    [
+     "Which word names explaining the meaning of a legal phrase?",
+     "A law says vehicle, and the judge decides if bikes count. What is the judge doing?"
+    ],
+    [
+     "Name the act of figuring out what written rules mean.",
+     "What is the name for working out a law's meaning?"
+    ],
+    [
+     "Which word means reading a legal text to find its meaning?",
+     "A court explains one word in a law. What is that called?"
+    ],
+    [
+     "What do we call the search for the meaning of written rules?",
+     "Name what you do when you work out what a legal text means."
+    ],
+    [
+     "What is it called when a court gives meaning to a law's words?",
+     "Which word names finding out what written legal words mean?"
+    ],
+    [
+     "A lawyer explains what a rule's words really mean. What is the lawyer doing?",
+     "Name the meaning-finding work courts do with laws."
+    ]
+   ]
+  },
+  {
+   "id": "impartiality",
+   "term": "impartiality",
+   "forms": [
+    "impartiality",
+    "impartial",
+    "neutrality",
+    "neutral",
+    "unbiased"
+   ],
+   "rivals": [
+    "justice",
+    "authority",
+    "interpretation"
+   ],
+   "meaning": "What is deciding without favoring one side called?",
+   "statements": [
+    "What is deciding without favoring one side called?",
+    "A judge gives neither party special treatment. What does the judge show?",
+    "What is acting without bias between two sides called?"
+   ],
+   "teach": [
+    [
+     "What is deciding without favoring one side called?",
+     "Which word names making a decision without taking one side?",
+     "Name deciding without favoring either side."
+    ],
+    [
+     "A judge gives neither party special treatment. What does the judge show?",
+     "Which word names a judge treating neither party specially?",
+     "Name what a judge shows by giving no party special treatment."
+    ],
+    [
+     "What is acting without bias between two sides called?",
+     "Which word means acting with no bias between two sides?",
+     "Name acting without bias toward either of two sides."
+    ]
+   ],
+   "lessons": [
+    [
+     "A judge does not take sides and treats both people in court the same. What is this quality called?",
+     "The judge decides only on the facts, not on who they like. What do we call that?",
+     "What is the quality of not favoring either side called?"
+    ],
+    [
+     "A referee calls fouls the same for both teams, even the home team. What is this quality called?",
+     "The referee plays no favorites. What do we call it?",
+     "Treating all sides equally, with no favorites, is called what?"
+    ],
+    [
+     "A judge steps away from a case because the judge's friend is in it, so the case can be fair. What quality is protected?",
+     "The new judge has no ties to either side. What do we call this?",
+     "What do we call not being on anyone's side?"
+    ],
+    [
+     "Justice is the fair result. A judge's quality of not favoring either side is called what?",
+     "Authority is a judge's power. A judge's not taking sides is called what?",
+     "One is the power to decide. The other is deciding without favorites. What is the second called?"
+    ]
+   ],
+   "practice": [
+    "A referee does not favor either team. What does the referee show?",
+    "What do we call not taking sides when deciding?"
+   ],
+   "sealed": [
+    [
+     "What is it called when a judge favors no one?",
+     "A judge treats both parties the same. What does the judge show?"
+    ],
+    [
+     "Which word means having no bias between sides?",
+     "What quality does a judge need to decide without picking a side?"
+    ],
+    [
+     "Name deciding a case without favoring anyone.",
+     "What do we call treating both sides with no special favor?"
+    ],
+    [
+     "Which word names acting fairly with no bias?",
+     "A judge does not help one party more than the other. What is this?"
+    ],
+    [
+     "Name the quality of not favoring one side.",
+     "What is the word for deciding with no bias at all?"
+    ],
+    [
+     "Which quality keeps a judge from favoring a friend in court?",
+     "What do we call giving neither side special treatment?"
+    ],
+    [
+     "Name acting without bias between two parties.",
+     "What does a fair referee show by not choosing a side?"
+    ],
+    [
+     "Which word means not leaning toward either side?",
+     "What is it called when a decision favors neither party?"
+    ],
+    [
+     "Name the quality of a judge who treats both parties equally.",
+     "What do we call staying free of bias between two sides?"
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1637 @@
+{
+ "title": "MMLU 37: Business Ethics",
+ "level": "second grade",
+ "concepts": [
+  {
+   "id": "honesty",
+   "term": "honesty",
+   "forms": [
+    "honesty",
+    "honest",
+    "being honest",
+    "truthfulness",
+    "truthful"
+   ],
+   "rivals": [
+    "integrity",
+    "fairness",
+    "transparency",
+    "fraud"
+   ],
+   "meaning": "Someone always tells the truth. What is this value called?",
+   "statements": [
+    "Someone always tells the truth. What is this value called?",
+    "You admit you made a mistake. Which value are you showing?",
+    "A seller gives a customer the real facts. What value is that?"
+   ],
+   "teach": [
+    [
+     "Someone always tells the truth. What is this value called?",
+     "Which word means telling the truth?",
+     "Name the value of telling the truth."
+    ],
+    [
+     "You admit you made a mistake. Which value are you showing?",
+     "Saying 'I made a mistake' shows what value?",
+     "Name the value shown when a person admits a mistake."
+    ],
+    [
+     "A seller gives a customer the real facts. What value is that?",
+     "Which value means telling customers the real facts?",
+     "Name the value of giving a customer the facts as they really are."
+    ]
+   ],
+   "lessons": [
+    [
+     "A shop clerk gives Sam too much change. Sam gives the extra money back. Telling the truth and not cheating is called what?",
+     "Sam says, \"You gave me too much,\" and hands the coins back to the clerk. What good value is Sam showing?",
+     "What is the value of always telling the truth and never lying called?"
+    ],
+    [
+     "A baker tells buyers the cookies have nuts, because they really do. Not hiding the truth is called what?",
+     "The cookie label says \"Has nuts\" because it is true. What value is the bakery showing?",
+     "What do we call the good habit of saying what is really true?"
+    ],
+    [
+     "Ana breaks a cup at the cafe and tells the owner right away instead of lying. What value is Ana showing?",
+     "At work, Ana admits, \"I broke the cup.\" What is it called when you tell the truth even when it is hard?",
+     "Not lying, even about your own mistake, is called what?"
+    ],
+    [
+     "Keeping a friend's secret is one value. Not telling lies is a different value. What is not telling lies called?",
+     "Integrity means doing right even when no one watches. Which value is only about not lying, in words?",
+     "One value is keeping things private. Another is always telling the truth. What is the second one called?"
+    ]
+   ],
+   "practice": [
+    "What do we call it when a person tells the truth?",
+    "A clerk tells a shopper the real facts about a toy. What value is this?"
+   ],
+   "sealed": [
+    [
+     "Telling the truth is called what?",
+     "Mia broke a cup and said so. What value did she show?"
+    ],
+    [
+     "A worker gives a buyer the real facts. Name the value.",
+     "What value means you do not lie?"
+    ],
+    [
+     "Owning up to a mistake shows which value?",
+     "Which value is about telling customers what is really true?"
+    ],
+    [
+     "Sam tells the truth even when it is hard. What value does Sam have?",
+     "What value does a shop show by sharing the real facts with a customer?"
+    ],
+    [
+     "A boy says, 'I spilled the paint.' Which value is that?",
+     "Name the value of always telling what is true."
+    ],
+    [
+     "A car seller tells a buyer about every scratch. What value is that?",
+     "Which value do you show when you say you were wrong?"
+    ],
+    [
+     "What is the value of not lying called?",
+     "A worker admits mixing up an order. Name the value."
+    ],
+    [
+     "Giving customers the real facts is which value?",
+     "A girl admits she forgot her homework. What value does she show?"
+    ],
+    [
+     "What value means your words match what really happened?",
+     "A store tells you the real facts about its product. What value is that?"
+    ]
+   ]
+  },
+  {
+   "id": "fairness",
+   "term": "fairness",
+   "forms": [
+    "fairness",
+    "fair",
+    "being fair",
+    "justice",
+    "fair treatment"
+   ],
+   "rivals": [
+    "honesty",
+    "integrity",
+    "discrimination",
+    "nepotism"
+   ],
+   "meaning": "What value means treating people justly?",
+   "statements": [
+    "What value means treating people justly?",
+    "A company uses the same rules for every job applicant. What value is that?",
+    "Everyone gets an equal chance. What value is this?"
+   ],
+   "teach": [
+    [
+     "What value means treating people justly?",
+     "A boss treats every worker justly. Which value is this?",
+     "Name the value of treating all people justly."
+    ],
+    [
+     "A company uses the same rules for every job applicant. What value is that?",
+     "Every person applying for a job gets the same rules. Name the value.",
+     "Which value is shown by using one set of rules for all job applicants?"
+    ],
+    [
+     "Everyone gets an equal chance. What value is this?",
+     "Which value means giving every person an equal chance?",
+     "Name the value of giving all people the same chance."
+    ]
+   ],
+   "lessons": [
+    [
+     "A teacher gives every kid the same number of turns on the swing. What is treating everyone equally called?",
+     "Each kid gets three swing turns, no more and no less. What value is the teacher showing?",
+     "What is the value of giving everyone an equal chance called?"
+    ],
+    [
+     "A shop charges every buyer the same price, no matter who they are. What value is the shop showing?",
+     "The store does not charge some people more just because of who they are. What do we call this value?",
+     "Treating all buyers the same way is called what?"
+    ],
+    [
+     "A boss gives the prize to the worker who did the best job, not to a friend. What value is that?",
+     "The prize goes to whoever earned it, not to the boss's buddy. What is this good value called?",
+     "What is it called when you judge people by what they did, not by who they are?"
+    ],
+    [
+     "Telling the truth is honesty. Giving everyone an equal chance is called what?",
+     "Honesty is about not lying. Treating everyone the same way is about what?",
+     "One value means no lies. Another means no one gets special treatment. What is the second value called?"
+    ]
+   ],
+   "practice": [
+    "What do we call treating people in a just way?",
+    "A teacher gives every child the same turn. What value is this?"
+   ],
+   "sealed": [
+    [
+     "Treating people justly is called what?",
+     "All job seekers follow the same rules. Which value does this show?"
+    ],
+    [
+     "What value gives everyone the same chance to win?",
+     "A judge treats both sides justly. Name the value."
+    ],
+    [
+     "A shop interviews every applicant with the same questions. What value is that?",
+     "Which value means no one gets an unequal chance?"
+    ],
+    [
+     "What value is it when people are treated justly at work?",
+     "A coach lets every player try out the same way. Name the value."
+    ],
+    [
+     "Equal chances for everyone shows which value?",
+     "Hiring rules are the same for each person. What value is this?"
+    ],
+    [
+     "Which value means being just to everybody?",
+     "Everyone in a race starts at the same line. What value is that?"
+    ],
+    [
+     "A boss uses one rule for every person who applies. Name the value.",
+     "What value means each person gets an equal shot?"
+    ],
+    [
+     "Which value do you show when you treat each person justly?",
+     "No applicant gets special rules. What value does the company show?"
+    ],
+    [
+     "What is the value of giving all people an equal chance?",
+     "A manager judges every worker by the same rules. What value is that?"
+    ]
+   ]
+  },
+  {
+   "id": "integrity",
+   "term": "integrity",
+   "forms": [
+    "integrity",
+    "having integrity"
+   ],
+   "rivals": [
+    "honesty",
+    "accountability",
+    "fairness"
+   ],
+   "meaning": "A person sticks to good values even when alone. What is this called?",
+   "statements": [
+    "A person sticks to good values even when alone. What is this called?",
+    "You do the right thing when nobody is looking. Which value is that?",
+    "Your actions match your principles. What value is that?"
+   ],
+   "teach": [
+    [
+     "A person sticks to good values even when alone. What is this called?",
+     "Which value means keeping good values when no one is with you?",
+     "Name the value of holding to good values even when you are alone."
+    ],
+    [
+     "You do the right thing when nobody is looking. Which value is that?",
+     "What value is shown by doing right with no one watching?",
+     "Name the value of doing the right thing when nobody can see."
+    ],
+    [
+     "Your actions match your principles. What value is that?",
+     "Which value means making your actions fit your principles?",
+     "Name the value of acting the way your principles say."
+    ]
+   ],
+   "lessons": [
+    [
+     "Mia finds a wallet when no one is looking and turns it in. Doing right even when no one watches is called what?",
+     "Nobody saw Mia find the wallet, but Mia gave it back anyway. What strong trait is Mia showing?",
+     "What is it called when a person sticks to good values even when alone?"
+    ],
+    [
+     "A worker follows the safety rules even when the boss is away. What is this strong good character called?",
+     "The boss is gone, but Tom still wears a helmet and follows every rule. What trait does Tom have?",
+     "Doing the right thing every time, not just when watched, is called what?"
+    ],
+    [
+     "A store owner keeps a promise even when breaking it would make more money. What trait is that?",
+     "The owner could earn more by breaking a promise but does not. What do we call this strong character?",
+     "Living by your good values, even when it costs you, is called what?"
+    ],
+    [
+     "Honesty is telling the truth. Sticking to what is right in everything you do, even alone, is called what?",
+     "Fairness is treating people the same. Having strong good values you never drop is called what?",
+     "Telling the truth is one part. Being good all the way through, all the time, is called what?"
+    ]
+   ],
+   "practice": [
+    "What do we call keeping good values even when you are by yourself?",
+    "A boy finds a lost wallet with no one around and returns it. What value is this?"
+   ],
+   "sealed": [
+    [
+     "Sticking to good values when alone is called what?",
+     "A worker follows the rules even when the boss is gone. Name the value."
+    ],
+    [
+     "What value is it when what you do matches what you believe?",
+     "A girl could cheat with no one watching but does not. What value is that?"
+    ],
+    [
+     "Which value keeps your good values strong when you are alone?",
+     "Living by your principles shows which value?"
+    ],
+    [
+     "Nobody is looking, but Tom still does the right thing. What value does Tom have?",
+     "What value means your deeds fit your principles?"
+    ],
+    [
+     "Name the value of staying good when no one is around.",
+     "A cashier gives back extra change no one would miss. Which value is this?"
+    ],
+    [
+     "Which value means acting on your principles every day?",
+     "What value do you show by doing right in secret?"
+    ],
+    [
+     "Being good even when alone shows what value?",
+     "Your actions and your principles line up. Name the value."
+    ],
+    [
+     "A worker does a careful job even when no one will check. What value is that?",
+     "What value is it to keep your good values with nobody near?"
+    ],
+    [
+     "Which value means living up to your principles in what you do?",
+     "No one is watching, yet she does what is right. Name the value."
+    ]
+   ]
+  },
+  {
+   "id": "accountability",
+   "term": "accountability",
+   "forms": [
+    "accountability",
+    "accountable",
+    "being accountable",
+    "responsibility",
+    "responsible",
+    "taking responsibility"
+   ],
+   "rivals": [
+    "integrity",
+    "honesty",
+    "transparency",
+    "whistleblowing"
+   ],
+   "meaning": "A person answers for their own actions. What is this called?",
+   "statements": [
+    "A person answers for their own actions. What is this called?",
+    "A worker owns an error and explains how to fix it. Which value is that?",
+    "A leader owns the results of a decision. What value is that?"
+   ],
+   "teach": [
+    [
+     "A person answers for their own actions. What is this called?",
+     "Which value means answering for what you yourself did?",
+     "Name the value of answering for your own actions."
+    ],
+    [
+     "A worker owns an error and explains how to fix it. Which value is that?",
+     "What value is shown by owning a mistake at work and planning the fix?",
+     "Name the value of owning a work error and telling how you will fix it."
+    ],
+    [
+     "A leader owns the results of a decision. What value is that?",
+     "Which value means owning the results of your decision?",
+     "Name the value of standing behind the results of a choice you made."
+    ]
+   ],
+   "lessons": [
+    [
+     "Leo forgot to feed the class fish. Leo says, \"That was my job. I will fix it.\" What is owning up called?",
+     "Leo admits missing the fish job and makes it right. What value is Leo showing?",
+     "What is it called when you answer for your own job and your own mistakes?"
+    ],
+    [
+     "A toy company ships broken toys. It says, \"This is our fault,\" and replaces them. What value is that?",
+     "The company does not blame others for the broken toys. It owns the mistake. What is this called?",
+     "A business that answers for its own mistakes is showing what value?"
+    ],
+    [
+     "A team captain misses a deadline and tells the team, \"I let you down. I will do better.\" What is that called?",
+     "The captain does not make excuses about the late work. What value is the captain showing?",
+     "Being ready to explain and own what you did is called what?"
+    ],
+    [
+     "Transparency is being open about what you do. Owning your mistakes and answering for them is called what?",
+     "Showing all the facts is one value. Saying \"That was my fault\" is a different value. What is that one called?",
+     "One value means sharing facts. Another means answering for your own actions. What is the second called?"
+    ]
+   ],
+   "practice": [
+    "What do we call answering for the things you did?",
+    "A boss made a bad choice and says the results are on her. What value is this?"
+   ],
+   "sealed": [
+    [
+     "Answering for your own actions is called what?",
+     "A clerk made a billing error, said so, and told how to fix it. Name the value."
+    ],
+    [
+     "Which value means you own the results of your choices?",
+     "What value means not blaming others for what you did?"
+    ],
+    [
+     "A worker says, 'My error, and here is my plan to fix it.' Which value is that?",
+     "Name the value of answering for the outcome of a decision."
+    ],
+    [
+     "What value is it when you answer for what you did?",
+     "The plan failed, and the manager owned the result. What value is that?"
+    ],
+    [
+     "A cook burns the bread, owns it, and says how it will be fixed. Which value is this?",
+     "Owning the results of a decision shows which value?"
+    ],
+    [
+     "What value makes you answer for your own deeds?",
+     "A team leader takes the blame for a bad decision. Name the value."
+    ],
+    [
+     "Fixing your own work error and explaining how shows what value?",
+     "Which value means you stand up and answer for your actions?"
+    ],
+    [
+     "A builder owns a mistake and lays out the repair plan. What value is that?",
+     "What value is it to own what happens after you decide?"
+    ],
+    [
+     "Name the value of answering for the things you have done.",
+     "The results of her decision are hers to answer for. Which value is that?"
+    ]
+   ]
+  },
+  {
+   "id": "transparency",
+   "term": "transparency",
+   "forms": [
+    "transparency",
+    "transparent",
+    "openness",
+    "being open"
+   ],
+   "rivals": [
+    "honesty",
+    "confidentiality",
+    "accountability"
+   ],
+   "meaning": "A business is open about how it works. What value is that?",
+   "statements": [
+    "A business is open about how it works. What value is that?",
+    "A shop shows buyers how a price was set. What value is this?",
+    "A company makes its decisions and reasons easy to see. Which value is that?"
+   ],
+   "teach": [
+    [
+     "A business is open about how it works. What value is that?",
+     "Which value means a company is open about how it runs?",
+     "Name the value of a business being clear about its workings."
+    ],
+    [
+     "A shop shows buyers how a price was set. What value is this?",
+     "Which value is shown when buyers can see how a price was made?",
+     "Name the value of showing customers how a price was set."
+    ],
+    [
+     "A company makes its decisions and reasons easy to see. Which value is that?",
+     "What value means letting people easily see decisions and their reasons?",
+     "Name the value of making choices and reasons clear to see."
+    ]
+   ],
+   "lessons": [
+    [
+     "A lemonade stand posts a sign showing the price and what goes in each cup. What is showing everything clearly called?",
+     "The lemonade sign tells buyers exactly what they get and what it costs. What value is the stand showing?",
+     "What is the value of sharing clear facts and hiding nothing called?"
+    ],
+    [
+     "A club shows all its members how it spent the money it collected. What value is that?",
+     "Every member can see the club's money list. What do we call letting people see how things are done?",
+     "When a group lets everyone see its choices and spending, what value is that?"
+    ],
+    [
+     "A company tells the public how it makes its products and hides nothing. What is that called?",
+     "The factory lets visitors see every step of making the juice. What value is the factory showing?",
+     "Letting people clearly see what a business does is called what?"
+    ],
+    [
+     "Confidentiality is keeping private things secret. Sharing clear facts so all can see is called what?",
+     "Keeping a customer's secret is one value. Showing everyone how the business works is another. What is that called?",
+     "One value hides private facts. The other shows clear facts to all. What is the second called?"
+    ]
+   ],
+   "practice": [
+    "What do we call a business that lets people see how it does things?",
+    "A bakery posts what each part of a cake costs. Which value is this?"
+   ],
+   "sealed": [
+    [
+     "A company lets everyone see how it works. Name the value.",
+     "A store explains how it came up with a price. What value is that?"
+    ],
+    [
+     "Which value means decisions and reasons are easy to see?",
+     "What value means a business hides nothing about how it works?"
+    ],
+    [
+     "A seller shows the costs behind a price tag. Which value is this?",
+     "A school board posts its choices and why it made them. Name the value."
+    ],
+    [
+     "What value is it when a business shows how it operates?",
+     "Buyers get to see how a price was figured. What value is that?"
+    ],
+    [
+     "Name the value of letting people see why decisions were made.",
+     "Which value means a business does not hide its ways?"
+    ],
+    [
+     "A shop prints how the price of a coat was set. What value is that?",
+     "What value makes reasons for choices clear to everyone?"
+    ],
+    [
+     "Which value means a company keeps its workings out in the open?",
+     "A farm stand lists the cost of seeds, work and travel in each price. Name the value."
+    ],
+    [
+     "What value is it when people can easily see a group's decisions and reasons?",
+     "A business explains how it works to the public. Which value is this?"
+    ],
+    [
+     "Showing buyers how a price came to be is which value?",
+     "Decisions are clear to see, and so are the reasons. What value is this?"
+    ]
+   ]
+  },
+  {
+   "id": "confidentiality",
+   "term": "confidentiality",
+   "forms": [
+    "confidentiality",
+    "confidential",
+    "privacy",
+    "keeping secrets"
+   ],
+   "rivals": [
+    "transparency",
+    "honesty",
+    "whistleblowing"
+   ],
+   "meaning": "Trusted information is kept private. What value is that?",
+   "statements": [
+    "Trusted information is kept private. What value is that?",
+    "A shop keeps a customer's address secret. Which value is this?",
+    "Work secrets are shared only with people allowed to know. What value is that?"
+   ],
+   "teach": [
+    [
+     "Trusted information is kept private. What value is that?",
+     "Which value means keeping information you were trusted with private?",
+     "Name the value of keeping trusted facts private."
+    ],
+    [
+     "A shop keeps a customer's address secret. Which value is this?",
+     "What value is shown by not telling anyone a customer's address?",
+     "Name the value of keeping a buyer's home address secret."
+    ],
+    [
+     "Work secrets are shared only with people allowed to know. What value is that?",
+     "Which value means telling work secrets only to those allowed?",
+     "Name the value of sharing job secrets only with the right people."
+    ]
+   ],
+   "lessons": [
+    [
+     "A nurse knows a patient's sickness but does not tell anyone else. What is keeping such facts safe called?",
+     "The nurse keeps the patient's health facts just between them. What value is the nurse showing?",
+     "What is it called when you keep private information from people who should not know it?"
+    ],
+    [
+     "A bank worker does not share a customer's account number with friends. What is that called?",
+     "The bank worker keeps every account number safe and hidden. What value is that?",
+     "Keeping customer facts hidden from others is called what?"
+    ],
+    [
+     "A boss tells a worker about a new toy that is still secret. The worker keeps it quiet. What value is that?",
+     "The worker does not tell anyone about the new toy before it comes out. What is this called?",
+     "What do we call keeping work facts quiet when you are trusted with them?"
+    ],
+    [
+     "Transparency means showing facts to everyone. Keeping private facts hidden from others is called what?",
+     "Honesty means not lying. Keeping a trusted secret safe is called what?",
+     "One value shares facts openly. Another keeps private facts quiet. What is the second called?"
+    ]
+   ],
+   "practice": [
+    "What do we call keeping private the information people trust you with?",
+    "A nurse does not tell anyone a patient's phone number. What value is this?"
+   ],
+   "sealed": [
+    [
+     "Keeping trusted information private is called what?",
+     "A store never gives out where its customers live. Name the value."
+    ],
+    [
+     "Which value means only allowed people hear work secrets?",
+     "What value means you do not spread what someone trusted you with?"
+    ],
+    [
+     "A worker keeps a client's address to herself. Which value is that?",
+     "Name the value of telling company secrets only to approved people."
+    ],
+    [
+     "What value is it when private facts stay private?",
+     "A delivery company protects each customer's address. What value is that?"
+    ],
+    [
+     "Only workers who are allowed can learn the secret recipe. Which value is this?",
+     "Which value means guarding information people trust you with?"
+    ],
+    [
+     "A bank keeps account facts private. What value is that?",
+     "What value means a customer's address stays secret?"
+    ],
+    [
+     "Name the value of keeping trusted information safe from others.",
+     "A secret plan is shared only with the people cleared to know it. Which value is this?"
+    ],
+    [
+     "What value is it to not share what is meant to stay private?",
+     "A clerk will not tell a stranger a customer's address. Name the value."
+    ],
+    [
+     "Which value is about sharing work secrets only with those allowed?",
+     "You were trusted with private facts and kept them quiet. What value is that?"
+    ]
+   ]
+  },
+  {
+   "id": "conflict_of_interest",
+   "term": "conflict of interest",
+   "forms": [
+    "conflict of interest",
+    "conflicts of interest",
+    "conflict"
+   ],
+   "rivals": [
+    "bribery",
+    "nepotism",
+    "fraud"
+   ],
+   "meaning": "Personal gain clashes with a duty. What is this called?",
+   "statements": [
+    "Personal gain clashes with a duty. What is this called?",
+    "A buyer picks a supplier while owning part of that supplier. What is this?",
+    "A private benefit may sway a work decision. What is this called?"
+   ],
+   "teach": [
+    [
+     "Personal gain clashes with a duty. What is this called?",
+     "Which term means a clash between what helps you and your duty?",
+     "Name the clash between personal gain and a duty."
+    ],
+    [
+     "A buyer picks a supplier while owning part of that supplier. What is this?",
+     "What problem is it to choose a supplier you partly own?",
+     "Name the problem when someone picks a company they own a piece of."
+    ],
+    [
+     "A private benefit may sway a work decision. What is this called?",
+     "Which term means a personal benefit that could sway a choice at work?",
+     "Name the problem of a private gain pulling on a work decision."
+    ]
+   ],
+   "lessons": [
+    [
+     "A judge at a cake contest has a son who entered a cake. The judge may not judge well. What is this problem called?",
+     "The cake judge wants the son to win. What is it called when your own interest pulls against your job?",
+     "What is a spot where your own gain could get in the way of doing your job well called?"
+    ],
+    [
+     "A worker must pick a paper seller, and the worker's uncle owns one of the sellers. What is this problem called?",
+     "The worker could help the uncle by picking the uncle's paper shop. What do we call this tricky spot?",
+     "When a choice at work could help your own family, what problem is that?"
+    ],
+    [
+     "A coach must pick the team captain, and the coach's own child wants the job. What is this tricky spot called?",
+     "The coach loves the child but must pick the best captain. What is it called when two interests pull apart?",
+     "What is it called when a person's own wishes clash with what their job needs?"
+    ],
+    [
+     "Nepotism is giving a job to family. Just being in a spot where your gain could clash with your job is called what?",
+     "Bribery is taking money to do wrong. Having your own interest pull against your job is called what?",
+     "One problem is family getting jobs. Another is any clash between your own gain and your work. What is the second?"
+    ]
+   ],
+   "practice": [
+    "What is it called when your own gain fights with your duty?",
+    "A judge in a contest has a son in the contest. What problem is this?"
+   ],
+   "sealed": [
+    [
+     "A clash between your own gain and your duty is called what?",
+     "A manager hires a company she partly owns. Name the problem."
+    ],
+    [
+     "What problem is it when a private benefit might sway a job choice?",
+     "Which term names personal gain pulling against duty?"
+    ],
+    [
+     "A worker buys supplies from a shop he owns part of. What problem is that?",
+     "Name the problem when a private gain could tilt a work decision."
+    ],
+    [
+     "What do we call it when duty and personal gain clash?",
+     "Picking a supplier you have a share in is which problem?"
+    ],
+    [
+     "A buyer may get money from a choice she makes at work. Name this problem.",
+     "What term means your duty and your own gain pull different ways?"
+    ],
+    [
+     "Which problem happens when you own part of the company you choose to buy from?",
+     "What is it called when a personal benefit could sway a work choice?"
+    ],
+    [
+     "Name the clash between doing your duty and helping yourself.",
+     "A city worker picks a builder she partly owns. What problem is that?"
+    ],
+    [
+     "What problem is it when a private reward could change a work decision?",
+     "Which term names a duty pulled against by personal gain?"
+    ],
+    [
+     "A boss chooses a supplier he partly owns. Which problem is this?",
+     "Personal gain could sway this worker's choice. What is the problem called?"
+    ]
+   ]
+  },
+  {
+   "id": "bribery",
+   "term": "bribery",
+   "forms": [
+    "bribery",
+    "bribe",
+    "bribing",
+    "a bribe"
+   ],
+   "rivals": [
+    "fraud",
+    "conflict of interest",
+    "nepotism"
+   ],
+   "meaning": "Someone offers a reward to get an improper favor. What is this called?",
+   "statements": [
+    "Someone offers a reward to get an improper favor. What is this called?",
+    "A builder pays an official to skip a safety check. What wrong act is this?",
+    "Someone buys a dishonest decision with a gift. What is this called?"
+   ],
+   "teach": [
+    [
+     "Someone offers a reward to get an improper favor. What is this called?",
+     "Which wrong act means offering a reward for an improper favor?",
+     "Name the act of offering a reward to get a favor that is not proper."
+    ],
+    [
+     "A builder pays an official to skip a safety check. What wrong act is this?",
+     "What is it called to pay an official so a safety check gets skipped?",
+     "Name the wrong act of paying an inspector to skip a safety check."
+    ],
+    [
+     "Someone buys a dishonest decision with a gift. What is this called?",
+     "Which wrong act means using a gift to buy a dishonest decision?",
+     "Name the act of buying a crooked decision with a gift."
+    ]
+   ],
+   "lessons": [
+    [
+     "A player gives the referee money to call the game in the player's favor. What is this wrong act called?",
+     "Money goes to the referee so the referee will break the rules. What do we call this?",
+     "What is giving money or gifts to get someone to do something wrong called?"
+    ],
+    [
+     "A company slips a city worker a gift card so it wins the city job. What is this wrong act called?",
+     "The gift card is paid so the city worker will pick that company. What is that called?",
+     "Paying someone in power to get an unfair favor is called what?"
+    ],
+    [
+     "Max offers the hall monitor candy to not report Max for running. What is that called?",
+     "The candy is a payment to make the monitor ignore the rule. What do we call this?",
+     "What is it called when you pay someone to look the other way?"
+    ],
+    [
+     "Fraud is tricking people with lies to get money. Paying someone to do something wrong for you is called what?",
+     "Lying on a price tag is fraud. Giving an inspector cash to pass a bad building is called what?",
+     "One wrong is tricking buyers. Another is paying an official for a favor. What is the second called?"
+    ]
+   ],
+   "practice": [
+    "What is it called to give a reward to get an unfair favor?",
+    "A team pays a referee to call the game their way. What wrong act is this?"
+   ],
+   "sealed": [
+    [
+     "Offering a reward for an improper favor is called what?",
+     "A company slips cash to an inspector so the check is skipped. Name the wrong act."
+    ],
+    [
+     "What wrong act uses a gift to buy a dishonest decision?",
+     "Which act means paying someone to do a favor they should not do?"
+    ],
+    [
+     "A driver hands money to an official to skip the safety test. Which wrong act is that?",
+     "Name the act of trading a gift for a dishonest choice."
+    ],
+    [
+     "What do we call offering rewards to get favors that are not right?",
+     "Paying an official so a safety check never happens is which wrong act?"
+    ],
+    [
+     "A seller gives a judge a gift to win a crooked decision. What is this?",
+     "Which wrong act gets an improper favor with a reward?"
+    ],
+    [
+     "What is it called to pay an official to look the other way on safety?",
+     "Name the act of buying a dishonest ruling with a present."
+    ],
+    [
+     "A reward is offered so someone will do an improper favor. Which wrong act is this?",
+     "A factory pays a safety inspector to skip the visit. What is that called?"
+    ],
+    [
+     "What wrong act buys a decision with a gift?",
+     "Which act means giving a reward to get special treatment that is wrong?"
+    ],
+    [
+     "Money to an official to skip a safety check is which wrong act?",
+     "A gift is used to get a dishonest decision. Name the wrong act."
+    ]
+   ]
+  },
+  {
+   "id": "whistleblowing",
+   "term": "whistleblowing",
+   "forms": [
+    "whistleblowing",
+    "whistle blowing",
+    "whistleblower",
+    "blowing the whistle"
+   ],
+   "rivals": [
+    "harassment",
+    "accountability",
+    "confidentiality"
+   ],
+   "meaning": "A person reports wrongdoing inside an organization. What is this called?",
+   "statements": [
+    "A person reports wrongdoing inside an organization. What is this called?",
+    "A worker alerts a watchdog about unsafe work. What act is this?",
+    "Someone speaks up about misconduct at their workplace. What is this called?"
+   ],
+   "teach": [
+    [
+     "A person reports wrongdoing inside an organization. What is this called?",
+     "Which act means reporting wrongdoing inside a group or company?",
+     "Name the act of reporting wrongdoing within an organization."
+    ],
+    [
+     "A worker alerts a watchdog about unsafe work. What act is this?",
+     "What is it called when a worker warns a watchdog about unsafe work?",
+     "Name the act of a worker telling a watchdog about unsafe work."
+    ],
+    [
+     "Someone speaks up about misconduct at their workplace. What is this called?",
+     "Which act means speaking up about misconduct where you work?",
+     "Name the act of speaking up about bad conduct at work."
+    ]
+   ],
+   "lessons": [
+    [
+     "A worker sees the factory dumping waste in the river and reports it to the government. What is this called?",
+     "The worker tells officials about the river pollution at the factory. What do we call reporting wrongdoing at your job?",
+     "What is it called when a worker reports a company's wrongdoing to people who can stop it?"
+    ],
+    [
+     "An employee tells the news that the company is hiding unsafe toys. What is this act called?",
+     "The worker speaks up to warn people about the unsafe toys. What is that called?",
+     "Warning the public about hidden harm done by your own company is called what?"
+    ],
+    [
+     "A worker finds a manager stealing money and tells the owners. What is this kind of speaking up called?",
+     "The worker reports the stealing manager to the people in charge. What is that called?",
+     "What do we call an insider speaking up about wrongs inside a company?"
+    ],
+    [
+     "Accountability is owning your own mistakes. Reporting someone else's wrongdoing at work is called what?",
+     "Bribery is a wrong act. A worker telling officials about bribery at the company is called what?",
+     "One value is answering for yourself. Another act is exposing wrongs at your workplace. What is that act called?"
+    ]
+   ],
+   "practice": [
+    "What do we call reporting wrong acts inside a company?",
+    "A nurse tells the state that her hospital hides mistakes. What act is this?"
+   ],
+   "sealed": [
+    [
+     "Reporting wrongdoing within an organization is called what?",
+     "A factory worker warns a safety group about dangerous machines. Name the act."
+    ],
+    [
+     "What act means speaking up about misconduct at your job?",
+     "Which act reports wrong acts going on inside a company?"
+    ],
+    [
+     "A worker tells a watchdog that the job site is unsafe. Which act is that?",
+     "Name the act of raising your voice about misconduct at work."
+    ],
+    [
+     "What is it called to report wrongdoing in your own company?",
+     "Alerting a watchdog to unsafe work is which act?"
+    ],
+    [
+     "A clerk reports that her boss is stealing from the company. What act is this?",
+     "Which act means telling about misconduct at the place you work?"
+    ],
+    [
+     "What do we call a worker warning a watchdog about danger at work?",
+     "Name the act of exposing wrongdoing inside an organization."
+    ],
+    [
+     "An employee speaks up about cheating at the office. What act is this?",
+     "Which act is a report of wrongdoing from inside a group?"
+    ],
+    [
+     "A miner tells a safety watchdog the mine is unsafe. Name the act.",
+     "What act means speaking out against misconduct at work?"
+    ],
+    [
+     "Which act reports wrongdoing found inside an organization?",
+     "Telling a watchdog about unsafe working conditions is called what?"
+    ]
+   ]
+  },
+  {
+   "id": "discrimination",
+   "term": "discrimination",
+   "forms": [
+    "discrimination",
+    "discriminating",
+    "discriminate",
+    "bias",
+    "prejudice"
+   ],
+   "rivals": [
+    "harassment",
+    "nepotism",
+    "fairness"
+   ],
+   "meaning": "Someone is treated unfairly because of a personal trait. What is this called?",
+   "statements": [
+    "Someone is treated unfairly because of a personal trait. What is this called?",
+    "A boss rejects a skilled worker because of skin color. What wrong is this?",
+    "People are denied chances because of their group. What is this called?"
+   ],
+   "teach": [
+    [
+     "Someone is treated unfairly because of a personal trait. What is this called?",
+     "Which wrong means unfair treatment based on a personal trait?",
+     "Name the unfair treatment of a person because of a trait they have."
+    ],
+    [
+     "A boss rejects a skilled worker because of skin color. What wrong is this?",
+     "What is it called to turn away a skilled worker for their skin color?",
+     "Name the wrong of rejecting a good worker because of skin color."
+    ],
+    [
+     "People are denied chances because of their group. What is this called?",
+     "Which wrong means denying chances because of group identity?",
+     "Name the wrong of keeping chances from people because of the group they belong to."
+    ]
+   ],
+   "lessons": [
+    [
+     "A shop will not hire a person because of their skin color. What is this unfair treatment called?",
+     "The shop says no to a job seeker only because of race. What do we call this?",
+     "What is treating someone worse because of their race called?"
+    ],
+    [
+     "A boss pays a woman less than a man for the very same job. What is that called?",
+     "Two workers do the same work, but one gets less money only for being a woman. What is that?",
+     "Paying someone less because they are a woman is called what?"
+    ],
+    [
+     "A club will not let a kid join because the kid uses a wheelchair. What is that unfair act called?",
+     "The kid is left out only because of a disability. What do we call this?",
+     "What is it called when people are treated worse because of a group they belong to?"
+    ],
+    [
+     "Harassment is picking on someone again and again. Treating someone worse because of their group is called what?",
+     "Fairness means treating all people the same. Treating people unequally because of age or race is called what?",
+     "One wrong is repeated mean teasing. Another is unequal treatment for being in a group. What is the second?"
+    ]
+   ],
+   "practice": [
+    "What do we call treating someone unfairly for a trait like age?",
+    "A club will not let girls join. What wrong is this?"
+   ],
+   "sealed": [
+    [
+     "Unfair treatment because of a personal trait is called what?",
+     "A skilled painter is not hired because of skin color. Name the wrong."
+    ],
+    [
+     "What wrong denies people chances because of the group they are in?",
+     "Which wrong treats a person unfairly for a trait they were born with?"
+    ],
+    [
+     "A company turns down a top worker because of skin color. Which wrong is that?",
+     "Name the wrong of blocking chances because of group identity."
+    ],
+    [
+     "What is it called when a person's trait leads to unfair treatment?",
+     "Rejecting a skilled worker for skin color is which wrong?"
+    ],
+    [
+     "A landlord will not rent to people of one religion. What wrong is this?",
+     "Which wrong judges people by a trait instead of their skill?"
+    ],
+    [
+     "What wrong keeps chances away from people because of who their group is?",
+     "Name the wrong when a good worker is refused because of skin color."
+    ],
+    [
+     "A boss pays women less than men for the same job. What wrong is this?",
+     "Which wrong is unfair treatment tied to a personal trait?"
+    ],
+    [
+     "What do we call refusing a skilled worker because of the color of their skin?",
+     "Denying someone a chance because of their group is called what?"
+    ],
+    [
+     "Name the wrong of treating people unfairly for a trait.",
+     "A school turns away kids from one country. Which wrong is that?"
+    ]
+   ]
+  },
+  {
+   "id": "harassment",
+   "term": "harassment",
+   "forms": [
+    "harassment",
+    "harassing",
+    "harass",
+    "bullying"
+   ],
+   "rivals": [
+    "discrimination",
+    "whistleblowing",
+    "fraud"
+   ],
+   "meaning": "Unwanted conduct bullies or upsets someone. What is this called?",
+   "statements": [
+    "Unwanted conduct bullies or upsets someone. What is this called?",
+    "A worker keeps mocking a coworker after being asked to stop. What wrong is this?",
+    "Unwelcome behavior makes work hostile. What is this called?"
+   ],
+   "teach": [
+    [
+     "Unwanted conduct bullies or upsets someone. What is this called?",
+     "Which wrong means unwanted conduct that upsets a person?",
+     "Name the unwanted behavior that bullies or upsets someone."
+    ],
+    [
+     "A worker keeps mocking a coworker after being asked to stop. What wrong is this?",
+     "What is it called to keep making fun of a coworker who asked you to stop?",
+     "Name the wrong of mocking a coworker again and again after they said stop."
+    ],
+    [
+     "Unwelcome behavior makes work hostile. What is this called?",
+     "Which wrong means unwelcome behavior that makes a workplace hostile?",
+     "Name the unwelcome conduct that turns work into a hostile place."
+    ]
+   ],
+   "lessons": [
+    [
+     "A worker keeps teasing a coworker about their clothes every day, even after being told to stop. What is this called?",
+     "The teasing at work goes on and on, though the coworker asked it to stop. What do we call it?",
+     "What is repeated unwanted mean behavior toward someone at work called?"
+    ],
+    [
+     "Someone sends a coworker mean messages again and again. What is this bad behavior called?",
+     "The mean notes keep coming every week and upset the coworker. What is that?",
+     "Making someone feel scared or upset over and over is called what?"
+    ],
+    [
+     "A manager keeps yelling at one worker and scaring that worker on purpose. What is this called?",
+     "Every day the manager picks on the same worker to frighten them. What do we call this?",
+     "What is it called when a person keeps treating someone in a hurtful, threatening way?"
+    ],
+    [
+     "Discrimination is unequal treatment for being in a group. Repeated unwanted mean teasing is called what?",
+     "Not hiring someone for their age is discrimination. Making rude jokes at a coworker every day is called what?",
+     "One wrong is leaving people out unfairly. Another is picking on someone again and again. What is the second?"
+    ]
+   ],
+   "practice": [
+    "What do we call unwanted actions that upset or bully a person?",
+    "A boy keeps teasing a classmate who begged him to stop. What wrong is this?"
+   ],
+   "sealed": [
+    [
+     "Unwanted conduct that upsets someone is called what?",
+     "Ann asked Joe to stop mocking her, but he keeps doing it. Name the wrong."
+    ],
+    [
+     "What wrong is unwelcome behavior that makes work feel hostile?",
+     "Which wrong means bothering someone with conduct they do not want?"
+    ],
+    [
+     "A worker makes fun of a coworker every day after being told to stop. Which wrong is that?",
+     "Name the wrong that makes a workplace hostile with unwelcome acts."
+    ],
+    [
+     "What is it called when unwanted conduct bullies a person?",
+     "Mocking a coworker over and over after a request to stop is which wrong?"
+    ],
+    [
+     "Rude jokes at work keep upsetting a worker who wants them to end. What wrong is this?",
+     "Which wrong turns work into a hostile place through unwelcome behavior?"
+    ],
+    [
+     "What do we call conduct someone does not want that upsets them?",
+     "Name the wrong of mocking a coworker who has asked you to quit."
+    ],
+    [
+     "A boss yells mean names at a worker every week. What wrong is this?",
+     "Which wrong is unwelcome behavior that makes the job hostile?"
+    ],
+    [
+     "What wrong keeps teasing a coworker after being asked to stop?",
+     "Unwanted conduct that bullies a person is called what?"
+    ],
+    [
+     "Name the wrong of unwelcome acts that make work hostile.",
+     "A worker sends a coworker mean notes even after being told no. Which wrong is that?"
+    ]
+   ]
+  },
+  {
+   "id": "nepotism",
+   "term": "nepotism",
+   "forms": [
+    "nepotism"
+   ],
+   "rivals": [
+    "discrimination",
+    "conflict of interest",
+    "bribery",
+    "fairness"
+   ],
+   "meaning": "Relatives get an unfair advantage at work. What is this called?",
+   "statements": [
+    "Relatives get an unfair advantage at work. What is this called?",
+    "A boss hires an unskilled nephew because he is family. What wrong is this?",
+    "Family members are favored in job decisions. What is this called?"
+   ],
+   "teach": [
+    [
+     "Relatives get an unfair advantage at work. What is this called?",
+     "Which wrong means giving relatives an unfair edge at work?",
+     "Name the wrong of handing relatives an unfair advantage on the job."
+    ],
+    [
+     "A boss hires an unskilled nephew because he is family. What wrong is this?",
+     "What is it called to hire a nephew with no skills just because he is family?",
+     "Name the wrong of hiring an untrained nephew for being family."
+    ],
+    [
+     "Family members are favored in job decisions. What is this called?",
+     "Which wrong means favoring family in job decisions?",
+     "Name the wrong of choosing family members first in decisions about jobs."
+    ]
+   ],
+   "lessons": [
+    [
+     "A store owner hires a nephew as manager even though others are better at the job. What is this called?",
+     "The best person did not get the manager job. The owner's nephew did. What do we call that?",
+     "What is giving jobs to your own relatives instead of the best person called?"
+    ],
+    [
+     "The mayor gives a city job to the mayor's own cousin instead of the best person. What is that called?",
+     "A cousin gets the city job just for being family. What is this unfair favor called?",
+     "Picking family members for jobs because they are family is called what?"
+    ],
+    [
+     "A boss gives all the best tasks to relatives at the company. What is this called?",
+     "Only the boss's family members get the good tasks. What do we call this favoring?",
+     "What is unfair favoring of family members at work called?"
+    ],
+    [
+     "Bribery is paying someone for a favor. Giving a job to a relative just because they are family is called what?",
+     "Discrimination leaves some groups out. Favoring your own family in hiring is called what?",
+     "One wrong uses money for favors. Another uses family ties for jobs. What is the second called?"
+    ]
+   ],
+   "practice": [
+    "What do we call giving your relatives an unfair edge at work?",
+    "A store owner makes a cousin the manager even though the cousin cannot do the job. What wrong is this?"
+   ],
+   "sealed": [
+    [
+     "An unfair advantage for relatives at work is called what?",
+     "The boss hired an unskilled nephew only because he is family. Name the wrong."
+    ],
+    [
+     "What wrong favors family members when making job decisions?",
+     "Which wrong gives relatives a better shot at work than others?"
+    ],
+    [
+     "A manager hires her son even though better workers applied. Which wrong is that?",
+     "Name the wrong of picking relatives in job choices."
+    ],
+    [
+     "What is it called when family gets an unfair edge at a job?",
+     "Hiring a nephew with no skills because he is family is which wrong?"
+    ],
+    [
+     "An owner promotes his daughter over more skilled workers. What wrong is this?",
+     "Which wrong means favoring kin in hiring and promotions?"
+    ],
+    [
+     "What do we call giving relatives special help to get ahead at work?",
+     "Name the wrong when an untrained nephew gets a job for being family."
+    ],
+    [
+     "A mayor gives city jobs to her brothers. What wrong is this?",
+     "Which wrong is favoring family members in decisions about jobs?"
+    ],
+    [
+     "What wrong lets relatives jump ahead unfairly at work?",
+     "A nephew with no skills is hired because he is family. What is this called?"
+    ],
+    [
+     "Name the wrong of choosing family first for jobs.",
+     "A boss gives the best job to an uncle who cannot do it. Which wrong is that?"
+    ]
+   ]
+  },
+  {
+   "id": "fraud",
+   "term": "fraud",
+   "forms": [
+    "fraud",
+    "fraudulent",
+    "scam",
+    "swindle"
+   ],
+   "rivals": [
+    "bribery",
+    "greenwashing",
+    "honesty"
+   ],
+   "meaning": "Someone uses a deliberate lie to gain something unfairly. What is this called?",
+   "statements": [
+    "Someone uses a deliberate lie to gain something unfairly. What is this called?",
+    "A seller sells fake gold as real for money. What crime is this?",
+    "Someone tricks a person on purpose for gain. What is this called?"
+   ],
+   "teach": [
+    [
+     "Someone uses a deliberate lie to gain something unfairly. What is this called?",
+     "Which crime means using a planned lie to gain unfairly?",
+     "Name the wrong of lying on purpose to get something unfairly."
+    ],
+    [
+     "A seller sells fake gold as real for money. What crime is this?",
+     "What is it called to sell fake gold and say it is real?",
+     "Name the crime of selling fake gold as the real thing."
+    ],
+    [
+     "Someone tricks a person on purpose for gain. What is this called?",
+     "Which crime means tricking someone on purpose to gain?",
+     "Name the crime of tricking people on purpose to get something."
+    ]
+   ],
+   "lessons": [
+    [
+     "A seller says a fake watch is real gold to get more money. What is tricking people with lies for money called?",
+     "The watch is fake, but the seller lies to get a big price. What do we call this crime?",
+     "What is using lies on purpose to take people's money called?"
+    ],
+    [
+     "A company writes made-up numbers in its books to fool the people who own shares. What is that crime called?",
+     "The company's money numbers are false on purpose. What is this cheating called?",
+     "Faking business records to fool people is called what?"
+    ],
+    [
+     "Someone takes money for a toy online but never sends it, on purpose. What is that called?",
+     "The online seller planned to keep the money and never ship the toy. What is that crime?",
+     "What do we call a trick that gets money by lying?"
+    ],
+    [
+     "Bribery is paying someone to break rules. Lying to people to get their money is called what?",
+     "Greenwashing is a false nature claim. The bigger crime of any lie to take money is called what?",
+     "One wrong is a payoff. Another is a lie that cheats people out of money. What is the second?"
+    ]
+   ],
+   "practice": [
+    "What do we call lying on purpose to gain something unfairly?",
+    "A man sells a fake painting as a real one. What crime is this?"
+   ],
+   "sealed": [
+    [
+     "Using a deliberate lie to gain something unfairly is called what?",
+     "A shop sells brass rings and says they are real gold. Name the crime."
+    ],
+    [
+     "What crime tricks someone on purpose to get money?",
+     "Which crime uses a lie on purpose to gain unfairly?"
+    ],
+    [
+     "Selling fake gold as real gold for cash is which crime?",
+     "Name the crime of tricking people on purpose for gain."
+    ],
+    [
+     "What is it called when a person lies on purpose to get ahead unfairly?",
+     "A seller passes off fake gold coins as real. What crime is that?"
+    ],
+    [
+     "A man tricks old people into paying for repairs he never does. What crime is this?",
+     "Which crime is a deliberate lie used for unfair gain?"
+    ],
+    [
+     "What do we call tricking someone on purpose to get something?",
+     "Name the crime of selling fake gold and claiming it is real."
+    ],
+    [
+     "A business fakes its sales numbers to get a loan. What crime is this?",
+     "Which crime means lying deliberately to gain unfairly?"
+    ],
+    [
+     "What crime is it to trick a buyer on purpose for profit?",
+     "Fake gold sold as real for money is called what?"
+    ],
+    [
+     "Name the crime of gaining unfairly with a planned lie.",
+     "A seller tricks a buyer on purpose to make money. Which crime is that?"
+    ]
+   ]
+  },
+  {
+   "id": "greenwashing",
+   "term": "greenwashing",
+   "forms": [
+    "greenwashing",
+    "green washing",
+    "greenwash"
+   ],
+   "rivals": [
+    "fraud",
+    "transparency",
+    "honesty"
+   ],
+   "meaning": "A business makes itself look better for nature than it is. What is this called?",
+   "statements": [
+    "A business makes itself look better for nature than it is. What is this called?",
+    "A company calls a wasteful package earth friendly to fool buyers. What trick is this?",
+    "A company makes misleading claims about helping the planet. What is this called?"
+   ],
+   "teach": [
+    [
+     "A business makes itself look better for nature than it is. What is this called?",
+     "Which trick means making a company seem better for nature than it really is?",
+     "Name the trick of making a business look kinder to nature than it is."
+    ],
+    [
+     "A company calls a wasteful package earth friendly to fool buyers. What trick is this?",
+     "What is it called to label wasteful packaging earth friendly to fool shoppers?",
+     "Name the trick of calling a wasteful package earth friendly."
+    ],
+    [
+     "A company makes misleading claims about helping the planet. What is this called?",
+     "Which trick means misleading claims about helping the planet?",
+     "Name the trick of false claims that a company helps the planet."
+    ]
+   ],
+   "lessons": [
+    [
+     "A soap company puts leaves on its bottle and says it helps nature, but it does not. What is this trick called?",
+     "The soap bottle looks earth-friendly, but the soap harms rivers. What do we call this?",
+     "What is it called when a business pretends to care about the Earth more than it really does?"
+    ],
+    [
+     "A company says it is eco-friendly in its ads but still pollutes a lot. What is this called?",
+     "The ads show trees and clean air, but the factory is very dirty. What is that trick?",
+     "Making false claims that a business is good for the planet is called what?"
+    ],
+    [
+     "A water bottle says \"Saves the planet!\" but it is plain plastic that cannot be recycled. What is that called?",
+     "The label brags about nature, but the bottle is not good for nature. What is this trick?",
+     "What is a fake nature-friendly claim about a product called?"
+    ],
+    [
+     "Fraud is any lie to get money. A false claim that a product helps the planet is a special kind called what?",
+     "Transparency shows true facts. Painting a polluting company as earth-friendly is called what?",
+     "One act shows real facts. Another fakes being kind to nature. What is the fake one called?"
+    ]
+   ],
+   "practice": [
+    "What do we call a company pretending to be better for nature than it is?",
+    "A soda brand prints leaves on plastic bottles to look earth safe. What trick is this?"
+   ],
+   "sealed": [
+    [
+     "When a business looks kinder to nature than it is, what is that called?",
+     "A wasteful box is labeled earth friendly to fool buyers. Name the trick."
+    ],
+    [
+     "What trick makes misleading claims about saving the planet?",
+     "Which trick makes a company seem better for nature than the truth?"
+    ],
+    [
+     "A brand calls its throwaway cups planet safe when they are not. Which trick is that?",
+     "Name the trick of false claims about helping the earth."
+    ],
+    [
+     "What is it called when a company fakes being good for nature?",
+     "Calling wasteful packaging earth friendly to fool shoppers is which trick?"
+    ],
+    [
+     "An oil company shows only trees and birds in its ads to hide pollution. What trick is this?",
+     "Which trick misleads people about how much a business helps the planet?"
+    ],
+    [
+     "What do we call making a company look better for the earth than it really is?",
+     "Name the trick of putting an earth friendly label on a wasteful package."
+    ],
+    [
+     "A factory says it is clean for nature but dumps waste in a river. What trick is this?",
+     "Which trick is a misleading claim about helping the planet?"
+    ],
+    [
+     "What trick fools buyers with fake earth friendly labels?",
+     "Misleading claims that a company helps the planet are called what?"
+    ],
+    [
+     "Name the trick of a business pretending to help nature.",
+     "A wasteful wrapper says earth friendly to trick buyers. Which trick is that?"
+    ]
+   ]
+  },
+  {
+   "id": "stakeholder",
+   "term": "stakeholder",
+   "forms": [
+    "stakeholder",
+    "stake holder"
+   ],
+   "rivals": [
+    "customer",
+    "owner",
+    "worker"
+   ],
+   "meaning": "A person or group is affected by a business. What are they called?",
+   "statements": [
+    "A person or group is affected by a business. What are they called?",
+    "A neighbor is affected by smoke from a factory. What is the neighbor to that factory?",
+    "Someone has a stake in what a company does. What are they called?"
+   ],
+   "teach": [
+    [
+     "A person or group is affected by a business. What are they called?",
+     "Which word names a person or group a business affects?",
+     "Name a person or group that is affected by a business."
+    ],
+    [
+     "A neighbor is affected by smoke from a factory. What is the neighbor to that factory?",
+     "Smoke from a factory affects a neighbor. What does that make the neighbor?",
+     "Name what a neighbor is when a factory's smoke affects them."
+    ],
+    [
+     "Someone has a stake in what a company does. What are they called?",
+     "Which word names someone with a stake in a company's actions?",
+     "Name someone who has a stake in what a company does."
+    ]
+   ],
+   "lessons": [
+    [
+     "A bakery's workers, buyers, owners and neighbors all care how it does. What is each of them called?",
+     "All the people who are affected by the bakery are called what?",
+     "What is a person or group affected by what a company does called?"
+    ],
+    [
+     "The town next to a factory breathes its smoke. In business, what is the town to the factory?",
+     "The town is not a buyer, but the factory's choices affect it. What do we call the town?",
+     "Any group that can win or lose from a business's choices is called what?"
+    ],
+    [
+     "Workers at a toy shop lose pay if the shop does badly. What are the workers to the shop?",
+     "The shop's workers have something riding on how the shop does. What is a person like that called?",
+     "What do we call someone who has something to gain or lose from a business?"
+    ],
+    [
+     "A customer is someone who buys things. Anyone affected by a business, like workers or the town, is called what?",
+     "An owner is one kind. Workers, buyers and neighbors count too. What is the word for all of them?",
+     "Buyers are just one group. What is the wider name for everyone a business affects?"
+    ]
+   ],
+   "practice": [
+    "What do we call anyone a business affects?",
+    "A town's fish die when a mill dumps waste. What are the town's people to the mill?"
+   ],
+   "sealed": [
+    [
+     "A person or group affected by a business is called what?",
+     "Factory smoke drifts into a neighbor's yard. What is the neighbor to the factory?"
+    ],
+    [
+     "What word names someone who has something riding on what a company does?",
+     "Which word names any group a business affects?"
+    ],
+    [
+     "A family living near a noisy plant is affected by it. What are they to the plant?",
+     "Name the word for someone with a stake in a company's choices."
+    ],
+    [
+     "What is a person called when a business affects them?",
+     "A neighbor coughs from a factory's smoke. What is that neighbor called?"
+    ],
+    [
+     "Workers, buyers and the town all feel what a store does. What is each one called?",
+     "Which word means a person with a stake in what a company does?"
+    ],
+    [
+     "What do we call a group that a business's actions affect?",
+     "Name what a neighbor becomes when a factory's smoke affects them."
+    ],
+    [
+     "A farmer's crops are hurt by a nearby mine. What is the farmer to the mine?",
+     "Which word names someone who cares how a company acts because it affects them?"
+    ],
+    [
+     "What is someone called who has a stake in what a business does?",
+     "The smoke from a factory reaches the house next door. What is that neighbor?"
+    ],
+    [
+     "Name the word for any person a business affects.",
+     "A school near a busy airport is affected by its noise. What is the school to the airport?"
+    ]
+   ]
+  },
+  {
+   "id": "code_of_ethics",
+   "term": "code of ethics",
+   "forms": [
+    "code of ethics",
+    "ethics code",
+    "code of conduct"
+   ],
+   "rivals": [
+    "integrity",
+    "honesty",
+    "accountability"
+   ],
+   "meaning": "A written guide tells people how to act rightly. What is it called?",
+   "statements": [
+    "A written guide tells people how to act rightly. What is it called?",
+    "A company has a rulebook about right and wrong. What is it called?",
+    "A set of moral rules is given to workers. What is it called?"
+   ],
+   "teach": [
+    [
+     "A written guide tells people how to act rightly. What is it called?",
+     "Which written guide shows right conduct?",
+     "Name the written guide to right conduct."
+    ],
+    [
+     "A company has a rulebook about right and wrong. What is it called?",
+     "What do we call a company's rulebook on right and wrong?",
+     "Name a company rulebook that tells right from wrong."
+    ],
+    [
+     "A set of moral rules is given to workers. What is it called?",
+     "Which term names a set of moral rules for workers?",
+     "Name the set of moral rules that workers follow."
+    ]
+   ],
+   "lessons": [
+    [
+     "A company gives every worker a paper with rules like \"Tell the truth\" and \"Treat people well.\" What is that called?",
+     "The company's rule paper says how workers should act right. What is that written list called?",
+     "What is a written set of good behavior rules for a company called?"
+    ],
+    [
+     "A doctors' group writes down how every doctor must act with patients. What is that list called?",
+     "All doctors in the group follow one written set of right-and-wrong rules. What is it called?",
+     "A written guide that tells members of a job how to behave rightly is called what?"
+    ],
+    [
+     "New workers at a bank read a booklet about honest and fair behavior on day one. What is that booklet called?",
+     "The bank's booklet lists its values and rules for good behavior. What do we call it?",
+     "What do we call a company's written rules about right and wrong?"
+    ],
+    [
+     "Integrity is a person's own good character. A company's written list of rules for good behavior is called what?",
+     "Honesty is one value. A whole written set of values and rules for workers is called what?",
+     "One is a trait inside a person. The other is a rule list written on paper. What is the paper called?"
+    ]
+   ],
+   "practice": [
+    "What do we call a written guide to doing what is right?",
+    "New workers get a booklet on how to act honestly and fairly. What is the booklet?"
+   ],
+   "sealed": [
+    [
+     "A written guide to right conduct is called what?",
+     "A firm hands out a rulebook about right and wrong. Name it."
+    ],
+    [
+     "What do we call moral rules written for workers?",
+     "Which written guide tells people what right conduct is?"
+    ],
+    [
+     "A company's book of rules about right and wrong is called what?",
+     "Name the set of moral rules a company gives its workers."
+    ],
+    [
+     "What is the name for a written guide on how to behave rightly?",
+     "A store's rulebook says what is right and wrong at work. What is it?"
+    ],
+    [
+     "A hospital gives staff written rules about doing right. What is this?",
+     "Which term means a set of moral rules for workers?"
+    ],
+    [
+     "What written guide helps workers know right conduct?",
+     "Name the company rulebook that covers right and wrong."
+    ],
+    [
+     "A law firm posts moral rules every worker must follow. What is that list called?",
+     "Which term names a written guide to good conduct?"
+    ],
+    [
+     "What is the company rulebook about right and wrong called?",
+     "Moral rules for workers, written down, are called what?"
+    ],
+    [
+     "Name a written guide that shows the right way to act.",
+     "A bank writes down the moral rules its workers follow. What is it called?"
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1624 @@
+{
+ "title": "MMLU 36: Security Studies",
+ "level": "second grade",
+ "concepts": [
+  {
+   "id": "alliance",
+   "term": "alliance",
+   "forms": [
+    "alliance",
+    "alliances",
+    "military alliance"
+   ],
+   "rivals": [
+    "collective defense",
+    "neutrality",
+    "Warsaw Pact",
+    "NATO"
+   ],
+   "meaning": "What joins countries for a shared purpose?",
+   "statements": [
+    "What joins countries for a shared purpose?",
+    "In what group may members agree to protect one another?",
+    "What kind of group is NATO one case of?"
+   ],
+   "teach": [
+    [
+     "What joins countries for a shared purpose?",
+     "Countries join together for a shared purpose. What is this group called?",
+     "Name the group that joins nations for a shared purpose."
+    ],
+    [
+     "In what group may members agree to protect one another?",
+     "Members agree to protect one another. What kind of group is this?",
+     "Name the kind of group whose members may promise to protect each other."
+    ],
+    [
+     "What kind of group is NATO one case of?",
+     "What kind of group is NATO?",
+     "Name the kind of group that NATO is an example of."
+    ]
+   ],
+   "lessons": [
+    [
+     "What is an agreement between countries to help each other, often in war?",
+     "What do we call countries teaming up for protection?",
+     "What is a formal partnership of nations for defense?"
+    ],
+    [
+     "Two friends promise to stick up for each other at recess. When countries do that, what is it called?",
+     "Several countries sign a pact to defend one another. What have they formed?",
+     "A class splits into teams that promise to help each other in a game. For nations, such a team-up is called what?"
+    ],
+    [
+     "Long ago, France helped the American colonies fight Britain after the two signed a promise to fight side by side. What did they form?",
+     "In World War I, countries were tied together by what kind of agreements?",
+     "What do countries form when they promise to fight together?"
+    ],
+    [
+     "Neutrality means taking no side. What means joining a side with partners?",
+     "A treaty is any agreement. What is a defense partnership between countries called?",
+     "Collective defense is the promise. What is the partnership of countries making it called?"
+    ]
+   ],
+   "practice": [
+    "What do we call countries joined together for a common goal?",
+    "Which kind of group has members that may defend each other?"
+   ],
+   "sealed": [
+    [
+     "Nations team up for a shared purpose. What do they form?",
+     "NATO is an example of which kind of group?"
+    ],
+    [
+     "What group may have members who protect one another?",
+     "What brings countries together for a common purpose?"
+    ],
+    [
+     "Which word names countries joined by a shared purpose?",
+     "NATO is one. What is it?"
+    ],
+    [
+     "Members of this group may promise to guard each other. What is it?",
+     "What do countries form when they join for a shared aim?"
+    ],
+    [
+     "Name the kind of group that NATO is a good example of.",
+     "Which group joins nations so they can work toward a shared purpose?"
+    ],
+    [
+     "Countries that agree to protect one another form what?",
+     "What kind of group is formed by countries with a shared purpose?"
+    ],
+    [
+     "What is NATO an example of?",
+     "Which group may ask its members to protect each other?"
+    ],
+    [
+     "What joins nations together for one shared purpose?",
+     "Which kind of group includes NATO?"
+    ],
+    [
+     "Members of what group may agree to defend one another?",
+     "What do we call a group of countries joined for a purpose they share?"
+    ]
+   ]
+  },
+  {
+   "id": "nato",
+   "term": "NATO",
+   "forms": [
+    "NATO",
+    "North Atlantic Treaty Organization"
+   ],
+   "rivals": [
+    "Warsaw Pact",
+    "United Nations",
+    "alliance"
+   ],
+   "meaning": "Which alliance was founded in 1949?",
+   "statements": [
+    "Which alliance was founded in 1949?",
+    "Canada and the United States were founding members of which alliance?",
+    "In which alliance do members agree to help defend one another?"
+   ],
+   "teach": [
+    [
+     "Which alliance was founded in 1949?",
+     "In 1949, which alliance was founded?",
+     "Name the alliance that was founded in 1949."
+    ],
+    [
+     "Canada and the United States were founding members of which alliance?",
+     "Which alliance had Canada and the United States among its founders?",
+     "Name the alliance that Canada and the United States helped found."
+    ],
+    [
+     "In which alliance do members agree to help defend one another?",
+     "Members of which alliance agree to help defend each other?",
+     "Name the alliance whose members agree to defend one another."
+    ]
+   ],
+   "lessons": [
+    [
+     "What military alliance of the US, Canada and many European countries began in 1949?",
+     "What alliance says an attack on one member is an attack on all?",
+     "What Western alliance was formed against the Soviet threat after World War II?"
+    ],
+    [
+     "Countries like France, Germany and the US promise to defend each other in which alliance?",
+     "A class map shows 32 countries in a defense alliance across the North Atlantic. What is it?",
+     "Which alliance's headquarters is in Brussels, Belgium?"
+    ],
+    [
+     "Which alliance has Article 5 on collective defense?",
+     "Which alliance did Finland and Sweden join recently?",
+     "Which alliance was the Warsaw Pact's rival?"
+    ],
+    [
+     "The Warsaw Pact was led by the Soviets. Which alliance was led by the US?",
+     "The UN is for world peace. What is the Western military alliance?",
+     "An alliance is the general idea. What is the famous North Atlantic one?"
+    ]
+   ],
+   "practice": [
+    "What alliance began in 1949 with Canada and the United States as members?",
+    "Which alliance's members promise to help defend each other?"
+   ],
+   "sealed": [
+    [
+     "What alliance dates from 1949?",
+     "Which alliance counts Canada and the United States among its first members?"
+    ],
+    [
+     "The members of which alliance agree to help one another in defense?",
+     "Which alliance got its start in 1949?"
+    ],
+    [
+     "Name the alliance founded by countries that included Canada and the United States.",
+     "Which alliance's members agree to defend each other?"
+    ],
+    [
+     "Which alliance was set up in 1949?",
+     "Canada was a founding member of which alliance?"
+    ],
+    [
+     "What alliance asks members to help defend one another?",
+     "Name the alliance founded in 1949."
+    ],
+    [
+     "Which alliance did the United States help found in 1949?",
+     "Members of what alliance promise to help defend each other?"
+    ],
+    [
+     "Name the alliance whose founders included Canada.",
+     "Which alliance began in the year 1949?"
+    ],
+    [
+     "Which alliance has members that agree to come to each other's defense?",
+     "What alliance was created in 1949?"
+    ],
+    [
+     "Canada and the United States helped start which alliance?",
+     "Which alliance's members help defend one another?"
+    ]
+   ]
+  },
+  {
+   "id": "collective_defense",
+   "term": "collective defense",
+   "forms": [
+    "collective defense",
+    "collective defence",
+    "mutual defense",
+    "mutual defence"
+   ],
+   "rivals": [
+    "deterrence",
+    "alliance",
+    "neutrality"
+   ],
+   "meaning": "Which promise among allies is about defending together?",
+   "statements": [
+    "Which promise among allies is about defending together?",
+    "What idea treats an attack on one member as an attack on all?",
+    "NATO's Article 5 states which idea?"
+   ],
+   "teach": [
+    [
+     "Which promise among allies is about defending together?",
+     "Allies make a promise to defend together. What is it called?",
+     "Name the promise among allies to defend each other together."
+    ],
+    [
+     "What idea treats an attack on one member as an attack on all?",
+     "If one member is attacked, all are attacked. What idea is this?",
+     "Name the idea that an attack on one ally counts as an attack on all."
+    ],
+    [
+     "NATO's Article 5 states which idea?",
+     "Which idea is stated in NATO's Article 5?",
+     "Name the idea found in Article 5 of NATO."
+    ]
+   ],
+   "lessons": [
+    [
+     "What is the promise that if one ally is attacked, all allies will respond?",
+     "What do we call allies agreeing to defend any member that is attacked?",
+     "What idea means all members fight back together if one is hit?"
+    ],
+    [
+     "On a team, if anyone picks on one player, the whole team stands up for them. Between countries, what is this called?",
+     "NATO's Article 5 says all members will help one that is attacked. What principle is that?",
+     "A class pledge: 'If one of us is bullied, we all help.' For countries, that pledge is called what?"
+    ],
+    [
+     "After the September 11 attacks, NATO used its rule on what for the first time?",
+     "Which principle is the heart of NATO?",
+     "What do allies share when they promise to defend each other?"
+    ],
+    [
+     "Neutrality means staying out. What means all allies defend one?",
+     "Deterrence warns enemies. What is the shared promise to fight for an attacked ally?",
+     "An alliance is the partnership. What is its promise that all will defend one?"
+    ]
+   ],
+   "practice": [
+    "What is the promise that allies will defend each other together?",
+    "What idea does Article 5 of NATO set out?"
+   ],
+   "sealed": [
+    [
+     "An attack on one ally counts as an attack on every ally. What is this idea?",
+     "Article 5 of NATO states what idea?"
+    ],
+    [
+     "What promise do allies make to defend one another as a group?",
+     "Which idea says hitting one member is hitting them all?"
+    ],
+    [
+     "Which idea is written in NATO's Article 5?",
+     "Allies promise to defend each other together. Name this promise."
+    ],
+    [
+     "What idea makes an attack on one member an attack on all members?",
+     "What is stated in Article 5 of NATO?"
+    ],
+    [
+     "Name the promise among allies to stand together against attack.",
+     "Which idea means all members answer an attack on one?"
+    ],
+    [
+     "NATO's Article 5 sets out which promise?",
+     "What do we call a promise among allies to defend as one?"
+    ],
+    [
+     "Which idea treats an attack on any member as an attack on everyone?",
+     "Name the idea in NATO's Article 5."
+    ],
+    [
+     "What promise among allies does Article 5 of NATO describe?",
+     "All allies count an attack on one as an attack on all. What is this?"
+    ],
+    [
+     "Which promise among allies means they defend together?",
+     "An attack on one is an attack on all. Name this idea."
+    ]
+   ]
+  },
+  {
+   "id": "neutrality",
+   "term": "neutrality",
+   "forms": [
+    "neutrality",
+    "neutral"
+   ],
+   "rivals": [
+    "alliance",
+    "collective defense",
+    "deterrence"
+   ],
+   "meaning": "What means staying out of a war between others?",
+   "statements": [
+    "What means staying out of a war between others?",
+    "A state that takes no side in the fighting follows what policy?",
+    "Switzerland is famous for which policy?"
+   ],
+   "teach": [
+    [
+     "What means staying out of a war between others?",
+     "Staying out of a war between other countries is called what?",
+     "Name the policy of staying out of other countries' wars."
+    ],
+    [
+     "A state that takes no side in the fighting follows what policy?",
+     "Taking no side in a war is part of what policy?",
+     "Name the policy of taking no side in the fighting."
+    ],
+    [
+     "Switzerland is famous for which policy?",
+     "Which policy is Switzerland famous for?",
+     "Name the policy that made Switzerland famous."
+    ]
+   ],
+   "lessons": [
+    [
+     "What is it called when a country takes no side in a war?",
+     "What do we call a nation staying out of other countries' fights?",
+     "What policy means not helping either side in a conflict?"
+    ],
+    [
+     "Two friends argue, and you choose not to take either side. For a country in a war, that is called what?",
+     "Switzerland stayed out of both world wars. What policy is it famous for?",
+     "A country says, 'We will not fight for or against anyone.' What is that stance?"
+    ],
+    [
+     "Which status lets a country trade with both sides but fight for none?",
+     "Which policy did the US try to keep at the start of both world wars?",
+     "Which word means a country is not part of any side?"
+    ],
+    [
+     "An alliance picks a side. What is taking no side called?",
+     "Collective defense means all fight for one. What means staying out of the fight?",
+     "Isolationism avoids the world. What is the stance of taking no side in a particular war?"
+    ]
+   ],
+   "practice": [
+    "What policy keeps a country out of wars between other countries?",
+    "What policy does Switzerland follow in wars?"
+   ],
+   "sealed": [
+    [
+     "A country stays out of a war between two others. What policy is this?",
+     "Which policy is Switzerland well known for?"
+    ],
+    [
+     "What policy means taking no side when others fight?",
+     "What do we call keeping out of a war between other nations?"
+    ],
+    [
+     "Switzerland is known around the world for what policy?",
+     "A state picks no side in a war. What is it practicing?"
+    ],
+    [
+     "Which policy keeps a nation out of wars it is not part of?",
+     "Name the policy Switzerland is famous for."
+    ],
+    [
+     "What policy has a state take no side in the fighting?",
+     "Staying out of other countries' wars is what policy?"
+    ],
+    [
+     "What policy is Switzerland famous for keeping?",
+     "Which policy means not joining a war between others?"
+    ],
+    [
+     "A country refuses to take sides in a war. What policy is that?",
+     "What policy does a country follow by staying out of others' wars?"
+    ],
+    [
+     "Which policy do we link with Switzerland?",
+     "Taking no side in a war between others is called what?"
+    ],
+    [
+     "Name the policy of staying out of a war between other states.",
+     "Which policy has a state choose no side in fighting?"
+    ]
+   ]
+  },
+  {
+   "id": "deterrence",
+   "term": "deterrence",
+   "forms": [
+    "deterrence",
+    "deterrent",
+    "deter",
+    "deterring"
+   ],
+   "rivals": [
+    "arms control",
+    "collective defense",
+    "sanctions"
+   ],
+   "meaning": "What tries to prevent an action before it happens?",
+   "statements": [
+    "What tries to prevent an action before it happens?",
+    "What can work by making the costs seem too high?",
+    "What can have the goal of stopping a war from starting?"
+   ],
+   "teach": [
+    [
+     "What tries to prevent an action before it happens?",
+     "Stopping an action before it happens is the aim of what?",
+     "Name the plan that tries to prevent an action before it takes place."
+    ],
+    [
+     "What can work by making the costs seem too high?",
+     "Which plan works by making the costs seem too high?",
+     "Name the plan that works by making costs look too high."
+    ],
+    [
+     "What can have the goal of stopping a war from starting?",
+     "Stopping a war before it starts can be the goal of what?",
+     "Name the plan whose goal can be keeping a war from starting."
+    ]
+   ],
+   "lessons": [
+    [
+     "What is stopping an attack by making an enemy fear a strong response?",
+     "What do we call keeping peace through the threat of punishment?",
+     "What strategy prevents war by making attack too costly?"
+    ],
+    [
+     "A 'Beware of Dog' sign keeps robbers away from a house. In security, what is that idea called?",
+     "A big strong guard at the gate makes troublemakers think twice. What is that idea called?",
+     "Countries keep large armies so others will not dare attack. What strategy is that?"
+    ],
+    [
+     "Nuclear weapons in the Cold War were meant to keep peace by what?",
+     "Which idea relies on threats more than actual fighting?",
+     "Which strategy works only if the enemy believes the threat?"
+    ],
+    [
+     "Defense blocks an attack. What stops an attack before it starts by fear?",
+     "Disarmament removes weapons. What uses weapons to scare off attacks?",
+     "Sanctions punish after. What prevents attack by threat ahead of time?"
+    ]
+   ],
+   "practice": [
+    "What do we call trying to stop an action before it happens?",
+    "Which plan makes an attack seem too costly?"
+   ],
+   "sealed": [
+    [
+     "What tries to keep something from happening in the first place?",
+     "A war never starts because the costs look too high. What worked?"
+    ],
+    [
+     "Which plan aims to stop a war before it begins?",
+     "What uses high costs to prevent an action?"
+    ],
+    [
+     "Name the plan that tries to stop an action ahead of time.",
+     "What can keep a war from starting?"
+    ],
+    [
+     "What works by making an action seem to cost too much?",
+     "Which plan tries to prevent an action before it happens?"
+    ],
+    [
+     "Stopping a war from starting can be the goal of which plan?",
+     "What plan makes the price of an attack seem too high?"
+    ],
+    [
+     "What prevents an action before it can happen?",
+     "Name the plan that can stop a war from ever starting."
+    ],
+    [
+     "Which plan makes costs seem too high so a rival will not act?",
+     "What tries to prevent an action before it starts?"
+    ],
+    [
+     "What plan can have the goal of keeping war from breaking out?",
+     "Making the costs seem too great is one way of doing what?"
+    ],
+    [
+     "What do we call preventing an action by making it look too costly?",
+     "Which plan tries to stop something before it happens?"
+    ]
+   ]
+  },
+  {
+   "id": "arms_control",
+   "term": "arms control",
+   "forms": [
+    "arms control",
+    "weapons control"
+   ],
+   "rivals": [
+    "disarmament",
+    "arms race",
+    "deterrence"
+   ],
+   "meaning": "What uses rules to limit weapons?",
+   "statements": [
+    "What uses rules to limit weapons?",
+    "Countries agree on how many weapons to keep. What is this called?",
+    "Some agreements in which effort allow checks to build trust?"
+   ],
+   "teach": [
+    [
+     "What uses rules to limit weapons?",
+     "Rules that limit weapons are called what?",
+     "Name the use of rules to limit weapons."
+    ],
+    [
+     "Countries agree on how many weapons to keep. What is this called?",
+     "Agreeing on how many weapons each country keeps is part of what?",
+     "Name the effort in which countries agree how many weapons to keep."
+    ],
+    [
+     "Some agreements in which effort allow checks to build trust?",
+     "Checks that build trust are allowed in some agreements of what kind?",
+     "Name the effort whose agreements may allow checks to build trust."
+    ]
+   ],
+   "lessons": [
+    [
+     "What are agreements that limit how many weapons countries can have?",
+     "What do we call deals between nations to cap or check their weapons?",
+     "What is limiting weapons through agreements, not getting rid of them all?"
+    ],
+    [
+     "Two kids agree that neither will bring more than five water balloons. Between countries with weapons, what is that called?",
+     "The US and Soviet Union signed SALT to cap missiles. What kind of deal was it?",
+     "Inspectors visit to count missiles under a treaty limit. What kind of policy is that?"
+    ],
+    [
+     "Which kind of policy includes the New START treaty?",
+     "What lowers the risk of war by putting limits on weapons?",
+     "Which policy sets ceilings on weapons rather than banning them?"
+    ],
+    [
+     "Disarmament removes weapons. What only limits them?",
+     "An arms race builds more. What deals put caps on weapons?",
+     "Deterrence uses weapons to scare. What uses treaties to limit them?"
+    ]
+   ],
+   "practice": [
+    "What do we call rules that set limits on weapons?",
+    "Which effort can let countries check on each other to build trust?"
+   ],
+   "sealed": [
+    [
+     "What sets limits on weapons through rules?",
+     "Countries decide together how many weapons each may have. What is this?"
+    ],
+    [
+     "What kind of agreement may allow checks so nations trust each other?",
+     "Which effort limits weapons with rules?"
+    ],
+    [
+     "Name the effort that limits weapons using rules.",
+     "Countries agree how many weapons they will keep. What effort is this?"
+    ],
+    [
+     "Which effort may let countries check each other to build trust?",
+     "What do we call limiting weapons with rules?"
+    ],
+    [
+     "Rules to limit weapons are part of what?",
+     "What effort sets how many weapons a country may keep?"
+    ],
+    [
+     "Checks to build trust are part of some agreements in which effort?",
+     "What uses agreed rules to keep weapons limited?"
+    ],
+    [
+     "What effort has nations agree on the number of weapons to keep?",
+     "Which effort can include checks that build trust?"
+    ],
+    [
+     "Name the effort that puts rules on how many weapons countries hold.",
+     "Some of its agreements allow checks to build trust. What effort is it?"
+    ],
+    [
+     "Which effort uses rules to keep weapons in check?",
+     "What effort may allow checks between nations so trust can grow?"
+    ]
+   ]
+  },
+  {
+   "id": "disarmament",
+   "term": "disarmament",
+   "forms": [
+    "disarmament",
+    "disarm",
+    "disarming",
+    "disarmed"
+   ],
+   "rivals": [
+    "arms control",
+    "arms race",
+    "ceasefire"
+   ],
+   "meaning": "What means giving up or reducing weapons?",
+   "statements": [
+    "What means giving up or reducing weapons?",
+    "Countries agree to destroy some weapons. What is this?",
+    "A group gives up its weapons after a conflict. What is this called?"
+   ],
+   "teach": [
+    [
+     "What means giving up or reducing weapons?",
+     "Giving up weapons or cutting them back is called what?",
+     "Name the act of giving up weapons or reducing them."
+    ],
+    [
+     "Countries agree to destroy some weapons. What is this?",
+     "Destroying some weapons by agreement is part of what?",
+     "Name the act of countries agreeing to destroy weapons."
+    ],
+    [
+     "A group gives up its weapons after a conflict. What is this called?",
+     "After a conflict, a group may give up its weapons. What is this?",
+     "Name what happens when a group gives up its weapons after a conflict."
+    ]
+   ],
+   "lessons": [
+    [
+     "What is getting rid of weapons or reducing an army?",
+     "What do we call a country giving up its weapons?",
+     "What is the removal of weapons, sometimes all of them?"
+    ],
+    [
+     "After a pillow fight, everyone puts all the pillows away. For countries and weapons, what is that called?",
+     "A country destroys all its chemical weapons under a treaty. What is that?",
+     "Soldiers turn in their guns at the end of a civil war. What is that process called?"
+    ],
+    [
+     "Which goal says the world should have no nuclear weapons at all?",
+     "South Africa gave up its nuclear weapons in the 1990s. What is that an example of?",
+     "What do we call it when countries agree to give up their weapons?"
+    ],
+    [
+     "Arms control limits weapons. What gets rid of them?",
+     "An arms race adds weapons. What takes them away?",
+     "A ceasefire stops shooting. What removes the weapons themselves?"
+    ]
+   ],
+   "practice": [
+    "What do we call reducing the number of weapons a country has?",
+    "When fighters give up their weapons after a war, what is it called?"
+   ],
+   "sealed": [
+    [
+     "What is it called when weapons are given up?",
+     "Countries agree to destroy part of their weapons. What is this?"
+    ],
+    [
+     "What word means cutting down on weapons?",
+     "After a conflict ends, a group hands over its weapons. What is that?"
+    ],
+    [
+     "Name the act of reducing or giving up weapons.",
+     "What happens when countries agree to destroy weapons?"
+    ],
+    [
+     "A group lays down its weapons after a conflict. What is this called?",
+     "What means getting rid of weapons?"
+    ],
+    [
+     "What is giving up weapons called?",
+     "Countries destroying some of their weapons by agreement is called what?"
+    ],
+    [
+     "What do we call reducing weapons?",
+     "A group gives up its weapons once the fighting is over. Name this."
+    ],
+    [
+     "Which word names giving weapons up?",
+     "What can countries agree to when they destroy some weapons?"
+    ],
+    [
+     "When a group gives up its weapons after a conflict, what is it called?",
+     "What means a country has fewer weapons by choice?"
+    ],
+    [
+     "What act cuts weapons or gives them up?",
+     "Agreeing to destroy weapons is a kind of what?"
+    ]
+   ]
+  },
+  {
+   "id": "arms_race",
+   "term": "arms race",
+   "forms": [
+    "arms race",
+    "weapons race",
+    "arms races"
+   ],
+   "rivals": [
+    "arms control",
+    "disarmament",
+    "Cold War"
+   ],
+   "meaning": "What is a contest between rivals to build up weapons?",
+   "statements": [
+    "What is a contest between rivals to build up weapons?",
+    "In what contest does each side try to keep up with the other in weapons?",
+    "During the Cold War, there was a major example of what?"
+   ],
+   "teach": [
+    [
+     "What is a contest between rivals to build up weapons?",
+     "Rivals compete to build up weapons. What is this called?",
+     "Name the contest between rivals to build more weapons."
+    ],
+    [
+     "In what contest does each side try to keep up with the other in weapons?",
+     "Each side builds weapons to keep up with the other. What is this?",
+     "Name the contest where each side tries to keep pace with the other's weapons."
+    ],
+    [
+     "During the Cold War, there was a major example of what?",
+     "A major example of which weapons contest came in the Cold War?",
+     "Name the weapons contest the Cold War is a big example of."
+    ]
+   ],
+   "lessons": [
+    [
+     "What is a contest between countries to build more and better weapons?",
+     "What do we call rivals racing to have the strongest military?",
+     "What is a competition where each side keeps adding weapons?"
+    ],
+    [
+     "One kid builds a bigger snow fort, so the other builds a bigger one, again and again. For countries with weapons, what is that called?",
+     "The US and Soviet Union kept building more nuclear missiles in the Cold War. What was that called?",
+     "Before World War I, Britain and Germany raced to build battleships. What was that?"
+    ],
+    [
+     "Which kind of contest makes both sides spend huge sums on weapons?",
+     "Which Cold War contest stacked up thousands of nuclear warheads?",
+     "What happens when each side fears falling behind in weapons?"
+    ],
+    [
+     "Arms control limits weapons. What keeps piling them up?",
+     "The space race was about rockets to the moon. What race was about weapons?",
+     "Disarmament removes weapons. What race adds them?"
+    ]
+   ],
+   "practice": [
+    "What do we call rivals racing to build more weapons?",
+    "What weapons contest was a big part of the Cold War?"
+   ],
+   "sealed": [
+    [
+     "Two rivals keep building more weapons. What is this called?",
+     "During the Cold War, what weapons contest took place?"
+    ],
+    [
+     "What contest has each side trying to match the other's weapons?",
+     "Which contest between rivals is about building up weapons?"
+    ],
+    [
+     "Name the contest to build up weapons.",
+     "What happened between rivals in the Cold War as both built weapons?"
+    ],
+    [
+     "Each rival tries not to fall behind in weapons. What is this contest?",
+     "What is a weapons contest between rivals called?"
+    ],
+    [
+     "What did the Cold War give a major example of?",
+     "Rivals build up weapons to stay ahead. What is this?"
+    ],
+    [
+     "Which contest makes each side try to keep up with the other?",
+     "Name the weapons contest seen in the Cold War."
+    ],
+    [
+     "What is it called when rivals compete to have more weapons?",
+     "In which contest does each side race to keep up?"
+    ],
+    [
+     "What kind of contest was a big part of the Cold War?",
+     "What contest between rivals is about who builds more weapons?"
+    ],
+    [
+     "Two sides each try to keep pace in weapons. Name this contest.",
+     "Building up weapons against a rival is part of what?"
+    ]
+   ]
+  },
+  {
+   "id": "ceasefire",
+   "term": "ceasefire",
+   "forms": [
+    "ceasefire",
+    "cease-fire",
+    "cease fire",
+    "truce"
+   ],
+   "rivals": [
+    "peace treaty",
+    "peacekeeping",
+    "disarmament"
+   ],
+   "meaning": "What is a pause in fighting?",
+   "statements": [
+    "What is a pause in fighting?",
+    "What pause in fighting can last for a set time?",
+    "What can let aid workers reach people in need?"
+   ],
+   "teach": [
+    [
+     "What is a pause in fighting?",
+     "A pause in fighting is called what?",
+     "Name a pause in the fighting."
+    ],
+    [
+     "What pause in fighting can last for a set time?",
+     "A pause in fighting lasts for a set time. What is it called?",
+     "Name the pause in fighting that can last a set time."
+    ],
+    [
+     "What can let aid workers reach people in need?",
+     "Aid workers reach people in need during what pause?",
+     "Name the pause in fighting that lets aid workers reach people in need."
+    ]
+   ],
+   "lessons": [
+    [
+     "What is an agreement to stop fighting for a time?",
+     "What do we call a pause in shooting agreed by both sides?",
+     "What is a temporary stop in a war?"
+    ],
+    [
+     "In a snowball fight, both sides yell 'Time out!' and stop throwing. In war, what is that called?",
+     "Soldiers stopped fighting to sing carols on Christmas 1914. What kind of pause was that?",
+     "Two sides agree to stop shooting so aid trucks can bring food. What is that?"
+    ],
+    [
+     "Which agreement stops fighting but does not end the war for good?",
+     "The Korean War fighting stopped in 1953 with an armistice but no peace treaty. What is a stop like that called?",
+     "What often comes before peace talks to halt the fighting?"
+    ],
+    [
+     "A peace treaty ends a war for good. What only stops fighting for now?",
+     "Peacekeeping watches over peace. What is the agreement to stop shooting?",
+     "Sanctions punish a country. What agreement pauses fighting?"
+    ]
+   ],
+   "practice": [
+    "What do we call a break in the fighting?",
+    "What lets aid workers get to people in need while fighting stops?"
+   ],
+   "sealed": [
+    [
+     "Fighting stops for a while. What is that called?",
+     "Which pause can let aid reach people in need?"
+    ],
+    [
+     "What pause in fighting may last a set time?",
+     "What is a stop in fighting for a while called?"
+    ],
+    [
+     "Name the break in fighting that lets aid workers in.",
+     "Fighting pauses for a set time. What is this?"
+    ],
+    [
+     "What is a halt in fighting for a time called?",
+     "What lets aid workers reach those in need during a war?"
+    ],
+    [
+     "Which pause in fighting may be set to last a certain time?",
+     "What pause helps aid workers reach people?"
+    ],
+    [
+     "What do we call it when fighting is paused?",
+     "Aid workers can reach people in need because of what pause?"
+    ],
+    [
+     "Which pause in fighting can run for a set time?",
+     "What is a short stop in the fighting?"
+    ],
+    [
+     "During a war, what lets aid workers get through to people who need help?",
+     "Name the pause in a war's fighting."
+    ],
+    [
+     "What pause in a war can last a set period of time?",
+     "What do we call a pause that lets aid workers help people in need?"
+    ]
+   ]
+  },
+  {
+   "id": "peace_treaty",
+   "term": "peace treaty",
+   "forms": [
+    "peace treaty",
+    "peace agreement",
+    "peace treaties"
+   ],
+   "rivals": [
+    "ceasefire",
+    "negotiation",
+    "arms control"
+   ],
+   "meaning": "What formally ends a war between states?",
+   "statements": [
+    "What formally ends a war between states?",
+    "In what agreement do nations set the terms for peace?",
+    "What treaty can settle disputes over borders after a war?"
+   ],
+   "teach": [
+    [
+     "What formally ends a war between states?",
+     "A war between states is formally ended by what?",
+     "Name the agreement that formally ends a war between states."
+    ],
+    [
+     "In what agreement do nations set the terms for peace?",
+     "Countries agree on the terms of peace in what?",
+     "Name the agreement that sets out terms for peace."
+    ],
+    [
+     "What treaty can settle disputes over borders after a war?",
+     "Border disputes can be settled by which kind of treaty that ends a war?",
+     "Name the treaty that ends a war and can settle border disputes."
+    ]
+   ],
+   "lessons": [
+    [
+     "What is a formal agreement that ends a war?",
+     "What do we call the signed deal that officially makes peace?",
+     "What written pact between enemies ends a war for good?"
+    ],
+    [
+     "After a long fight, two kids shake hands and sign a 'no more fighting' note. Between countries, what is that?",
+     "The Treaty of Paris in 1783 ended the American Revolution. What kind of treaty was it?",
+     "Egypt and Israel signed one in 1979 to end their wars. What was it?"
+    ],
+    [
+     "What usually comes after a ceasefire to end a war officially?",
+     "Which agreement settles borders and terms when a war ends?",
+     "What document marks the official end of a war?"
+    ],
+    [
+     "A ceasefire only pauses fighting. What ends the war for good?",
+     "An alliance plans to fight together. What agreement stops a war?",
+     "Negotiation is the talking. What is the signed result that ends a war?"
+    ]
+   ],
+   "practice": [
+    "What agreement officially brings a war to an end?",
+    "Which agreement lists the terms of peace between countries?"
+   ],
+   "sealed": [
+    [
+     "Which agreement formally ends a war?",
+     "After a war, a border dispute is settled in what agreement?"
+    ],
+    [
+     "What written agreement sets out the terms for peace?",
+     "What ends a war between states in a formal way?"
+    ],
+    [
+     "Name the agreement that officially ends a war between nations.",
+     "What can settle quarrels over borders when a war ends?"
+    ],
+    [
+     "Terms for peace are agreed in what?",
+     "What agreement formally closes a war between states?"
+    ],
+    [
+     "Which agreement can settle disputes about borders at the end of a war?",
+     "What do countries sign to end a war for good?"
+    ],
+    [
+     "What formal agreement brings peace after a war?",
+     "In which agreement do countries settle the terms of peace?"
+    ],
+    [
+     "Which agreement ends a war on paper?",
+     "Border disputes can be settled in which agreement that ends a war?"
+    ],
+    [
+     "What do states sign to formally end their war?",
+     "Which agreement holds the terms both sides agree on for peace?"
+    ],
+    [
+     "Name the formal agreement that ends a war.",
+     "What agreement may fix border disputes when fighting is over?"
+    ]
+   ]
+  },
+  {
+   "id": "peacekeeping",
+   "term": "peacekeeping",
+   "forms": [
+    "peacekeeping",
+    "peacekeepers",
+    "peacekeeper",
+    "peacekeeping force",
+    "peace keeping"
+   ],
+   "rivals": [
+    "ceasefire",
+    "peace treaty",
+    "collective defense"
+   ],
+   "meaning": "What helps countries maintain a halt in fighting?",
+   "statements": [
+    "What helps countries maintain a halt in fighting?",
+    "UN teams in blue helmets do what work?",
+    "Teams that check whether a ceasefire holds do what work?"
+   ],
+   "teach": [
+    [
+     "What helps countries maintain a halt in fighting?",
+     "Countries keep a halt in fighting with help from what?",
+     "Name the work that helps countries keep a halt in fighting."
+    ],
+    [
+     "UN teams in blue helmets do what work?",
+     "What work do UN teams wearing blue helmets often do?",
+     "Name the work done by UN teams who often wear blue helmets."
+    ],
+    [
+     "Teams that check whether a ceasefire holds do what work?",
+     "Checking whether a ceasefire holds is part of what work?",
+     "Name the work in which teams may check that a ceasefire holds."
+    ]
+   ],
+   "lessons": [
+    [
+     "What is it called when neutral troops are sent to keep a fragile peace?",
+     "What do we call UN forces watching over a ceasefire?",
+     "What mission sends soldiers in blue helmets to keep calm after a war?"
+    ],
+    [
+     "A teacher stands between two kids who just stopped fighting so it does not start again. For the UN, what is that job?",
+     "UN troops patrol a border to make sure both sides keep their ceasefire. What is that called?",
+     "Soldiers from many nations wear blue helmets in Cyprus. What are they doing?"
+    ],
+    [
+     "Which UN missions won the Nobel Peace Prize in 1988?",
+     "What kind of mission needs both sides to agree to let UN troops in?",
+     "Which UN work tries to stop old fighting from starting again?"
+    ],
+    [
+     "A ceasefire stops the fighting. What UN job keeps it stopped?",
+     "War uses armies to fight. What uses troops to keep peace?",
+     "Deterrence uses threats. What uses neutral soldiers standing between sides?"
+    ]
+   ],
+   "practice": [
+    "What work keeps a stop in fighting from breaking down?",
+    "What do UN teams in blue helmets do?"
+   ],
+   "sealed": [
+    [
+     "What work helps a halt in fighting last?",
+     "Blue helmets are often worn by UN teams doing what?"
+    ],
+    [
+     "Teams check that a ceasefire is holding. What work is this?",
+     "What helps nations keep the fighting stopped?"
+    ],
+    [
+     "Name the work of UN teams in blue helmets.",
+     "What work can include checking whether a ceasefire holds?"
+    ],
+    [
+     "What helps countries keep a halt in fighting going?",
+     "Blue helmets are often worn for which UN work?"
+    ],
+    [
+     "What work watches whether a ceasefire is holding?",
+     "Which work helps countries hold on to a halt in fighting?"
+    ],
+    [
+     "Name the work that helps keep fighting from starting again.",
+     "UN workers in blue helmets are doing what?"
+    ],
+    [
+     "Which work may check if a ceasefire holds?",
+     "What work helps countries maintain a stop in fighting?"
+    ],
+    [
+     "What work is often done by UN teams wearing blue helmets?",
+     "Teams may check whether a ceasefire holds as part of what?"
+    ],
+    [
+     "What helps maintain a halt in fighting between countries?",
+     "Which UN work is known for blue helmets?"
+    ]
+   ]
+  },
+  {
+   "id": "warsaw_pact",
+   "term": "Warsaw Pact",
+   "forms": [
+    "Warsaw Pact",
+    "Warsaw Treaty",
+    "Warsaw Treaty Organization"
+   ],
+   "rivals": [
+    "NATO",
+    "alliance",
+    "Cold War"
+   ],
+   "meaning": "Which pact was an alliance during the Cold War?",
+   "statements": [
+    "Which pact was an alliance during the Cold War?",
+    "The Soviet Union and several European allies formed which pact in 1955?",
+    "Which pact ended in 1991?"
+   ],
+   "teach": [
+    [
+     "Which pact was an alliance during the Cold War?",
+     "During the Cold War, which pact was an alliance?",
+     "Name the pact that was a Cold War alliance."
+    ],
+    [
+     "The Soviet Union and several European allies formed which pact in 1955?",
+     "In 1955, which pact did the Soviet Union form with European allies?",
+     "Name the pact the Soviet Union and its European allies formed in 1955."
+    ],
+    [
+     "Which pact ended in 1991?",
+     "In 1991, which Cold War pact ended?",
+     "Name the pact that came to an end in 1991."
+    ]
+   ],
+   "lessons": [
+    [
+     "What military alliance did the Soviet Union lead with Eastern Europe?",
+     "What alliance was formed in 1955 as a rival to NATO?",
+     "What Cold War alliance included Poland, Hungary and East Germany?"
+    ],
+    [
+     "A class map colors the Soviet-led alliance red and NATO blue. What is the red alliance?",
+     "Soviet tanks entered Czechoslovakia in 1968 with troops from which alliance?",
+     "Which alliance was named after the capital of Poland?"
+    ],
+    [
+     "The Soviet Union and its neighbors in Eastern Europe signed a promise to defend each other against NATO. What was that group called?",
+     "Which Eastern bloc alliance faced NATO across Europe?",
+     "Which alliance did Hungary try to leave in 1956?"
+    ],
+    [
+     "NATO was the Western alliance. What was the Eastern one?",
+     "The United States led NATO. What alliance did the Soviets lead?",
+     "Collective defense was NATO's promise. Which Soviet-led alliance made a similar promise?"
+    ]
+   ],
+   "practice": [
+    "What Cold War alliance did the Soviet Union form in 1955?",
+    "Which alliance lasted from 1955 until 1991?"
+   ],
+   "sealed": [
+    [
+     "What pact formed in 1955?",
+     "Which Cold War pact came to an end in 1991?"
+    ],
+    [
+     "Which alliance did the Soviet Union start with European allies?",
+     "What pact ended in the year 1991?"
+    ],
+    [
+     "Name the Cold War alliance formed in 1955.",
+     "Which alliance ended in 1991?"
+    ],
+    [
+     "Which pact joined the Soviet Union with several European allies?",
+     "What Cold War alliance ended in 1991?"
+    ],
+    [
+     "The Soviet Union formed which pact with allies in Europe?",
+     "Which pact began in 1955?"
+    ],
+    [
+     "What Cold War alliance included the Soviet Union?",
+     "Name the pact that ended in 1991."
+    ],
+    [
+     "Which pact was formed in 1955 by the Soviet Union and its allies?",
+     "What alliance from the Cold War ended in 1991?"
+    ],
+    [
+     "Name the alliance of the Soviet Union and several European allies.",
+     "Which Cold War pact was formed in 1955?"
+    ],
+    [
+     "What pact was a Cold War alliance of the Soviet Union?",
+     "In 1991, which alliance ended?"
+    ]
+   ]
+  },
+  {
+   "id": "negotiation",
+   "term": "negotiation",
+   "forms": [
+    "negotiation",
+    "negotiations",
+    "negotiate",
+    "negotiating",
+    "bargaining"
+   ],
+   "rivals": [
+    "ceasefire",
+    "sanctions",
+    "peace treaty"
+   ],
+   "meaning": "What is talking to reach an agreement?",
+   "statements": [
+    "What is talking to reach an agreement?",
+    "In what talks can each side offer terms?",
+    "In what talks may both sides change their offers?"
+   ],
+   "teach": [
+    [
+     "What is talking to reach an agreement?",
+     "Talking to reach an agreement is called what?",
+     "Name the act of talking to reach an agreement."
+    ],
+    [
+     "In what talks can each side offer terms?",
+     "Each side offers terms in what kind of talks?",
+     "Name the talks in which every side may offer terms."
+    ],
+    [
+     "In what talks may both sides change their offers?",
+     "Both sides change their offers during what?",
+     "Name the talks in which each side may change its offer."
+    ]
+   ],
+   "lessons": [
+    [
+     "What is talking back and forth to reach an agreement?",
+     "What do we call discussions where each side gives a little to make a deal?",
+     "What is the process of working out a deal by talking?"
+    ],
+    [
+     "Two kids trade: 'I'll give you my apple for your cookie.' Talking until they agree is called what?",
+     "Leaders meet for days to agree on how to end a war. What are they doing?",
+     "At a yard sale, you and the seller talk the price down from $5 to $3. What is that?"
+    ],
+    [
+     "What usually happens before a peace treaty is signed?",
+     "Which word means talks aimed at a compromise?",
+     "Diplomats sit around a table trading offers. What is that called?"
+    ],
+    [
+     "Sanctions use pressure. What uses talking to reach a deal?",
+     "A ceasefire is a result. What is the talking that leads to it?",
+     "Diplomacy is the art. What are the actual give-and-take talks called?"
+    ]
+   ],
+   "practice": [
+    "What do we call talks held to reach an agreement?",
+    "In which talks do the two sides trade offers?"
+   ],
+   "sealed": [
+    [
+     "Two sides talk until they agree. What is this called?",
+     "What talks let each side put terms on the table?"
+    ],
+    [
+     "In which talks may both sides change what they offer?",
+     "What is talking to come to an agreement called?"
+    ],
+    [
+     "Name the talks where each side offers terms.",
+     "Both sides adjust their offers in what kind of talks?"
+    ],
+    [
+     "What do people do when they talk to reach a deal?",
+     "Which talks let a side change its offer?"
+    ],
+    [
+     "What talks can have offers changed by both sides?",
+     "Talking things over to agree is called what?"
+    ],
+    [
+     "What is the name for talks aimed at an agreement?",
+     "Every side may put forward terms during what?"
+    ],
+    [
+     "Which talks allow both sides to change offers?",
+     "What talks bring two sides to an agreement?"
+    ],
+    [
+     "Terms are offered by each side in what kind of talks?",
+     "What do we call talking to work out an agreement?"
+    ],
+    [
+     "What talks have each side make offers and maybe change them?",
+     "Reaching an agreement by talking is called what?"
+    ]
+   ]
+  },
+  {
+   "id": "sanctions",
+   "term": "sanctions",
+   "forms": [
+    "sanctions",
+    "sanction"
+   ],
+   "rivals": [
+    "deterrence",
+    "negotiation",
+    "arms control"
+   ],
+   "meaning": "What puts pressure on a country or group?",
+   "statements": [
+    "What puts pressure on a country or group?",
+    "What may limit trade or freeze funds?",
+    "What steps have the goal of changing behavior?"
+   ],
+   "teach": [
+    [
+     "What puts pressure on a country or group?",
+     "Pressure is put on a country through what steps?",
+     "Name the steps that put pressure on a country or group."
+    ],
+    [
+     "What may limit trade or freeze funds?",
+     "Limiting trade and freezing funds are kinds of what?",
+     "Name the steps that may limit trade or freeze a country's funds."
+    ],
+    [
+     "What steps have the goal of changing behavior?",
+     "Changing a country's behavior can be the goal of what steps?",
+     "Name the steps whose goal can be to change behavior."
+    ]
+   ],
+   "lessons": [
+    [
+     "What are penalties, like trade bans, that countries put on another country?",
+     "What do we call punishments that cut off trade or money to a country?",
+     "What tool pressures a country without war by limiting trade?"
+    ],
+    [
+     "A class stops sharing its toys with a kid who broke the rules, hoping the kid will change. For countries, what is that called?",
+     "Many countries stop buying oil from a nation that invaded its neighbor. What are they using?",
+     "A country freezes the bank money of another country's leaders. What is that a kind of?"
+    ],
+    [
+     "The UN Security Council can order what against a country breaking the peace?",
+     "Which non-military tool includes travel bans and frozen bank money?",
+     "What did many countries use against South Africa to fight apartheid?"
+    ],
+    [
+     "Diplomacy uses talking. What uses economic penalties?",
+     "War uses force. What uses trade bans to pressure a country?",
+     "Negotiation offers deals. What punishes a country by cutting trade?"
+    ]
+   ],
+   "practice": [
+    "What do we call steps that pressure a country to change?",
+    "Freezing a country's funds is an example of what?"
+   ],
+   "sealed": [
+    [
+     "What steps press a country to act differently?",
+     "Cutting off trade with a country is one kind of what?"
+    ],
+    [
+     "Which steps can freeze the money of a group?",
+     "What puts pressure on a group?"
+    ],
+    [
+     "Name the steps that aim to change a country's behavior.",
+     "What steps may limit trade with a country?"
+    ],
+    [
+     "Funds are frozen to put pressure on a country. What are these steps called?",
+     "What steps try to make a group change how it acts?"
+    ],
+    [
+     "What steps limit trade to pressure a country?",
+     "Pressure on a country or a group can come from what steps?"
+    ],
+    [
+     "What steps hope to change how a country behaves?",
+     "Which steps can freeze funds?"
+    ],
+    [
+     "What steps press on a group by limiting trade?",
+     "Name the pressure steps put on a country."
+    ],
+    [
+     "Which steps aim to change behavior by applying pressure?",
+     "Frozen funds and limited trade are examples of what?"
+    ],
+    [
+     "What steps can a country use to pressure another country?",
+     "Which steps put pressure on by freezing funds?"
+    ]
+   ]
+  },
+  {
+   "id": "cold_war",
+   "term": "Cold War",
+   "forms": [
+    "Cold War",
+    "the Cold War"
+   ],
+   "rivals": [
+    "arms race",
+    "Warsaw Pact",
+    "World War II"
+   ],
+   "meaning": "What was the long rivalry between the US and the Soviet Union?",
+   "statements": [
+    "What was the long rivalry between the US and the Soviet Union?",
+    "What rivalry followed World War II?",
+    "What rivalry ended as the Soviet Union broke apart?"
+   ],
+   "teach": [
+    [
+     "What was the long rivalry between the US and the Soviet Union?",
+     "The US and the Soviet Union had a long rivalry. What was it called?",
+     "Name the long rivalry between the US and the Soviet Union."
+    ],
+    [
+     "What rivalry followed World War II?",
+     "After World War II, which long rivalry began?",
+     "Name the rivalry that came after World War II."
+    ],
+    [
+     "What rivalry ended as the Soviet Union broke apart?",
+     "As the Soviet Union broke apart, which rivalry ended?",
+     "Name the rivalry that ended when the Soviet Union broke apart."
+    ]
+   ],
+   "lessons": [
+    [
+     "For about forty years, two superpowers raced to build weapons and win friends but never fought each other head on. What was that time called?",
+     "What do we call the tense standoff from about 1947 to 1991 with no direct big war between the two superpowers?",
+     "What was the struggle between democracy and communism led by two superpowers?"
+    ],
+    [
+     "Kids practiced 'duck and cover' drills in school in the 1950s because of which rivalry?",
+     "The Berlin Wall stood during which long rivalry?",
+     "A class reads about the space race between the US and the Soviets. It was part of what larger rivalry?"
+    ],
+    [
+     "Which rivalry ended when the Soviet Union broke up in 1991?",
+     "Which rivalry is called 'cold' because the two superpowers never fought each other directly?",
+     "The Cuban Missile Crisis was the scariest moment of which rivalry?"
+    ],
+    [
+     "World War II was a hot war. What was the long tense rivalry after it?",
+     "Détente was a calmer part. What was the whole long rivalry called?",
+     "NATO and the Warsaw Pact faced off in what conflict?"
+    ]
+   ],
+   "practice": [
+    "What do we call the long rivalry between America and the Soviet Union?",
+    "Which rivalry ended when the Soviet Union came apart?"
+   ],
+   "sealed": [
+    [
+     "Which long rivalry came after World War II?",
+     "What rivalry was between the US and the Soviet Union?"
+    ],
+    [
+     "The Soviet Union broke apart, and which rivalry ended?",
+     "What long rivalry followed World War II?"
+    ],
+    [
+     "Name the rivalry between the United States and the Soviet Union.",
+     "What rivalry ended with the breakup of the Soviet Union?"
+    ],
+    [
+     "What rivalry began after World War II ended?",
+     "Which rivalry lasted a long time between the US and the Soviet Union?"
+    ],
+    [
+     "What rivalry ended when the Soviet Union split apart?",
+     "After World War II, what long rivalry followed?"
+    ],
+    [
+     "Which rivalry pitted the US against the Soviet Union?",
+     "Name the rivalry that followed World War II."
+    ],
+    [
+     "What long contest between the US and the Soviet Union ended as the Soviet Union broke up?",
+     "Which rivalry came next after World War II?"
+    ],
+    [
+     "What do we call the rivalry of the US and the Soviet Union?",
+     "Which rivalry ended with the Soviet Union falling apart?"
+    ],
+    [
+     "Which rivalry started after World War II and lasted a long time?",
+     "The breakup of the Soviet Union ended which rivalry?"
+    ]
+   ]
+  },
+  {
+   "id": "human_security",
+   "term": "human security",
+   "forms": [
+    "human security"
+   ],
+   "rivals": [
+    "collective defense",
+    "deterrence",
+    "sanctions"
+   ],
+   "meaning": "Which idea puts people's safety at the center?",
+   "statements": [
+    "Which idea puts people's safety at the center?",
+    "Which idea includes freedom from fear and want?",
+    "Which idea looks at dangers such as hunger and violence?"
+   ],
+   "teach": [
+    [
+     "Which idea puts people's safety at the center?",
+     "People's safety is at the center of which idea?",
+     "Name the idea that puts the safety of people first."
+    ],
+    [
+     "Which idea includes freedom from fear and want?",
+     "Freedom from fear and want is part of which idea?",
+     "Name the security idea that includes freedom from fear and want."
+    ],
+    [
+     "Which idea looks at dangers such as hunger and violence?",
+     "Hunger and violence are dangers studied by which idea?",
+     "Name the idea that looks at dangers like hunger and violence."
+    ]
+   ],
+   "lessons": [
+    [
+     "What idea says security means keeping people safe from hunger, sickness and violence, not just guarding borders?",
+     "What do we call protecting the safety and well-being of ordinary people?",
+     "A report asks, 'Is each family safe from hunger and disease?' instead of 'Is the country safe from invasion?' Which kind of security is it measuring?"
+    ],
+    [
+     "A town is safe when kids have food, clean water, doctors and no violence. What kind of security is that?",
+     "A country has a strong army, but its people are starving. Which kind of security is missing?",
+     "Helping families escape a flood and get medicine is part of what kind of security?"
+    ],
+    [
+     "Which idea was made popular by a UN report in 1994?",
+     "Freedom from fear and freedom from want are the two parts of which idea?",
+     "Which kind of security includes health, food and jobs?"
+    ],
+    [
+     "National security protects borders. What protects people's daily lives?",
+     "Deterrence protects a state from attack. What protects people from hunger and disease?",
+     "Peacekeeping stops fighting. Which broader idea covers food, health and safety for everyone?"
+    ]
+   ],
+   "practice": [
+    "What kind of security is about keeping people safe?",
+    "Which idea counts hunger as a danger to security?"
+   ],
+   "sealed": [
+    [
+     "What kind of security centers on people's safety?",
+     "Freedom from fear is part of which idea?"
+    ],
+    [
+     "Which idea treats hunger and violence as dangers?",
+     "What security idea puts people first?"
+    ],
+    [
+     "Freedom from want is part of what kind of security?",
+     "Name the idea that looks at hunger as a danger."
+    ],
+    [
+     "What idea makes people's safety the center of security?",
+     "Which idea includes being free from fear and want?"
+    ],
+    [
+     "Violence and hunger are dangers looked at by what idea?",
+     "Which kind of security cares most about people's safety?"
+    ],
+    [
+     "Name the idea that includes freedom from want.",
+     "Which security idea looks at dangers like violence?"
+    ],
+    [
+     "What security idea is centered on people?",
+     "Being free from fear and want belongs to which idea?"
+    ],
+    [
+     "Which idea sees hunger as a security danger?",
+     "What kind of security puts people at the center?"
+    ],
+    [
+     "Which idea about security includes freedom from fear?",
+     "Hunger and violence are looked at by what kind of security?"
+    ]
+   ]
+  }
+ ]
+}

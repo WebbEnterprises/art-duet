@@ -17,7 +17,7 @@ pip install -r requirements.txt
 cp env.example .env        # put in your own ART_PASSWORD and ART_SECRET
 set -a; . ./.env; set +a
 python tools/fetch_model.py
-bash start.sh              # http://127.0.0.1:8000
+HOST=127.0.0.1 bash start.sh   # http://127.0.0.1:8000, this computer only. On a server, leave HOST out.
 ```
 
 `start.sh` refuses to start without a password and a secret, so a copy can't come up open by accident.
@@ -102,5 +102,6 @@ Back this folder up if the lessons matter to you. Nothing else on the machine ho
   the usual one is not enough memory.
 - **No helper is ready.** Add a key on the Keys page, then look at the Agents page.
 - **Warnings in `runs/<id>/worker.out`.** Lines that say a part "is falling back to its reference PyTorch
-  implementation", or that `past_key_values` is deprecated, are expected on CPU and harm nothing.
+  implementation", or that `past_key_values` is deprecated, are expected on CPU and harm nothing. So is a `UserWarning` from
+  `method.py` about converting a tensor with `requires_grad=True` to a scalar.
 - **A newer package breaks something.** The tested versions are in README.md, under the quick start.

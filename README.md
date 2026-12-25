@@ -48,7 +48,7 @@ table. The new knowledge is in the weights, so it is there in every answer.
 ## What it has shown
 
 These numbers are from the project's published paper (linked below). They were measured on Qwen3.5-0.8B, which has
-873 million weights, on CPU only, with version 8 of this trainer:
+873 million weights (752 million of them in the language part, the part this trainer loads and edits), on CPU only, with version 8 of this trainer:
 
 | Lesson | Result |
 |---|---|
@@ -107,11 +107,11 @@ The whole program is here, ready to run on your own machine or on a host:
 
 | Part | What it is | Where |
 |---|---|---|
-| The trainer (admin view) | Behind a sign-in. Pick a model and a chapter, start a lesson, follow every question and repair, download the taught model. | `/duet-trainer-v9/`, code in `art_server/duet_trainer_v9/` |
+| The trainer (admin view) | Behind a sign-in. Pick a model and a chapter, start a lesson, follow every question and repair, download the taught model. | `/duet-trainer-v10/`, code in `art_server/duet_trainer_v10/`. Version 9 stays beside it at `/duet-trainer-v9/` |
 | Watch it learn (front end view) | Public and view only. Shows the lesson that is running as a live map, or replays a finished one. | `/watch/`, code in `art_server/watch/` |
 | The site core | Sign-in, models, helper keys and agents, training data, and the queue that runs each lesson as its own process. | `art_server/` |
 | The method, written out | The math of every edit and the order of every step, with the place in the code for each. | `docs/METHOD.md`, `docs/PROCESS.md` |
-| 57 ready chapters | Small school-subject lessons with sealed exam questions, so a first lesson needs no writing. | `art_server/duet_trainer_v9/chapters/` |
+| 57 ready chapters | Small school-subject lessons with sealed exam questions, so a first lesson needs no writing. | `art_server/duet_trainer_v10/chapters/` |
 
 The model is not in the package. The lessons were built and tested on **Qwen/Qwen3.5-0.8B**, which you download
 from Hugging Face in one step (`docs/MODEL.md`).
@@ -170,14 +170,14 @@ blueprint, with the disk, the password, the secret and the helper keys.
 | `docs/METHOD.md` | The math: the edit, the cap, choosing the block, adjusting moved answers, the group lesson. |
 | `docs/PROCESS.md` | A lesson from start to end: chapters, repairs, exams, the pass rule, saving, the files a run writes. |
 | `docs/TRY-IT-WITHOUT-KEYS.md` | The stand-in helper and the one-command short lesson. |
-| `docs/ADDING-A-TRAINER-VERSION.md` | How a later trainer (V10 and on) drops in as one folder. |
+| `docs/ADDING-A-TRAINER-VERSION.md` | How a later trainer (V11 and on) drops in as one folder. |
 | `docs/WHATS-INSIDE.md` | Every folder, what was left out of this release, and how the package was checked. |
 
 ## Tests
 
-Each test file runs on its own: `python tests/test_watch.py`, `python tests/test_duet9_trainer.py`, and so on.
-Those that teach a real model read its folder from `ART_TEST_MODEL` (by default the downloaded base model in
-your data folder); the others need no model. The self-tests of the tools need nothing but Python:
+Each test file runs on its own: `python tests/test_watch.py`, `python tests/test_duet10_trainer.py`, and so on.
+A few run the real model (`tests/test_duet10_way_back.py` is one) and read its folder from `ART_TEST_MODEL` (by
+default the downloaded base model in your data folder); without a model there they skip. The others need no model. The self-tests of the tools need nothing but Python:
 `python tools/selftest_standin.py` and `python tools/selftest_quick_lesson.py`.
 
 ## Safety notes for whoever runs it

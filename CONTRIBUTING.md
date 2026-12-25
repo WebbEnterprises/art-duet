@@ -19,14 +19,14 @@ Nothing goes into the main branch until a maintainer has read it and the checks 
 python tools/selftest_standin.py
 python tools/selftest_quick_lesson.py
 python tests/test_watch.py
-python tests/test_duet9_page.py
-python tests/test_duet9_trainer.py
-python tests/test_duet9_library.py
+python tests/test_duet10_page.py
+python tests/test_duet10_trainer.py
+python tests/test_duet10_library.py
 ```
 
 Those need no model. The other files in `tests/` teach a real model, so download it first
 (`python tools/fetch_model.py`) and then run each one on its own, for example
-`python tests/test_duet9_told.py`. Each file takes from a few seconds to about two minutes on a 4-core CPU.
+`python tests/test_duet10_told.py`. Each file takes from a few seconds to about two minutes on a 4-core CPU.
 
 A change to the method should come with a test that fails without it and passes with it.
 

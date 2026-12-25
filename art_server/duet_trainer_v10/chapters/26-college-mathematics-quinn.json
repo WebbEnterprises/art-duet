@@ -1,0 +1,1618 @@
+{
+ "title": "MMLU 26: College Mathematics",
+ "level": "second grade",
+ "concepts": [
+  {
+   "id": "function",
+   "term": "function",
+   "forms": [
+    "function",
+    "functions"
+   ],
+   "rivals": [
+    "domain",
+    "range",
+    "relation"
+   ],
+   "meaning": "What rule gives exactly one output for each allowed input?",
+   "statements": [
+    "What rule gives exactly one output for each allowed input?",
+    "Which rule can give two different inputs the same output?",
+    "A graph passes the vertical line test. What does it show?"
+   ],
+   "teach": [
+    [
+     "What rule gives exactly one output for each allowed input?",
+     "Which rule matches every allowed input with just one output?",
+     "Name the rule that sends each input to exactly one output."
+    ],
+    [
+     "Which rule can give two different inputs the same output?",
+     "f(2) = 5 and f(3) = 5 is fine for what kind of rule?",
+     "Name the rule that may give the same result for different inputs."
+    ],
+    [
+     "A graph passes the vertical line test. What does it show?",
+     "What kind of rule has a graph that passes the vertical line test?",
+     "Name what a graph is if every vertical line hits it once at most."
+    ]
+   ],
+   "lessons": [
+    [
+     "What is a rule that gives each input exactly one output?",
+     "In maths, what do we call a machine that turns each input into one output?",
+     "f(x) = x + 2 is an example of what?"
+    ],
+    [
+     "A juice machine: put in an orange, get orange juice. A rule like that in maths is called what?",
+     "A vending machine gives one snack for each button. In maths, that kind of rule is called what?",
+     "Every kid in class has one birthday. Matching each kid to one birthday is called what in maths?"
+    ],
+    [
+     "The rule 'double the number' takes 3 and gives 6. What is the rule called?",
+     "What is a rule that never gives two outputs for one input?",
+     "y = 2x tells one y for each x. What is it called?"
+    ],
+    [
+     "The domain is the inputs. What is the rule that turns inputs into outputs?",
+     "The range is the outputs. What is the input-to-output rule itself called?",
+     "A matrix is a box of numbers. What is a one-output-per-input rule called?"
+    ]
+   ],
+   "practice": [
+    "Each input gets one output. What is this rule called?",
+    "What passes the vertical line test on an x-y graph?"
+   ],
+   "sealed": [
+    [
+     "What gives one and only one output to each input?",
+     "Two inputs share one output, and the rule still counts. What rule is it?"
+    ],
+    [
+     "A vertical line crosses a graph only once everywhere. What is the graph of?",
+     "Which rule never gives one input two outputs?"
+    ],
+    [
+     "Name the rule that pairs every input with a single output.",
+     "What can map both 1 and −1 to the same number 1?"
+    ],
+    [
+     "What does the vertical line test check for?",
+     "Which rule turns each input into exactly one answer?"
+    ],
+    [
+     "Inputs 4 and 5 can both give 0 in what kind of rule?",
+     "If a graph fails the vertical line test, it is not a what?"
+    ],
+    [
+     "Name the math rule with one output per input.",
+     "y = x + 2 is an example of what?"
+    ],
+    [
+     "What rule allows repeats in its outputs but not two outputs for one input?",
+     "Name what a graph shows when it passes the vertical line test."
+    ],
+    [
+     "Which math rule is like a machine giving one answer for each input?",
+     "What may send different inputs to one output?"
+    ],
+    [
+     "What kind of rule gives exactly one y for each x?",
+     "Every vertical line meets the graph at most once. What does the graph show?"
+    ]
+   ]
+  },
+  {
+   "id": "domain",
+   "term": "domain",
+   "forms": [
+    "domain",
+    "domains"
+   ],
+   "rivals": [
+    "range",
+    "function",
+    "origin"
+   ],
+   "meaning": "What do we call all the inputs a function accepts?",
+   "statements": [
+    "What do we call all the inputs a function accepts?",
+    "What set gives the x values a graph may use?",
+    "For y = 1/x, which set leaves out 0?"
+   ],
+   "teach": [
+    [
+     "What do we call all the inputs a function accepts?",
+     "Which set holds every allowed input of a function?",
+     "Name the set of inputs a function is allowed to take."
+    ],
+    [
+     "What set gives the x values a graph may use?",
+     "All the x values a graph can use form what set?",
+     "Name the set of x values allowed on a graph."
+    ],
+    [
+     "For y = 1/x, which set leaves out 0?",
+     "What set skips inputs that would divide by zero?",
+     "Name the set of inputs that leaves out division by zero."
+    ]
+   ],
+   "lessons": [
+    [
+     "Lily's math robot only lets her feed it the numbers 1 to 10. That list of allowed starting numbers is the robot rule's what?",
+     "For f(x) = x + 1, every x you may put in makes up what?",
+     "What do we call all the allowed inputs of a function?"
+    ],
+    [
+     "A gumball machine only takes quarters. The quarters it takes are like its what?",
+     "A shoe store's rule only works for sizes 1 to 13. Those sizes are the rule's what?",
+     "A bus fare rule takes ages from 0 to 100. Those ages are the rule's what?"
+    ],
+    [
+     "You cannot divide by zero, so 1/x leaves 0 out of its what?",
+     "The square root rule takes only 0 and up for real numbers. That set is its what?",
+     "On a graph, the x-values a function uses make up what?"
+    ],
+    [
+     "The range is all outputs. What is all the inputs called?",
+     "Outputs are the range. The x-values going in are the what?",
+     "A function's inputs are its what, and its outputs are its range?"
+    ]
+   ],
+   "practice": [
+    "What is the set of inputs a function can take?",
+    "For f(x) = 1/(x − 2), which set leaves out 2?"
+   ],
+   "sealed": [
+    [
+     "Every allowed input together makes what set?",
+     "Which set tells the x values a function can take?"
+    ],
+    [
+     "y = 5/x cannot use 0. Which set leaves 0 out?",
+     "Name the set of all inputs."
+    ],
+    [
+     "What set holds the x values you may plug in?",
+     "Which set has the inputs, not the outputs?"
+    ],
+    [
+     "The x values a graph uses make up its what?",
+     "What set leaves out any input that makes us divide by zero?"
+    ],
+    [
+     "Name the set of all x values allowed for a function.",
+     "What is the input set of a function called?"
+    ],
+    [
+     "Which set says what x can be?",
+     "For y = 3/(x − 1), the number 1 is left out of what?"
+    ],
+    [
+     "All numbers you can put into a function form its what?",
+     "What set lists allowed inputs?"
+    ],
+    [
+     "Which set is about inputs a function accepts?",
+     "Name the set that removes inputs causing division by zero."
+    ],
+    [
+     "The x values used by a graph belong to what set?",
+     "What do we call the allowed x values of a function?"
+    ]
+   ]
+  },
+  {
+   "id": "range",
+   "term": "range",
+   "forms": [
+    "range",
+    "ranges",
+    "image"
+   ],
+   "rivals": [
+    "domain",
+    "function",
+    "vertex"
+   ],
+   "meaning": "What is the set of all outputs a function gives?",
+   "statements": [
+    "What is the set of all outputs a function gives?",
+    "Which set shows the y values a graph reaches?",
+    "Which set can have fewer values than the inputs?"
+   ],
+   "teach": [
+    [
+     "What is the set of all outputs a function gives?",
+     "Which set holds every output a function really makes?",
+     "Name the set of answers a function actually gives."
+    ],
+    [
+     "Which set shows the y values a graph reaches?",
+     "All the y values a graph reaches form what set?",
+     "Name the set of y values a graph touches."
+    ],
+    [
+     "Which set can have fewer values than the inputs?",
+     "y = x² has many inputs but no negative outputs. Which set has no negatives?",
+     "Name the output set, which can be smaller than the input set."
+    ]
+   ],
+   "lessons": [
+    [
+     "Ben's number machine adds 1 to 1, 2 and 3 and hands back 2, 3 and 4. All the answers that come out make up the machine's what?",
+     "For f(x) = x × x, all the answers you can get make up what?",
+     "What do we call all the values that come out of a function?"
+    ],
+    [
+     "A juice machine only makes apple, grape and orange juice. Those juices are its what?",
+     "A dice roll gives 1 to 6. For a function, outputs like these make up its what?",
+     "A machine turns numbers into their doubles. All the doubles it can make are its what?"
+    ],
+    [
+     "f(x) = x² never gives a negative answer. So negatives are not in its what?",
+     "On a graph, the y-values a function reaches make up what?",
+     "The set of every y a function hits is called what?"
+    ],
+    [
+     "The domain is all inputs. What is all the outputs called?",
+     "Inputs are the domain. The answers coming out are the what?",
+     "x-values are the domain. The y-values reached are the what?"
+    ]
+   ],
+   "practice": [
+    "What set holds the outputs of a function?",
+    "Which set lists the y values reached by a graph?"
+   ],
+   "sealed": [
+    [
+     "Every output a function gives together makes what set?",
+     "Which set has the outputs, not the inputs?"
+    ],
+    [
+     "y = 7 for every x. Which set holds only 7?",
+     "Name the set of all y values a graph reaches."
+    ],
+    [
+     "What is the output set of a function called?",
+     "Which set can be smaller than the domain?"
+    ],
+    [
+     "The y values a graph actually hits belong to what set?",
+     "Name the set of all results a function produces."
+    ],
+    [
+     "For y = x², which set holds only numbers zero and up?",
+     "What set tells which y values show up on a graph?"
+    ],
+    [
+     "Which set is made of answers a function really gives?",
+     "Many inputs can share a few outputs. The outputs form what set?"
+    ],
+    [
+     "What do we call all the y values of a function?",
+     "Name the set that lists outputs only."
+    ],
+    [
+     "Which set shows how high and low a graph goes?",
+     "All results of a function form its what?"
+    ],
+    [
+     "What set of outputs may have fewer members than the inputs?",
+     "Which set lists every y the graph reaches?"
+    ]
+   ]
+  },
+  {
+   "id": "origin",
+   "term": "origin",
+   "forms": [
+    "origin"
+   ],
+   "rivals": [
+    "vertex",
+    "y-intercept",
+    "x-intercept"
+   ],
+   "meaning": "What is the point where the x and y axes meet?",
+   "statements": [
+    "What is the point where the x and y axes meet?",
+    "Which point has coordinates (0, 0)?",
+    "Where do both number lines on a graph start counting from? Name the point."
+   ],
+   "teach": [
+    [
+     "What is the point where the x and y axes meet?",
+     "Where do the x axis and y axis cross? Name the point.",
+     "Name the point where the two axes meet."
+    ],
+    [
+     "Which point has coordinates (0, 0)?",
+     "What is the point (0, 0) called?",
+     "Name the point at (0, 0) in the plane."
+    ],
+    [
+     "Where do both number lines on a graph start counting from? Name the point.",
+     "Which point is the starting spot for both axes?",
+     "Name the point both number lines count away from."
+    ]
+   ],
+   "lessons": [
+    [
+     "What is the point (0, 0) on a graph called?",
+     "Where the x-axis and y-axis cross is called what?",
+     "What is the starting point of a graph, where both numbers are zero?"
+    ],
+    [
+     "On a map grid, the corner spot marked (0, 0) is called what?",
+     "You start a treasure hunt at zero steps right and zero steps up. That spot on a graph is called what?",
+     "A robot starts at the middle spot where both axes meet. That point is called what?"
+    ],
+    [
+     "Every arrow drawn from (0, 0) starts at what point?",
+     "Counting 0 right and 0 up lands you on which point?",
+     "The line y = 2x passes through which point where x and y are both zero?"
+    ],
+    [
+     "The y-intercept is where a line hits the y-axis. Where the two axes cross is called what?",
+     "The vertex is a parabola's tip. On a graph, what do we call the spot where the two axes cross?",
+     "The x-intercept is where a line hits the x-axis. What is the crossing point of both axes?"
+    ]
+   ],
+   "practice": [
+    "The x axis crosses the y axis at which point?",
+    "Which point sits at x = 0 and y = 0?"
+   ],
+   "sealed": [
+    [
+     "The two axes cross at a point. What is it called?",
+     "Which point is written (0, 0)?"
+    ],
+    [
+     "Where on a graph do both axes start? Name it.",
+     "Name the meeting point of the x axis and y axis."
+    ],
+    [
+     "A point has both coordinates zero. What is it?",
+     "Both number lines begin at zero there. What is that point?"
+    ],
+    [
+     "What is the center point of an x-y graph called?",
+     "Name the point at zero, zero."
+    ],
+    [
+     "Where do the horizontal and vertical axes meet?",
+     "On a coordinate plane, (0, 0) is called what?"
+    ],
+    [
+     "Which point do both axes count away from?",
+     "Name the place where the axes cross."
+    ],
+    [
+     "What point is at the start of both number lines?",
+     "The point zero, zero has what name?"
+    ],
+    [
+     "Which point lies on both the x axis and the y axis?",
+     "What do we call the crossing point of the axes?"
+    ],
+    [
+     "Name the point that both axes share.",
+     "Where is (0, 0)? Name that point."
+    ]
+   ]
+  },
+  {
+   "id": "slope",
+   "term": "slope",
+   "forms": [
+    "slope",
+    "slopes",
+    "gradient",
+    "rise over run"
+   ],
+   "rivals": [
+    "y-intercept",
+    "derivative",
+    "vertex"
+   ],
+   "meaning": "What is the steepness of a straight line called?",
+   "statements": [
+    "What is the steepness of a straight line called?",
+    "Rise divided by run gives what?",
+    "A horizontal line has zero of what?"
+   ],
+   "teach": [
+    [
+     "What is the steepness of a straight line called?",
+     "Which word tells how steep a straight line is?",
+     "Name how steep a line on a graph is."
+    ],
+    [
+     "Rise divided by run gives what?",
+     "What do you find when you divide rise by run?",
+     "Name the number you get from rise divided by run."
+    ],
+    [
+     "A horizontal line has zero of what?",
+     "What is zero for a flat, horizontal line?",
+     "Name what equals zero on a horizontal line."
+    ]
+   ],
+   "lessons": [
+    [
+     "What do we call how steep a line is?",
+     "Up-change divided by across-change of a line is called what?",
+     "In y = mx + b, what does m stand for?"
+    ],
+    [
+     "A playground slide is steep. In maths, the steepness of a line is called what?",
+     "A ramp goes up 1 foot for every 4 feet across. 1/4 is its what?",
+     "A hill road climbs 2 steps up for each step forward. In maths, that steepness is called what?"
+    ],
+    [
+     "A flat line has a steepness of 0. What is that number called?",
+     "A line going down to the right has a negative what?",
+     "The number for how fast y changes as x grows on a line is called what?"
+    ],
+    [
+     "The y-intercept is where a line starts on the y-axis. How steep it is, is called what?",
+     "In y = 3x + 5, 5 is the y-intercept. What is 3?",
+     "The derivative is steepness at one point of a curve. Steepness of a straight line is called what?"
+    ]
+   ],
+   "practice": [
+    "How steep a line is has what name?",
+    "A line goes up 2 for every 1 across. What is 2?"
+   ],
+   "sealed": [
+    [
+     "What tells how steep a line is?",
+     "Divide the rise by the run. What did you find?"
+    ],
+    [
+     "Which measure is zero for a flat line?",
+     "Name the steepness of a line."
+    ],
+    [
+     "A line rises 6 over a run of 3. What is 2?",
+     "What do we call rise divided by run?"
+    ],
+    [
+     "A horizontal line has what equal to zero?",
+     "Which number shows how steep a straight line is?"
+    ],
+    [
+     "Name what you get by dividing rise by run.",
+     "A flat line has zero steepness. Zero what?"
+    ],
+    [
+     "What measures how sharply a line climbs?",
+     "Rise 4, run 2. What is the answer 2 called?"
+    ],
+    [
+     "What is the steepness of a road line on a graph called?",
+     "Which measure equals zero when a line goes straight across?"
+    ],
+    [
+     "Steeper lines have a bigger what?",
+     "Name the rise-by-run number of a line."
+    ],
+    [
+     "Which number tells how much a line rises for each step across?",
+     "What is zero when a line does not go up at all?"
+    ]
+   ]
+  },
+  {
+   "id": "y_intercept",
+   "term": "y-intercept",
+   "forms": [
+    "y-intercept",
+    "y intercept",
+    "vertical intercept"
+   ],
+   "rivals": [
+    "x-intercept",
+    "origin",
+    "slope"
+   ],
+   "meaning": "Where does a graph cross its vertical axis? Name the place.",
+   "statements": [
+    "Where does a graph cross its vertical axis? Name the place.",
+    "Setting x to zero finds what?",
+    "What gives a line's starting height when x is zero?"
+   ],
+   "teach": [
+    [
+     "Where does a graph cross its vertical axis? Name the place.",
+     "What is the point where a graph crosses the y axis?",
+     "Name the spot where a line meets the vertical axis."
+    ],
+    [
+     "Setting x to zero finds what?",
+     "What do you find when you put x = 0?",
+     "Name the point found by making x equal zero."
+    ],
+    [
+     "What gives a line's starting height when x is zero?",
+     "Which point tells how high a line starts at x = 0?",
+     "Name the starting height of a line at x equals zero."
+    ]
+   ],
+   "lessons": [
+    [
+     "What is the spot where a line cuts through the y-axis?",
+     "In the line rule y = mx + b, the letter b gives which point on the y-axis?",
+     "What is the y-value of a line when x is 0?"
+    ],
+    [
+     "A savings jar starts with $5 before you add any money. On a graph, that start on the y-axis is called what?",
+     "A plant is 3 inches tall on day 0. On its growth graph, 3 is the what?",
+     "A taxi charges $2 just to get in, then more per mile. On the graph, $2 is the what?"
+    ],
+    [
+     "The line y = 2x + 7 meets the y-axis at 7. What is that point called?",
+     "Where a line hits the up-and-down axis, what is that point called?",
+     "At which point of a line is the x-value zero?"
+    ],
+    [
+     "The x-intercept is where a line crosses the x-axis. What is where it crosses the y-axis?",
+     "In y = 4x + 1, 4 is the slope. What is 1?",
+     "The origin is (0, 0). Where a line meets the y-axis is called what?"
+    ]
+   ],
+   "practice": [
+    "Where does a line cross the y axis?",
+    "In y = 2x + 3, what is the 3 called?"
+   ],
+   "sealed": [
+    [
+     "A graph crosses the vertical axis. What is that point?",
+     "Put x = 0 into the equation. What point do you get?"
+    ],
+    [
+     "What tells where a line starts when x is zero?",
+     "Name where a graph meets the y axis."
+    ],
+    [
+     "Which point has x equal to zero on a line?",
+     "In y = 5x + 1, what is the 1?"
+    ],
+    [
+     "The height of a line at x = 0 is called what?",
+     "What point do we find by setting x to zero?"
+    ],
+    [
+     "Where does a graph touch the up-and-down axis?",
+     "Name the crossing point on the y axis."
+    ],
+    [
+     "What is the start height of a line on a graph?",
+     "Make x zero. Which point have you found?"
+    ],
+    [
+     "In y = x + 4, what does the 4 show?",
+     "Where does a line hit the vertical axis?"
+    ],
+    [
+     "Which point on the y axis does a line pass through?",
+     "Name what you get when x is set to zero."
+    ],
+    [
+     "A line starts 2 high when x is zero. What is that 2?",
+     "What do we call the point where a line crosses the vertical axis?"
+    ]
+   ]
+  },
+  {
+   "id": "x_intercept",
+   "term": "x-intercept",
+   "forms": [
+    "x-intercept",
+    "x intercept",
+    "horizontal intercept",
+    "root"
+   ],
+   "rivals": [
+    "y-intercept",
+    "origin",
+    "vertex"
+   ],
+   "meaning": "What do we call a place where a graph crosses the horizontal axis?",
+   "statements": [
+    "What do we call a place where a graph crosses the horizontal axis?",
+    "Setting y to zero finds what?",
+    "Where is the graph's height zero? Name that point."
+   ],
+   "teach": [
+    [
+     "What do we call a place where a graph crosses the horizontal axis?",
+     "Which point is where a line meets the x axis?",
+     "Name a spot where a graph crosses the x axis."
+    ],
+    [
+     "Setting y to zero finds what?",
+     "What do you find when you put y = 0?",
+     "Name the point found by making y equal zero."
+    ],
+    [
+     "Where is the graph's height zero? Name that point.",
+     "Which point lies where a graph has zero height?",
+     "Name the point where the graph is at height zero."
+    ]
+   ],
+   "lessons": [
+    [
+     "Where a line crosses the x-axis is called what?",
+     "What is the point where a graph's y-value is 0?",
+     "Zoe draws a line on graph paper. It cuts across the left-to-right number line right at 5. What is that crossing spot called?"
+    ],
+    [
+     "A water tank drains and is dry on day 5. On the graph, day 5 on the x-axis is the what?",
+     "A ball is thrown and lands on the ground at 3 seconds. On the height graph, 3 seconds is the what?",
+     "Your snack money runs out after 4 days. On a money graph, day 4 is the what?"
+    ],
+    [
+     "y = x - 2 crosses the x-axis at 2. What is that point called?",
+     "Setting y equal to 0 and solving for x finds what point?",
+     "Where on a line is the height y exactly 0?"
+    ],
+    [
+     "The y-intercept is on the y-axis. What is the crossing on the x-axis called?",
+     "The origin is where the axes cross. Where a line meets the x-axis is called what?",
+     "y = 2x - 6 hits the y-axis at -6 and the x-axis at 3. What is that second point called?"
+    ]
+   ],
+   "practice": [
+    "Where does a line cross the x axis?",
+    "For y = x − 3, the point (3, 0) is called what?"
+   ],
+   "sealed": [
+    [
+     "A graph crosses the horizontal axis. What is that point?",
+     "Put y = 0 into the equation. What point do you get?"
+    ],
+    [
+     "What point is found where the graph's height is zero?",
+     "Name where a graph meets the x axis."
+    ],
+    [
+     "Which point has y equal to zero on a graph?",
+     "For y = 2x − 4, the point (2, 0) is called what?"
+    ],
+    [
+     "A graph touches the side-to-side axis. What is that point?",
+     "What point do we find by setting y to zero?"
+    ],
+    [
+     "The graph is at zero height. What point is that?",
+     "Name a crossing point on the x axis."
+    ],
+    [
+     "Make y zero. Which point have you found?",
+     "Where does a line hit the horizontal axis?"
+    ],
+    [
+     "What point on a graph sits right on the x axis?",
+     "Name what you get when y is set to zero."
+    ],
+    [
+     "Which point is at height zero on a line?",
+     "What do we call a point where a curve crosses the x axis?"
+    ],
+    [
+     "Where the height of a graph is zero, which point lies?",
+     "A line passes through (5, 0). What is that point called?"
+    ]
+   ]
+  },
+  {
+   "id": "parabola",
+   "term": "parabola",
+   "forms": [
+    "parabola",
+    "parabolas",
+    "parabolic curve"
+   ],
+   "rivals": [
+    "vertex",
+    "line",
+    "circle"
+   ],
+   "meaning": "What curve is shaped like a U in a quadratic graph?",
+   "statements": [
+    "What curve is shaped like a U in a quadratic graph?",
+    "What is the shape of the graph y = x²?",
+    "Which curve has one turning point and one line of symmetry?"
+   ],
+   "teach": [
+    [
+     "What curve is shaped like a U in a quadratic graph?",
+     "Which curve looks like a U or an upside-down U?",
+     "Name the U-shaped curve of a quadratic graph."
+    ],
+    [
+     "What is the shape of the graph y = x²?",
+     "The graph of y = x² makes what curve?",
+     "Name the curve drawn by y = x²."
+    ],
+    [
+     "Which curve has one turning point and one line of symmetry?",
+     "What curve turns once and has one line of symmetry?",
+     "Name the curve with a single turning point and a single line of symmetry."
+    ]
+   ],
+   "lessons": [
+    [
+     "What is the U-shaped graph of y = x² called?",
+     "The curve made by y = x squared is called what?",
+     "What is the name for a U-shaped curve from a squared x?"
+    ],
+    [
+     "A ball thrown in the air flies up and comes down in a curve. What is that curve called?",
+     "Water from a drinking fountain arcs up and down. What shape is the arc?",
+     "A basketball shot makes an arch shape in the air. What is that curve called in maths?"
+    ],
+    [
+     "Kai graphs y = -x² and the curve looks like a frowning mouth, high in the middle. What is that curve called?",
+     "A satellite dish is curved like the graph of y = x². What is that shape?",
+     "What graph do you get from y = ax² + bx + c when a is not zero?"
+    ],
+    [
+     "A line is straight. The U-shaped curve of x² is called what?",
+     "The vertex is the tip. The whole U-shaped curve is called what?",
+     "y = 2x makes a line. What does y = x² make?"
+    ]
+   ],
+   "practice": [
+    "What U-shaped curve comes from a quadratic?",
+    "y = x² draws which curve?"
+   ],
+   "sealed": [
+    [
+     "A quadratic graph makes which curve?",
+     "What curve looks like an upside-down U?"
+    ],
+    [
+     "Graph y = x². What shape appears?",
+     "Name the curve with just one turning point."
+    ],
+    [
+     "Which curve is shaped like a smile on a quadratic graph?",
+     "y = −x² makes an upside-down U. What is that curve?"
+    ],
+    [
+     "What curve has exactly one line of symmetry and one turn?",
+     "Name the curve a quadratic draws."
+    ],
+    [
+     "What do we call a U-shaped curve on a graph?",
+     "The graph of y = x² + 1 is which curve?"
+    ],
+    [
+     "Which curve turns only one time?",
+     "Name the curve shaped like a U."
+    ],
+    [
+     "Which curve can open up or down like a U?",
+     "What curve does y = 2x² make?"
+    ],
+    [
+     "One line of symmetry splits which U-shaped curve?",
+     "Name the quadratic curve shaped like a bowl."
+    ],
+    [
+     "What curve is drawn by any quadratic graph?",
+     "A curve has one turning point and mirrors itself across one line. What is it?"
+    ]
+   ]
+  },
+  {
+   "id": "vertex",
+   "term": "vertex",
+   "forms": [
+    "vertex",
+    "vertices",
+    "turning point"
+   ],
+   "rivals": [
+    "origin",
+    "y-intercept",
+    "x-intercept"
+   ],
+   "meaning": "What is the point where a parabola turns?",
+   "statements": [
+    "What is the point where a parabola turns?",
+    "What is the lowest point of a parabola that opens up?",
+    "Which point of a parabola sits on its line of symmetry?"
+   ],
+   "teach": [
+    [
+     "What is the point where a parabola turns?",
+     "Which point of a parabola is where it changes direction?",
+     "Name the point where a parabola turns around."
+    ],
+    [
+     "What is the lowest point of a parabola that opens up?",
+     "Which point is at the bottom of a U-shaped parabola?",
+     "Name the bottom point of a parabola that opens upward."
+    ],
+    [
+     "Which point of a parabola sits on its line of symmetry?",
+     "What point does a parabola's line of symmetry pass through?",
+     "Name the point on a parabola's line of symmetry."
+    ]
+   ],
+   "lessons": [
+    [
+     "What is the highest or lowest point of a parabola called?",
+     "A skateboard ramp is shaped like a U. Tom rolls down to the very bottom spot before rising up the other side. On a parabola, that bottom spot is called what?",
+     "Where a parabola turns around, what is that point called?"
+    ],
+    [
+     "A thrown ball reaches its highest spot before falling. On its parabola, that spot is the what?",
+     "The lowest point of a U-shaped swing path is like the parabola's what?",
+     "Water from a fountain arcs to a top point. That top of the parabola is called what?"
+    ],
+    [
+     "y = x² is lowest at (0, 0). What is the lowest point of a parabola called?",
+     "y = (x - 2)² + 1 has its low point at (2, 1). What is that called?",
+     "Nia folds her drawing of a parabola so the two sides match exactly. The fold goes through which special point of the curve?"
+    ],
+    [
+     "The parabola is the whole curve. Its tip is called what?",
+     "The origin is (0, 0) on any graph. The tip of a parabola is called what?",
+     "The x-intercepts are where a parabola hits the x-axis. Its top or bottom point is called what?"
+    ]
+   ],
+   "practice": [
+    "Where does a parabola turn? Name the point.",
+    "For y = x², the point (0, 0) is the parabola's what?"
+   ],
+   "sealed": [
+    [
+     "A parabola changes direction at which point?",
+     "What is the bottom of an upward parabola called?"
+    ],
+    [
+     "The line of symmetry goes through which point of a parabola?",
+     "Name the point where a parabola stops going down and starts going up."
+    ],
+    [
+     "Which point is lowest on a parabola that opens upward?",
+     "What point is the top of an upside-down parabola?"
+    ],
+    [
+     "Name the point of a parabola on its mirror line.",
+     "What do we call the turning spot of a parabola?"
+    ],
+    [
+     "The lowest point of y = x² is its what?",
+     "Which point does a parabola turn at?"
+    ],
+    [
+     "Where does the line of symmetry meet a parabola? Name that point.",
+     "Name the lowest spot of a U-shaped parabola."
+    ],
+    [
+     "What is the tip of a parabola called?",
+     "A parabola has one of these where it turns. What is it?"
+    ],
+    [
+     "Which point is the bottom of a parabola opening up?",
+     "What point of a parabola lies on the line of symmetry?"
+    ],
+    [
+     "Name the point where the parabola's direction flips.",
+     "On y = x² + 3, (0, 3) is the parabola's what?"
+    ]
+   ]
+  },
+  {
+   "id": "limit",
+   "term": "limit",
+   "forms": [
+    "limit",
+    "limits"
+   ],
+   "rivals": [
+    "derivative",
+    "definite integral",
+    "slope"
+   ],
+   "meaning": "What value does a function approach as the input nears a point?",
+   "statements": [
+    "What value does a function approach as the input nears a point?",
+    "What can exist even if the graph has a hole at that point?",
+    "Which value depends on nearby values, not just the exact point?"
+   ],
+   "teach": [
+    [
+     "What value does a function approach as the input nears a point?",
+     "Which value does a function get closer to as x nears a point?",
+     "Name the value a function heads toward as its input nears a point."
+    ],
+    [
+     "What can exist even if the graph has a hole at that point?",
+     "A graph has a hole, but this value can still exist. What is it?",
+     "Name the value that can exist at a hole in a graph."
+    ],
+    [
+     "Which value depends on nearby values, not just the exact point?",
+     "What uses values close to a point instead of the point itself?",
+     "Name the value found from nearby inputs, not the exact point."
+    ]
+   ],
+   "lessons": [
+    [
+     "What is the value a function gets closer and closer to?",
+     "As x gets near 2, x + 1 gets near 3. What is 3 called?",
+     "In calculus, what do we call the number a function approaches?"
+    ],
+    [
+     "You walk halfway to a wall, then half again, and again. You get closer and closer to the wall. In maths the wall is the what?",
+     "1/2, 1/4, 1/8 keep shrinking toward 0. What is 0 called?",
+     "A snail crawls closer and closer to the finish line. The finish line is like the what in calculus?"
+    ],
+    [
+     "0.9, 0.99, 0.999 get closer and closer to 1. What is 1 called?",
+     "What does 'lim' stand for in calculus?",
+     "Calculus begins with which idea of getting closer and closer?"
+    ],
+    [
+     "The derivative is the slope at a point. What is the value a function heads toward?",
+     "The definite integral is an area. The value a function approaches is called what?",
+     "A function's value is where it is. The value it gets near is called what?"
+    ]
+   ],
+   "practice": [
+    "As x gets close to 2, f(x) gets close to 5. What is 5?",
+    "What value does a function approach near a point?"
+   ],
+   "sealed": [
+    [
+     "A function gets closer and closer to a value as x nears 3. What is that value?",
+     "A hole in a graph does not stop which value from existing?"
+    ],
+    [
+     "Which calculus idea looks at nearby values, not the exact point?",
+     "Name the value a function approaches."
+    ],
+    [
+     "What is the value f(x) heads toward as x nears a number?",
+     "Even with a hole at x = 1, what can still exist there?"
+    ],
+    [
+     "What depends on values near a point?",
+     "As the input nears a point, the output nears what?"
+    ],
+    [
+     "Name the calculus value that can ignore the point itself.",
+     "What value can a graph have at a missing point?"
+    ],
+    [
+     "Which value is about where a function is heading?",
+     "What does f(x) approach as x approaches a?"
+    ],
+    [
+     "Name what can exist even when the function has a hole.",
+     "Which value comes from looking near a point, not at it?"
+    ],
+    [
+     "As x creeps toward 4, f(x) creeps toward 8. What is 8?",
+     "What value tells where a graph is going as it nears a point?"
+    ],
+    [
+     "Which idea in calculus uses only nearby values?",
+     "What can still be found at a hole in a curve?"
+    ]
+   ]
+  },
+  {
+   "id": "derivative",
+   "term": "derivative",
+   "forms": [
+    "derivative",
+    "derivatives",
+    "instantaneous rate of change",
+    "differentiation"
+   ],
+   "rivals": [
+    "definite integral",
+    "limit",
+    "slope"
+   ],
+   "meaning": "What is the rate of change at a single point?",
+   "statements": [
+    "What is the rate of change at a single point?",
+    "What gives the slope of a tangent line on a smooth graph?",
+    "What turns a position function into a velocity function?"
+   ],
+   "teach": [
+    [
+     "What is the rate of change at a single point?",
+     "Which calculus tool gives how fast something changes at one point?",
+     "Name the rate of change at one exact point."
+    ],
+    [
+     "What gives the slope of a tangent line on a smooth graph?",
+     "Which calculus idea tells the slope of a tangent line?",
+     "Name what finds the tangent line's slope on a smooth curve."
+    ],
+    [
+     "What turns a position function into a velocity function?",
+     "Taken with respect to time, what changes position into velocity?",
+     "Name what you take of position with respect to time to get velocity."
+    ]
+   ],
+   "lessons": [
+    [
+     "In calculus, what is the slope of a curve at one point called?",
+     "What tells how fast a function is changing right now?",
+     "f'(x) stands for what?"
+    ],
+    [
+     "A car's speed shows how fast distance is changing right now. In calculus, speed is the what of distance?",
+     "How fast a balloon grows at one moment is the what of its size?",
+     "How fast your height is changing on your birthday is the what of your height?"
+    ],
+    [
+     "For y = x², the slope at any x is 2x. What is 2x called?",
+     "dy/dx stands for what in calculus?",
+     "The slope of the line that just touches a curve at a point is called what?"
+    ],
+    [
+     "The definite integral finds area. What finds the slope at a point?",
+     "Slope is for straight lines. The slope of a curve at one point is called what?",
+     "The limit is a value approached. The rate of change at one point is called what?"
+    ]
+   ],
+   "practice": [
+    "What tells how fast a function changes at one point?",
+    "Velocity comes from position by taking what?"
+   ],
+   "sealed": [
+    [
+     "Which calculus idea measures change at one moment?",
+     "The slope of a tangent line comes from what?"
+    ],
+    [
+     "Position to velocity is done by taking what?",
+     "Name the calculus tool for rate of change at a point."
+    ],
+    [
+     "What do we take to get the slope at one point of a smooth curve?",
+     "Which tool turns where something is into how fast it moves?"
+    ],
+    [
+     "What is the rate of change right at one point called?",
+     "Name what gives a tangent line's slope."
+    ],
+    [
+     "Velocity is this of position over time. What is it?",
+     "What tells the steepness of a smooth curve at one point?"
+    ],
+    [
+     "Which calculus tool finds slope at a single point?",
+     "Name the tool that changes a position function into velocity."
+    ],
+    [
+     "How fast something changes at one instant is called its what?",
+     "On a smooth graph, the tangent's slope is found by what?"
+    ],
+    [
+     "Take this of position with respect to time to get velocity. What is it?",
+     "Name the rate of change at a single moment."
+    ],
+    [
+     "Which calculus idea gives a tangent line's steepness?",
+     "What changes a distance function into a speed function?"
+    ]
+   ]
+  },
+  {
+   "id": "definite_integral",
+   "term": "definite integral",
+   "forms": [
+    "definite integral",
+    "integral",
+    "integrals",
+    "integration"
+   ],
+   "rivals": [
+    "derivative",
+    "limit",
+    "slope"
+   ],
+   "meaning": "What calculus total is found between two bounds?",
+   "statements": [
+    "What calculus total is found between two bounds?",
+    "What gives the signed area between a graph and its horizontal axis?",
+    "What adds up many tiny changes over an interval?"
+   ],
+   "teach": [
+    [
+     "What calculus total is found between two bounds?",
+     "Which calculus tool gives a total between two bounds?",
+     "Name the total found in calculus between two end points."
+    ],
+    [
+     "What gives the signed area between a graph and its horizontal axis?",
+     "Which calculus tool finds the area under a curve, with sign?",
+     "Name what measures signed area between a graph and the x axis."
+    ],
+    [
+     "What adds up many tiny changes over an interval?",
+     "Which calculus tool sums tiny changes across an interval?",
+     "Name the calculus total of many tiny pieces over an interval."
+    ]
+   ],
+   "lessons": [
+    [
+     "In calculus, what finds the area under a curve between two points?",
+     "The long S sign with numbers at the top and bottom means what?",
+     "What adds up tiny slices of area under a curve from a to b?"
+    ],
+    [
+     "Paint fills the space under a hill-shaped curve from x = 0 to x = 4. In calculus, the amount of paint is the what?",
+     "Adding up a car's speed over a trip from start to end gives the distance. In calculus, that sum is called the what?",
+     "Stacking thin strips of paper under a curve from one mark to another adds up to the what?"
+    ],
+    [
+     "The area under y = 2 from x = 0 to x = 3 is 6. What is that called in calculus?",
+     "What do you get when you add up a function's values times tiny widths from one x to another?",
+     "In calculus, the opposite of the derivative, with start and end numbers, is called what?"
+    ],
+    [
+     "The derivative finds slope. What finds area under a curve between two points?",
+     "A limit is a value approached. The area under a curve from a to b is called what?",
+     "dy/dx is a derivative. The sign ∫ from 1 to 5 is a what?"
+    ]
+   ],
+   "practice": [
+    "What finds the area under a curve from a to b?",
+    "Which calculus total adds tiny changes between two bounds?"
+   ],
+   "sealed": [
+    [
+     "What calculus tool gives the area between a curve and the x axis?",
+     "Which total is found from a to b in calculus?"
+    ],
+    [
+     "Many tiny changes added over an interval make what?",
+     "Name the calculus total between two bounds."
+    ],
+    [
+     "Area below the axis counts as negative in which calculus total?",
+     "What adds tiny pieces to get a total over an interval?"
+    ],
+    [
+     "Which calculus tool finds signed area?",
+     "Name the total of tiny changes from one bound to another."
+    ],
+    [
+     "What is the area under a graph between two bounds called in calculus?",
+     "Which calculus idea sums up small changes?"
+    ],
+    [
+     "Name what gives signed area under a curve.",
+     "What do we compute to total a rate over an interval?"
+    ],
+    [
+     "From x = 0 to x = 2, what gives the area under the curve?",
+     "Which calculus total has two bounds, a start and an end?"
+    ],
+    [
+     "Name the calculus tool that adds up lots of small changes.",
+     "What finds total change from many tiny changes?"
+    ],
+    [
+     "Signed area between a graph and its axis is called what?",
+     "Which tool gives a total between a lower and an upper bound?"
+    ]
+   ]
+  },
+  {
+   "id": "vector",
+   "term": "vector",
+   "forms": [
+    "vector",
+    "vectors"
+   ],
+   "rivals": [
+    "scalar",
+    "matrix",
+    "slope"
+   ],
+   "meaning": "What is a quantity with both size and direction?",
+   "statements": [
+    "What is a quantity with both size and direction?",
+    "What can be drawn as an arrow?",
+    "Three steps east is an example of what?"
+   ],
+   "teach": [
+    [
+     "What is a quantity with both size and direction?",
+     "Which quantity has a size and a direction?",
+     "Name a quantity that has size plus direction."
+    ],
+    [
+     "What can be drawn as an arrow?",
+     "Which quantity is often shown with an arrow?",
+     "Name the quantity drawn as an arrow."
+    ],
+    [
+     "Three steps east is an example of what?",
+     "Which quantity can show a move like three steps east?",
+     "Name the kind of quantity that four steps north is."
+    ]
+   ],
+   "lessons": [
+    [
+     "What has both a size and a direction?",
+     "An arrow with a length and a direction is called what in maths?",
+     "In maths, what do we call a quantity with how much and which way?"
+    ],
+    [
+     "'Walk 3 steps north' tells how far and which way. What is it called in maths?",
+     "Wind blowing 10 miles an hour to the east is an example of what?",
+     "A push of 5 pounds toward the door has size and direction. What is it?"
+    ],
+    [
+     "(3, 4) drawn as an arrow from the origin is a what?",
+     "Velocity, which is speed with a direction, is an example of what?",
+     "What is drawn as an arrow, with its length showing its size?"
+    ],
+    [
+     "A scalar has only size. What has size and direction?",
+     "5 degrees is a scalar. '5 miles west' is a what?",
+     "A matrix is a box of numbers. A single arrow quantity is called what?"
+    ]
+   ],
+   "practice": [
+    "Size and direction together make what quantity?",
+    "An arrow on paper shows which quantity?"
+   ],
+   "sealed": [
+    [
+     "What quantity tells both how much and which way?",
+     "Five steps west is what kind of quantity?"
+    ],
+    [
+     "Name the quantity shown by an arrow.",
+     "Which quantity needs a direction as well as a size?"
+    ],
+    [
+     "An arrow's length and the way it points show what?",
+     "Walking two miles south is described by what?"
+    ],
+    [
+     "What has a size and also points a way?",
+     "Name the quantity for a move like ten steps up."
+    ],
+    [
+     "Which quantity is drawn with an arrowhead?",
+     "What kind of quantity is a push of 3 units to the left?"
+    ],
+    [
+     "Which quantity cannot be given by size alone?",
+     "Name a quantity that has direction."
+    ],
+    [
+     "A displacement of one step east is what?",
+     "What quantity is pictured as an arrow on a graph?"
+    ],
+    [
+     "Which quantity has a size and points somewhere?",
+     "Name what three steps east is in math."
+    ],
+    [
+     "What quantity includes both amount and direction?",
+     "An arrow pointing north stands for what quantity?"
+    ]
+   ]
+  },
+  {
+   "id": "scalar",
+   "term": "scalar",
+   "forms": [
+    "scalar",
+    "scalars"
+   ],
+   "rivals": [
+    "vector",
+    "matrix",
+    "determinant"
+   ],
+   "meaning": "What is a quantity with size but no direction?",
+   "statements": [
+    "What is a quantity with size but no direction?",
+    "Which quantity is given by one number with units?",
+    "Mass and temperature are examples of what?"
+   ],
+   "teach": [
+    [
+     "What is a quantity with size but no direction?",
+     "Which quantity has a size and no direction?",
+     "Name a quantity with only size."
+    ],
+    [
+     "Which quantity is given by one number with units?",
+     "What quantity needs just one number and a unit?",
+     "Name a quantity told by a single number in units."
+    ],
+    [
+     "Mass and temperature are examples of what?",
+     "Which kind of quantity is temperature?",
+     "Name the kind of quantity mass is."
+    ]
+   ],
+   "lessons": [
+    [
+     "What is a quantity with only a size and no direction?",
+     "A plain number like 7, with no direction, is called what?",
+     "In maths, what is a number that only says how much?"
+    ],
+    [
+     "The temperature is 70 degrees. It has no direction. What is it called?",
+     "You have 12 crayons. That count has no direction. What is it?",
+     "A movie lasts 2 hours. Time with no direction is what kind of quantity?"
+    ],
+    [
+     "Multiplying an arrow by 3 makes it 3 times longer. The 3 is called what?",
+     "Speed alone, like 30 miles an hour, is what kind of quantity?",
+     "Mass, like 5 kilograms, has no direction. What is it?"
+    ],
+    [
+     "A vector has size and direction. What has only size?",
+     "'10 miles north' is a vector. '10 miles' is a what?",
+     "A matrix holds many numbers. A single plain number is called what?"
+    ]
+   ],
+   "practice": [
+    "What quantity has size only?",
+    "A mass of 5 kilograms is what kind of quantity?"
+   ],
+   "sealed": [
+    [
+     "Which quantity has no direction at all?",
+     "Twenty degrees is what kind of quantity?"
+    ],
+    [
+     "What quantity is just one number with a unit?",
+     "Name the quantity that has size but does not point anywhere."
+    ],
+    [
+     "Mass is what kind of quantity?",
+     "Which quantity can be said with one number, like 3 kilograms?"
+    ],
+    [
+     "What kind of quantity is a temperature of 70 degrees?",
+     "Name a quantity with no direction."
+    ],
+    [
+     "Which quantity is not drawn as an arrow because it has no direction?",
+     "What is a quantity with only an amount?"
+    ],
+    [
+     "A single number in units describes what kind of quantity?",
+     "Name the quantity type of 10 grams."
+    ],
+    [
+     "What quantity has a size alone?",
+     "Which quantity gives how much but not which way?"
+    ],
+    [
+     "Mass and temperature belong to which kind of quantity?",
+     "Name a quantity given by one number."
+    ],
+    [
+     "What kind of quantity is 40 kilograms?",
+     "Which quantity is fully described by one number and units?"
+    ]
+   ]
+  },
+  {
+   "id": "matrix",
+   "term": "matrix",
+   "forms": [
+    "matrix",
+    "matrices",
+    "matrixes"
+   ],
+   "rivals": [
+    "determinant",
+    "vector",
+    "scalar"
+   ],
+   "meaning": "What is a rectangular table of numbers in math?",
+   "statements": [
+    "What is a rectangular table of numbers in math?",
+    "What has rows and columns of numbers?",
+    "What can be used to turn a vector?"
+   ],
+   "teach": [
+    [
+     "What is a rectangular table of numbers in math?",
+     "Which math object is a rectangle of numbers?",
+     "Name the rectangular table of entries in math."
+    ],
+    [
+     "What has rows and columns of numbers?",
+     "Which math object is made of rows and columns?",
+     "Name the math table with rows and columns."
+    ],
+    [
+     "What can be used to turn a vector?",
+     "Which math table can stretch a vector?",
+     "Name the table of numbers used to rotate a vector."
+    ]
+   ],
+   "lessons": [
+    [
+     "What is a box of numbers set out in rows and columns?",
+     "In maths, a rectangle of numbers in rows and columns is called what?",
+     "Grandma's quilt has 2 rows of 3 squares, each with a number sewn on. In math, numbers laid out like that are called what?"
+    ],
+    [
+     "A muffin tray holds numbers in 3 rows and 4 columns. In maths, a number grid like that is called what?",
+     "A class seating chart has numbers in rows and columns. In maths, that kind of grid is called what?",
+     "A store's chart of sales, with rows for days and columns for items, is a number grid called what?"
+    ],
+    [
+     "What is written with big square brackets around rows and columns of numbers?",
+     "An n by n grid of numbers has a determinant. What is the grid called?",
+     "Computer games turn shapes using grids of numbers. What are those grids called?"
+    ],
+    [
+     "A vector is one row or column. A full grid of rows and columns is called what?",
+     "The determinant is one number. The grid it comes from is called what?",
+     "A scalar is one number. A whole table of numbers is called what?"
+    ]
+   ],
+   "practice": [
+    "Numbers in rows and columns form what?",
+    "What can stretch a vector when used on it?"
+   ],
+   "sealed": [
+    [
+     "A rectangle of numbers in math is called what?",
+     "What is made of rows and columns of entries?"
+    ],
+    [
+     "Which math object can rotate a vector?",
+     "Name the table of numbers in rows and columns."
+    ],
+    [
+     "A 2 by 3 table of numbers is called what?",
+     "What can be used to stretch a vector?"
+    ],
+    [
+     "Which math table has entries arranged in a rectangle?",
+     "Name the object that can turn an arrow-like vector."
+    ],
+    [
+     "What do we call numbers set out in rows and columns?",
+     "Which math object is used to turn vectors?"
+    ],
+    [
+     "Name a rectangular grid of numbers.",
+     "What table can make a vector longer?"
+    ],
+    [
+     "Which object has rows going across and columns going down?",
+     "Name what is used to stretch vectors in math."
+    ],
+    [
+     "What is a grid of numbers in math called?",
+     "A table with 3 rows and 3 columns of numbers is a what?"
+    ],
+    [
+     "What can spin a vector around?",
+     "Which rectangular table holds entries in math?"
+    ]
+   ]
+  },
+  {
+   "id": "determinant",
+   "term": "determinant",
+   "forms": [
+    "determinant",
+    "determinants"
+   ],
+   "rivals": [
+    "matrix",
+    "scalar",
+    "vector"
+   ],
+   "meaning": "What number is calculated from a square matrix?",
+   "statements": [
+    "What number is calculated from a square matrix?",
+    "What is zero when a square matrix has no inverse?",
+    "What can measure signed area scaling in two dimensions?"
+   ],
+   "teach": [
+    [
+     "What number is calculated from a square matrix?",
+     "Which number comes from a square matrix?",
+     "Name the number we compute from a square matrix."
+    ],
+    [
+     "What is zero when a square matrix has no inverse?",
+     "A square matrix has no inverse. Which number is zero?",
+     "Name the number that is zero for a matrix with no inverse."
+    ],
+    [
+     "What can measure signed area scaling in two dimensions?",
+     "Which number tells how much a 2 by 2 matrix scales area?",
+     "Name the number that measures area scaling with sign in 2D."
+    ]
+   ],
+   "lessons": [
+    [
+     "What single number comes from a square matrix and tells if it can be undone?",
+     "For a 2 by 2 matrix [[a, b], [c, d]], ad - bc is called what?",
+     "What do we call det(A)?"
+    ],
+    [
+     "For [[2, 0], [0, 3]], 2 × 3 - 0 × 0 = 6. What is 6 called?",
+     "A matrix stretches a square of area 1 into a shape of area 4. The 4 is the size of the matrix's what?",
+     "If a matrix squashes a shape flat, which number of the matrix is 0?"
+    ],
+    [
+     "Max wants to undo what his 2 by 2 matrix did, but its special single number comes out to 0, so he can't. What is that number called?",
+     "Two straight bars around a matrix, like |A|, often mean what?",
+     "For [[1, 2], [3, 4]], 1 × 4 - 2 × 3 = -2. What is -2 called?"
+    ],
+    [
+     "A matrix is the whole grid. The one number found from it is called what?",
+     "The derivative comes from a function. What one number comes from a square matrix?",
+     "A scalar is any single number. The special number found from a square grid is called what?"
+    ]
+   ],
+   "practice": [
+    "What single number can be found from a square matrix?",
+    "Which number is zero if a matrix cannot be undone?"
+   ],
+   "sealed": [
+    [
+     "A square matrix gives one special number. What is it?",
+     "If this number is zero, the matrix has no inverse. What is it?"
+    ],
+    [
+     "Which number tells how a matrix stretches area?",
+     "Name the number found from a square matrix."
+    ],
+    [
+     "What number says whether a square matrix has an inverse?",
+     "How much area grows under a 2D matrix is told by what?"
+    ],
+    [
+     "What is computed from a 2 by 2 matrix as one number?",
+     "Name the number that is zero when no inverse exists."
+    ],
+    [
+     "Which number gives signed area scaling of a matrix?",
+     "From a square matrix, what number can we calculate?"
+    ],
+    [
+     "A matrix with no inverse has which number equal to zero?",
+     "Name the number that tells area scaling in two dimensions."
+    ],
+    [
+     "What number comes only from square matrices?",
+     "Which number checks if a square matrix can be undone?"
+    ],
+    [
+     "Name the matrix number that measures signed area change.",
+     "What special number belongs to a square matrix?"
+    ],
+    [
+     "Zero for this number means no inverse. Name it.",
+     "Which number shows how much a matrix scales areas, with a sign?"
+    ]
+   ]
+  }
+ ]
+}

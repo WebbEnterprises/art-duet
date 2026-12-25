@@ -1,0 +1,1784 @@
+{
+ "title": "MMLU 15: High School Statistics",
+ "level": "second grade",
+ "concepts": [
+  {
+   "id": "mean",
+   "term": "mean",
+   "forms": [
+    "mean",
+    "average",
+    "arithmetic mean"
+   ],
+   "rivals": [
+    "median",
+    "mode",
+    "range"
+   ],
+   "meaning": "You add the numbers and divide by how many there are. What do you get?",
+   "statements": [
+    "You add the numbers and divide by how many there are. What do you get?",
+    "Sharing numbers out evenly gives which number?",
+    "A very large score can pull which number up?"
+   ],
+   "teach": [
+    [
+     "You add the numbers and divide by how many there are. What do you get?",
+     "Which number is the sum divided by the count?",
+     "Name the number found by dividing the sum by the count."
+    ],
+    [
+     "Sharing numbers out evenly gives which number?",
+     "If we share all the numbers evenly, what do we find?",
+     "Name what you get by sharing a set of numbers evenly."
+    ],
+    [
+     "A very large score can pull which number up?",
+     "One huge score makes which center number go up?",
+     "Name the number that a very big score can drag upward."
+    ]
+   ],
+   "lessons": [
+    [
+     "Three kids have 2, 4, and 6 stickers. You add them to get 12 and split by 3 to get 4. What is the 4 called?",
+     "Add the stickers, 2 plus 4 plus 6, then divide by 3 kids. What is the answer, 4, called?",
+     "What is it called when you add all the numbers and divide by how many there are?"
+    ],
+    [
+     "A girl scores 8, 9, and 10 on spelling tests. She adds them and divides by 3 to get 9. What is 9 called?",
+     "Adding the test scores and sharing them out evenly gives 9. What is that number called?",
+     "What do we call the sum of the numbers divided by the count of numbers?"
+    ],
+    [
+     "Four friends have 1, 3, 5, and 7 cookies. If they share evenly, each gets 4. What is 4 called?",
+     "When cookies are shared out so everyone gets the same, the amount each gets is called what?",
+     "What is the even-share number of a set of numbers called?"
+    ],
+    [
+     "The median is the middle number in order. The number you get by adding all and dividing is called what?",
+     "The mode is the most common number. The add-and-divide number is called what?",
+     "For 2, 4, 6, the middle is the median. Adding to 12 and dividing by 3 gives 4. What is 4 called?"
+    ],
+    [
+     "The median is the middle number. Add up all the stickers and share them out evenly. What is that even-share number called?",
+     "Not the middle one, which is the median. You add every sticker count and split the total fairly. What do we call that number?",
+     "The median sits in the middle of the line. What is the number you get by adding all the counts and dividing by how many?"
+    ],
+    [
+     "The mode is the number that shows up most often. What is the number you get by adding all the scores and sharing them equally?",
+     "Most often is the mode. Adding all the soup cups and splitting them evenly gives a different number. What is it called?",
+     "The mode is the most common score. What is the add-them-all-and-share-evenly number called?"
+    ],
+    [
+     "The range is biggest minus smallest. What do we call the number you get when you add every spinner score and share it evenly?",
+     "Range uses only the top and bottom numbers. Which number adds up all the values and divides by how many there are?",
+     "Biggest minus smallest is the range. What is the fair-share number you get from adding everything and dividing?"
+    ]
+   ],
+   "practice": [
+    "Add all the scores and divide by how many. What is that?",
+    "Which number goes up a lot when one score is very large?"
+   ],
+   "sealed": [
+    [
+     "Adding 2, 4 and 6 and dividing by 3 finds which number?",
+     "Share 10 cookies evenly among 5 kids. Each gets 2. What is that number called?"
+    ],
+    [
+     "One kid scores 100 while others score 5. Which number jumps up?",
+     "What do we call the total divided by how many numbers there are?"
+    ],
+    [
+     "Which number tells what each would get if all were shared evenly?",
+     "Which number does a very large score pull up?"
+    ],
+    [
+     "Name the number you get from the sum over the count.",
+     "Even sharing of all the values gives which number?"
+    ],
+    [
+     "Which number gets pulled up by a giant score?",
+     "Sum divided by count: what is it called?"
+    ],
+    [
+     "If everyone shares equally, each share is which number?",
+     "Which number can be dragged up by one huge score?"
+    ],
+    [
+     "Add them up, then divide by how many. What have you found?",
+     "Which number spreads the total evenly over every value?"
+    ],
+    [
+     "A very big score drags up which number of a list?",
+     "What is the total of the numbers split by their count?"
+    ],
+    [
+     "What do you find by sharing a group of numbers out evenly?",
+     "Which number feels the pull of a very large score?"
+    ]
+   ]
+  },
+  {
+   "id": "median",
+   "term": "median",
+   "forms": [
+    "median"
+   ],
+   "rivals": [
+    "mean",
+    "mode",
+    "range"
+   ],
+   "meaning": "Which number marks the middle of sorted data?",
+   "statements": [
+    "Which number marks the middle of sorted data?",
+    "With two middle numbers, we use their average. What are we finding?",
+    "A single huge value often leaves which number unchanged?"
+   ],
+   "teach": [
+    [
+     "Which number marks the middle of sorted data?",
+     "Data is put in order. What is the middle number called?",
+     "Name the number at the middle of sorted data."
+    ],
+    [
+     "With two middle numbers, we use their average. What are we finding?",
+     "Which number uses the average of the two middle numbers when there are two?",
+     "Name the number found by averaging the two middle values."
+    ],
+    [
+     "A single huge value often leaves which number unchanged?",
+     "Which middle number usually stays the same when one huge value is added?",
+     "Name the number that one huge value often does not change."
+    ]
+   ],
+   "lessons": [
+    [
+     "Five kids line up by height. The kid in the very middle is 50 inches tall. What is 50 called?",
+     "When heights are put in order, the middle height is called what?",
+     "What is the middle number of a list put in order called?"
+    ],
+    [
+     "Test scores in order are 3, 5, 7, 8, 9. What is 7, the middle one, called?",
+     "In the list 3, 5, 7, 8, 9, the number in the middle spot is called what?",
+     "What do we call the number with just as many numbers above it as below it?"
+    ],
+    [
+     "Ages of cousins in order are 4, 6, 9. The 6 sits in the middle. What is 6 called?",
+     "The age in the middle of the sorted list is called what?",
+     "What is the middle value of sorted numbers called?"
+    ],
+    [
+     "The mean adds and divides. The middle number when the list is in order is called what?",
+     "The mode is the most common number. The number in the middle spot is called what?",
+     "For 1, 2, 9 the mean is 4. The middle number, 2, is called what?"
+    ],
+    [
+     "The mean adds everything and shares it out. Line the sticker counts up from small to big. What is the one in the very middle called?",
+     "Do not add and share, that is the mean. Put the numbers in order and pick the center one. What is it called?",
+     "The mean is the fair-share number. What do we call the number right in the middle of an ordered list?"
+    ],
+    [
+     "The mode is the number that shows up most often. What is the number in the middle when you line them up in order?",
+     "Most often is the mode. Sort the spinner scores from low to high and point at the middle one. What is that called?",
+     "The mode counts what repeats the most. What do we call the center number of a sorted list?"
+    ],
+    [
+     "The range is biggest minus smallest. What is the middle value when you put all the soup temperatures in order?",
+     "Biggest take away smallest gives the range. Which number sits halfway along the ordered list?",
+     "Range looks at the two ends. What do we call the number in the middle of the ordered numbers?"
+    ]
+   ],
+   "practice": [
+    "What is the middle number of a sorted list?",
+    "In 2, 4, 6, 8, the middle two average to 5. What is 5?"
+   ],
+   "sealed": [
+    [
+     "Sort 3, 9, 5 into 3, 5, 9. What is 5 called?",
+     "Which number stays put even when one score is giant?"
+    ],
+    [
+     "An even list has two middle numbers. We average them to find what?",
+     "What do we call the value in the middle after sorting?"
+    ],
+    [
+     "Which number often ignores one very huge value?",
+     "The middle two numbers are 4 and 6. Their average, 5, is the what?"
+    ],
+    [
+     "Name the number that sits in the middle of sorted data.",
+     "One huge value joins the list. Which number often stays the same?"
+    ],
+    [
+     "Which number needs the data sorted before you find it?",
+     "With an even count, which number is halfway between the two middle values?"
+    ],
+    [
+     "Line the numbers up in order. Which one is in the middle?",
+     "Which center number is hard to move with one huge value?"
+    ],
+    [
+     "In 1, 2, 3, 4, 5, the 3 is which number?",
+     "Two middle values get averaged to give what number?"
+    ],
+    [
+     "What number marks the center of data put in order?",
+     "A single giant value usually leaves which number alone?"
+    ],
+    [
+     "Which number is the middle one of an ordered list?",
+     "When there are two middle numbers, their average gives which number?"
+    ]
+   ]
+  },
+  {
+   "id": "mode",
+   "term": "mode",
+   "forms": [
+    "mode"
+   ],
+   "rivals": [
+    "mean",
+    "median",
+    "range"
+   ],
+   "meaning": "Which value appears most often?",
+   "statements": [
+    "Which value appears most often?",
+    "Two values tie for most often. What can there be two of?",
+    "A favorite color survey can have which kind of value?"
+   ],
+   "teach": [
+    [
+     "Which value appears most often?",
+     "A number shows up more than any other. What is it called?",
+     "Name the value that appears most often."
+    ],
+    [
+     "Two values tie for most often. What can there be two of?",
+     "Which can there be two of when two values tie for first?",
+     "Name what a list can have two of when two values tie."
+    ],
+    [
+     "A favorite color survey can have which kind of value?",
+     "Most kids pick blue in a color survey. Blue is the what?",
+     "Name what a favorite color survey can have."
+    ]
+   ],
+   "lessons": [
+    [
+     "In class, 5 kids like red, 3 like blue, and 2 like green. Red is picked most. What is red called?",
+     "The color that shows up the most in the list is called what?",
+     "What is the value that appears most often in a set of data called?"
+    ],
+    [
+     "Shoe sizes are 2, 3, 3, 3, 4. Size 3 shows up most. What is 3 called?",
+     "The shoe size seen the most times is called what?",
+     "What do we call the most common number in a list?"
+    ],
+    [
+     "At lunch most kids pick pizza over tacos and soup. What is pizza called in this data?",
+     "The lunch picked most often is called what in statistics?",
+     "What is the most frequent answer in a set of answers called?"
+    ],
+    [
+     "The median is the middle number. The number that shows up most often is called what?",
+     "The mean is the add-and-divide number. The most common number is called what?",
+     "In 1, 2, 2, 7, the mean is 3. The number seen most, 2, is called what?"
+    ],
+    [
+     "The mean adds and shares evenly. Which number shows up the most times in the list of sticker counts?",
+     "Add and share is the mean. What do we call the number you see more often than any other?",
+     "The mean is the fair-share number. What is the most common number in a list called?"
+    ],
+    [
+     "The median is the middle one. In the class vote, pizza got picked the most times. What do we call the most picked answer?",
+     "Middle of the sorted list is the median. What do we call the value that appears most often?",
+     "The median sits in the center. What is the value that repeats the most in the data called?"
+    ],
+    [
+     "The range is biggest minus smallest. The spinner landed on 3 more times than any other number. What is 3 called?",
+     "Range uses the top and bottom numbers. What do we call the spinner number that came up most often?",
+     "Biggest minus smallest is the range. What is the number that comes up the most times called?"
+    ]
+   ],
+   "practice": [
+    "What is the number that shows up the most?",
+    "In 2, 3, 3, 5, what is 3?"
+   ],
+   "sealed": [
+    [
+     "Which value comes up the most in a list?",
+     "In 1, 1, 2, 2, 3, both 1 and 2 are what?"
+    ],
+    [
+     "Red got the most votes in a color survey. Red is the what?",
+     "What do we call the most common value?"
+    ],
+    [
+     "Two numbers tie for showing up most. Each one is a what?",
+     "Which value can even come from words, like favorite colors?"
+    ],
+    [
+     "Name the value that is seen most often in data.",
+     "In 4, 7, 7, 7, 9, what is 7 called?"
+    ],
+    [
+     "Which can a list have two of when there is a tie for first?",
+     "In a survey of favorite colors, the top pick is which value?"
+    ],
+    [
+     "Which value happens more often than the rest?",
+     "Two values are tied for most often. What does the list have two of?"
+    ],
+    [
+     "What is the most frequent value called?",
+     "Green and blue tie as top colors. What does the survey have two of?"
+    ],
+    [
+     "A color survey has a favorite picked most. What is it called?",
+     "Count which number appears most. What have you found?"
+    ],
+    [
+     "Which value can be tied, so there are two of them?",
+     "What do we call the top answer in a favorite color survey?"
+    ]
+   ]
+  },
+  {
+   "id": "range",
+   "term": "range",
+   "forms": [
+    "range"
+   ],
+   "rivals": [
+    "mean",
+    "median",
+    "outlier"
+   ],
+   "meaning": "What measures the gap from the smallest to the largest value?",
+   "statements": [
+    "What measures the gap from the smallest to the largest value?",
+    "Subtract the low value from the high value. What do you get?",
+    "Only the two ends of a list set which number?"
+   ],
+   "teach": [
+    [
+     "What measures the gap from the smallest to the largest value?",
+     "How far is it from the smallest number to the largest? What is that called?",
+     "Name the gap between the smallest and largest values."
+    ],
+    [
+     "Subtract the low value from the high value. What do you get?",
+     "High value minus low value gives what?",
+     "Name what you find by taking the low value away from the high value."
+    ],
+    [
+     "Only the two ends of a list set which number?",
+     "Which number depends on just the two ends of a list?",
+     "Name the number set only by the two ends of the data."
+    ]
+   ],
+   "lessons": [
+    [
+     "The tallest kid is 55 inches and the shortest is 45. The difference, 10, is called what?",
+     "Biggest minus smallest height gives 10. What is that number called?",
+     "What is the highest value minus the lowest value called?"
+    ],
+    [
+     "Test scores go from 60 up to 95. Taking 95 minus 60 gives 35. What is 35 called?",
+     "The gap between the top score and the bottom score is called what?",
+     "What do we call how spread out numbers are from smallest to largest?"
+    ],
+    [
+     "The hottest day was 90 degrees and the coldest was 70. The 20 degree gap is called what?",
+     "Hottest minus coldest temperature gives what statistic?",
+     "What is the spread from the lowest to the highest number called?"
+    ],
+    [
+     "The mean is the add-and-divide number. The biggest minus the smallest is called what?",
+     "The mode is the most common number. Highest minus lowest is called what?",
+     "For 2, 5, 9 the median is 5. 9 minus 2 is 7. What is 7 called?"
+    ],
+    [
+     "The mean adds and shares evenly. The tallest stack has 9 stickers and the shortest has 2. What is 9 take away 2 called?",
+     "Add and share is the mean. What do we call the biggest number minus the smallest number?",
+     "The mean is the fair-share number. What is the spread you get by taking the smallest value away from the biggest?"
+    ],
+    [
+     "The median is the middle one. What is the highest score minus the lowest score called?",
+     "Middle of the sorted list is the median. What tells how far apart the top and bottom numbers are?",
+     "The median is the center value. Subtract the smallest soup cup count from the biggest. What is that number called?"
+    ],
+    [
+     "The mode shows up most often. The spinner scores go from 1 up to 8. What is 8 minus 1 called?",
+     "Most often is the mode. What do we call the gap between the biggest and smallest numbers in a list?",
+     "The mode is the most common number. What is the biggest value minus the smallest value called?"
+    ]
+   ],
+   "practice": [
+    "What is the difference between the largest and smallest numbers?",
+    "The scores go from 3 to 10. What is 7?"
+   ],
+   "sealed": [
+    [
+     "The biggest is 9 and the smallest is 2. What is 7?",
+     "Which number uses only the lowest and highest values?"
+    ],
+    [
+     "Highest minus lowest gives what?",
+     "What do we call the spread from the least value to the greatest?"
+    ],
+    [
+     "Which number changes only if an end of the list changes?",
+     "Take the smallest from the largest. What have you found?"
+    ],
+    [
+     "Name the gap between the end values of a list.",
+     "Heights go from 40 to 55 inches. What is 15 inches?"
+    ],
+    [
+     "Which number cares about the two ends and nothing in between?",
+     "What is the largest value minus the smallest value?"
+    ],
+    [
+     "Which number measures how far apart the ends of the data are?",
+     "The middle numbers do not matter for which number?"
+    ],
+    [
+     "Low is 5 and high is 12. Twelve take away five is the what?",
+     "Which number tells the distance from low to high?"
+    ],
+    [
+     "What do you get from the top value minus the bottom value?",
+     "Which number is set by only the smallest and largest values?"
+    ],
+    [
+     "How spread out are the ends? Which number tells this?",
+     "Subtracting the least from the greatest gives which number?"
+    ]
+   ]
+  },
+  {
+   "id": "outlier",
+   "term": "outlier",
+   "forms": [
+    "outlier"
+   ],
+   "rivals": [
+    "mode",
+    "range",
+    "bias"
+   ],
+   "meaning": "What do we call a value far from most of the data?",
+   "statements": [
+    "What do we call a value far from most of the data?",
+    "A real but unusual score far from the rest may be what?",
+    "Checking which surprising value can reveal a recording error?"
+   ],
+   "teach": [
+    [
+     "What do we call a value far from most of the data?",
+     "One value sits far away from the rest. What is it?",
+     "Name a value that lies far from most of the data."
+    ],
+    [
+     "A real but unusual score far from the rest may be what?",
+     "Which far-off value can still be a real score?",
+     "Name the unusual value that may be real, not a mistake."
+    ],
+    [
+     "Checking which surprising value can reveal a recording error?",
+     "A strange value turns out to be a typo. What kind of value was it?",
+     "Name the far-off value that, when checked, may show a recording mistake."
+    ]
+   ],
+   "lessons": [
+    [
+     "Kids' heights are 48, 50, 49, 51, and one grown-up at 72. What is the 72 called?",
+     "One number, 72, is far away from all the others. What is it called?",
+     "What is a number that is very far from the rest of the data called?"
+    ],
+    [
+     "Test scores are 80, 85, 82, 84, and 10. What is the 10 called?",
+     "The one score that sticks out way below the others is called what?",
+     "What do we call a data point that does not fit the pattern of the others?"
+    ],
+    [
+     "Most apples weigh about the same, but one huge apple weighs five times more. What is it called in the data?",
+     "The giant apple stands far apart from the rest. What is it called?",
+     "What is an unusual value far from the others called?"
+    ],
+    [
+     "The mode is the most common value. A value very far from all the others is called what?",
+     "The range is highest minus lowest. One far-off number that sticks out is called what?",
+     "The median is the middle number. A weird number far away from the group is called what?"
+    ]
+   ],
+   "practice": [
+    "What is a number that is very different from the others?",
+    "In 5, 6, 5, 7, 90, what is 90?"
+   ],
+   "sealed": [
+    [
+     "Most scores are near 50, but one is 2. What is the 2?",
+     "Which value is real but very unusual, far from the rest?"
+    ],
+    [
+     "A weird value is checked and found to be a typing error. What was it?",
+     "What do we call a data point far from all the others?"
+    ],
+    [
+     "An unusual but true score far away from the rest is a what?",
+     "Checking a surprising value can catch a mistake. What kind of value is it?"
+    ],
+    [
+     "Name a value that stands far apart from the group.",
+     "In 10, 11, 12, 11, 60, what is 60?"
+    ],
+    [
+     "Which far-away value might be a real record, like a very tall person?",
+     "What surprising value is worth checking for a recording error?"
+    ],
+    [
+     "Which value is a long way from most of the data?",
+     "A real score can still be this if it is very unusual. What is it?"
+    ],
+    [
+     "A far-off number was written down wrong. What kind of number was it?",
+     "What is a value that does not fit with the rest?"
+    ],
+    [
+     "Which value is unusual, yet may be completely real?",
+     "Which value should you double-check because it is so surprising?"
+    ],
+    [
+     "Name the value sitting far away from most of the numbers.",
+     "A strange score might be a recording mistake. What is that score called?"
+    ]
+   ]
+  },
+  {
+   "id": "parameter",
+   "term": "parameter",
+   "forms": [
+    "parameter",
+    "population parameter"
+   ],
+   "rivals": [
+    "statistic",
+    "sample",
+    "census"
+   ],
+   "meaning": "What number describes a whole group in a study?",
+   "statements": [
+    "What number describes a whole group in a study?",
+    "The true average height of everyone in a town is a what?",
+    "A sample can help us estimate an unknown what?"
+   ],
+   "teach": [
+    [
+     "What number describes a whole group in a study?",
+     "A number tells about the whole group being studied. What is it called?",
+     "Name the number that describes an entire group in a study."
+    ],
+    [
+     "The true average height of everyone in a town is a what?",
+     "What is the real average height of all the people in a town?",
+     "Name what the true average height of a whole town is."
+    ],
+    [
+     "A sample can help us estimate an unknown what?",
+     "Which unknown number can a sample help us estimate?",
+     "Name the unknown number that a sample helps us guess."
+    ]
+   ],
+   "lessons": [
+    [
+     "The true mean height of every kid in the whole country is one fixed number. What is that number called?",
+     "A number that describes the whole group, not just some of it, is called what?",
+     "What is a number that describes a whole population called?"
+    ],
+    [
+     "If you knew the real favorite color share of every person on Earth, what would that number be called?",
+     "A fact about everyone in a group, like the true mean of all of them, is called what?",
+     "What do we call a true value for an entire population?"
+    ],
+    [
+     "The exact percent of all apples in an orchard that are red is one number. What is it called?",
+     "A number about all the apples, not a handful, is called what?",
+     "What is the name for a measure of a whole population?"
+    ],
+    [
+     "A statistic describes a small group you checked. A number that describes the whole population is called what?",
+     "A sample is part of a group. A number about the whole group is called what?",
+     "The mean of 20 kids is a statistic. The mean of all kids is called what?"
+    ],
+    [
+     "A sample is just some of the group. What is the true number for the whole group, like how tall all fourth graders really are?",
+     "Some of the group is a sample. What do we call the real number that describes the whole group?",
+     "A sample only shows part. What is the exact true value for everyone in the group called?"
+    ],
+    [
+     "A census asks every single member. What do we call the true number it is trying to find for the whole group?",
+     "Asking everyone is a census. The real share of all kids in town who like soup is called what?",
+     "A census reaches all members. What is the one true number for the full group called?"
+    ],
+    [
+     "Bias pushes results one way. The real number of red stickers in the whole factory is called what?",
+     "A lean in the results is bias. What do we call the true value for the whole group, not just the part we checked?",
+     "Bias makes answers lean to one side. What is the real number for every member of the group called?"
+    ]
+   ],
+   "practice": [
+    "What is a number that describes an entire group, not just part of it?",
+    "The true average age of every kid in a school is what kind of number?"
+   ],
+   "sealed": [
+    [
+     "Which number is about the whole group, every member counted?",
+     "Everyone in town is measured, and the true average height is found. What is it?"
+    ],
+    [
+     "We study a few people to guess which number for the whole group?",
+     "What do we call a number that describes all of a group?"
+    ],
+    [
+     "Which number is the true average height of a whole town?",
+     "A sample helps estimate which unknown number?"
+    ],
+    [
+     "Name a number that tells about an entire group in a study.",
+     "The true average weight of all dogs in a city is what kind of number?"
+    ],
+    [
+     "Which number for the whole group is often unknown and estimated?",
+     "What kind of number tells the truth about a whole group?"
+    ],
+    [
+     "Which number would we know if we measured every single member?",
+     "We use a sample to guess at what number?"
+    ],
+    [
+     "Which number describes a whole group, not a sample?",
+     "The real average height of all people in a town is called what?"
+    ],
+    [
+     "What unknown whole-group number can a sample estimate?",
+     "Which number sums up an entire group being studied?"
+    ],
+    [
+     "The average of everyone in a town, if we knew it, is a what?",
+     "Which whole-group number do we try to estimate from a sample?"
+    ]
+   ]
+  },
+  {
+   "id": "sample",
+   "term": "sample",
+   "forms": [
+    "sample"
+   ],
+   "rivals": [
+    "census",
+    "parameter",
+    "population"
+   ],
+   "meaning": "What is the smaller group we actually study?",
+   "statements": [
+    "What is the smaller group we actually study?",
+    "What can help us learn about a larger group?",
+    "A poorly chosen what can leave people out?"
+   ],
+   "teach": [
+    [
+     "What is the smaller group we actually study?",
+     "We study a small group picked from a big one. What is it called?",
+     "Name the smaller group that we really study."
+    ],
+    [
+     "What can help us learn about a larger group?",
+     "A small group tells us about a big group. What is the small group?",
+     "Name the small group that helps us learn about a larger one."
+    ],
+    [
+     "A poorly chosen what can leave people out?",
+     "Which small group, if picked badly, can leave people out?",
+     "Name the group that leaves people out when it is poorly chosen."
+    ]
+   ],
+   "lessons": [
+    [
+     "A teacher asks 10 kids out of the whole school about lunch. What are the 10 kids called?",
+     "Asking a small group to learn about the whole school. What is the small group called?",
+     "What is a smaller group picked from a bigger group to study called?"
+    ],
+    [
+     "A cook tastes one spoon of soup to learn about the whole pot. What is the spoonful like in statistics?",
+     "A little part checked to learn about the whole is called what?",
+     "What do we call the part of a population that is studied?"
+    ],
+    [
+     "A farmer checks 20 apples from a big orchard. What are the 20 apples called?",
+     "The handful of apples picked to test the orchard is called what?",
+     "What is a chosen part of a population called?"
+    ],
+    [
+     "A census asks everyone. Asking just some of the group is called taking a what?",
+     "The population is the whole group. The part you actually ask is called what?",
+     "Asking every kid is a census. Asking 10 kids is a what?"
+    ],
+    [
+     "A census asks every single kid in the school. If you only ask 20 kids about lunch, what is that small group called?",
+     "Asking every member is a census. What do we call it when you only ask some of the group?",
+     "A census counts all of them. What is a part of the group that you pick to study called?"
+    ],
+    [
+     "A parameter is the true number for the whole group. You taste just one spoon of soup to learn about the pot. What is the spoonful called?",
+     "The true number for everyone is a parameter. What do we call the few people you actually ask?",
+     "A parameter belongs to the whole group. What is the small piece of the group you look at called?"
+    ],
+    [
+     "Bias is a lean that pushes results one way. Picking 30 kids out of a hat from the whole school gives what?",
+     "A lean that pushes answers one way is bias. What do we call the handful of voters you choose to ask?",
+     "Bias pushes results to one side. What is the smaller group picked from a bigger group called?"
+    ]
+   ],
+   "practice": [
+    "What do we call a small part of a group that we study?",
+    "We ask 50 kids instead of the whole school. What are the 50 kids?"
+   ],
+   "sealed": [
+    [
+     "Which small group do we really study?",
+     "Asking 100 people helps us learn about a whole city. What are the 100 people?"
+    ],
+    [
+     "Picked badly, this small group can miss people. What is it?",
+     "What do we call the part of a group chosen for a study?"
+    ],
+    [
+     "Which smaller group gives clues about a larger group?",
+     "Only kids in one classroom were asked, so others were left out. What was poorly chosen?"
+    ],
+    [
+     "Name the small group a study actually looks at.",
+     "A cook tastes one spoon of soup to learn about the pot. What is the spoonful?"
+    ],
+    [
+     "Which group can leave people out if chosen poorly?",
+     "What is the smaller group studied in place of everyone?"
+    ],
+    [
+     "Which smaller group helps us learn about a bigger one?",
+     "A bad pick of people to study can leave some out. What was picked badly?"
+    ],
+    [
+     "Which group is the part we actually study?",
+     "We test 20 apples from a big crate. What are the 20 apples?"
+    ],
+    [
+     "What small group should be chosen well so no one is left out?",
+     "What is a small group picked from a larger group to study?"
+    ],
+    [
+     "Studying a smaller group helps us learn about a larger one. What is the smaller group?",
+     "If chosen poorly, which group can miss some people?"
+    ]
+   ]
+  },
+  {
+   "id": "census",
+   "term": "census",
+   "forms": [
+    "census"
+   ],
+   "rivals": [
+    "sample",
+    "survey",
+    "poll"
+   ],
+   "meaning": "What collects data on every member of a group?",
+   "statements": [
+    "What collects data on every member of a group?",
+    "Counting every person in a town is a what?",
+    "What may take more work than asking a few people?"
+   ],
+   "teach": [
+    [
+     "What collects data on every member of a group?",
+     "Data is gathered from every single member. What is that called?",
+     "Name the study that collects data on every member of a group."
+    ],
+    [
+     "Counting every person in a town is a what?",
+     "A town counts all of its people. What is that count called?",
+     "Name what it is when every person in a town is counted."
+    ],
+    [
+     "What may take more work than asking a few people?",
+     "Which way of collecting data takes more work because it asks everyone?",
+     "Name the count that may take more work than asking a few people."
+    ]
+   ],
+   "lessons": [
+    [
+     "A teacher asks every single kid in the school about lunch. What is asking everyone called?",
+     "Counting or asking each person in the whole group, with no one left out, is called what?",
+     "What is a survey of every member of a population called?"
+    ],
+    [
+     "A country counts every person living there. What is that count called?",
+     "Counting all the people in the country is called what?",
+     "What do we call collecting data from the whole population?"
+    ],
+    [
+     "A camp leader asks all 30 campers their favorite game, every one of them. What is that called?",
+     "Asking every camper, not just a few. What is that called?",
+     "What is it called when you collect data from everyone in the group?"
+    ],
+    [
+     "A sample asks some of the group. Asking everyone in the group is called what?",
+     "Tasting one spoon is like a sample. Checking every drop is like a what?",
+     "Asking 10 kids is a sample. Asking all the kids is a what?"
+    ],
+    [
+     "A sample asks only some of the group. What is it called when you ask every single kid in the school?",
+     "Some of the group is a sample. What do we call counting each and every member?",
+     "A sample is just a part. What is it called when nobody is left out and you ask the whole group?"
+    ],
+    [
+     "A parameter is the true number for the whole group. What do we call the count that asks every person to find it?",
+     "The true number for everyone is a parameter. What is the survey that reaches every single member called?",
+     "A parameter is one number for the whole group. What is it called when you collect data from all the members?"
+    ],
+    [
+     "Asking 10 kids is a sample. The teacher asks all 25 kids in class about the field trip. What is that called?",
+     "A sample leaves people out. The country counts every person who lives there. What is that count called?",
+     "Only some kids is a sample. What do we call it when every sticker in the box gets checked?"
+    ]
+   ],
+   "practice": [
+    "What do we call getting data from everyone in a group?",
+    "Every student in the school fills out the form. What is this?"
+   ],
+   "sealed": [
+    [
+     "Which study asks every single member of a group?",
+     "A town counts all its people one by one. What is that?"
+    ],
+    [
+     "Asking everyone is more work than asking a few. Which study asks everyone?",
+     "What do we call collecting information from all members of a group?"
+    ],
+    [
+     "Every person in the town is counted. Name this count.",
+     "Which count takes extra work because no one is skipped?"
+    ],
+    [
+     "Name the study that leaves out no member of the group.",
+     "Every kid in the class answers the question. What is that kind of study?"
+    ],
+    [
+     "What takes more work than a small sample because it asks all?",
+     "Which way of gathering data covers every member?"
+    ],
+    [
+     "The whole town is counted, every person. What is it?",
+     "What might need more time and work than asking a few people?"
+    ],
+    [
+     "What is it called when data comes from every member of a group?",
+     "Counting all the people in a town makes a what?"
+    ],
+    [
+     "Which study is harder because it asks everyone instead of a few?",
+     "Which kind of count includes each and every member?"
+    ],
+    [
+     "A town counting each of its people is doing what?",
+     "Name the count that is more work than asking just a few people."
+    ]
+   ]
+  },
+  {
+   "id": "bias",
+   "term": "bias",
+   "forms": [
+    "bias",
+    "biased",
+    "biases"
+   ],
+   "rivals": [
+    "outlier",
+    "sample",
+    "census"
+   ],
+   "meaning": "What pattern pushes results off target?",
+   "statements": [
+    "What pattern pushes results off target?",
+    "A scale that always reads too high has what?",
+    "Leading questions can add what to a poll?"
+   ],
+   "teach": [
+    [
+     "What pattern pushes results off target?",
+     "Results keep getting pushed away from the truth in one way. What is that?",
+     "Name the pattern that pushes results off target."
+    ],
+    [
+     "A scale that always reads too high has what?",
+     "Which problem does a scale have if it always shows too much?",
+     "Name the problem of a scale that always reads too high."
+    ],
+    [
+     "Leading questions can add what to a poll?",
+     "A poll asks 'Don't you love pizza?' What does that question add?",
+     "Name what leading questions can add to a poll."
+    ]
+   ],
+   "lessons": [
+    [
+     "To learn the favorite sport, a kid asks only the soccer team. Answers lean to soccer. What is this problem called?",
+     "Asking only soccer players makes the results lean one way. What is that called?",
+     "What is it called when the way you collect data pushes the results one way?"
+    ],
+    [
+     "A survey asks, \"Don't you love our yummy cereal?\" What problem does that wording cause?",
+     "The question pushes people toward one answer. What is this called in statistics?",
+     "What do we call a lean or slant in how data is gathered?"
+    ],
+    [
+     "To find kids' favorite snack, someone asks only kids at a candy store. What problem is this?",
+     "Asking at the candy store tilts the answers toward candy. What is that called?",
+     "What is the unfair tilt in a study's results called?"
+    ],
+    [
+     "A sample is the group you ask. A slant that makes the sample lean one way is called what?",
+     "An outlier is one strange number. A problem that tilts all the results one way is called what?",
+     "Random picking is fair. Picking only your friends adds what?"
+    ],
+    [
+     "A sample is just some of the group. A kitchen scale always reads two pounds too high. What is that one-way lean called?",
+     "Some of the group is a sample. If a scale always shows too much, every result leans high. What is that lean called?",
+     "A sample is a part of the group. What do we call it when the tool always pushes results the same wrong way?"
+    ],
+    [
+     "A sample picks some people. If you only ask your friends who the best class leader is, the answers lean one way. What is that called?",
+     "Asking a few kids is a sample. Only asking the soccer team about a soccer party pushes the vote. What is that push called?",
+     "A sample is part of a group. What do we call it when the way you ask pushes the answers to one side?"
+    ],
+    [
+     "A census asks every member. A survey only on the cat club asks if cats are best. What is that lean in the results?",
+     "Asking all members is a census. What is it called when results are pushed one way on purpose or by accident?",
+     "A census leaves nobody out. A question asked as 'Don't you love soup?' tilts answers. What is that tilt called?"
+    ]
+   ],
+   "practice": [
+    "What is a steady pull that makes results come out wrong?",
+    "A ruler is always one inch short. What does it have?"
+   ],
+   "sealed": [
+    [
+     "Which pattern keeps pushing results away from the truth?",
+     "My scale says I weigh more every time, always too high. What does it have?"
+    ],
+    [
+     "A poll asks 'Isn't recess great?' What could that add?",
+     "What do we call a pattern that makes results miss the target?"
+    ],
+    [
+     "Which problem makes a scale read high every time?",
+     "Questions that push people toward an answer add what to a poll?"
+    ],
+    [
+     "Name the pattern that pushes results off in one direction.",
+     "A thermometer always reads two degrees too warm. What does it have?"
+    ],
+    [
+     "Which problem can leading questions bring into a poll?",
+     "What pushes study results away from the real answer again and again?"
+    ],
+    [
+     "A scale is always too high. Name its problem.",
+     "What can a poll pick up from leading questions?"
+    ],
+    [
+     "Which pattern makes results land off target?",
+     "A clock that always runs five minutes fast has what?"
+    ],
+    [
+     "Which problem sneaks into a poll through leading questions?",
+     "What do we call results being steadily pushed the wrong way?"
+    ],
+    [
+     "A scale that reads too high every time shows what problem?",
+     "Asking 'You agree, right?' adds what to a poll?"
+    ]
+   ]
+  },
+  {
+   "id": "probability",
+   "term": "probability",
+   "forms": [
+    "probability",
+    "chance",
+    "likelihood",
+    "probabilities"
+   ],
+   "rivals": [
+    "event",
+    "sample space",
+    "independence"
+   ],
+   "meaning": "What measures how likely an event is?",
+   "statements": [
+    "What measures how likely an event is?",
+    "In a simple dice game, what is zero for something impossible?",
+    "A sure event has which number equal to one?"
+   ],
+   "teach": [
+    [
+     "What measures how likely an event is?",
+     "Which number tells how likely something is to happen?",
+     "Name the number that measures how likely an event is."
+    ],
+    [
+     "In a simple dice game, what is zero for something impossible?",
+     "Rolling a 7 on one die is impossible. What is zero for it?",
+     "Name the number that is zero for an impossible roll."
+    ],
+    [
+     "A sure event has which number equal to one?",
+     "Something is certain to happen. What number equals one for it?",
+     "Name what equals one for an event that is sure to happen."
+    ]
+   ],
+   "lessons": [
+    [
+     "A bag has 1 red ball and 1 blue ball. How likely you are to pick red is 1 out of 2. What is that called?",
+     "The number that tells how likely red is to come out of the bag is called what?",
+     "What is the measure of how likely something is to happen called?"
+    ],
+    [
+     "A coin has heads and tails. Heads comes up about half the time. What is \"one half\" called here?",
+     "How likely heads is, written as a number, is called what?",
+     "What do we call a number from 0 to 1 that shows how likely something is?"
+    ],
+    [
+     "The weather says rain is 80 percent likely. What is the 80 percent called?",
+     "A number that tells how likely rain is, is called what?",
+     "What is the number that tells how likely an outcome is called?"
+    ],
+    [
+     "An event is something that might happen. The number that tells how likely it is to happen is called what?",
+     "The sample space lists all outcomes. How likely one of them is, as a number, is called what?",
+     "Rolling a 6 is an event. The 1 out of 6 is called what?"
+    ]
+   ],
+   "practice": [
+    "What tells how likely it is that something will happen?",
+    "The sun rising tomorrow is sure. What is one for it?"
+   ],
+   "sealed": [
+    [
+     "Which number tells how likely an event is?",
+     "You cannot roll a 9 on one normal die. What is zero for that?"
+    ],
+    [
+     "An event is certain. Which number for it is one?",
+     "What do we call the measure of how likely something is?"
+    ],
+    [
+     "Impossible rolls in a dice game have zero for what?",
+     "Which number is one when an event is sure?"
+    ],
+    [
+     "Name the measure of how likely an event is to happen.",
+     "A die has no 0, so rolling a 0 has what equal to zero?"
+    ],
+    [
+     "A sure thing has what equal to one?",
+     "What goes from zero for impossible to one for sure?"
+    ],
+    [
+     "Which number shows how likely a roll is?",
+     "Getting heads or tails on a coin flip is sure. What is one for it?"
+    ],
+    [
+     "How likely is it? Which number answers that?",
+     "An impossible dice roll gets zero for what?"
+    ],
+    [
+     "Which number equals one for an event that must happen?",
+     "What do we use to measure how likely an event is?"
+    ],
+    [
+     "Zero means impossible for which number in simple dice games?",
+     "One means certain for which number?"
+    ]
+   ]
+  },
+  {
+   "id": "event",
+   "term": "event",
+   "forms": [
+    "event"
+   ],
+   "rivals": [
+    "outcome",
+    "sample space",
+    "probability"
+   ],
+   "meaning": "What is a set of outcomes we care about?",
+   "statements": [
+    "What is a set of outcomes we care about?",
+    "Rolling an even number is a what in a dice game?",
+    "A single what can include many possible results?"
+   ],
+   "teach": [
+    [
+     "What is a set of outcomes we care about?",
+     "We pick some outcomes we care about. What is that set called?",
+     "Name the set of outcomes that we care about."
+    ],
+    [
+     "Rolling an even number is a what in a dice game?",
+     "In a dice game, rolling 2, 4 or 6 is what?",
+     "Name what rolling an even number is in a dice game."
+    ],
+    [
+     "A single what can include many possible results?",
+     "What can hold many possible results at once?",
+     "Name the thing that can include many possible results."
+    ]
+   ],
+   "lessons": [
+    [
+     "You roll a die and hope to get an even number. What is \"getting an even number\" called?",
+     "A result or group of results you are looking for when you roll a die is called what?",
+     "What is an outcome or set of outcomes in probability called?"
+    ],
+    [
+     "Flipping a coin and getting heads is one thing that can happen. What is it called?",
+     "\"Getting heads\" is what in probability?",
+     "What do we call something that may or may not happen in an experiment?"
+    ],
+    [
+     "Pulling a red marble from a bag is something that might happen. What is it called?",
+     "In probability, \"pulling a red marble\" is called what?",
+     "What is a particular result we can find the probability of called?"
+    ],
+    [
+     "The sample space is all possible outcomes. One outcome or set of outcomes we care about is called what?",
+     "Probability is how likely it is. The thing that might happen is called what?",
+     "All six die faces make the sample space. \"Rolling a 3\" is called what?"
+    ],
+    [
+     "The sample space is every possible outcome, 1 through 6. Rolling an even number is the outcome you care about. What is that called?",
+     "The full list of outcomes is the sample space. What do we call one outcome, or a set of outcomes, that you care about?",
+     "The sample space lists everything that could happen. What is the part you are watching for called?"
+    ],
+    [
+     "The sample space is red, blue, and green. Landing on blue is the one you hope for. What is landing on blue called?",
+     "All the spinner colors make the sample space. What do we call the result you are looking for, like blue?",
+     "The sample space has every color. What is one chosen outcome, like landing on green, called?"
+    ],
+    [
+     "The sample space for a coin is heads and tails. What do we call getting tails, the outcome you care about?",
+     "Every possible outcome together is the sample space. What is a single outcome you are interested in called?",
+     "The sample space is the whole list. Pulling a red sticker from the bag is the outcome you want. What is that called?"
+    ]
+   ],
+   "practice": [
+    "What do we call the outcomes we are watching for?",
+    "Rolling a number bigger than 4 is what in a dice game?"
+   ],
+   "sealed": [
+    [
+     "Which word names a set of outcomes we care about?",
+     "Rolling an odd number on a die is a what?"
+    ],
+    [
+     "Rolling 2, 4 and 6 all count. They form one what?",
+     "What do we call a group of outcomes we are interested in?"
+    ],
+    [
+     "In a dice game, rolling an even number counts as what?",
+     "What can include more than one possible result?"
+    ],
+    [
+     "Name a set of outcomes we care about.",
+     "Drawing a red card is a what?"
+    ],
+    [
+     "One of these can cover many results, like rolling 1, 2 or 3. What is it?",
+     "What is the set of outcomes we are hoping for called?"
+    ],
+    [
+     "Getting an even number when you roll a die is a what?",
+     "Which thing can hold many possible results, not just one?"
+    ],
+    [
+     "Picking outcomes we care about makes a what?",
+     "Rolling a 6 is a what?"
+    ],
+    [
+     "What single thing may include several possible results?",
+     "Which set of outcomes do we pay attention to?"
+    ],
+    [
+     "'Roll an even number' in a dice game names what?",
+     "Many results can belong to one what?"
+    ]
+   ]
+  },
+  {
+   "id": "sample_space",
+   "term": "sample space",
+   "forms": [
+    "sample space"
+   ],
+   "rivals": [
+    "event",
+    "sample",
+    "probability"
+   ],
+   "meaning": "What contains every possible outcome?",
+   "statements": [
+    "What contains every possible outcome?",
+    "For one coin flip, what has heads and tails?",
+    "Changing a chance game can change its what?"
+   ],
+   "teach": [
+    [
+     "What contains every possible outcome?",
+     "All possible outcomes are listed together. What is that list called?",
+     "Name the set that holds every possible outcome."
+    ],
+    [
+     "For one coin flip, what has heads and tails?",
+     "Heads and tails make up what for one coin flip?",
+     "Name what heads and tails form for one ordinary coin flip."
+    ],
+    [
+     "Changing a chance game can change its what?",
+     "A new rule changes the game's possible outcomes. What changed?",
+     "Name what can change when a chance game changes."
+    ]
+   ],
+   "lessons": [
+    [
+     "A coin can land heads or tails. The list of both is called what?",
+     "Heads and tails together, all the ways a coin can land, are called what?",
+     "What is the set of all possible outcomes called?"
+    ],
+    [
+     "A die can show 1, 2, 3, 4, 5, or 6. What is the full list called?",
+     "All six numbers a die can show together are called what?",
+     "What do we call the full list of everything that could happen?"
+    ],
+    [
+     "A spinner has red, blue, and green. The list red, blue, green is called what?",
+     "Every color the spinner can land on, listed together, is called what?",
+     "What is the complete set of outcomes of an experiment called?"
+    ],
+    [
+     "An event is one outcome we care about. The list of all possible outcomes is called what?",
+     "\"Rolling a 6\" is an event. The list 1 through 6 is called what?",
+     "Probability says how likely. The set of every possible outcome is called what?"
+    ],
+    [
+     "An event is one outcome you care about, like rolling a 6. What is the full list of every possible outcome, 1 through 6?",
+     "Rolling a 6 is an event. What do we call the whole list of all outcomes that could happen?",
+     "An event is the outcome you care about. What is the complete set of every possible result called?"
+    ],
+    [
+     "Landing on red is an event. A spinner has red, blue, and green. What is the list of all three colors called?",
+     "An event is one result you want. What do we call the list of every color the spinner could land on?",
+     "Red is one event. What is the full list of all the spinner colors that could come up called?"
+    ],
+    [
+     "Getting heads is an event. What do we call the list of every way a coin can land, heads and tails?",
+     "An event picks the outcomes you care about. What is the set of all possible outcomes, with nothing left out?",
+     "Heads is an event. Flipping a coin can give heads or tails. What is that full list of outcomes called?"
+    ]
+   ],
+   "practice": [
+    "What is the list of all possible outcomes called?",
+    "For one die, 1 through 6 make up what?"
+   ],
+   "sealed": [
+    [
+     "Which set holds all the outcomes that could happen?",
+     "Heads and tails together are the what of a coin flip?"
+    ],
+    [
+     "Add a seventh side to a die and what changes?",
+     "What do we call the full list of possible outcomes?"
+    ],
+    [
+     "For one coin flip, the set of heads and tails is called what?",
+     "If you change the game, what list of outcomes can change too?"
+    ],
+    [
+     "Name the set of all outcomes that are possible.",
+     "Red, blue and green on a spinner make up its what?"
+    ],
+    [
+     "Which list for a coin flip has just heads and tails?",
+     "A game gets new rules. What set of outcomes might change?"
+    ],
+    [
+     "What contains each and every possible result?",
+     "For an ordinary coin flip, what has two outcomes?"
+    ],
+    [
+     "Switching from a coin to a die changes what?",
+     "What is every possible outcome, all together?"
+    ],
+    [
+     "Heads and tails are all of it for one coin flip. What is it?",
+     "Which set changes when the chance game changes?"
+    ],
+    [
+     "Name the complete list of outcomes for a game.",
+     "What do heads and tails make for one fair coin?"
+    ]
+   ]
+  },
+  {
+   "id": "independence",
+   "term": "independence",
+   "forms": [
+    "independence",
+    "independent",
+    "independent events"
+   ],
+   "rivals": [
+    "correlation",
+    "probability",
+    "event"
+   ],
+   "meaning": "Knowing one event does not change the chance of another. What is that called?",
+   "statements": [
+    "Knowing one event does not change the chance of another. What is that called?",
+    "Separate fair coin flips have what?",
+    "What lets us multiply two chances to find the chance of both?"
+   ],
+   "teach": [
+    [
+     "Knowing one event does not change the chance of another. What is that called?",
+     "What do we call it when one event tells us nothing about another's chance?",
+     "Name the idea that one event does not change another's chance."
+    ],
+    [
+     "Separate fair coin flips have what?",
+     "Two fair coin flips do not affect each other. What do they have?",
+     "Name what separate fair coin flips share."
+    ],
+    [
+     "What lets us multiply two chances to find the chance of both?",
+     "We multiply two chances to get the chance of both. What allows this?",
+     "Name what lets us multiply chances to find the chance of both."
+    ]
+   ],
+   "lessons": [
+    [
+     "You flip a coin and then roll a die. The coin does not change the die. What is this called?",
+     "When one result does not change the other result, what do we call it?",
+     "What is it called when two events do not affect each other?"
+    ],
+    [
+     "Getting heads on the first flip does not change the second flip. What is that called?",
+     "Two coin flips that don't change each other show what?",
+     "What do we call it when one event tells you nothing about another?"
+    ],
+    [
+     "Whether it is sunny in Texas does not change what you pull from a bag of marbles. What is this called?",
+     "Two things that don't change each other's chances show what?",
+     "What is the name for events having no effect on each other?"
+    ],
+    [
+     "Correlation means two things move together. When one thing does not change another at all, it is called what?",
+     "Drawing two cards without putting one back changes the odds. Flipping two coins that don't affect each other shows what?",
+     "Dependent events affect each other. Events that do not affect each other show what?"
+    ],
+    [
+     "Correlation is when two things go up or down together. Flipping a coin and rolling a die do not affect each other. What is that called?",
+     "Going up together is correlation. What do we call it when one result tells you nothing about the other?",
+     "Correlation links two things that move together. What is it called when two results have nothing to do with each other?"
+    ],
+    [
+     "Correlation is like height and shoe size growing together. Today's spinner color tells nothing about tomorrow's. What is that called?",
+     "Two things rising together is correlation. What do we call it when the first spin does not change the second spin?",
+     "Correlation means things move together. What is it called when knowing one outcome does not help you guess the other?"
+    ],
+    [
+     "Correlation is two things going up or down together. Your soup flavor does not change the weather. What is that called?",
+     "Moving together is correlation. What do we call two coin flips where the first one does not change the next one?",
+     "Correlation ties two things together. What is it called when one event has no effect on another event?"
+    ]
+   ],
+   "practice": [
+    "What is it when one event has no effect on another's chance?",
+    "The first coin flip does not change the second. What do the flips have?"
+   ],
+   "sealed": [
+    [
+     "One event happening does not change the other's chance. What is this?",
+     "Two fair coins are flipped separately. What do the flips have?"
+    ],
+    [
+     "Which idea lets us multiply one half by one half for two heads?",
+     "What do we call events that do not change each other's chances?"
+    ],
+    [
+     "A first flip of heads does not change the next flip. What is this?",
+     "Thanks to what can we multiply chances to get the chance of both?"
+    ],
+    [
+     "Name the idea that knowing one event tells nothing about another.",
+     "Rolling a die and flipping a coin don't affect each other. What do they have?"
+    ],
+    [
+     "What do separate fair coin flips show?",
+     "Which idea makes 'multiply the chances' work for both events?"
+    ],
+    [
+     "What is it when learning one event leaves another's chance the same?",
+     "Fair coin flips done apart have what?"
+    ],
+    [
+     "The chance of both equals one chance times the other. What allows this?",
+     "Which word means one event does not change another's chance?"
+    ],
+    [
+     "Coin flips that do not affect each other show what?",
+     "What lets us find the chance of both by multiplying?"
+    ],
+    [
+     "Two events don't change each other's chances. Name this.",
+     "Separate flips of a fair coin are an example of what?"
+    ]
+   ]
+  },
+  {
+   "id": "correlation",
+   "term": "correlation",
+   "forms": [
+    "correlation",
+    "correlated"
+   ],
+   "rivals": [
+    "independence",
+    "causation",
+    "scatter plot"
+   ],
+   "meaning": "What describes how two numbers tend to vary together?",
+   "statements": [
+    "What describes how two numbers tend to vary together?",
+    "Larger values tend to go together in a positive what?",
+    "What alone cannot show that one thing caused the other?"
+   ],
+   "teach": [
+    [
+     "What describes how two numbers tend to vary together?",
+     "Two numbers tend to change together. What do we call that?",
+     "Name what describes two numbers changing together."
+    ],
+    [
+     "Larger values tend to go together in a positive what?",
+     "Bigger numbers go with bigger numbers. That is a positive what?",
+     "Name what is positive when larger values tend to go together."
+    ],
+    [
+     "What alone cannot show that one thing caused the other?",
+     "Two things change together, but that does not prove cause. What is this pattern?",
+     "Name the pattern that by itself cannot prove a cause."
+    ]
+   ],
+   "lessons": [
+    [
+     "When it is hotter, more ice cream is sold. The two go up together. What is that called?",
+     "Hot days and ice cream sales rising together show what?",
+     "What is it called when two things tend to change together?"
+    ],
+    [
+     "Kids who read more tend to know more words. What is the link between the two called?",
+     "As reading goes up, vocabulary goes up. What is that pattern called?",
+     "What do we call a relationship where two numbers move together?"
+    ],
+    [
+     "The more you water a plant, up to a point, the taller it grows. What is that pattern called?",
+     "Water and plant height going up together show what?",
+     "What is the statistical link between two things that rise or fall together called?"
+    ],
+    [
+     "Independence means no link. When two things tend to go up or down together, it is called what?",
+     "A histogram shows one set of numbers. Two numbers that move together show what?",
+     "A scatter plot shows dots for pairs of numbers. If the dots go up together in a line, what does that show?"
+    ],
+    [
+     "Independence means one result tells nothing about the other. Hot days and ice cream sales go up together. What is that called?",
+     "Nothing to do with each other is independence. What do we call two things that rise and fall together?",
+     "Hot days and ice cream sales climb side by side, unlike a coin and a die. What is that going-together pattern called?"
+    ],
+    [
+     "Independence means one thing does not change the other. Kids who read more get more reading stickers. What is that link called?",
+     "One result telling nothing is independence. What is it called when more study time goes with higher test scores?",
+     "Independence is no connection. What do we call it when two amounts tend to move the same way?"
+    ],
+    [
+     "Independence means no link at all. When it gets colder, more soup is sold. Two things move together. What is that called?",
+     "Coin flips that do not affect each other show independence. What do we call height and shoe size growing together?",
+     "Independence means knowing one tells nothing. What is it called when knowing one helps you guess the other because they move together?"
+    ]
+   ],
+   "practice": [
+    "What is it when two numbers tend to go up and down together?",
+    "Taller kids tend to have bigger feet. What links height and foot size?"
+   ],
+   "sealed": [
+    [
+     "Which word describes two numbers that vary together?",
+     "More hours of study tend to go with higher scores. That is a positive what?"
+    ],
+    [
+     "Ice cream sales and sunburns rise together, but one does not cause the other. What links them?",
+     "What do we call two numbers that tend to change together?"
+    ],
+    [
+     "When big values go with big values, what is positive?",
+     "Which pattern cannot prove cause all by itself?"
+    ],
+    [
+     "Name the way two numbers tend to vary together.",
+     "Older trees tend to be taller. What links age and height here?"
+    ],
+    [
+     "What can be strong and still not show one thing caused another?",
+     "What describes how two sets of numbers move together?"
+    ],
+    [
+     "Larger values going together show which positive pattern?",
+     "Two things rise together, yet one may not cause the other. What is this?"
+    ],
+    [
+     "How do two numbers tend to move together? Name that idea.",
+     "In a positive what do bigger numbers tend to pair up?"
+    ],
+    [
+     "What alone does not tell us which thing caused which?",
+     "What is the tendency of two numbers to vary together called?"
+    ],
+    [
+     "Bigger with bigger is a positive what?",
+     "Which pattern between two numbers is not proof of a cause?"
+    ]
+   ]
+  },
+  {
+   "id": "histogram",
+   "term": "histogram",
+   "forms": [
+    "histogram"
+   ],
+   "rivals": [
+    "scatter plot",
+    "bar graph",
+    "range"
+   ],
+   "meaning": "What kind of graph groups numbers into ranges?",
+   "statements": [
+    "What kind of graph groups numbers into ranges?",
+    "In which graph do the bars often touch?",
+    "With equal ranges, bar heights show how many values are in each group. What graph is this?"
+   ],
+   "teach": [
+    [
+     "What kind of graph groups numbers into ranges?",
+     "Numbers are sorted into ranges and drawn as bars. What graph is this?",
+     "Name the graph that groups numbers into ranges."
+    ],
+    [
+     "In which graph do the bars often touch?",
+     "The bars sit right next to each other, touching. What graph is it?",
+     "Name the graph whose bars often touch."
+    ],
+    [
+     "With equal ranges, bar heights show how many values are in each group. What graph is this?",
+     "Which graph's bar heights show how many values fall in each equal range?",
+     "Name the graph where bar height shows how many values are in each range."
+    ]
+   ],
+   "lessons": [
+    [
+     "A teacher draws bars showing how many kids are 6, 7, or 8 years old, with bars touching. What is the chart called?",
+     "A bar chart of number groups with bars side by side and no gaps is called what?",
+     "What is a chart that shows how many values fall into each number group called?"
+    ],
+    [
+     "A graph shows how many kids scored 0-10, 11-20, and 21-30 as tall bars that touch. What is it called?",
+     "Bars standing for ranges of scores, lined up with no gaps, make what graph?",
+     "What do we call a bar graph that groups numbers into bins?"
+    ],
+    [
+     "A kid counts how many friends are 40-45, 46-50, and 51-55 inches tall and draws touching bars. What is it?",
+     "Touching bars that count heights in groups make what chart?",
+     "What is the graph that shows the shape of a set of numbers using bars?"
+    ],
+    [
+     "A scatter plot uses dots for pairs. A chart that uses touching bars to count numbers in groups is called what?",
+     "A pie chart uses slices. A chart of touching bars for number groups is called what?",
+     "The mode is the tallest bar's group. What is the touching-bar chart called?"
+    ]
+   ],
+   "practice": [
+    "What graph uses touching bars to show how many numbers fall in each range?",
+    "Test scores are grouped as 60-69, 70-79 and 80-89 and drawn as bars. What graph is it?"
+   ],
+   "sealed": [
+    [
+     "Which graph sorts numbers into ranges?",
+     "A graph has bars with no gaps between them. What is it?"
+    ],
+    [
+     "Each bar's height tells how many values are in that range. What graph is this?",
+     "What do we call a graph of numbers grouped into ranges?"
+    ],
+    [
+     "Which graph usually has bars that touch?",
+     "A tall bar means many values in that range. What graph is it?"
+    ],
+    [
+     "Name the graph that puts numbers into groups of ranges.",
+     "Heights grouped as 40-49, 50-59 and 60-69 are drawn as bars. What graph?"
+    ],
+    [
+     "Touching bars are a clue for which graph?",
+     "Which graph shows how many values land in each equal range?"
+    ],
+    [
+     "What graph bundles numbers into ranges before drawing bars?",
+     "Which graph has bars side by side with no space?"
+    ],
+    [
+     "With equal ranges, taller bars mean more values. What graph is this?",
+     "Which graph groups data into ranges and shows each as a bar?"
+    ],
+    [
+     "The bars touch each other. Which graph is it likely to be?",
+     "Which graph counts values in each range with bar heights?"
+    ],
+    [
+     "What graph turns grouped ranges of numbers into bars?",
+     "Bar heights show the count in each equal range. Name the graph."
+    ]
+   ]
+  },
+  {
+   "id": "scatter_plot",
+   "term": "scatter plot",
+   "forms": [
+    "scatter plot",
+    "scatterplot",
+    "scatter graph",
+    "scatter diagram"
+   ],
+   "rivals": [
+    "histogram",
+    "bar graph",
+    "correlation"
+   ],
+   "meaning": "Which graph shows pairs of numbers as dots?",
+   "statements": [
+    "Which graph shows pairs of numbers as dots?",
+    "Each dot has a horizontal and a vertical position. What graph is this?",
+    "Which graph can reveal a pattern between height and weight?"
+   ],
+   "teach": [
+    [
+     "Which graph shows pairs of numbers as dots?",
+     "Pairs of numbers are drawn as dots. What graph is this?",
+     "Name the graph that shows pairs of numbers as dots."
+    ],
+    [
+     "Each dot has a horizontal and a vertical position. What graph is this?",
+     "In which graph does every dot have a side-to-side and an up-and-down position?",
+     "Name the graph where each dot sits at a horizontal and a vertical place."
+    ],
+    [
+     "Which graph can reveal a pattern between height and weight?",
+     "Height and weight are plotted as dots to find a pattern. What graph is used?",
+     "Name the graph that can show a pattern between height and weight."
+    ]
+   ],
+   "lessons": [
+    [
+     "A kid puts a dot for each friend: height across, shoe size up. What is the chart of dots called?",
+     "A graph of dots, each showing two numbers for one friend, is called what?",
+     "What is a graph that uses dots to show pairs of numbers called?"
+    ],
+    [
+     "A teacher plots hours of reading and test scores as dots on a grid. What is it called?",
+     "Dots on a grid, each one a pair of numbers, make what chart?",
+     "What do we call a chart that shows how two sets of numbers relate using dots?"
+    ],
+    [
+     "Each day gets a dot for temperature and ice cream sold. What is this chart called?",
+     "Temperature across and ice cream up, one dot per day. What chart is that?",
+     "What is a graph of points used to look for correlation called?"
+    ],
+    [
+     "A histogram uses touching bars. A chart that uses dots for pairs of numbers is called what?",
+     "A line graph connects points over time. A chart of loose dots for pairs is called what?",
+     "Correlation is the pattern. The dot chart that shows it is called what?"
+    ]
+   ],
+   "practice": [
+    "What graph uses dots to show pairs of numbers?",
+    "Each kid's age and height make one dot. What graph is this?"
+   ],
+   "sealed": [
+    [
+     "Which graph puts a dot for each pair of numbers?",
+     "A dot sits across at 5 and up at 8. What graph is this?"
+    ],
+    [
+     "Which graph can show if taller people tend to weigh more?",
+     "What do we call a graph made of dots for pairs of numbers?"
+    ],
+    [
+     "Every dot has an across spot and an up spot. Which graph?",
+     "What graph helps us see a pattern in height and weight?"
+    ],
+    [
+     "Name the graph of dots that each stand for a pair of numbers.",
+     "Hours of sleep and test scores are drawn as dots. What graph is it?"
+    ],
+    [
+     "In which graph does each dot have two positions, one sideways and one up?",
+     "Which graph might reveal that height and weight go together?"
+    ],
+    [
+     "What graph shows paired numbers as a cloud of dots?",
+     "Each dot is placed by a horizontal number and a vertical number. Name the graph."
+    ],
+    [
+     "What graph do we use to look for a pattern between height and weight?",
+     "Which graph uses one dot per pair of values?"
+    ],
+    [
+     "A dot's place across and up tells two numbers. Which graph?",
+     "Height on one side and weight on the other, with dots. What graph?"
+    ],
+    [
+     "Which graph has many dots, each for two numbers?",
+     "What graph can show a pattern when we plot height against weight?"
+    ]
+   ]
+  }
+ ]
+}

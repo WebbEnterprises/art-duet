@@ -1,8 +1,8 @@
 # PROCESS: how a lesson runs
 
-This file describes every process of the trainer in the order it happens. The trainer is the module `art_server/duet_trainer_v9/` (page title "Duet Trainer v9"). The math of each edit is in `METHOD.md`. Names such as `chapter.py: Chapter.run_all` point to a file in that module and a function in it.
+This file describes every process of the trainer in the order it happens. The trainer is the module `art_server/duet_trainer_v10/` (page title "Duet Trainer v10"). Version 9 is beside it in `art_server/duet_trainer_v9/`; what version 10 adds is in section 25. The math of each edit is in `METHOD.md`. Names such as `chapter.py: Chapter.run_all` point to a file in that module and a function in it.
 
-The newest trainer folder is `art_server/duet_trainer_v9/`. A later version is added as its own folder (`art_server/duet_trainer_v10/`) beside it; older ones stay as they are.
+The newest trainer folder is `art_server/duet_trainer_v10/`. Version 9 stays beside it in `art_server/duet_trainer_v9/`, with its own page and its own lessons. A later version is added as its own folder the same way (`ADDING-A-TRAINER-VERSION.md`).
 
 Words used here: a **lesson** (in code a "run") is one start of the trainer on one model with one or more chapter files. An **idea** (in code a "concept") is one thing to learn. A **wording** is one question about an idea. The **helper agents** are the outside models that write and grade.
 
@@ -32,6 +32,7 @@ Contents
 22. Timeouts
 23. The public watch page
 24. Where to look in the code
+25. Version 10: short first, then long, and the Answers switch
 
 ---
 
@@ -55,7 +56,7 @@ The example model in the public notes is Qwen3.5-0.8B, nicknamed "Little Quinn".
 
 ### 1.2 Chapter files
 
-One file per chapter, JSON or a Markdown shorthand, under `<data>/training-data/` (`art_server/data.py`). The 57 chapter files that ship in `art_server/duet_trainer_v9/chapters/` are copied there once at start (`library.py: put_in`).
+One file per chapter, JSON or a Markdown shorthand, under `<data>/training-data/` (`art_server/data.py`). The 57 chapter files that ship in `art_server/duet_trainer_v10/chapters/` are copied there once at start (`library.py: put_in`).
 
 JSON format:
 
@@ -147,7 +148,7 @@ What a lesson can do without helpers:
 
 ### 2.1 Creating the run
 
-The page posts to `/api/duet-trainer-v9/runs` (`routes.py: create`) with: `model`, `chapters` (file names, 1 to 100), `settings`, and optionally `name`, `agents`, `agent_models`, `prompts`.
+The page posts to `/api/duet-trainer-v10/runs` (`routes.py: create`) with: `model`, `chapters` (file names, 1 to 100), `settings`, and optionally `name`, `agents`, `agent_models`, `prompts`.
 
 1. The model and every chapter are checked.
 2. Settings are merged with the defaults and validated (`settings.py: merge`). An unknown name or a value out of range is refused.
@@ -162,7 +163,7 @@ The Tideline tab stays switched off without a private file that is not part of t
 `art_server/jobs.py` runs one loop for the whole site (`jobs.py: loop`, every 3 seconds):
 
 - At most `ART_WORKERS` lessons run at once (default 1).
-- The oldest queued lesson is started as its own process: `python -m art_server.duet_trainer_v9.worker <run folder>`. Its output goes to `worker.out`. Its process id and start time go to `worker-identity.json`.
+- The oldest queued lesson is started as its own process: `python -m art_server.duet_trainer_v10.worker <run folder>`. Its output goes to `worker.out`. Its process id and start time go to `worker-identity.json`.
 - A lesson whose process ended while its status still said "running" is marked `stopped` (if a stop was asked for) or `failed`, with the note that what it learned is saved.
 - After a server restart, a lesson marked running whose process is gone is put back in the queue (`jobs.py: recover`). It carries on from its last save.
 
@@ -470,7 +471,7 @@ If it is still open after that and at least one exam has been sat, the chapter e
 
 `chapter.py: Chapter.sealed`, `Chapter.exam`.
 
-- Per idea: `per = max(exam_questions, ceil(10 / number of ideas))` questions.
+- Per idea: `per = max(ceil(exam_questions / k), ceil(10 / n))` questions. `k` is the number of answer kinds being asked (2 with Short, then Long, otherwise 1) and `n` the number of ideas, or of halves when both kinds are asked (section 25). Version 9 has one kind, so `per = max(exam_questions, ceil(10 / n))`.
 - Sources, in order: the chapter's own `sealed` set for this exam number, questions left over from the last time (`work/sealed-NN.json`), and new ones from the exam writer.
 - A question is refused when it matches anything taught, asked or used before (by fingerprint: a hash of the cleaned text), when more than 80% of its words overlap a taught question, when it gives its answer away, or when an earlier lesson on this model already sat it.
 - The set is checked for fairness (section 11).
@@ -561,7 +562,7 @@ A lesson that was running when the site restarted starts again by itself from it
 `chapter.py: Chapter.reload`, `cold.py`. Before every exam, the saved state is proven from scratch:
 
 ```
-python -m art_server.duet_trainer_v9.cold <starting model> <state folder or -> <in.json> <out.json> <threads> <words.json>
+python -m art_server.duet_trainer_v10.cold <starting model> <state folder or -> <in.json> <out.json> <threads> <words.json>
 ```
 
 A new process, with nothing of the lesson in memory:
@@ -589,7 +590,7 @@ It writes the replies to `reload-out.json`. The worker shows its words on the pa
 
 The taught model is an ordinary Hugging Face folder. It can be chosen as the starting model of the next lesson.
 
-`export.py: gguf` can convert a folder to GGUF with llama.cpp's converter when `ART_LLAMACPP_DIR` is set. The v9 worker does not call it.
+`export.py: gguf` can convert a folder to GGUF with llama.cpp's converter when `ART_LLAMACPP_DIR` is set. The worker does not call it.
 
 ## 20. Settings
 
@@ -599,7 +600,7 @@ All from `settings.py`: `DEFAULTS`, `CHOICES`, `LIMITS`, `merge`.
 |---|---|---|---|
 | `way` | `one` | `one`, `together` | One question at a time, each miss repaired when met; or related ideas taught together. |
 | `fixing` | `strategic` | `strategic`, `grouped` | One question per fix, never a group; or missed wordings of one idea fixed together. |
-| `answers` | `short` | `short`, `long` | Name the idea, or explain in a sentence or two. Long answers are all read by the grader. |
+| `answers` | `short` | `short`, `long`, `both` | Name the idea, or explain in a sentence or two. Long answers are all read by the grader. `both` is Short, then Long (section 25). It can be changed while a lesson works. |
 | `longest` | 120 | 40 to 200 | Tokens after which a long answer is cut if it never ends. |
 | `protect` | `asked` | `asked`, `wide` | Which old answers are held (section 4). |
 | `protect_everyday` | 100 | 20 to 100 | Everyday questions asked in the survey. |
@@ -659,7 +660,7 @@ An unknown setting, a wrong type or a value out of range is refused with a plain
 | `export/passed-model/`, `export/passed-model.json` | `worker.py: passed_too` | The exact version that passed, when later repairs changed the newest. |
 | `version.json` | `worker.py: deliver` | Time, SHA-256 and size of the taught model file. |
 
-Outside the run folder: `<data>/duet-trainer-v9/known/<hash>.json` keeps the survey answers of an unchanged model, keyed by the model file's path, size and time, so the next lesson on it starts sooner (`worker.py: known`).
+Outside the run folder: `<data>/duet-trainer-v10/known/<hash>.json` keeps the survey answers of an unchanged model, keyed by the model file's path, size and time, so the next lesson on it starts sooner (`worker.py: known`).
 
 ## 22. Timeouts
 
@@ -739,7 +740,7 @@ Look-ups are cached: the lesson is read at most once a second, the choice of les
 
 ## 24. Where to look in the code
 
-Files are in `art_server/duet_trainer_v9/` unless a folder is given.
+Files are in `art_server/duet_trainer_v10/` unless a folder is given.
 
 | Process | File | Function |
 |---|---|---|
@@ -789,3 +790,38 @@ Files are in `art_server/duet_trainer_v9/` unless a folder is given.
 | Threads | `cpu.py` | `threads`, `share` |
 | Public watch feed | `art_server/watch/feed.py` | `snapshot`, `words`, `pick`, `finished`, `card`, `clean` |
 | Public watch routes | `art_server/watch/routes.py` | `lesson`, `now`, `listing`, `_pick`, `_replays` |
+
+## 25. Version 10: short first, then long, and the Answers switch
+
+`kinds.py`, `chapter.py`, `routes.py`, `settings.py: CHOICES["answers"] = ("short", "long", "both")`.
+
+### 25.1 Short, then Long
+
+With `answers = "both"` a lesson teaches every idea twice over: its name first, then an explanation built on it.
+
+- Each idea becomes two halves (`Kinds.ideas`). The half of the kind the lesson began with keeps the idea's plain id. The other is `<id>#short` or `<id>#long`. A long half carries the length limit `longest`; a short half carries 0.
+- The kind belongs to the half. A question, its protected answer and its repair keep the kind they were asked in, whatever the page is set to later (`Kinds.kind`, and the wrappers `per_kind` and `of_idea`).
+- A step on several ideas runs once for each kind, the short halves first (`per_kind`, `Kinds.split`). A group lesson is always of one kind.
+- Every helper gets the instructions of the kind being worked on, and they are turned back afterwards (`Kinds.tell`, `Kinds.as_kind`, `agents.py: kind_of`).
+- For a long half the teacher is shown up to 8 short questions the learner already answered for the same idea (`Chapter.simple`) and is asked to build on them: the same small things, now asked so that the model has to explain them.
+- A lesson of one kind has no halves, and nothing in `kinds.py` touches it.
+
+### 25.2 The exam with both kinds
+
+- Questions for each half: section 14.1 with `k = 2`.
+- The chapter's own sealed questions are used for short halves only. Long questions come from the exam writer, who is shown the short exam questions and the learned short questions of the same idea, so that a long one goes a step deeper than one of them.
+- The exam writer for long answers gives a small everyday case and asks what it shows, what happens next, why, or what is different. It does not ask what the idea is and does not put its meaning in the question, so a model that reads well but has not learned the idea cannot answer from the question's own words (`agents.py: LONG_PROMPTS["examiner"]`).
+- The result is kept for each kind (`by_kind` in the exam's record), and the page says both: how many it got by name and how many it explained.
+- The pass rule (14.4) is unchanged and counts all questions together.
+
+### 25.3 Changing Answers while a lesson works
+
+- The page sends the new choice (`routes.py`, action `answers`). It is taken while a lesson works, waits or is paused. Long, or Short, then Long, needs a grader or a reviewer that is ready: one with a saved key, or one set through the environment, which is how the stand-in helper counts. The choice is written to the run's `settings.json`, and a file named `switch` is put in the run folder (`kinds.py: FLAG`).
+- The worker looks for that file only at safe points, where no edit is half done (`Kinds.switch_here`). Everything is saved, a checkpoint is written, and the lesson starts again from there with the new choice.
+- `Kinds.changed` then sets what is asked from now on. **What was learned stays learned and held in the kind it was asked in.** Questions of a kind that is no longer asked, and that were not asked yet, wait in `later` and come back if the switch is turned again. Ideas that need questions of the new kind get them written. If an exam was next and there is new work, the lesson teaches first.
+- Each switch is recorded in the run (`switches`: the new choice, the round, how many questions were set aside). The page shows a line such as "Answers are now Long, from the next question."
+- A lesson that passes its exam while a switch is waiting goes on as the same lesson with the new choice.
+
+### 25.4 Old answers come back along their own way
+
+`METHOD.md`, sections 13 and 14. Every edit remembers what it moved and the weights from just before. The first try for one moved answer is along that path, in the block of the edit that moved it. A small adjustment that moves at most 3 others, and none that already came back, is kept, and those come next. No try is made twice.

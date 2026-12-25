@@ -1,0 +1,1625 @@
+{
+ "title": "MMLU 38: Management",
+ "level": "second grade",
+ "concepts": [
+  {
+   "id": "planning",
+   "term": "planning",
+   "forms": [
+    "planning",
+    "plan",
+    "planned",
+    "making a plan"
+   ],
+   "rivals": [
+    "organizing",
+    "schedule",
+    "goal",
+    "brainstorming"
+   ],
+   "meaning": "You decide ahead of time how to reach a goal. What is this called?",
+   "statements": [
+    "You decide ahead of time how to reach a goal. What is this called?",
+    "A team chooses the steps for a future project. What are they doing?",
+    "You work out what to do before you start. What is that called?"
+   ],
+   "teach": [
+    [
+     "You decide ahead of time how to reach a goal. What is this called?",
+     "Which word means deciding ahead how to reach a goal?",
+     "Name the job of deciding in advance how to reach a goal."
+    ],
+    [
+     "A team chooses the steps for a future project. What are they doing?",
+     "What is it called to pick the steps for a project that comes later?",
+     "Name the work of choosing steps for a future project."
+    ],
+    [
+     "You work out what to do before you start. What is that called?",
+     "Which word means working out what to do before beginning?",
+     "Name the step of figuring out what to do before starting."
+    ]
+   ],
+   "lessons": [
+    [
+     "Before a class party, the class decides what food to bring and who brings it. Deciding ahead what to do is called what?",
+     "The kids choose the party snacks and jobs a week early. What is this deciding-ahead step called?",
+     "What is it called when you decide ahead of time what to do and how to do it?"
+    ],
+    [
+     "Before a trip, Dad writes down where the family will go and when. What is this step called?",
+     "The family picks the stops and times for the trip before leaving. What do we call that?",
+     "Working out the steps before you start a job is called what?"
+    ],
+    [
+     "A shop owner decides in June what toys to order for the holidays. What is this part of managing called?",
+     "The owner thinks ahead about holiday toys months early. What do we call thinking ahead like that?",
+     "In management, what is the first step of setting goals and choosing how to reach them called?"
+    ],
+    [
+     "Organizing is putting people and things in order. Deciding ahead what to do is called what?",
+     "Doing the job is one step. Thinking out the steps before you begin is called what?",
+     "One step sets up the tools and people. The step before it decides what to do. What is that step called?"
+    ]
+   ],
+   "practice": [
+    "What do we call thinking ahead about how to reach a goal?",
+    "Before a trip, a family picks each stop and the road to take. What are they doing?"
+   ],
+   "sealed": [
+    [
+     "Deciding in advance how to get to a goal is called what?",
+     "A class lists the steps for next month's science fair. What is this called?"
+    ],
+    [
+     "What is it called to figure out what to do before you begin?",
+     "Which management job decides ahead how to reach a goal?"
+    ],
+    [
+     "A builder writes down each step before the house is started. What is the builder doing?",
+     "Name the work of deciding ahead how a goal will be reached."
+    ],
+    [
+     "What do we call picking the steps of a project before it starts?",
+     "Thinking through what to do before starting is which job?"
+    ],
+    [
+     "A chef decides the menu and shopping list before the party. What is this?",
+     "Which word names deciding ahead of time how to get somewhere?"
+    ],
+    [
+     "What job works out the steps of a future project?",
+     "Name the work of thinking through a job before you start it."
+    ],
+    [
+     "A store picks its holiday sale steps in the summer. What is this called?",
+     "Which job means choosing how to reach a goal before you act?"
+    ],
+    [
+     "What is the name for working out what to do ahead of time?",
+     "Choosing the steps for a project coming up is called what?"
+    ],
+    [
+     "Name the job of deciding the path to a goal in advance.",
+     "A coach maps out the season's practices before it starts. What is the coach doing?"
+    ]
+   ]
+  },
+  {
+   "id": "organizing",
+   "term": "organizing",
+   "forms": [
+    "organizing",
+    "organising",
+    "organize",
+    "organise",
+    "organization"
+   ],
+   "rivals": [
+    "planning",
+    "delegation",
+    "teamwork"
+   ],
+   "meaning": "A manager arranges people and tools for work. What is this called?",
+   "statements": [
+    "A manager arranges people and tools for work. What is this called?",
+    "A boss sorts workers into teams and gives them useful tools. What is the boss doing?",
+    "Work and resources are put in order. What is this called?"
+   ],
+   "teach": [
+    [
+     "A manager arranges people and tools for work. What is this called?",
+     "Which word means arranging people and tools for a job?",
+     "Name the job of arranging workers and tools for work."
+    ],
+    [
+     "A boss sorts workers into teams and gives them useful tools. What is the boss doing?",
+     "What is it called to sort workers into teams with the right tools?",
+     "Name the job of putting workers in teams and giving them tools."
+    ],
+    [
+     "Work and resources are put in order. What is this called?",
+     "Which word means putting work and resources in order?",
+     "Name the job of putting tasks and supplies in order."
+    ]
+   ],
+   "lessons": [
+    [
+     "A teacher puts the books on shelves, the paints in bins, and gives each kid a job. What is this called?",
+     "The classroom gets its things and helpers set up in order. What is this step of managing called?",
+     "What is it called when you arrange people and things so the work can get done?"
+    ],
+    [
+     "A coach splits the kids into groups and hands out the balls to each group. What is that step called?",
+     "The coach sets up groups, gear and spots on the field. What do we call setting things up like that?",
+     "Putting people, tools and tasks in good order is called what?"
+    ],
+    [
+     "A store manager sorts the shelves and decides who works the register and who stocks. What is that called?",
+     "The manager arranges the shelves and the workers' jobs. Which part of managing is that?",
+     "In management, what is the step of arranging jobs and supplies called?"
+    ],
+    [
+     "Planning decides what to do. Arranging the people and things to do it is called what?",
+     "First you choose the work. Then you set up the people and tools. What is that second step called?",
+     "One step picks the goal. Another sets up jobs and supplies in order. What is the second step called?"
+    ]
+   ],
+   "practice": [
+    "What do we call arranging people and tools so work can get done?",
+    "A coach splits players into groups and hands out balls. What is the coach doing?"
+   ],
+   "sealed": [
+    [
+     "Arranging people and tools for work is called what?",
+     "A manager makes teams and gives each one the tools it needs. Name this job."
+    ],
+    [
+     "What job puts work and resources in order?",
+     "Which word names setting up workers and tools for a job?"
+    ],
+    [
+     "A shop owner sorts clerks into teams with scanners and carts. Which job is that?",
+     "Name the job of putting work and supplies in order."
+    ],
+    [
+     "What do we call setting up people and tools so the work can start?",
+     "Sorting workers into teams with useful tools is which job?"
+    ],
+    [
+     "A teacher puts books on shelves and kids at tables before class. What job is this?",
+     "Which job means putting tasks and resources in good order?"
+    ],
+    [
+     "What is it called to arrange who works where and with what tools?",
+     "Name the job of sorting workers into groups with good tools."
+    ],
+    [
+     "A farm boss puts pickers in groups and gives each group baskets. What is this?",
+     "Which job is about putting work and resources in order?"
+    ],
+    [
+     "What job arranges workers and their tools?",
+     "Teams of workers are formed and given tools. What is this job called?"
+    ],
+    [
+     "Name the job of putting people, tasks and tools in order.",
+     "A cook sets out pans and assigns helpers to stations. Which job is that?"
+    ]
+   ]
+  },
+  {
+   "id": "delegation",
+   "term": "delegation",
+   "forms": [
+    "delegation",
+    "delegating",
+    "delegate"
+   ],
+   "rivals": [
+    "leadership",
+    "organizing",
+    "training"
+   ],
+   "meaning": "A boss passes a task and authority to another person. What is this called?",
+   "statements": [
+    "A boss passes a task and authority to another person. What is this called?",
+    "A manager lets a helper take charge of an order. What is the manager doing?",
+    "Someone else gets the power to handle a job. What is this called?"
+   ],
+   "teach": [
+    [
+     "A boss passes a task and authority to another person. What is this called?",
+     "Which word means passing a task and authority to someone else?",
+     "Name the act of handing a task and authority to another person."
+    ],
+    [
+     "A manager lets a helper take charge of an order. What is the manager doing?",
+     "What is it called to let a helper take charge of an order?",
+     "Name the act of letting a helper be in charge of an order."
+    ],
+    [
+     "Someone else gets the power to handle a job. What is this called?",
+     "Which word means giving another person the power to handle a job?",
+     "Name the act of giving someone else power over a job."
+    ]
+   ],
+   "lessons": [
+    [
+     "A busy teacher asks a student to pass out the papers. Giving part of your job to someone else is called what?",
+     "The teacher hands the paper job to a helper. What is handing work to others called?",
+     "What is it called when a person in charge gives a task to someone else to do?"
+    ],
+    [
+     "Mom asks Ben to set the table while Mom cooks. What is giving Ben that task called?",
+     "Mom shares the dinner work by handing one job to Ben. What do we call that?",
+     "Passing some of your work to another person is called what?"
+    ],
+    [
+     "A store manager gives the job of counting boxes to a worker. What is that called?",
+     "The manager lets a worker handle the box count. What is this handing-off of work called?",
+     "In management, what is assigning a task to someone else called?"
+    ],
+    [
+     "Teamwork is everyone working together. A manager giving one task to one worker is called what?",
+     "Training teaches a skill. Handing someone a job to do is called what?",
+     "One idea is helping each other. Another is a person in charge passing a task down. What is the second?"
+    ]
+   ],
+   "practice": [
+    "What do we call handing a task and the power to do it to another person?",
+    "A chef tells a helper to run the salad station and make choices there. What is this?"
+   ],
+   "sealed": [
+    [
+     "Passing a task and authority to someone else is called what?",
+     "The owner lets a clerk take charge of a big order. Name the act."
+    ],
+    [
+     "What act gives another person the power to handle a job?",
+     "Which word names handing off a task along with authority?"
+    ],
+    [
+     "A teacher lets a student run the class plant project. Which act is that?",
+     "Name the act of giving a coworker power to handle a job."
+    ],
+    [
+     "What do we call letting a helper take charge of an order?",
+     "Passing authority and a task to another worker is which act?"
+    ],
+    [
+     "A boss gives a worker the job of buying supplies and the say over it. What is this?",
+     "Which act hands someone else the power to deal with a job?"
+    ],
+    [
+     "What is it called to hand a job and its authority to a helper?",
+     "Name the act of letting someone else take charge of an order."
+    ],
+    [
+     "A store manager lets an assistant handle the whole delivery. What act is this?",
+     "Which act gives a task and authority to another person?"
+    ],
+    [
+     "What act lets a helper be in charge of a task?",
+     "Giving someone else the power to handle a job is called what?"
+    ],
+    [
+     "Name the act of passing both a task and authority to another.",
+     "A captain lets the first mate run the ship for a day. Which act is that?"
+    ]
+   ]
+  },
+  {
+   "id": "leadership",
+   "term": "leadership",
+   "forms": [
+    "leadership",
+    "leading",
+    "lead",
+    "leader"
+   ],
+   "rivals": [
+    "manager",
+    "mentor",
+    "teamwork",
+    "motivation"
+   ],
+   "meaning": "Someone guides people toward a shared goal. What is this called?",
+   "statements": [
+    "Someone guides people toward a shared goal. What is this called?",
+    "A person helps a team follow a clear direction. What skill is this?",
+    "Someone inspires others to work toward a common aim. What is this called?"
+   ],
+   "teach": [
+    [
+     "Someone guides people toward a shared goal. What is this called?",
+     "Which word means guiding people toward a goal they share?",
+     "Name the skill of guiding people to a shared goal."
+    ],
+    [
+     "A person helps a team follow a clear direction. What skill is this?",
+     "What is it called to help a team follow one clear direction?",
+     "Name the skill of helping a team stay on a clear direction."
+    ],
+    [
+     "Someone inspires others to work toward a common aim. What is this called?",
+     "Which word means inspiring others to work for a common aim?",
+     "Name the skill of inspiring people to work toward one aim."
+    ]
+   ],
+   "lessons": [
+    [
+     "Ava shows the group what to do, cheers them on, and they follow. What is this skill called?",
+     "The group follows Ava because Ava guides them well. What do we call this skill?",
+     "What is the skill of guiding a group of people toward a goal called?"
+    ],
+    [
+     "A captain helps the team stay calm and play well in a hard game. What skill is the captain showing?",
+     "The team looks to the captain for direction. What is this guiding skill called?",
+     "Showing people the way and getting them to follow is called what?"
+    ],
+    [
+     "A manager sets an example by working hard and helping everyone. What is this called?",
+     "The manager inspires the workers by acting first. What do we call this?",
+     "What is the ability to guide and inspire others called?"
+    ],
+    [
+     "A manager is the person in charge. The skill of guiding and inspiring people is called what?",
+     "Delegation is handing out tasks. Getting people to follow you toward a goal is called what?",
+     "One word is a job title. Another is the skill of guiding a group. What is the skill called?"
+    ]
+   ],
+   "practice": [
+    "What do we call guiding a group toward a goal they all share?",
+    "A captain cheers the crew on and points the way to the finish. What skill is this?"
+   ],
+   "sealed": [
+    [
+     "Guiding people toward a shared goal is called what?",
+     "A coach gives the team a clear direction and keeps them on it. Name the skill."
+    ],
+    [
+     "What skill inspires others to work toward a common aim?",
+     "Which skill guides a group to a goal everyone shares?"
+    ],
+    [
+     "A class president helps classmates follow one clear plan. Which skill is that?",
+     "Name the skill of inspiring people to work for the same aim."
+    ],
+    [
+     "What do we call helping a team keep a clear direction?",
+     "Inspiring others toward a common aim is which skill?"
+    ],
+    [
+     "A mayor gets the whole town working on one clean-up goal. What skill is this?",
+     "Which skill means guiding people to a goal they share?"
+    ],
+    [
+     "What skill helps a team follow a clear direction?",
+     "Name the skill of guiding a group toward one shared goal."
+    ],
+    [
+     "A scout chief inspires the troop to build a bridge together. What skill is this?",
+     "Which skill is about inspiring others toward a common aim?"
+    ],
+    [
+     "What skill points a team in a clear direction and helps them follow it?",
+     "Guiding a group to a shared goal is called what?"
+    ],
+    [
+     "Name the skill of inspiring people toward a common aim.",
+     "A manager shows the staff a clear path and helps them stay on it. Which skill is that?"
+    ]
+   ]
+  },
+  {
+   "id": "teamwork",
+   "term": "teamwork",
+   "forms": [
+    "teamwork",
+    "team work",
+    "working together",
+    "cooperation"
+   ],
+   "rivals": [
+    "leadership",
+    "organizing",
+    "brainstorming"
+   ],
+   "meaning": "People work as one toward a shared result. What is this called?",
+   "statements": [
+    "People work as one toward a shared result. What is this called?",
+    "Two cooks help each other finish a meal. What are they showing?",
+    "People join their efforts on one task. What is this called?"
+   ],
+   "teach": [
+    [
+     "People work as one toward a shared result. What is this called?",
+     "Which word means joining together for a shared result?",
+     "Name the way of working side by side toward a shared result."
+    ],
+    [
+     "Two cooks help each other finish a meal. What are they showing?",
+     "What is it called when two cooks help each other get a meal done?",
+     "Name what two cooks show by helping each other finish a meal."
+    ],
+    [
+     "People join their efforts on one task. What is this called?",
+     "Which word means people joining their efforts on a single task?",
+     "Name the way people join their efforts on one task."
+    ]
+   ],
+   "lessons": [
+    [
+     "Four kids build one big sandcastle. One digs, one carries water, one shapes, one decorates. What is this called?",
+     "The kids each help and the castle gets built together. What do we call this?",
+     "What is it called when a group helps each other to get a job done?"
+    ],
+    [
+     "Workers at a pizza shop share jobs: one makes dough, one adds toppings, one bakes. What is this called?",
+     "The pizza gets made because the workers all pitch in together. What do we call that?",
+     "People combining their effort to reach one goal is called what?"
+    ],
+    [
+     "The class cleans the room fast because everyone helps. What is that called?",
+     "No one cleans alone. Everyone pitches in. What is this called?",
+     "What is the word for a group's joint effort?"
+    ],
+    [
+     "Leadership is guiding a group. Everyone in the group helping each other is called what?",
+     "Delegation gives one person a job. All members joining forces is called what?",
+     "One idea is a person in charge. Another is the whole group pitching in. What is the second called?"
+    ]
+   ],
+   "practice": [
+    "What do we call people helping each other to get one result?",
+    "Four kids each carry a corner of a heavy box. What are they showing?"
+   ],
+   "sealed": [
+    [
+     "Joining together toward a shared result is called what?",
+     "Two cooks pass pans and help each other finish dinner. Name what they show."
+    ],
+    [
+     "What do we call people putting their efforts into one task?",
+     "Which word names helping each other reach a shared result?"
+    ],
+    [
+     "A crew of painters helps one another finish a wall. Which word fits?",
+     "Name what happens when people join efforts on a single task."
+    ],
+    [
+     "What is it called when a group acts as one toward a result?",
+     "Two bakers helping each other finish a cake shows what?"
+    ],
+    [
+     "Players pass the ball to help their side score. What are they showing?",
+     "Which word means joining efforts on one job?"
+    ],
+    [
+     "What do two cooks show when they help each other finish a meal?",
+     "Name the word for a group helping each other reach a shared result."
+    ],
+    [
+     "Neighbors all pitch in to build a playground. What is this?",
+     "Which word names many people adding their efforts to one task?"
+    ],
+    [
+     "What word means helping one another toward a shared result?",
+     "People joining their efforts on one task is called what?"
+    ],
+    [
+     "Name what a group shows by sharing the work toward one result.",
+     "One cook chops and another stirs so the meal gets done. Which word fits?"
+    ]
+   ]
+  },
+  {
+   "id": "motivation",
+   "term": "motivation",
+   "forms": [
+    "motivation",
+    "motivated",
+    "motive",
+    "drive"
+   ],
+   "rivals": [
+    "goal",
+    "feedback",
+    "leadership"
+   ],
+   "meaning": "Someone has the push inside to do something. What is that called?",
+   "statements": [
+    "Someone has the push inside to do something. What is that called?",
+    "A worker has the desire to do a job well. What is this desire an example of?",
+    "Something makes a person want to take action. What is it called?"
+   ],
+   "teach": [
+    [
+     "Someone has the push inside to do something. What is that called?",
+     "Which word means the inner push to do something?",
+     "Name the inner push that gets a person to do something."
+    ],
+    [
+     "A worker has the desire to do a job well. What is this desire an example of?",
+     "What is the desire to do a job well called?",
+     "Name what a worker has when they want to do a job well."
+    ],
+    [
+     "Something makes a person want to take action. What is it called?",
+     "Which word names what makes someone want to act?",
+     "Name the thing that makes a person want to take action."
+    ]
+   ],
+   "lessons": [
+    [
+     "Kai wants a new bike, so Kai saves money every week. What is the reason that makes Kai keep going called?",
+     "Wanting the bike pushes Kai to save. What do we call the inner push to do something?",
+     "What is the reason or desire that makes someone act called?"
+    ],
+    [
+     "Workers try harder when the boss praises good work. What is the boss building up in them?",
+     "Praise makes the workers want to work hard. What do we call that want-to feeling?",
+     "The energy and reason that make a person want to work hard is called what?"
+    ],
+    [
+     "A team gets a pizza party if it sells the most cookies, so everyone works hard. What does the prize give them?",
+     "The pizza prize makes the kids eager to sell. What is that eager push called?",
+     "What do we call the push that keeps people trying?"
+    ],
+    [
+     "A goal is what you want to reach. The push that makes you want to reach it is called what?",
+     "Feedback tells you how you did. The wish inside that makes you try is called what?",
+     "One is the finish line. The other is the push to run there. What is the push called?"
+    ]
+   ],
+   "practice": [
+    "What do we call the push inside you to get something done?",
+    "Lee wants to get better at reading and practices every night. What does Lee have?"
+   ],
+   "sealed": [
+    [
+     "The inner push to do something is called what?",
+     "A painter really wants to do each job well. Name what the painter has."
+    ],
+    [
+     "What makes someone want to take action?",
+     "Which word means the push to get things done?"
+    ],
+    [
+     "A girl wants to win the spelling bee, so she studies hard. What does she have?",
+     "Name what makes a person want to act."
+    ],
+    [
+     "What do we call the wish to do a job well?",
+     "The reason someone wants to act is called what?"
+    ],
+    [
+     "A worker stays late because he wants the job done right. What is this?",
+     "Which word means the inner push toward a task?"
+    ],
+    [
+     "What is the desire to do good work an example of?",
+     "Name the push that gets someone moving to do something."
+    ],
+    [
+     "A runner trains each morning because she wants to win. What does she have?",
+     "Which word names the reason a person wants to take action?"
+    ],
+    [
+     "What word names the inner push to do something?",
+     "Wanting to do a job well is called what?"
+    ],
+    [
+     "Name the thing inside that makes someone want to act.",
+     "A boy saves his money because he wants a bike. What is pushing him?"
+    ]
+   ]
+  },
+  {
+   "id": "feedback",
+   "term": "feedback",
+   "forms": [
+    "feedback"
+   ],
+   "rivals": [
+    "training",
+    "interview",
+    "motivation"
+   ],
+   "meaning": "Someone gets information about how well they did. What is this called?",
+   "statements": [
+    "Someone gets information about how well they did. What is this called?",
+    "A teacher writes a note on how to improve a report. What is the note?",
+    "A boss gives comments about the results of someone's work. What is this called?"
+   ],
+   "teach": [
+    [
+     "Someone gets information about how well they did. What is this called?",
+     "Which word means information about how well a person did?",
+     "Name the information a person gets about how well they did."
+    ],
+    [
+     "A teacher writes a note on how to improve a report. What is the note?",
+     "What is a teacher's note on making a report better called?",
+     "Name the teacher's note that tells how to improve a report."
+    ],
+    [
+     "A boss gives comments about the results of someone's work. What is this called?",
+     "Which word names comments on the results of someone's work?",
+     "Name the comments a person gets about the results of their work."
+    ]
+   ],
+   "lessons": [
+    [
+     "A teacher writes \"Great job, but check your spelling\" on Lily's story. What is that kind of comment called?",
+     "Lily learns what was good and what to fix from the teacher's note. What is that called?",
+     "What is information about how well you did, so you can improve, called?"
+    ],
+    [
+     "A boss tells a worker, \"You are fast, but please greet customers more.\" What is the boss giving?",
+     "The worker hears what to keep doing and what to change. What do we call those comments?",
+     "Comments on someone's work to help them get better are called what?"
+    ],
+    [
+     "After a game, the coach tells each player one thing done well and one thing to work on. What is that called?",
+     "The players get notes about their play from the coach. What are those notes called?",
+     "What do we call helpful comments that tell people how they are doing?"
+    ],
+    [
+     "Training teaches a new skill. Comments on how you did on a task are called what?",
+     "A goal is what you aim to do. Being told how well you did it is called what?",
+     "One is a lesson before. The other is comments after. What are the comments called?"
+    ]
+   ],
+   "practice": [
+    "What do we call being told how well you did?",
+    "A coach tells a swimmer to kick harder next time. What is the coach giving?"
+   ],
+   "sealed": [
+    [
+     "Information about how well a person did is called what?",
+     "A teacher writes, 'Add more details,' on a report. Name what she gave."
+    ],
+    [
+     "What do we call comments about the results of your work?",
+     "Which word names being told how well you did?"
+    ],
+    [
+     "A boss says a worker's report was clear but too long. Which word fits?",
+     "Name the comments someone gets on the results of their work."
+    ],
+    [
+     "What is a note on how to make a report better called?",
+     "Telling a person how well they did is which thing?"
+    ],
+    [
+     "A customer rates a meal and says the soup was cold. What is this?",
+     "Which word means comments on how someone's work turned out?"
+    ],
+    [
+     "What does a teacher give with a note on how to improve a report?",
+     "Name the information about how well someone did."
+    ],
+    [
+     "A manager tells a clerk the shelves look great. What is the manager giving?",
+     "Which word names facts about how well a person did?"
+    ],
+    [
+     "What word means comments on the results of a person's work?",
+     "A note telling how to improve a report is called what?"
+    ],
+    [
+     "Name what you get when someone tells you how well you did.",
+     "A coach says your passing was good and your shooting needs work. Which word fits?"
+    ]
+   ]
+  },
+  {
+   "id": "training",
+   "term": "training",
+   "forms": [
+    "training",
+    "train",
+    "trained",
+    "job training"
+   ],
+   "rivals": [
+    "mentor",
+    "feedback",
+    "recruitment"
+   ],
+   "meaning": "People are taught skills for a job. What is this called?",
+   "statements": [
+    "People are taught skills for a job. What is this called?",
+    "A new cook is shown how to use an oven. What is this called?",
+    "Workers practice to learn a work skill. What is this practice called?"
+   ],
+   "teach": [
+    [
+     "People are taught skills for a job. What is this called?",
+     "Which word means teaching people skills for a job?",
+     "Name the teaching of job skills to people."
+    ],
+    [
+     "A new cook is shown how to use an oven. What is this called?",
+     "What is it called to show a new cook how to work the oven?",
+     "Name what a new cook gets when shown how to use an oven."
+    ],
+    [
+     "Workers practice to learn a work skill. What is this practice called?",
+     "Which word names practice that teaches a work skill?",
+     "Name the practice that teaches a skill for work."
+    ]
+   ],
+   "lessons": [
+    [
+     "A new worker at a cafe spends a week learning to make drinks from an older worker. What is that called?",
+     "The new cafe worker is taught the job step by step. What do we call teaching job skills?",
+     "What is teaching workers the skills they need for their job called?"
+    ],
+    [
+     "A shop shows new workers how to use the cash register before they start. What is this called?",
+     "Before working alone, new workers practice on the register with a teacher. What is that?",
+     "Lessons that help workers learn to do their work are called what?"
+    ],
+    [
+     "A lifeguard takes classes to learn how to save swimmers. What are those classes called?",
+     "The lifeguard practices rescue skills in lessons. What do we call that skill teaching?",
+     "What do we call learning and practicing the skills for a job?"
+    ],
+    [
+     "Feedback is comments on how you did. Lessons that teach you how to do the job are called what?",
+     "Recruitment finds new workers. Teaching new workers their job skills is called what?",
+     "One finds people. The other teaches them skills. What is the teaching called?"
+    ]
+   ],
+   "practice": [
+    "What do we call teaching workers the skills for their job?",
+    "A new driver is shown how to load the truck safely. What is this?"
+   ],
+   "sealed": [
+    [
+     "Teaching people skills for a job is called what?",
+     "A head cook shows a new cook how to turn on the oven. Name this."
+    ],
+    [
+     "What do we call practice that builds a work skill?",
+     "Which word names teaching job skills to workers?"
+    ],
+    [
+     "A new clerk learns to use the cash register from a coworker. Which word fits?",
+     "Name the practice that teaches a skill used at work."
+    ],
+    [
+     "What is it called to show a new worker how to use a machine?",
+     "Teaching people job skills is which thing?"
+    ],
+    [
+     "New lifeguards practice rescues before the pool opens. What is this?",
+     "Which word means practice that teaches a skill for work?"
+    ],
+    [
+     "What does a new cook get when shown how to use an oven?",
+     "Name the word for teaching people the skills a job needs."
+    ],
+    [
+     "A nurse spends a week learning to use a new machine. What is she getting?",
+     "Which word names teaching that prepares people for a job?"
+    ],
+    [
+     "What word means practice that teaches a job skill?",
+     "Showing a new cook how to use the oven is called what?"
+    ],
+    [
+     "Name the teaching of work skills to people.",
+     "A store shows new workers how to stock shelves. Which word fits?"
+    ]
+   ]
+  },
+  {
+   "id": "recruitment",
+   "term": "recruitment",
+   "forms": [
+    "recruitment",
+    "recruiting",
+    "recruit",
+    "hiring"
+   ],
+   "rivals": [
+    "interview",
+    "training"
+   ],
+   "meaning": "A company attracts people to apply for jobs. What is this called?",
+   "statements": [
+    "A company attracts people to apply for jobs. What is this called?",
+    "A shop posts a job notice to find new workers. What is this called?",
+    "A company looks for people who might join it. What is this called?"
+   ],
+   "teach": [
+    [
+     "A company attracts people to apply for jobs. What is this called?",
+     "Which word means attracting people to apply for jobs?",
+     "Name the work of getting people to apply for jobs."
+    ],
+    [
+     "A shop posts a job notice to find new workers. What is this called?",
+     "What is it called to post a job notice to find workers?",
+     "Name the work of posting job notices to find new workers."
+    ],
+    [
+     "A company looks for people who might join it. What is this called?",
+     "Which word means looking for people who might join a company?",
+     "Name the search for people who might join a company."
+    ]
+   ],
+   "lessons": [
+    [
+     "A toy store puts up a \"Help Wanted\" sign to find new workers. What is this search for workers called?",
+     "The toy store looks for people to join and work there. What do we call that?",
+     "What is the process of finding and bringing in new workers called?"
+    ],
+    [
+     "A company posts a job online and asks people to send in their names. What is this step called?",
+     "The company is looking for new people to fill a job. What is that search called?",
+     "Finding people to fill open jobs is called what?"
+    ],
+    [
+     "A school visits a job fair to find new teachers. What is that called?",
+     "The school talks to people at the fair to get them to join. What do we call this?",
+     "What do we call a business looking for new people to join it?"
+    ],
+    [
+     "Training teaches workers skills. Finding new people to join the company is called what?",
+     "An interview is one meeting with a job seeker. The whole search for new workers is called what?",
+     "One step teaches workers. Another step finds them first. What is the finding step called?"
+    ]
+   ],
+   "practice": [
+    "What do we call getting people to apply for open jobs?",
+    "A store hangs a 'Help Wanted' sign in its window. What is this?"
+   ],
+   "sealed": [
+    [
+     "Attracting people to apply for jobs is called what?",
+     "A bakery puts a job ad in the paper to find helpers. Name this."
+    ],
+    [
+     "What do we call searching for people who might join a company?",
+     "Which word names drawing people in to apply for jobs?"
+    ],
+    [
+     "A school posts a notice for new teachers online. Which word fits?",
+     "Name the search for people to join a business."
+    ],
+    [
+     "What is it called to post job notices to find new workers?",
+     "Getting people to apply for jobs is which thing?"
+    ],
+    [
+     "A company visits a college to meet students who might work there. What is this?",
+     "Which word means finding people who might join a company?"
+    ],
+    [
+     "What does a shop do when it posts a job notice for new workers?",
+     "Name the work of attracting job applicants."
+    ],
+    [
+     "A team sends scouts to look for new players. What is this called?",
+     "Which word names looking for people to join a group at work?"
+    ],
+    [
+     "What word means finding people to apply for jobs?",
+     "Posting a job notice to find workers is called what?"
+    ],
+    [
+     "Name the work of looking for people who could join a company.",
+     "A factory hands out flyers asking people to apply. Which word fits?"
+    ]
+   ]
+  },
+  {
+   "id": "interview",
+   "term": "interview",
+   "forms": [
+    "interview",
+    "job interview",
+    "interviewing"
+   ],
+   "rivals": [
+    "recruitment",
+    "feedback",
+    "training"
+   ],
+   "meaning": "A boss meets a job seeker to ask questions. What is this meeting called?",
+   "statements": [
+    "A boss meets a job seeker to ask questions. What is this meeting called?",
+    "A manager asks an applicant about past work in a meeting. What is this?",
+    "Someone talks with a candidate to learn about them. What is this talk called?"
+   ],
+   "teach": [
+    [
+     "A boss meets a job seeker to ask questions. What is this meeting called?",
+     "Which word names a meeting to ask a job seeker questions?",
+     "Name the meeting where a job seeker is asked questions."
+    ],
+    [
+     "A manager asks an applicant about past work in a meeting. What is this?",
+     "What is it called when a manager meets an applicant and asks about past work?",
+     "Name the meeting where a manager asks about an applicant's past work."
+    ],
+    [
+     "Someone talks with a candidate to learn about them. What is this talk called?",
+     "Which word names a talk to learn about a candidate?",
+     "Name the conversation used to learn about a candidate."
+    ]
+   ],
+   "lessons": [
+    [
+     "Jo sits with the store manager, who asks Jo questions about the job. What is this meeting called?",
+     "The manager asks Jo, \"Why do you want this job?\" What is that question meeting called?",
+     "What is a meeting where a boss asks a job seeker questions called?"
+    ],
+    [
+     "Before hiring a cook, the owner talks with the cook and asks about past work. What is this called?",
+     "The owner and cook meet so the owner can learn if the cook fits. What do we call that?",
+     "A talk where someone is asked questions to see if they fit a job is called what?"
+    ],
+    [
+     "A camp leader meets each new helper and asks them about working with kids. What is that meeting called?",
+     "The helper answers questions face to face so the camp can choose. What is that?",
+     "What is a question-and-answer meeting for a job called?"
+    ],
+    [
+     "Recruitment is the whole search for workers. The one meeting where a seeker is asked questions is called what?",
+     "Feedback is comments on work. A meeting of questions before getting a job is called what?",
+     "One is the big search. The other is a single question meeting. What is the meeting called?"
+    ]
+   ],
+   "practice": [
+    "What do we call a meeting where a job seeker answers questions?",
+    "A store owner sits down with a teen and asks why they want the job. What is this?"
+   ],
+   "sealed": [
+    [
+     "A meeting to ask a job seeker questions is called what?",
+     "A manager asks an applicant, 'Where did you work before?' Name this meeting."
+    ],
+    [
+     "What do we call a talk to learn about a job candidate?",
+     "Which word names the meeting where job seekers answer questions?"
+    ],
+    [
+     "A principal meets a new teacher and asks about past classes. Which word fits?",
+     "Name the conversation for learning about a candidate."
+    ],
+    [
+     "What is it called when a manager asks an applicant about past work?",
+     "A question meeting for a job seeker is which thing?"
+    ],
+    [
+     "A boss asks a candidate what skills they have. What is this meeting?",
+     "Which word means a talk to learn about a person seeking a job?"
+    ],
+    [
+     "What meeting lets a manager ask a job seeker about their past work?",
+     "Name the meeting where a job seeker gets asked questions."
+    ],
+    [
+     "A shop owner talks with a candidate on the phone to learn about them. What is this?",
+     "Which word names a conversation to get to know a candidate?"
+    ],
+    [
+     "What word means a meeting to question a job seeker?",
+     "Talking with a candidate to learn about them is called what?"
+    ],
+    [
+     "Name the meeting where an applicant tells about past work.",
+     "A coach asks a new player about old teams before signing them. Which word fits?"
+    ]
+   ]
+  },
+  {
+   "id": "deadline",
+   "term": "deadline",
+   "forms": [
+    "deadline",
+    "due date"
+   ],
+   "rivals": [
+    "schedule",
+    "goal",
+    "planning"
+   ],
+   "meaning": "Work must be finished by the latest time allowed. What is that time called?",
+   "statements": [
+    "Work must be finished by the latest time allowed. What is that time called?",
+    "A report has a final date when it is due. What is that date called?",
+    "A task must be done by a certain point. What is that point called?"
+   ],
+   "teach": [
+    [
+     "Work must be finished by the latest time allowed. What is that time called?",
+     "Which word means the latest time to finish work?",
+     "Name the latest time you have to finish work."
+    ],
+    [
+     "A report has a final date when it is due. What is that date called?",
+     "What is the last date a report is due called?",
+     "Name the final day a report must be turned in."
+    ],
+    [
+     "A task must be done by a certain point. What is that point called?",
+     "Which word names the point when a task must be done?",
+     "Name the point by which a job has to be finished."
+    ]
+   ],
+   "lessons": [
+    [
+     "The teacher says the book report must be turned in by Friday. What is Friday called?",
+     "The report has to be done no later than Friday. What do we call that last day?",
+     "What is the latest time by which a task must be finished called?"
+    ],
+    [
+     "The boss says the poster must be ready by 5 o'clock. What is 5 o'clock called?",
+     "After 5 o'clock the poster is late. What is that time limit called?",
+     "A set time when work has to be done is called what?"
+    ],
+    [
+     "The library book must go back by June 1. What is June 1 for the book?",
+     "June 1 is the last day to return the book. What is a last day like that called?",
+     "What do we call the final day or time to finish something?"
+    ],
+    [
+     "A schedule lists many times for many tasks. The one last time a task must be done by is called what?",
+     "A goal is what you want to reach. The time you must reach it by is called what?",
+     "One is a list of times. The other is a single finish-by time. What is the single time called?"
+    ]
+   ],
+   "practice": [
+    "What do we call the last time you can finish a job?",
+    "The book report must be in by Friday. What is Friday?"
+   ],
+   "sealed": [
+    [
+     "The latest time to finish work is called what?",
+     "The science report is due on May 3 and no later. What is May 3?"
+    ],
+    [
+     "What do we call the point when a task has to be done?",
+     "Which word names the last moment to finish a job?"
+    ],
+    [
+     "The cake must be ready by noon for the party. What is noon?",
+     "Name the point when a task must be finished."
+    ],
+    [
+     "What is the final day to turn in a report called?",
+     "The latest time work can be done is which thing?"
+    ],
+    [
+     "Tax forms must be sent by April 15. What is April 15?",
+     "Which word means the time a task must be done by?"
+    ],
+    [
+     "What is the last day a report can be handed in?",
+     "Name the latest time allowed to finish work."
+    ],
+    [
+     "The boss says the order must ship by 5 o'clock. What is 5 o'clock?",
+     "Which word names the end time for finishing a task?"
+    ],
+    [
+     "What word means the latest time to get work done?",
+     "The final date a report is due is called what?"
+    ],
+    [
+     "Name the point by which a task has to be done.",
+     "Homework must be in by Monday morning. What is Monday morning?"
+    ]
+   ]
+  },
+  {
+   "id": "schedule",
+   "term": "schedule",
+   "forms": [
+    "schedule",
+    "timetable",
+    "scheduling"
+   ],
+   "rivals": [
+    "deadline",
+    "planning"
+   ],
+   "meaning": "A plan shows when things happen. What is it called?",
+   "statements": [
+    "A plan shows when things happen. What is it called?",
+    "A list shows workers and their shift times. What is it called?",
+    "A chart shows the times for work. What is it called?"
+   ],
+   "teach": [
+    [
+     "A plan shows when things happen. What is it called?",
+     "Which word names a plan that shows when things happen?",
+     "Name the plan that tells when things will happen."
+    ],
+    [
+     "A list shows workers and their shift times. What is it called?",
+     "What is a list of workers and shift times called?",
+     "Name the list that shows each worker's shift times."
+    ],
+    [
+     "A chart shows the times for work. What is it called?",
+     "Which word names a chart of times for doing work?",
+     "Name the chart that tells when work happens."
+    ]
+   ],
+   "lessons": [
+    [
+     "The school has a list that shows math at 9, reading at 10 and lunch at 12. What is that list called?",
+     "The list tells which class comes at what time. What do we call it?",
+     "What is a list of what happens at each time called?"
+    ],
+    [
+     "A shop posts who works Monday, who works Tuesday, and what hours. What is that chart called?",
+     "The chart shows each worker's days and hours. What is this called?",
+     "A plan of times for tasks or workers is called what?"
+    ],
+    [
+     "The bus has a card that shows when it stops at each corner. What is that card called?",
+     "The card lists the bus times for every stop. What do we call it?",
+     "What do we call a list of times for events?"
+    ],
+    [
+     "A deadline is the one finish time for a task. A list of times for many things is called what?",
+     "A goal is what you want. A chart of when each thing happens is called what?",
+     "One is a single last day. The other is a full list of times. What is the full list called?"
+    ]
+   ],
+   "practice": [
+    "What do we call a plan that shows the times things will happen?",
+    "A paper shows Ana works Monday 9 to 5 and Ben works Tuesday. What is it?"
+   ],
+   "sealed": [
+    [
+     "A plan showing when things happen is called what?",
+     "A sheet lists each worker and the hours of their shift. Name it."
+    ],
+    [
+     "What do we call a chart of when work will be done?",
+     "Which word names a plan that tells the time of each event?"
+    ],
+    [
+     "A school posts a list of when each class meets. Which word fits?",
+     "Name the chart that sets the times for work."
+    ],
+    [
+     "What is a list of shift times for workers called?",
+     "A plan for when things will happen is which thing?"
+    ],
+    [
+     "A bus card shows when each bus comes. What is it?",
+     "Which word means a chart of work times?"
+    ],
+    [
+     "What shows workers when their shifts begin and end?",
+     "Name the plan that shows when events happen."
+    ],
+    [
+     "A camp sheet lists swim at ten and lunch at noon. What is this?",
+     "Which word names a list of times for doing jobs?"
+    ],
+    [
+     "What word means a plan that tells when things happen?",
+     "A list of workers and their shift times is called what?"
+    ],
+    [
+     "Name the chart that tells when work is done.",
+     "A clinic lists which nurse works which hours. Which word fits?"
+    ]
+   ]
+  },
+  {
+   "id": "goal",
+   "term": "goal",
+   "forms": [
+    "goal",
+    "aim",
+    "target",
+    "objective"
+   ],
+   "rivals": [
+    "deadline",
+    "motivation",
+    "planning"
+   ],
+   "meaning": "Someone wants to reach a certain result. What is that result called?",
+   "statements": [
+    "Someone wants to reach a certain result. What is that result called?",
+    "A team wants to finish ten orders. What is finishing ten orders for them?",
+    "A group works toward an outcome. What is that outcome called?"
+   ],
+   "teach": [
+    [
+     "Someone wants to reach a certain result. What is that result called?",
+     "Which word names a result someone wants to reach?",
+     "Name the result a person wants to reach."
+    ],
+    [
+     "A team wants to finish ten orders. What is finishing ten orders for them?",
+     "What is it called when a team sets out to finish ten orders?",
+     "Name what finishing ten orders is for a team that wants it."
+    ],
+    [
+     "A group works toward an outcome. What is that outcome called?",
+     "Which word names an outcome a group works toward?",
+     "Name the outcome a group is working toward."
+    ]
+   ],
+   "lessons": [
+    [
+     "Sam wants to read ten books this summer. What is that thing Sam wants to reach called?",
+     "Ten books is what Sam is trying to reach. What do we call it?",
+     "What is something you try hard to reach or finish called?"
+    ],
+    [
+     "A shop wants to sell 100 cakes this week. What is the 100 cakes for the shop?",
+     "Selling 100 cakes is what the shop is working toward. What do we call that?",
+     "The result a business is working toward is called what?"
+    ],
+    [
+     "The team wants to win the cup this year. What is winning the cup for them?",
+     "Winning the cup is the end point they are working toward. What is this called?",
+     "What do we call the result you hope to reach?"
+    ],
+    [
+     "Planning is deciding how to do it. The thing you want to reach is called what?",
+     "Motivation is the push. What you want to reach is called what?",
+     "One is the push inside. The other is the finish line ahead. What is the finish line called?"
+    ]
+   ],
+   "practice": [
+    "What do we call a result you want to reach?",
+    "A class wants to read one hundred books this year. What are the hundred books?"
+   ],
+   "sealed": [
+    [
+     "A result someone wants to reach is called what?",
+     "A team wants to finish ten orders by lunch. Name what the ten orders are."
+    ],
+    [
+     "What do we call an outcome a group works toward?",
+     "Which word names the result you are trying to get?"
+    ],
+    [
+     "A girl wants to swim across the lake by summer. Which word fits?",
+     "Name the outcome that a group is working for."
+    ],
+    [
+     "What is finishing ten orders to a team that wants to do it?",
+     "A result a person hopes to reach is which thing?"
+    ],
+    [
+     "A store wants to sell fifty bikes this month. What is fifty bikes?",
+     "Which word means an outcome people work toward?"
+    ],
+    [
+     "What is the result a person wants to reach called?",
+     "Name what a team has when it wants to finish ten orders."
+    ],
+    [
+     "A town wants to plant a thousand trees. What is a thousand trees?",
+     "Which word names what a group works to reach?"
+    ],
+    [
+     "What word means a result someone wants to get to?",
+     "An outcome a group works toward is called what?"
+    ],
+    [
+     "Name the result that a group is trying to reach.",
+     "A runner wants to finish the race under ten minutes. Which word fits?"
+    ]
+   ]
+  },
+  {
+   "id": "manager",
+   "term": "manager",
+   "forms": [
+    "manager",
+    "boss",
+    "supervisor"
+   ],
+   "rivals": [
+    "mentor",
+    "leadership"
+   ],
+   "meaning": "A person directs work and resources. What is this person called?",
+   "statements": [
+    "A person directs work and resources. What is this person called?",
+    "Someone in charge of a store guides the staff. What is this person called?",
+    "Someone oversees the work of others. What is this person called?"
+   ],
+   "teach": [
+    [
+     "A person directs work and resources. What is this person called?",
+     "Which word names a person who directs work and resources?",
+     "Name the person who directs work and resources."
+    ],
+    [
+     "Someone in charge of a store guides the staff. What is this person called?",
+     "What is the person in charge who guides a store's staff called?",
+     "Name the person who runs a store and guides its staff."
+    ],
+    [
+     "Someone oversees the work of others. What is this person called?",
+     "Which word names someone who oversees other people's work?",
+     "Name the person who oversees the work of others."
+    ]
+   ],
+   "lessons": [
+    [
+     "At the store, Ms. Lee hires workers, sets their hours and checks their work. What is Ms. Lee's job called?",
+     "Ms. Lee is in charge of the store workers. What do we call that person?",
+     "What is a person in charge of workers at a business called?"
+    ],
+    [
+     "At the restaurant, one person makes sure the cooks and servers do their jobs. What is that person called?",
+     "The person who runs the restaurant team is called what?",
+     "Someone whose job is to run a team of workers is called what?"
+    ],
+    [
+     "At the bank, one person decides who does what and solves problems. What is that person called?",
+     "The bank workers report to this person in charge. What is that person called?",
+     "What do we call the person who runs a group of workers at a company?"
+    ],
+    [
+     "A mentor gives advice. The person in charge of workers is called what?",
+     "Leadership is a skill. The job title for the person running a team is called what?",
+     "One is a skill. The other is a job title for someone in charge. What is the job title?"
+    ]
+   ],
+   "practice": [
+    "What do we call the person who directs the work at a business?",
+    "At the cafe, Rosa tells the staff what to do and orders supplies. What is Rosa?"
+   ],
+   "sealed": [
+    [
+     "A person who directs work and resources is called what?",
+     "The head of a toy store guides the clerks each day. Name this person."
+    ],
+    [
+     "What do we call someone who oversees the work of others?",
+     "Which word names the person in charge of work and supplies?"
+    ],
+    [
+     "At the bank, Mr. Lee watches over the tellers' work. What is he?",
+     "Name the person who oversees other workers."
+    ],
+    [
+     "What is the head of a store who guides the staff called?",
+     "A person who directs work and resources is which job?"
+    ],
+    [
+     "At the plant, one person decides who works where and what tools to buy. What is that person?",
+     "Which word means someone who oversees the work of others?"
+    ],
+    [
+     "Who guides the staff at a store and is in charge?",
+     "Name the worker who directs both people and supplies."
+    ],
+    [
+     "At the hotel, Kim checks on the cleaners and plans their work. What is Kim?",
+     "Which word names the person who watches over others' work?"
+    ],
+    [
+     "What word means a person who directs work and resources?",
+     "The person in charge who guides store staff is called what?"
+    ],
+    [
+     "Name the person who oversees what others do at work.",
+     "The head of a restaurant guides the cooks and waiters. Which word fits?"
+    ]
+   ]
+  },
+  {
+   "id": "mentor",
+   "term": "mentor",
+   "forms": [
+    "mentor",
+    "mentoring"
+   ],
+   "rivals": [
+    "manager",
+    "training"
+   ],
+   "meaning": "An experienced person guides a learner. What is this person called?",
+   "statements": [
+    "An experienced person guides a learner. What is this person called?",
+    "A senior worker advises a beginner over time. What is the senior worker?",
+    "A trusted guide shares experience. What is this person called?"
+   ],
+   "teach": [
+    [
+     "An experienced person guides a learner. What is this person called?",
+     "Which word names an experienced person who guides a learner?",
+     "Name the experienced person who guides someone learning."
+    ],
+    [
+     "A senior worker advises a beginner over time. What is the senior worker?",
+     "What is a senior worker who gives a beginner advice over time called?",
+     "Name the senior worker who advises a new worker over a long time."
+    ],
+    [
+     "A trusted guide shares experience. What is this person called?",
+     "Which word names a trusted guide who shares experience?",
+     "Name the trusted guide who shares what they have learned."
+    ]
+   ],
+   "lessons": [
+    [
+     "An older worker helps a new worker learn and gives advice for months. What is the older worker called?",
+     "The new worker asks the older worker for tips about the job. What do we call that helper?",
+     "What is an experienced person who guides and advises someone newer called?"
+    ],
+    [
+     "A big kid in fifth grade helps a first grader with reading and friends. What is the big kid?",
+     "The fifth grader is a wise helper for the first grader. What do we call that helper?",
+     "A trusted guide who helps someone grow and learn is called what?"
+    ],
+    [
+     "A retired chef helps a young cook learn how to run a kitchen. What is the retired chef to the cook?",
+     "The young cook gets advice and support from the older chef. What is that person called?",
+     "What do we call a wise helper who coaches someone new?"
+    ],
+    [
+     "A manager is the person in charge. A wise helper who gives advice is called what?",
+     "Training is classes for a skill. A person who guides you over time is called what?",
+     "One is your boss. The other is your wise guide. What is the guide called?"
+    ]
+   ],
+   "practice": [
+    "What do we call an experienced person who guides someone new?",
+    "An older nurse helps a new nurse with advice every week for a year. What is the older nurse?"
+   ],
+   "sealed": [
+    [
+     "An experienced person who guides a learner is called what?",
+     "A senior chef gives a new cook advice for months. Name the senior chef's role."
+    ],
+    [
+     "What do we call a trusted guide who shares experience?",
+     "Which word names someone with experience who guides a beginner?"
+    ],
+    [
+     "A retired teacher helps a young teacher learn the ropes all year. Which word fits?",
+     "Name the trusted person who shares experience with a learner."
+    ],
+    [
+     "What is a senior worker who advises a beginner over time called?",
+     "An experienced guide for a learner is which role?"
+    ],
+    [
+     "A skilled carpenter guides a young helper for years. What is the carpenter?",
+     "Which word means a trusted guide who shares what they know?"
+    ],
+    [
+     "Who advises a beginner at work over a long time?",
+     "Name the experienced person who guides a learner."
+    ],
+    [
+     "A star player helps a rookie grow all season. What is the star player?",
+     "Which word names a guide you trust who shares experience?"
+    ],
+    [
+     "What word means an experienced person who guides a learner?",
+     "A senior worker who advises a beginner over time is called what?"
+    ],
+    [
+     "Name the trusted guide who passes on experience.",
+     "An old farmer teaches a young farmer season after season. Which word fits?"
+    ]
+   ]
+  },
+  {
+   "id": "brainstorming",
+   "term": "brainstorming",
+   "forms": [
+    "brainstorming",
+    "brainstorm",
+    "brain storming"
+   ],
+   "rivals": [
+    "planning",
+    "teamwork",
+    "feedback"
+   ],
+   "meaning": "People come up with many ideas freely. What is this called?",
+   "statements": [
+    "People come up with many ideas freely. What is this called?",
+    "A team lists ideas before judging them. What are they doing?",
+    "A group searches for ideas without early criticism. What is this called?"
+   ],
+   "teach": [
+    [
+     "People come up with many ideas freely. What is this called?",
+     "Which word means coming up with lots of ideas freely?",
+     "Name the way of coming up with many ideas freely."
+    ],
+    [
+     "A team lists ideas before judging them. What are they doing?",
+     "What is it called when a team lists ideas before judging any?",
+     "Name the activity of listing ideas before judging them."
+    ],
+    [
+     "A group searches for ideas without early criticism. What is this called?",
+     "Which word names a search for ideas with no early criticism?",
+     "Name the search for ideas where no one criticizes too soon."
+    ]
+   ],
+   "lessons": [
+    [
+     "The class shouts out ideas for a party theme, and the teacher writes them all down. What is this called?",
+     "Every idea for the party goes on the board, none are thrown out yet. What do we call that?",
+     "What is it called when a group thinks up lots of ideas fast?"
+    ],
+    [
+     "A team lists every name idea for a new cereal, even silly ones. What is this called?",
+     "The team writes down all the cereal name ideas first and judges later. What is that?",
+     "Listing many ideas fast without judging them is called what?"
+    ],
+    [
+     "Friends sit together and come up with lots of ways to raise money. What is this called?",
+     "Ideas pop out one after another for the money project. What do we call this?",
+     "What do we call a group's idea session?"
+    ],
+    [
+     "Planning picks the steps. Thinking up many ideas fast is called what?",
+     "Feedback judges work. Coming up with lots of ideas without judging is called what?",
+     "One step chooses ideas. The step before makes lots of ideas. What is that step called?"
+    ]
+   ],
+   "practice": [
+    "What do we call thinking up lots of ideas freely?",
+    "A class shouts out party theme ideas and writes all of them down first. What are they doing?"
+   ],
+   "sealed": [
+    [
+     "Coming up with many ideas freely is called what?",
+     "A team writes every idea on the board before picking one. Name this."
+    ],
+    [
+     "What do we call searching for ideas with no early criticism?",
+     "Which word names thinking up lots of ideas freely?"
+    ],
+    [
+     "Friends list game ideas and judge none until the list is done. Which word fits?",
+     "Name the search for ideas without criticism at the start."
+    ],
+    [
+     "What is it called when a team lists ideas before judging them?",
+     "Freely coming up with many ideas is which activity?"
+    ],
+    [
+     "A club calls out names for its newsletter and saves judging for later. What is this?",
+     "Which word means a free search for many ideas?"
+    ],
+    [
+     "What activity lists ideas first and judges them later?",
+     "Name the activity of coming up with many ideas freely."
+    ],
+    [
+     "Workers toss out every idea for a new toy with no one saying no. What is this?",
+     "Which word names a search for ideas where criticism waits?"
+    ],
+    [
+     "What word means coming up with ideas freely?",
+     "Listing ideas before judging them is called what?"
+    ],
+    [
+     "Name the search for ideas without early criticism.",
+     "A family lists trip ideas and nobody says no until later. Which word fits?"
+    ]
+   ]
+  }
+ ]
+}

@@ -27,7 +27,7 @@ def read_json(path, default=None):
 
 
 def new_run(model, chapters, settings, topic=None, review_before_run=False, name=None, engine=None, resident_roles=None, resident_agent_ids=None, resident_agent_models=None, resident_prompts=None, resident_ordered_chapters=None, resident_parent_id=None, resident_parent_sha256=None):
-    if engine is not None and not re.fullmatch(r"duet_trainer_v\d+", engine): raise ValueError("unknown trainer")   # any trainer folder: duet_trainer_v9, a later duet_trainer_v10, ...
+    if engine is not None and not re.fullmatch(r"duet_trainer_v\d+", engine): raise ValueError("unknown trainer")   # any trainer folder: duet_trainer_v9, duet_trainer_v10, a later one
     ensure()
     rid = time.strftime("%Y%m%d-%H%M%S") + "-" + uuid.uuid4().hex[:4]
     d = run_dir(rid); os.makedirs(os.path.join(d, "chapters"))

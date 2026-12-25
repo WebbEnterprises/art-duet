@@ -1,0 +1,1628 @@
+{
+ "title": "MMLU 14: Logical Fallacies",
+ "level": "second grade",
+ "concepts": [
+  {
+   "id": "ad_hominem",
+   "term": "ad hominem",
+   "forms": [
+    "ad hominem",
+    "personal attack",
+    "attack on the person"
+   ],
+   "rivals": [
+    "straw man",
+    "red herring",
+    "tu quoque"
+   ],
+   "meaning": "Someone attacks the speaker instead of the idea. What fallacy is that?",
+   "statements": [
+    "Someone attacks the speaker instead of the idea. What fallacy is that?",
+    "Calling a speaker ugly instead of answering the claim is which fallacy?",
+    "Which fallacy can pull our eyes away from good evidence by attacking a person?"
+   ],
+   "teach": [
+    [
+     "Someone attacks the speaker instead of the idea. What fallacy is that?",
+     "Which fallacy goes after the person, not the idea?",
+     "Name the fallacy that attacks the speaker rather than the idea."
+    ],
+    [
+     "Calling a speaker ugly instead of answering the claim is which fallacy?",
+     "Someone says 'You are ugly' instead of answering a claim. What fallacy is this?",
+     "Name the fallacy of calling a speaker ugly in place of an answer."
+    ],
+    [
+     "Which fallacy can pull our eyes away from good evidence by attacking a person?",
+     "An insult to the speaker hides good evidence. What fallacy is it?",
+     "Name the fallacy that distracts from good evidence by insulting the speaker."
+    ]
+   ],
+   "lessons": [
+    [
+     "Sam says recess should be longer. Mia says, \"Don't listen to Sam, he has messy hair.\" What mistake is Mia making?",
+     "Mia attacks Sam's hair instead of his idea about recess. What is this mistake called?",
+     "What is the mistake of attacking the person instead of their idea called?"
+    ],
+    [
+     "A kid says, \"Your plan for the fort is bad because you are short.\" What mistake is that?",
+     "Saying a plan is bad because of how tall the kid is, not because of the plan. What is that called?",
+     "What do we call putting down the speaker instead of answering what they said?"
+    ],
+    [
+     "Dad says to eat veggies. A kid says, \"You can't be right, you snore!\" What mistake is that?",
+     "The kid insults Dad instead of answering about veggies. What is this mistake called?",
+     "What is the mistake called when someone calls names instead of giving reasons?"
+    ],
+    [
+     "A straw man twists what someone said. Calling the speaker names instead of answering is called what?",
+     "Changing the subject is a red herring. Insulting the person who made the point is called what?",
+     "A straw man attacks a fake version of the idea. What is it called when you attack the person instead?"
+    ]
+   ],
+   "practice": [
+    "What fallacy insults the person making an argument?",
+    "'Don't listen to Sam. Sam is mean.' What fallacy is this?"
+   ],
+   "sealed": [
+    [
+     "Which fallacy picks on the speaker and ignores the idea?",
+     "'Your idea is bad because you are silly.' Which fallacy is that?"
+    ],
+    [
+     "Insults can distract us from good evidence. Which fallacy uses them?",
+     "What do we call attacking a person instead of the person's idea?"
+    ],
+    [
+     "Saying someone is ugly does not answer the claim. What fallacy is it?",
+     "Which fallacy draws attention from strong evidence to the speaker?"
+    ],
+    [
+     "Name the fallacy that answers an idea by insulting its speaker.",
+     "'You can't be right, you have messy hair.' Which fallacy is this?"
+    ],
+    [
+     "Good evidence gets ignored when we attack the speaker. What fallacy is that?",
+     "Which fallacy is about the speaker's looks instead of the argument?"
+    ],
+    [
+     "What fallacy goes after who said it, not what was said?",
+     "Calling someone names to win an argument is which fallacy?"
+    ],
+    [
+     "Which fallacy uses insults so people forget the good evidence?",
+     "'Ignore Pat's facts. Pat is weird.' What fallacy is this?"
+    ],
+    [
+     "An ugly face is no answer to a claim. Which fallacy forgets this?",
+     "Which fallacy targets the speaker in place of the idea?"
+    ],
+    [
+     "What fallacy distracts from evidence by picking on a person?",
+     "Instead of the claim, the speaker is attacked. Name the fallacy."
+    ]
+   ]
+  },
+  {
+   "id": "straw_man",
+   "term": "straw man",
+   "forms": [
+    "straw man",
+    "strawman",
+    "straw man fallacy",
+    "straw person"
+   ],
+   "rivals": [
+    "ad hominem",
+    "red herring",
+    "false dilemma"
+   ],
+   "meaning": "Which fallacy twists someone's idea into an easier target?",
+   "statements": [
+    "Which fallacy twists someone's idea into an easier target?",
+    "Which fallacy can make a small request sound huge?",
+    "Checking the speaker's real words helps you spot which fallacy?"
+   ],
+   "teach": [
+    [
+     "Which fallacy twists someone's idea into an easier target?",
+     "Someone's idea is changed into something easier to attack. What fallacy is this?",
+     "Name the fallacy that turns an idea into an easier target."
+    ],
+    [
+     "Which fallacy can make a small request sound huge?",
+     "A small request is made to sound huge. What fallacy is that?",
+     "Name the fallacy that blows a small request up into a huge one."
+    ],
+    [
+     "Checking the speaker's real words helps you spot which fallacy?",
+     "What fallacy can you catch by looking at what the speaker really said?",
+     "Name the fallacy that the speaker's real words can expose."
+    ]
+   ],
+   "lessons": [
+    [
+     "Lily says, \"We should have less candy.\" Max says, \"Lily wants to ban all food!\" What mistake is Max making?",
+     "Max changes Lily's idea into a sillier one and fights that. What is this mistake called?",
+     "What is the mistake of twisting someone's idea into a weaker one and attacking it called?"
+    ],
+    [
+     "A kid says, \"Let's clean up a bit.\" Another says, \"So you want us to clean all day forever?\" What mistake is that?",
+     "Turning \"clean up a bit\" into \"clean all day forever\" and arguing against that. What is it called?",
+     "What do we call arguing against a made-up, more extreme version of what someone said?"
+    ],
+    [
+     "Mom says, \"Less screen time tonight.\" The kid says, \"You hate all fun!\" What mistake is that?",
+     "The kid changes Mom's point into something she never said. What is this mistake called?",
+     "What is the mistake called when you knock down a fake version of an idea?"
+    ],
+    [
+     "Ad hominem attacks the person. Twisting what they said into a weaker idea and attacking that is called what?",
+     "A red herring changes the subject. Changing the other kid's idea into a silly version is called what?",
+     "Attacking the speaker is ad hominem. Attacking a fake version of their idea is called what?"
+    ]
+   ],
+   "practice": [
+    "What fallacy attacks a twisted version of someone's idea?",
+    "'Mom wants a clean room, so she hates fun!' Which fallacy is this?"
+   ],
+   "sealed": [
+    [
+     "Which fallacy changes an idea so it is easier to knock down?",
+     "'Can we have one cookie?' becomes 'You want all the cookies!' What fallacy is this?"
+    ],
+    [
+     "To catch this fallacy, check what the speaker truly said. What is it?",
+     "What do we call fighting a fake version of someone's idea?"
+    ],
+    [
+     "A tiny ask is made to sound enormous. Which fallacy is that?",
+     "Which fallacy is spotted by going back to the speaker's actual words?"
+    ],
+    [
+     "Name the fallacy that swaps a real idea for a weaker one.",
+     "'You want a short break? So you never want to work!' Which fallacy?"
+    ],
+    [
+     "Reading the speaker's real words can reveal which fallacy?",
+     "Which fallacy builds an easy target out of someone's idea?"
+    ],
+    [
+     "Which fallacy makes a little request seem giant?",
+     "What fallacy falls apart when you check the real words?"
+    ],
+    [
+     "Someone's idea gets bent into a silly one, then attacked. What fallacy?",
+     "'They asked for less homework, so they want no school!' What fallacy is this?"
+    ],
+    [
+     "Which fallacy needs the speaker's true words to be found out?",
+     "What fallacy argues against an idea nobody really said?"
+    ],
+    [
+     "Making a small wish sound huge is which fallacy?",
+     "If you compare the claim with the real words, which fallacy might you catch?"
+    ]
+   ]
+  },
+  {
+   "id": "false_dilemma",
+   "term": "false dilemma",
+   "forms": [
+    "false dilemma",
+    "false choice",
+    "false dichotomy",
+    "either or fallacy",
+    "black and white thinking"
+   ],
+   "rivals": [
+    "slippery slope",
+    "middle ground",
+    "straw man"
+   ],
+   "meaning": "Which fallacy unfairly limits a choice to two paths?",
+   "statements": [
+    "Which fallacy unfairly limits a choice to two paths?",
+    "Which fallacy hides other choices we could make?",
+    "'Win or be worthless' is which fallacy?"
+   ],
+   "teach": [
+    [
+     "Which fallacy unfairly limits a choice to two paths?",
+     "Only two paths are offered when there are more. What fallacy is that?",
+     "Name the fallacy that squeezes a choice into two paths."
+    ],
+    [
+     "Which fallacy hides other choices we could make?",
+     "Other choices are kept out of sight. What fallacy is this?",
+     "Name the fallacy that hides the other choices."
+    ],
+    [
+     "'Win or be worthless' is which fallacy?",
+     "What fallacy is the saying 'Win or be worthless'?",
+     "Name the fallacy in the saying 'Win or be worthless'."
+    ]
+   ],
+   "lessons": [
+    [
+     "A kid says, \"Either you are my best friend or you hate me.\" What mistake is that?",
+     "Only two choices are given, best friend or hate, when there are more. What is this mistake called?",
+     "What is the mistake of acting like there are only two choices when there are more?"
+    ],
+    [
+     "\"Either we play soccer or we sit inside all day.\" But they could also ride bikes. What mistake is that?",
+     "Leaving out bikes and other games so only two options are left. What is that mistake called?",
+     "What do we call pretending only two options exist?"
+    ],
+    [
+     "Dad says, \"Either you eat broccoli or you never grow.\" What mistake is that?",
+     "Giving only two paths, broccoli or never grow, when other foods help too. What is this called?",
+     "What is the mistake called when someone hides the other choices and offers just two?"
+    ],
+    [
+     "A slippery slope says one step leads to disaster. Saying there are only two choices is called what?",
+     "Middle ground says the answer is always halfway. Pretending there are only two options is called what?",
+     "A loaded question hides a guess inside. Leaving out all but two choices is called what?"
+    ]
+   ],
+   "practice": [
+    "What fallacy says there are only two choices when there are more?",
+    "'You are with me or against me.' Which fallacy is this?"
+   ],
+   "sealed": [
+    [
+     "Which fallacy offers just two paths and pretends there are no others?",
+     "'Get an A or you are a failure.' What fallacy is this?"
+    ],
+    [
+     "What fallacy hides the many other options we have?",
+     "What do we call unfairly boxing a choice into only two?"
+    ],
+    [
+     "Someone says you must win, or else you are worthless. What fallacy?",
+     "Which fallacy keeps the other good choices hidden?"
+    ],
+    [
+     "Name the fallacy that gives only two roads when there are more.",
+     "'Love soccer or hate sports.' Which fallacy is this?"
+    ],
+    [
+     "Other choices exist, but this fallacy hides them. What is it?",
+     "Which fallacy pretends there are only two ways to go?"
+    ],
+    [
+     "What fallacy is 'Be the best or be nothing'?",
+     "Two paths are shown and the rest are hidden. Name the fallacy."
+    ],
+    [
+     "Which fallacy unfairly cuts many choices down to two?",
+     "'You win or you are worthless' uses which fallacy?"
+    ],
+    [
+     "Which fallacy makes us forget the choices in between?",
+     "What do we call a trick that shows only two options?"
+    ],
+    [
+     "Which fallacy leaves out every choice but two?",
+     "'Either you agree, or you are wrong.' What fallacy is this?"
+    ]
+   ]
+  },
+  {
+   "id": "slippery_slope",
+   "term": "slippery slope",
+   "forms": [
+    "slippery slope",
+    "slippery slope fallacy"
+   ],
+   "rivals": [
+    "false dilemma",
+    "post hoc",
+    "hasty generalization"
+   ],
+   "meaning": "Which fallacy says one small step must lead to a chain of troubles?",
+   "statements": [
+    "Which fallacy says one small step must lead to a chain of troubles?",
+    "Each link in the chain needs support. Which fallacy skips that?",
+    "A scary ending can make which fallacy sound convincing?"
+   ],
+   "teach": [
+    [
+     "Which fallacy says one small step must lead to a chain of troubles?",
+     "One small step will surely cause trouble after trouble, without proof. What fallacy is this?",
+     "Name the fallacy that claims a tiny step starts a chain of troubles."
+    ],
+    [
+     "Each link in the chain needs support. Which fallacy skips that?",
+     "Which fallacy gives a chain of events but no support for each link?",
+     "Name the fallacy whose chain of links goes without support."
+    ],
+    [
+     "A scary ending can make which fallacy sound convincing?",
+     "What fallacy uses a scary ending to seem convincing?",
+     "Name the fallacy that a frightening ending makes sound believable."
+    ]
+   ],
+   "lessons": [
+    [
+     "A kid says, \"If I let you try my bike, soon everyone will take all my toys and I'll have nothing!\" What mistake is that?",
+     "One small step is said to lead to a huge chain of bad things. What is this mistake called?",
+     "What is the mistake of saying one small step will surely lead to disaster?"
+    ],
+    [
+     "\"If we stay up five more minutes, we'll stay up all night, then fail school!\" What mistake is that?",
+     "Five minutes later is said to lead all the way to failing school. What is this called?",
+     "What do we call claiming a tiny action will roll down to something terrible?"
+    ],
+    [
+     "\"If you eat one cookie, you'll eat the whole box, then never eat veggies again!\" What mistake is that?",
+     "One cookie is said to start a chain that ends in no veggies ever. What is this mistake?",
+     "What is the mistake called when a chain of bad steps is assumed without proof?"
+    ],
+    [
+     "A false dilemma gives only two choices. Saying one small step will lead to disaster is called what?",
+     "Post hoc says one thing caused another because it came first. Saying a tiny step leads to a big disaster is called what?",
+     "A hasty generalization jumps from too few examples. Saying one step starts a chain to doom is called what?"
+    ]
+   ],
+   "practice": [
+    "What fallacy says one small thing will lead to disaster?",
+    "'If you skip one chore, soon the house will fall down!' Which fallacy is this?"
+   ],
+   "sealed": [
+    [
+     "'One candy leads to all candy, then no teeth!' What fallacy is this?",
+     "Which fallacy links step after step without proving each link?"
+    ],
+    [
+     "A frightening ending helps which fallacy sound true?",
+     "What do we call saying a small step must start a chain of troubles?"
+    ],
+    [
+     "Every link in its chain needs support, but gets none. Which fallacy?",
+     "Which fallacy scares us with where a tiny step might end?"
+    ],
+    [
+     "Name the fallacy of a chain of troubles from one small step.",
+     "'Stay up late once and you will fail school.' Which fallacy is this?"
+    ],
+    [
+     "Which fallacy forgets that each link of a chain needs proof?",
+     "A scary end makes this fallacy sound convincing. What is it?"
+    ],
+    [
+     "Which fallacy claims a little step leads to big trouble, with no proof?",
+     "Unsupported links in a chain of events mark which fallacy?"
+    ],
+    [
+     "What fallacy uses a scary ending to win us over?",
+     "'Give a mouse a crumb and it will take the whole house.' What fallacy?"
+    ],
+    [
+     "Which fallacy jumps from one small step to a chain of troubles?",
+     "What fallacy ignores that each link must be shown to be true?"
+    ],
+    [
+     "Which fallacy uses fear of a bad ending in place of proof?",
+     "One step, then trouble after trouble, with no proof. Name the fallacy."
+    ]
+   ]
+  },
+  {
+   "id": "hasty_generalization",
+   "term": "hasty generalization",
+   "forms": [
+    "hasty generalization",
+    "hasty generalisation",
+    "overgeneralization",
+    "jumping to conclusions"
+   ],
+   "rivals": [
+    "false analogy",
+    "slippery slope",
+    "appeal to popularity"
+   ],
+   "meaning": "Which fallacy judges a whole group from too few cases?",
+   "statements": [
+    "Which fallacy judges a whole group from too few cases?",
+    "One sour apple tells little about an orchard. Which fallacy forgets that?",
+    "A wider sample can help prevent which fallacy?"
+   ],
+   "teach": [
+    [
+     "Which fallacy judges a whole group from too few cases?",
+     "A whole group is judged from just a few cases. What fallacy is that?",
+     "Name the fallacy that judges a group from too few examples."
+    ],
+    [
+     "One sour apple tells little about an orchard. Which fallacy forgets that?",
+     "Judging a whole orchard by one sour apple is which fallacy?",
+     "Name the fallacy of calling a whole orchard sour after one apple."
+    ],
+    [
+     "A wider sample can help prevent which fallacy?",
+     "Which fallacy can looking at more cases help stop?",
+     "Name the fallacy that a bigger sample helps us avoid."
+    ]
+   ],
+   "lessons": [
+    [
+     "A kid meets one grumpy dog and says, \"All dogs are grumpy.\" What mistake is that?",
+     "Deciding about all dogs after meeting just one. What is this mistake called?",
+     "What is the mistake of deciding about a whole group from too few examples?"
+    ],
+    [
+     "A girl tries one apple that is sour and says, \"All apples are sour.\" What mistake is that?",
+     "Judging every apple from one sour apple. What do we call that mistake?",
+     "What do we call making a big rule from too little proof?"
+    ],
+    [
+     "A boy goes to one rainy beach day and says, \"It always rains at the beach.\" What mistake is that?",
+     "One rainy day is used to make a rule about every beach day. What is this mistake called?",
+     "What is the mistake called when a few cases are used to judge all cases?"
+    ],
+    [
+     "Appeal to popularity says it's true because many people like it. Judging all of something from one example is called what?",
+     "A false analogy compares two things that are not alike. Deciding about all dogs from one dog is called what?",
+     "Post hoc blames what came first. Making a rule about everyone from one or two cases is called what?"
+    ]
+   ],
+   "practice": [
+    "What fallacy makes a big rule from only a few cases?",
+    "'One dog bit me, so all dogs bite.' Which fallacy is this?"
+   ],
+   "sealed": [
+    [
+     "Which fallacy decides about everyone after meeting only a few?",
+     "'I tried one book and it was boring. All books are boring.' What fallacy?"
+    ],
+    [
+     "Checking more cases helps stop which fallacy?",
+     "What do we call judging a big group from a tiny handful?"
+    ],
+    [
+     "One bad apple and the whole orchard is called bad. Which fallacy?",
+     "Which fallacy can a larger sample prevent?"
+    ],
+    [
+     "Name the fallacy of a big judgment from too few cases.",
+     "'Two kids were loud, so the whole class is loud.' What fallacy is this?"
+    ],
+    [
+     "Which fallacy happens when we look at too few cases?",
+     "One sour apple is not the whole orchard. What fallacy ignores this?"
+    ],
+    [
+     "What fallacy grows weaker when we study a wider sample?",
+     "Which fallacy rushes to judge a whole group?"
+    ],
+    [
+     "A few examples are used to judge all of them. Name the fallacy.",
+     "'My one trip there was rainy, so it always rains there.' What fallacy?"
+    ],
+    [
+     "To avoid this fallacy, gather a wider sample. What is it?",
+     "Which fallacy uses too few cases to judge a whole group?"
+    ],
+    [
+     "Which fallacy blames a whole orchard for one sour apple?",
+     "What fallacy can more examples help you avoid?"
+    ]
+   ]
+  },
+  {
+   "id": "appeal_to_popularity",
+   "term": "appeal to popularity",
+   "forms": [
+    "appeal to popularity",
+    "bandwagon",
+    "bandwagon fallacy",
+    "appeal to the people",
+    "ad populum"
+   ],
+   "rivals": [
+    "false authority",
+    "appeal to pity",
+    "hasty generalization"
+   ],
+   "meaning": "Which fallacy treats a crowd's belief as proof?",
+   "statements": [
+    "Which fallacy treats a crowd's belief as proof?",
+    "A whole crowd can believe something wrong. Which fallacy forgets this?",
+    "Which fallacy thinks a vote by itself can decide a math fact?"
+   ],
+   "teach": [
+    [
+     "Which fallacy treats a crowd's belief as proof?",
+     "Lots of people believe it, so it must be true. What fallacy is this?",
+     "Name the fallacy that uses what a crowd believes as proof."
+    ],
+    [
+     "A whole crowd can believe something wrong. Which fallacy forgets this?",
+     "Which fallacy ignores that a big group can all be wrong?",
+     "Name the fallacy that trusts a crowd even though crowds can be mistaken."
+    ],
+    [
+     "Which fallacy thinks a vote by itself can decide a math fact?",
+     "The class votes that two plus two is five. What fallacy is that?",
+     "Name the fallacy of settling a math fact by a vote."
+    ]
+   ],
+   "lessons": [
+    [
+     "A kid says, \"Everyone in class likes this game, so it must be the best game.\" What mistake is that?",
+     "Saying something is best just because lots of people like it. What is this mistake called?",
+     "What is the mistake of saying something is true because many people believe it?"
+    ],
+    [
+     "\"Lots of kids think the moon is made of cheese, so it is.\" What mistake is that?",
+     "Using how many people believe something as the proof. What do we call that mistake?",
+     "What do we call deciding something is right because it is popular?"
+    ],
+    [
+     "An ad says, \"Millions of people buy this cereal, so you should too.\" What mistake is that?",
+     "The ad uses how many buyers there are instead of a real reason. What is this mistake called?",
+     "What is the mistake called when the crowd's choice is used as the reason?"
+    ],
+    [
+     "False authority trusts the wrong expert. Saying it's true because everyone believes it is called what?",
+     "Appeal to ignorance says no proof means true. Saying it's true because it's popular is called what?",
+     "Appeal to pity uses sad feelings. Using what most people think as the proof is called what?"
+    ]
+   ],
+   "practice": [
+    "What fallacy says something is true because many people believe it?",
+    "'Everyone says it, so it is true.' Which fallacy is this?"
+   ],
+   "sealed": [
+    [
+     "Which fallacy uses the number of believers as proof?",
+     "'Millions of people like it, so it must be right.' What fallacy?"
+    ],
+    [
+     "Lots of people can be wrong together. What fallacy forgets that?",
+     "What do we call trusting an idea just because a crowd does?"
+    ],
+    [
+     "Can a vote decide if seven times eight is fifty-six? Which fallacy says yes?",
+     "Which fallacy counts heads instead of checking facts?"
+    ],
+    [
+     "Name the fallacy that follows the crowd as proof.",
+     "'All my friends think the moon is cheese, so it is.' What fallacy?"
+    ],
+    [
+     "Which fallacy treats a vote as enough to prove a math fact?",
+     "A crowd shares a wrong idea. Which fallacy trusts it anyway?"
+    ],
+    [
+     "What fallacy says popular means true?",
+     "Which fallacy thinks hands raised can make math true?"
+    ],
+    [
+     "Because many believe it, it is called proof. Name the fallacy.",
+     "'Most kids think it, so it must be a fact.' What fallacy is this?"
+    ],
+    [
+     "Which fallacy forgets that big groups can share a mistake?",
+     "What fallacy treats what most people believe as proof?"
+    ],
+    [
+     "Which fallacy would let a class vote change a sum?",
+     "Name the fallacy that says the crowd can't be wrong."
+    ]
+   ]
+  },
+  {
+   "id": "false_authority",
+   "term": "false authority",
+   "forms": [
+    "false authority",
+    "appeal to false authority",
+    "appeal to authority"
+   ],
+   "rivals": [
+    "appeal to popularity",
+    "ad hominem",
+    "false analogy"
+   ],
+   "meaning": "Which fallacy relies on someone without the right expertise?",
+   "statements": [
+    "Which fallacy relies on someone without the right expertise?",
+    "A well-known singer might not know much about rockets. Which fallacy trusts the singer anyway?",
+    "Being skilled at one thing does not always carry over to another. Which fallacy forgets this?"
+   ],
+   "teach": [
+    [
+     "Which fallacy relies on someone without the right expertise?",
+     "Trusting a person who lacks the right know-how is what fallacy?",
+     "Name the fallacy of leaning on someone who is not an expert."
+    ],
+    [
+     "A well-known singer might not know much about rockets. Which fallacy trusts the singer anyway?",
+     "Which fallacy takes rocket advice from a famous singer?",
+     "Name the fallacy of trusting a star singer about rockets."
+    ],
+    [
+     "Being skilled at one thing does not always carry over to another. Which fallacy forgets this?",
+     "Which fallacy thinks being good at one thing makes you an expert at all things?",
+     "Name the fallacy that moves someone's skill into a field where it does not belong."
+    ]
+   ],
+   "lessons": [
+    [
+     "A famous singer says a medicine works, so a kid believes it. What mistake is that?",
+     "A singer is not a doctor but is trusted about medicine. What is this mistake called?",
+     "What is the mistake of trusting someone who is not an expert on the topic?"
+    ],
+    [
+     "\"A soccer star said this math trick is right, so it is.\" What mistake is that?",
+     "Trusting a sports player about math just because they are famous. What do we call that?",
+     "What do we call using someone famous, but not an expert, as proof?"
+    ],
+    [
+     "A movie actor says which car is safest, and a family buys it for that reason. What mistake is that?",
+     "The actor knows movies, not car safety, yet is trusted. What is this mistake called?",
+     "What is the mistake called when a person is trusted outside what they know?"
+    ],
+    [
+     "Appeal to popularity trusts the crowd. Trusting a famous person who is not an expert on the topic is called what?",
+     "Ad hominem attacks the speaker. Trusting a speaker who doesn't know the topic is called what?",
+     "Bandwagon uses what everyone thinks. Using a non-expert as the proof is called what?"
+    ]
+   ],
+   "practice": [
+    "What fallacy trusts someone who is not an expert on the topic?",
+    "'A movie star says this medicine works.' Which fallacy might this be?"
+   ],
+   "sealed": [
+    [
+     "Which fallacy listens to someone who lacks know-how on the topic?",
+     "'A famous athlete says the earth is flat.' Which fallacy uses this?"
+    ],
+    [
+     "Being great at piano does not make you a doctor. Which fallacy forgets this?",
+     "What do we call trusting a person outside their area of skill?"
+    ],
+    [
+     "A pop star talks about rockets. Trusting that is which fallacy?",
+     "Which fallacy thinks skill in one field covers every field?"
+    ],
+    [
+     "Name the fallacy of using a non-expert as if they were an expert.",
+     "'My favorite singer says this rocket is safe.' What fallacy?"
+    ],
+    [
+     "Which fallacy forgets that talent does not carry over to every subject?",
+     "What fallacy gives too much trust to someone without the right training?"
+    ],
+    [
+     "Which fallacy trusts a celebrity about a topic the celebrity never studied?",
+     "A chef's advice on fixing cars is trusted. Which fallacy is this?"
+    ],
+    [
+     "Someone lacks the right expertise but is trusted anyway. Name the fallacy.",
+     "'The famous painter says this bridge is strong.' What fallacy?"
+    ],
+    [
+     "Which fallacy moves trust from one field into another where it does not fit?",
+     "What fallacy relies on a famous name instead of real expertise?"
+    ],
+    [
+     "Which fallacy believes a singer knows a lot about rockets?",
+     "What fallacy assumes a skill in one area works in all areas?"
+    ]
+   ]
+  },
+  {
+   "id": "appeal_to_pity",
+   "term": "appeal to pity",
+   "forms": [
+    "appeal to pity",
+    "pity",
+    "sob story"
+   ],
+   "rivals": [
+    "appeal to popularity",
+    "red herring",
+    "ad hominem"
+   ],
+   "meaning": "Which fallacy uses sadness in place of a good reason?",
+   "statements": [
+    "Which fallacy uses sadness in place of a good reason?",
+    "We feel sorry for someone, but that does not prove the answer right. Which fallacy forgets this?",
+    "A sad story can distract from the facts. Which fallacy uses that?"
+   ],
+   "teach": [
+    [
+     "Which fallacy uses sadness in place of a good reason?",
+     "Sad feelings are used instead of a real reason. What fallacy is that?",
+     "Name the fallacy that swaps a good reason for sadness."
+    ],
+    [
+     "We feel sorry for someone, but that does not prove the answer right. Which fallacy forgets this?",
+     "Which fallacy wants an answer marked right because we feel sorry?",
+     "Name the fallacy that uses feeling sorry as proof."
+    ],
+    [
+     "A sad story can distract from the facts. Which fallacy uses that?",
+     "Which fallacy tells a sad story to pull us away from the facts?",
+     "Name the fallacy that hides the facts behind a sad tale."
+    ]
+   ],
+   "lessons": [
+    [
+     "A kid says, \"I should get an A because I'm so sad and tired.\" What mistake is that?",
+     "Using sad feelings instead of good work as the reason for an A. What is this mistake called?",
+     "What is the mistake of using someone's sadness instead of a real reason?"
+    ],
+    [
+     "\"You have to let me win, I've had a really bad day.\" What mistake is that?",
+     "Asking to win because of a bad day, not because of how you played. What do we call that?",
+     "What do we call trying to win an argument by making people feel sorry for you?"
+    ],
+    [
+     "A boy says, \"Don't say my drawing is messy, I'll cry.\" What mistake is that?",
+     "Using tears to make people agree the drawing is neat. What is this mistake called?",
+     "What is the mistake called when feeling sorry is used in place of proof?"
+    ],
+    [
+     "Appeal to popularity uses what the crowd thinks. Using sad feelings to win is called what?",
+     "Red herring changes the subject. Making people feel sorry for you instead of giving a reason is called what?",
+     "Loaded question hides a trap. Using sadness as the reason is called what?"
+    ]
+   ],
+   "practice": [
+    "What fallacy tries to win by making you feel sorry?",
+    "'Please give me an A, my dog is sick.' Which fallacy is this?"
+   ],
+   "sealed": [
+    [
+     "Which fallacy asks us to feel sad instead of think?",
+     "'I should win because I had a hard week.' What fallacy?"
+    ],
+    [
+     "A sad tale pulls us away from the facts. What fallacy is that?",
+     "What do we call using sad feelings to replace a good reason?"
+    ],
+    [
+     "Feeling sorry does not make an answer right. Which fallacy forgets this?",
+     "Which fallacy uses tears in place of facts?"
+    ],
+    [
+     "Name the fallacy that wins hearts with sadness, not reasons.",
+     "'My answer must be right. I am so sad.' Which fallacy is this?"
+    ],
+    [
+     "Which fallacy hopes sadness will cover up weak reasons?",
+     "What fallacy uses a sad story so we forget the facts at hand?"
+    ],
+    [
+     "Which fallacy says feeling sorry for me proves me right?",
+     "Sadness takes the place of a real reason. Name the fallacy."
+    ],
+    [
+     "'Don't grade it wrong, I cried all night.' What fallacy is this?",
+     "Which fallacy distracts from facts with a story that makes us sad?"
+    ],
+    [
+     "What fallacy treats feeling sorry as a good reason?",
+     "Which fallacy tugs at our hearts instead of giving reasons?"
+    ],
+    [
+     "A sad story is told, and the facts are forgotten. Which fallacy?",
+     "What fallacy thinks sorrow can prove an answer correct?"
+    ]
+   ]
+  },
+  {
+   "id": "red_herring",
+   "term": "red herring",
+   "forms": [
+    "red herring"
+   ],
+   "rivals": [
+    "straw man",
+    "ad hominem",
+    "appeal to pity"
+   ],
+   "meaning": "Which fallacy draws attention to an unrelated topic?",
+   "statements": [
+    "Which fallacy draws attention to an unrelated topic?",
+    "An interesting side story hides the question at hand. Which fallacy is that?",
+    "Going back to the original point helps you spot which fallacy?"
+   ],
+   "teach": [
+    [
+     "Which fallacy draws attention to an unrelated topic?",
+     "Attention is pulled to a topic that does not matter here. What fallacy is that?",
+     "Name the fallacy that switches to an unrelated topic."
+    ],
+    [
+     "An interesting side story hides the question at hand. Which fallacy is that?",
+     "Which fallacy uses a fun side story to hide the real question?",
+     "Name the fallacy where a side story covers up the question at hand."
+    ],
+    [
+     "Going back to the original point helps you spot which fallacy?",
+     "What fallacy can you catch by returning to the first point?",
+     "Name the fallacy that returning to the original point exposes."
+    ]
+   ],
+   "lessons": [
+    [
+     "Mom asks, \"Did you clean your room?\" The kid says, \"Look, a bird outside!\" What mistake is that?",
+     "The kid changes the subject to a bird to avoid the question. What is this mistake called?",
+     "What is the mistake of bringing up something unrelated to pull attention away?"
+    ],
+    [
+     "A teacher asks who broke the vase. A kid starts talking about lunch. What mistake is that?",
+     "Switching to talk about lunch so nobody thinks about the vase. What do we call that?",
+     "What do we call a side topic used to distract from the real question?"
+    ],
+    [
+     "\"Why is your homework late?\" \"Well, did you know my dog learned a new trick?\" What mistake is that?",
+     "The answer talks about the dog instead of the homework. What is this mistake called?",
+     "What is the mistake called when someone throws in a distraction?"
+    ],
+    [
+     "A straw man twists the idea. Changing the subject to something else is called what?",
+     "Tu quoque says the other person does it too. Bringing up an unrelated topic to distract is called what?",
+     "Ad hominem attacks the person. Pulling attention to a different topic is called what?"
+    ]
+   ],
+   "practice": [
+    "What fallacy changes the subject to distract people?",
+    "'Why is your room messy?' 'Look, a rainbow!' Which fallacy is this?"
+   ],
+   "sealed": [
+    [
+     "Which fallacy leads people off to a different topic?",
+     "Asked about homework, a kid talks about a new puppy. What fallacy?"
+    ],
+    [
+     "Return to the original point to catch which fallacy?",
+     "What do we call bringing up an unrelated topic to distract?"
+    ],
+    [
+     "A side story is so interesting we forget the question. Which fallacy?",
+     "Which fallacy is spotted by steering back to the first point?"
+    ],
+    [
+     "Name the fallacy of a distracting topic that does not matter.",
+     "'Did you eat the cake?' 'Did you see the game last night?' What fallacy?"
+    ],
+    [
+     "Which fallacy hides the real question behind a side story?",
+     "What fallacy points our eyes at something off topic?"
+    ],
+    [
+     "Which fallacy can we beat by asking the first question again?",
+     "An unrelated topic steals the attention. Name the fallacy."
+    ],
+    [
+     "'Why are you late?' 'Have you heard about the new movie?' Which fallacy?",
+     "Which fallacy loses the question at hand in a side story?"
+    ],
+    [
+     "What fallacy uses an off-topic point to pull us away?",
+     "Going back to the main point uncovers which fallacy?"
+    ],
+    [
+     "Which fallacy changes topics so the question gets forgotten?",
+     "What fallacy is like a trail that leads away from the question?"
+    ]
+   ]
+  },
+  {
+   "id": "circular_reasoning",
+   "term": "circular reasoning",
+   "forms": [
+    "circular reasoning",
+    "circular argument",
+    "circular logic",
+    "begging the question"
+   ],
+   "rivals": [
+    "straw man",
+    "false analogy",
+    "appeal to ignorance"
+   ],
+   "meaning": "Which fallacy uses the point being proved as its own support?",
+   "statements": [
+    "Which fallacy uses the point being proved as its own support?",
+    "A claim said again in new words is no new evidence. Which fallacy does that?",
+    "Two claims each lean only on the other. What fallacy is this?"
+   ],
+   "teach": [
+    [
+     "Which fallacy uses the point being proved as its own support?",
+     "An argument supports its point with that same point. What fallacy is that?",
+     "Name the fallacy that proves a point by using the point itself."
+    ],
+    [
+     "A claim said again in new words is no new evidence. Which fallacy does that?",
+     "Which fallacy just says the claim again in new words?",
+     "Name the fallacy that restates a claim and calls it proof."
+    ],
+    [
+     "Two claims each lean only on the other. What fallacy is this?",
+     "Which fallacy forms a circle where two claims rely only on each other?",
+     "Name the fallacy where claim A rests on claim B and claim B rests on claim A."
+    ]
+   ],
+   "lessons": [
+    [
+     "A kid says, \"This is the best toy because it is the best toy.\" What mistake is that?",
+     "The reason and the ending say the same thing. What is this mistake called?",
+     "What is the mistake of using the conclusion as its own reason?"
+    ],
+    [
+     "\"I'm right because I'm never wrong.\" What mistake is that?",
+     "The reason just repeats the claim in other words. What do we call that?",
+     "What do we call an argument that goes round and round back to itself?"
+    ],
+    [
+     "\"Pizza is yummy because it tastes good.\" What mistake is that?",
+     "\"Yummy\" and \"tastes good\" mean the same thing, so no real reason is given. What is this mistake called?",
+     "What is the mistake called when the proof is just the claim said again?"
+    ],
+    [
+     "A loaded question hides a guess. An argument whose reason is the same as its ending is called what?",
+     "A false analogy compares unlike things. Saying something is true because it is true is called what?",
+     "Hasty generalization uses too few examples. Using the claim to prove itself is called what?"
+    ]
+   ],
+   "practice": [
+    "What fallacy goes in a circle, proving a point with itself?",
+    "'This book is true because the book says it is true.' Which fallacy?"
+   ],
+   "sealed": [
+    [
+     "Which fallacy supports a claim with that very claim?",
+     "'I am right because I am never wrong.' What fallacy is this?"
+    ],
+    [
+     "Two claims hold each other up and nothing else. Which fallacy?",
+     "What do we call saying the same thing twice and calling it proof?"
+    ],
+    [
+     "New words for the same claim give no evidence. Which fallacy forgets this?",
+     "Which fallacy goes around and around without real support?"
+    ],
+    [
+     "Name the fallacy where the answer is used to prove itself.",
+     "'Pizza is the best food because no food is better.' What fallacy?"
+    ],
+    [
+     "Which fallacy has two claims leaning only on each other?",
+     "What fallacy repeats the point instead of giving evidence?"
+    ],
+    [
+     "Which fallacy starts and ends at the same claim?",
+     "A claim is backed only by itself. Name the fallacy."
+    ],
+    [
+     "'It is fair because it is just.' Which fallacy is this?",
+     "Which fallacy makes a loop out of two claims?"
+    ],
+    [
+     "What fallacy proves nothing by saying the claim in other words?",
+     "Which fallacy uses its own point as the reason?"
+    ],
+    [
+     "Claim one rests on claim two, which rests on claim one. Which fallacy?",
+     "What fallacy gives the same claim dressed up as evidence?"
+    ]
+   ]
+  },
+  {
+   "id": "post_hoc",
+   "term": "post hoc",
+   "forms": [
+    "post hoc",
+    "post hoc ergo propter hoc",
+    "false cause"
+   ],
+   "rivals": [
+    "slippery slope",
+    "false analogy",
+    "hasty generalization"
+   ],
+   "meaning": "Which fallacy treats earlier timing alone as proof of cause?",
+   "statements": [
+    "Which fallacy treats earlier timing alone as proof of cause?",
+    "Something can come after something else just by chance. Which fallacy forgets this?",
+    "A rooster crows before dawn. Saying it makes the sun rise is which fallacy?"
+   ],
+   "teach": [
+    [
+     "Which fallacy treats earlier timing alone as proof of cause?",
+     "It came first, so it must be the cause. What fallacy is that?",
+     "Name the fallacy that uses happening first as proof of cause."
+    ],
+    [
+     "Something can come after something else just by chance. Which fallacy forgets this?",
+     "Which fallacy ignores that events can come one after another by luck?",
+     "Name the fallacy that mistakes a chance order of events for a cause."
+    ],
+    [
+     "A rooster crows before dawn. Saying it makes the sun rise is which fallacy?",
+     "Which fallacy says the rooster's crow makes the sun come up?",
+     "Name the fallacy in thinking a crowing rooster brings the dawn."
+    ]
+   ],
+   "lessons": [
+    [
+     "A kid wears red socks and then wins the game, so he says the socks made him win. What mistake is that?",
+     "Thinking the socks caused the win just because they came first. What is this mistake called?",
+     "What is the mistake of saying A caused B just because A happened before B?"
+    ],
+    [
+     "A rooster crows, then the sun comes up. A kid says the crowing made the sun rise. What mistake is that?",
+     "Blaming the rooster for the sunrise because it crowed first. What do we call that?",
+     "What do we call assuming that what came first must be the cause?"
+    ],
+    [
+     "Mia ate a cookie, then it started raining. She says the cookie made it rain. What mistake is that?",
+     "Saying the cookie caused rain only because it came first. What is this mistake called?",
+     "What is the mistake called when order in time is taken as cause?"
+    ],
+    [
+     "A slippery slope predicts a chain of bad things. Saying the first thing caused the next just because it came first is called what?",
+     "Hasty generalization uses one case for all. Blaming what happened right before is called what?",
+     "A false analogy compares things that are not alike. Thinking before means caused is called what?"
+    ]
+   ],
+   "practice": [
+    "What fallacy says that because one thing came first, it caused the next?",
+    "'I wore my lucky socks and we won, so the socks won it.' Which fallacy?"
+   ],
+   "sealed": [
+    [
+     "Which fallacy says what came first must be the cause?",
+     "'I sneezed and then it rained, so my sneeze made rain.' What fallacy?"
+    ],
+    [
+     "Things can follow each other just by chance. Which fallacy ignores this?",
+     "What do we call treating 'before' as proof of 'because'?"
+    ],
+    [
+     "The rooster crows, then the sun rises. Which fallacy says the crow did it?",
+     "Which fallacy uses timing alone to prove a cause?"
+    ],
+    [
+     "Name the fallacy that blames the earlier event just for being earlier.",
+     "'I ate a carrot and then got an A, so carrots make A's.' What fallacy?"
+    ],
+    [
+     "Which fallacy forgets that luck can line events up?",
+     "What fallacy would say a crowing rooster wakes up the sun?"
+    ],
+    [
+     "Which fallacy mixes up 'after this' with 'because of this'?",
+     "One thing happened first, so it is called the cause. Name the fallacy."
+    ],
+    [
+     "'The lights flickered and then the cat sneezed, so the lights did it.' What fallacy?",
+     "Which fallacy reads cause into events that happen by chance in a row?"
+    ],
+    [
+     "What fallacy treats coming first as enough to prove a cause?",
+     "Which fallacy thinks the rooster is in charge of dawn?"
+    ],
+    [
+     "What fallacy forgets that one event can follow another by luck?",
+     "Earlier timing is the only proof given. Which fallacy is this?"
+    ]
+   ]
+  },
+  {
+   "id": "false_analogy",
+   "term": "false analogy",
+   "forms": [
+    "false analogy",
+    "weak analogy",
+    "faulty analogy",
+    "bad analogy"
+   ],
+   "rivals": [
+    "hasty generalization",
+    "post hoc",
+    "straw man"
+   ],
+   "meaning": "Which fallacy treats a weak comparison as strong proof?",
+   "statements": [
+    "Which fallacy treats a weak comparison as strong proof?",
+    "Two things share one feature but differ in big ways. Which fallacy forgets this?",
+    "A ball and an orange are both round. Saying the ball is fruit is which fallacy?"
+   ],
+   "teach": [
+    [
+     "Which fallacy treats a weak comparison as strong proof?",
+     "A weak comparison is used as if it proves something. What fallacy is that?",
+     "Name the fallacy that leans on a weak comparison."
+    ],
+    [
+     "Two things share one feature but differ in big ways. Which fallacy forgets this?",
+     "Which fallacy says two things are alike everywhere because they share one feature?",
+     "Name the fallacy that ignores important differences between two things."
+    ],
+    [
+     "A ball and an orange are both round. Saying the ball is fruit is which fallacy?",
+     "Which fallacy would call a ball fruit because it is round like an orange?",
+     "Name the fallacy in thinking a round ball must be fruit like an orange."
+    ]
+   ],
+   "lessons": [
+    [
+     "A kid says, \"A cat and a lion are both cats, so I can keep a lion at home.\" What mistake is that?",
+     "Comparing a pet cat to a lion when they are very different. What is this mistake called?",
+     "What is the mistake of comparing two things that are not really alike?"
+    ],
+    [
+     "\"Kids are like puppies, so kids should eat dog food.\" What mistake is that?",
+     "Using a weak likeness between kids and puppies to decide what kids eat. What do we call that?",
+     "What do we call an argument built on a comparison that does not fit?"
+    ],
+    [
+     "\"A bike has wheels like a car, so a bike needs gas.\" What mistake is that?",
+     "Wheels are alike, but bikes and cars are different in the way that matters. What is this mistake called?",
+     "What is the mistake called when two things are compared as if they were the same in an important way?"
+    ],
+    [
+     "Hasty generalization uses too few examples. Comparing two things that are not alike is called what?",
+     "Post hoc blames what came first. Saying a bike needs gas because it is like a car is called what?",
+     "Circular reasoning repeats itself. A bad comparison used as proof is called what?"
+    ]
+   ],
+   "practice": [
+    "What fallacy says two things are alike when they are only a little alike?",
+    "'Cats and tigers both have stripes, so cats are dangerous.' Which fallacy?"
+   ],
+   "sealed": [
+    [
+     "Which fallacy uses a poor comparison as if it were proof?",
+     "'Kids are like puppies, so kids should eat dog food.' What fallacy?"
+    ],
+    [
+     "Sharing one feature does not make two things the same. Which fallacy forgets this?",
+     "What do we call proving something with a weak comparison?"
+    ],
+    [
+     "A ball is round and an orange is round. Which fallacy calls the ball a fruit?",
+     "Which fallacy skips over the big differences between two things?"
+    ],
+    [
+     "Name the fallacy that stretches one shared feature too far.",
+     "'A plane and a bird both fly, so planes lay eggs.' What fallacy?"
+    ],
+    [
+     "Which fallacy treats a little likeness as strong proof?",
+     "What fallacy would say a ball is fruit since oranges are round too?"
+    ],
+    [
+     "Which fallacy compares two things that differ in important ways?",
+     "A weak comparison is called strong proof. Name the fallacy."
+    ],
+    [
+     "'Snow and sugar are both white, so snow is sweet.' Which fallacy?",
+     "Which fallacy forgets the ways two things are different?"
+    ],
+    [
+     "What fallacy thinks one shared trait makes two things alike in all ways?",
+     "Which fallacy rests its proof on a shaky comparison?"
+    ],
+    [
+     "Round like an orange, the ball still is not fruit. Which fallacy misses this?",
+     "What fallacy uses 'they are alike' when they are not really alike?"
+    ]
+   ]
+  },
+  {
+   "id": "loaded_question",
+   "term": "loaded question",
+   "forms": [
+    "loaded question",
+    "complex question"
+   ],
+   "rivals": [
+    "false dilemma",
+    "red herring",
+    "circular reasoning"
+   ],
+   "meaning": "Which fallacy hides a claim that may be false inside a question?",
+   "statements": [
+    "Which fallacy hides a claim that may be false inside a question?",
+    "A simple yes or no seems to accept a hidden idea. Which fallacy causes this?",
+    "'Have you stopped cheating?' takes for granted that cheating happened. What fallacy is it?"
+   ],
+   "teach": [
+    [
+     "Which fallacy hides a claim that may be false inside a question?",
+     "A question sneaks in a claim that might be false. What fallacy is that?",
+     "Name the fallacy of asking a question with a hidden claim."
+    ],
+    [
+     "A simple yes or no seems to accept a hidden idea. Which fallacy causes this?",
+     "Which fallacy makes any yes or no answer seem to agree with a hidden idea?",
+     "Name the fallacy where answering yes or no traps you."
+    ],
+    [
+     "'Have you stopped cheating?' takes for granted that cheating happened. What fallacy is it?",
+     "Asking 'Have you stopped cheating?' is which fallacy?",
+     "Name the fallacy in asking someone if they have stopped cheating."
+    ]
+   ],
+   "lessons": [
+    [
+     "A kid asks, \"Why did you eat all the cookies?\" when no one knows who ate them. What mistake is that?",
+     "The question already assumes you ate the cookies. What kind of question is that?",
+     "What is a question that sneaks in a guess you never agreed to called?"
+    ],
+    [
+     "\"Have you stopped cheating at tag?\" Yes or no both sound bad. What mistake is that?",
+     "Any answer admits cheating that never happened. What do we call that kind of question?",
+     "What do we call a question with a trap hidden inside it?"
+    ],
+    [
+     "\"When will you stop being so messy?\" What kind of question is that?",
+     "The question takes for granted that you are messy. What is this mistake called?",
+     "What is the mistake called when a question has an unfair idea built in?"
+    ],
+    [
+     "A false dilemma gives only two choices. A question that hides a guess inside it is called what?",
+     "A red herring changes the subject. Asking \"Why did you break it?\" before anyone knows is called what?",
+     "Circular reasoning repeats the claim. A trap question with a hidden guess is called what?"
+    ]
+   ],
+   "practice": [
+    "What fallacy is a question with a sneaky claim built in?",
+    "'Why are you always lazy?' Which fallacy is this?"
+   ],
+   "sealed": [
+    [
+     "Which fallacy tucks a possibly false claim inside a question?",
+     "'Have you stopped eating all the cookies?' What fallacy is this?"
+    ],
+    [
+     "Saying yes or no both seem to admit something. Which fallacy?",
+     "What do we call a question that assumes something not proven?"
+    ],
+    [
+     "Which fallacy assumes cheating happened by asking if you stopped?",
+     "Which fallacy traps you no matter how you answer?"
+    ],
+    [
+     "Name the fallacy of a question carrying a hidden claim.",
+     "'Did you finally stop being mean?' What fallacy is this?"
+    ],
+    [
+     "Which fallacy makes a plain yes or no accept a hidden idea?",
+     "What fallacy asks 'Have you stopped cheating?' when no cheating was shown?"
+    ],
+    [
+     "Which fallacy hides an unproven idea inside what is asked?",
+     "A hidden claim rides along in a question. Name the fallacy."
+    ],
+    [
+     "'Where did you hide my toy?' assumes you hid it. Which fallacy?",
+     "Which fallacy makes both yes and no sound like a confession?"
+    ],
+    [
+     "What fallacy asks something that already assumes a claim?",
+     "Which fallacy is a trap set inside a question?"
+    ],
+    [
+     "Any yes or no answer seems to agree with a sneaky idea. Which fallacy?",
+     "Asking if someone has stopped cheating shows which fallacy?"
+    ]
+   ]
+  },
+  {
+   "id": "appeal_to_ignorance",
+   "term": "appeal to ignorance",
+   "forms": [
+    "appeal to ignorance",
+    "argument from ignorance"
+   ],
+   "rivals": [
+    "circular reasoning",
+    "false dilemma",
+    "appeal to popularity"
+   ],
+   "meaning": "Which fallacy treats missing proof as proof of the opposite?",
+   "statements": [
+    "Which fallacy treats missing proof as proof of the opposite?",
+    "With evidence missing, a mystery can stay unsolved. Which fallacy forgets this?",
+    "Failing to disprove a story does not make it true. Which fallacy forgets this?"
+   ],
+   "teach": [
+    [
+     "Which fallacy treats missing proof as proof of the opposite?",
+     "No one proved it false, so it must be true. What fallacy is that?",
+     "Name the fallacy that turns a lack of proof into proof."
+    ],
+    [
+     "With evidence missing, a mystery can stay unsolved. Which fallacy forgets this?",
+     "Which fallacy refuses to leave a mystery open when there is no evidence?",
+     "Name the fallacy that closes a mystery just because evidence is missing."
+    ],
+    [
+     "Failing to disprove a story does not make it true. Which fallacy forgets this?",
+     "Which fallacy says a story is true because no one disproved it?",
+     "Name the fallacy that calls a story true since nobody showed it false."
+    ]
+   ],
+   "lessons": [
+    [
+     "A kid says, \"No one has shown me there are no monsters under my bed, so there must be monsters.\" What mistake is that?",
+     "Saying something is true because no one proved it false. What is this mistake called?",
+     "What is the mistake of using a lack of proof as proof?"
+    ],
+    [
+     "\"Nobody saw me eat the cake, so I didn't eat it.\" What mistake is that?",
+     "Using \"no one saw\" as proof that it didn't happen. What do we call that?",
+     "What do we call saying not knowing means it must be true or false?"
+    ],
+    [
+     "\"You can't prove my toy isn't magic, so it is magic.\" What mistake is that?",
+     "The toy is called magic only because no one proved otherwise. What is this mistake called?",
+     "What is the mistake called when missing proof is treated as an answer?"
+    ],
+    [
+     "Appeal to popularity uses the crowd. Saying it's true because no one proved it false is called what?",
+     "False authority trusts a non-expert. Using no proof as proof is called what?",
+     "Circular reasoning repeats itself. Saying \"you can't prove it isn't so\" is called what?"
+    ]
+   ],
+   "practice": [
+    "What fallacy says something is true because no one proved it false?",
+    "'No one has shown ghosts are not real, so they are real.' Which fallacy?"
+   ],
+   "sealed": [
+    [
+     "Which fallacy uses no proof as if it were proof?",
+     "'You can't prove there is no dragon, so there is one.' What fallacy?"
+    ],
+    [
+     "Without evidence, a mystery can stay a mystery. Which fallacy forgets this?",
+     "What do we call treating a lack of evidence as evidence for the opposite?"
+    ],
+    [
+     "Nobody disproved the story. Which fallacy calls it true for that alone?",
+     "Which fallacy fills missing proof with the opposite answer?"
+    ],
+    [
+     "Name the fallacy that says 'not proven false' means true.",
+     "'No one saw me take it, so I did not take it.' Which fallacy is this?"
+    ],
+    [
+     "Which fallacy will not let a question stay open for lack of evidence?",
+     "What fallacy believes a tale just because it was never disproved?"
+    ],
+    [
+     "Which fallacy jumps to an answer when the evidence is missing?",
+     "Missing proof is treated as proof. Name the fallacy."
+    ],
+    [
+     "'Nobody proved aliens never visited, so they did.' Which fallacy?",
+     "Which fallacy forgets that some mysteries stay unsolved?"
+    ],
+    [
+     "What fallacy counts 'not disproved' as 'true'?",
+     "Which fallacy uses what we do not know as proof?"
+    ],
+    [
+     "A story can't be shown false, so it is called true. Which fallacy?",
+     "What fallacy turns an empty spot in the evidence into an answer?"
+    ]
+   ]
+  },
+  {
+   "id": "tu_quoque",
+   "term": "tu quoque",
+   "forms": [
+    "tu quoque",
+    "you too",
+    "you too fallacy",
+    "hypocrisy fallacy",
+    "whataboutism"
+   ],
+   "rivals": [
+    "ad hominem",
+    "red herring",
+    "straw man"
+   ],
+   "meaning": "Which fallacy dismisses advice by saying the speaker does the same thing?",
+   "statements": [
+    "Which fallacy dismisses advice by saying the speaker does the same thing?",
+    "Someone can break a rule and still explain it correctly. Which fallacy forgets this?",
+    "Saying 'You do it too' to slip out of a fair criticism is which fallacy?"
+   ],
+   "teach": [
+    [
+     "Which fallacy dismisses advice by saying the speaker does the same thing?",
+     "Advice is waved away because the speaker does it too. What fallacy is that?",
+     "Name the fallacy that rejects advice because the adviser does the same."
+    ],
+    [
+     "Someone can break a rule and still explain it correctly. Which fallacy forgets this?",
+     "Which fallacy ignores that a rule breaker can still explain the rule right?",
+     "Name the fallacy that says a rule breaker cannot speak truly about the rule."
+    ],
+    [
+     "Saying 'You do it too' to slip out of a fair criticism is which fallacy?",
+     "Which fallacy answers a fair complaint with 'You do it too'?",
+     "Name the fallacy that ducks criticism by saying 'You do it too'."
+    ]
+   ],
+   "lessons": [
+    [
+     "Mom says, \"Don't eat candy before dinner.\" The kid says, \"But you ate chips!\" What mistake is that?",
+     "The kid points out Mom did it too instead of answering about candy. What is this mistake called?",
+     "What is the mistake of saying the other person does it too to dodge a point?"
+    ],
+    [
+     "A sister says, \"Stop yelling.\" Her brother says, \"You yell too!\" What mistake is that?",
+     "Dodging the point by saying the other person also yells. What do we call that?",
+     "What do we call answering advice by pointing at the advice-giver's own actions?"
+    ],
+    [
+     "Dad says running with scissors is unsafe. The kid says, \"You did it when you were little!\" What mistake is that?",
+     "Using what Dad did long ago to ignore a good safety rule. What is this mistake called?",
+     "What is the mistake called when someone says \"what about you\" instead of answering?"
+    ],
+    [
+     "Ad hominem insults the person. Saying \"but you do it as well\" to dodge the point is called what?",
+     "A red herring changes the subject. Pointing at the other person's same habit is called what?",
+     "A straw man twists the idea. Answering with \"you did it as well\" is called what?"
+    ]
+   ],
+   "practice": [
+    "What fallacy says 'You can't tell me that, because you do it too'?",
+    "'Dad says don't eat junk food, but Dad eats chips.' Ignoring the advice is which fallacy?"
+   ],
+   "sealed": [
+    [
+     "Which fallacy throws out advice because the speaker breaks it too?",
+     "'Why should I stop yelling? You yell!' What fallacy is this?"
+    ],
+    [
+     "A rule breaker can still tell the rule correctly. Which fallacy forgets this?",
+     "What do we call dodging criticism by pointing at the critic's own habits?"
+    ],
+    [
+     "'You do it too!' is used to dodge a fair point. Which fallacy?",
+     "Which fallacy says advice is wrong because the adviser does the same thing?"
+    ],
+    [
+     "Name the fallacy that answers 'Stop that' with 'But you do that'.",
+     "'You say brush your teeth, but you skip it.' Ignoring the advice is which fallacy?"
+    ],
+    [
+     "Which fallacy ignores good advice from someone who breaks the same rule?",
+     "What fallacy turns a fair criticism back on the critic?"
+    ],
+    [
+     "Which fallacy says a person who breaks a rule can't describe it rightly?",
+     "The speaker does the same thing, so the advice is dismissed. Name the fallacy."
+    ],
+    [
+     "'Don't tell me to share. You never share!' Which fallacy is this?",
+     "Which fallacy dodges by saying the other person is guilty too?"
+    ],
+    [
+     "What fallacy forgets that advice can be right even from a rule breaker?",
+     "Which fallacy answers criticism with 'So do you'?"
+    ],
+    [
+     "A fair complaint is ducked with 'You do it too.' Which fallacy?",
+     "What fallacy rejects advice by pointing at what the speaker does?"
+    ]
+   ]
+  },
+  {
+   "id": "middle_ground",
+   "term": "middle ground",
+   "forms": [
+    "middle ground",
+    "middle ground fallacy",
+    "false compromise",
+    "argument to moderation"
+   ],
+   "rivals": [
+    "false dilemma",
+    "appeal to popularity",
+    "false analogy"
+   ],
+   "meaning": "Which fallacy says the truth must be halfway between two claims?",
+   "statements": [
+    "Which fallacy says the truth must be halfway between two claims?",
+    "The average of two wrong guesses is not always right. Which fallacy forgets this?",
+    "A compromise may be helpful, yet it does not prove a fact. Which fallacy forgets this?"
+   ],
+   "teach": [
+    [
+     "Which fallacy says the truth must be halfway between two claims?",
+     "The truth must sit halfway between two claims, it says. What fallacy is that?",
+     "Name the fallacy that puts the truth halfway between two claims."
+    ],
+    [
+     "The average of two wrong guesses is not always right. Which fallacy forgets this?",
+     "Which fallacy thinks averaging two wrong guesses gives the right answer?",
+     "Name the fallacy that trusts the average of two wrong guesses."
+    ],
+    [
+     "A compromise may be helpful, yet it does not prove a fact. Which fallacy forgets this?",
+     "Which fallacy treats a useful compromise as proof of a fact?",
+     "Name the fallacy that mistakes a handy compromise for a proven fact."
+    ]
+   ],
+   "lessons": [
+    [
+     "One kid says 2 plus 2 is 4, another says 6, so a third says, \"Let's say 5.\" What mistake is that?",
+     "Picking the halfway answer when one side is simply right. What is this mistake called?",
+     "What is the mistake of thinking the answer must be halfway between two sides?"
+    ],
+    [
+     "One kid says the stove is hot, another says it's cold, so they decide to touch it halfway. What mistake is that?",
+     "Choosing the middle just because it's the middle. What do we call that?",
+     "What do we call assuming meeting in the middle is always correct?"
+    ],
+    [
+     "One says the ice is safe, one says it will crack, so they walk on half the pond. What mistake is that?",
+     "Splitting the difference when one side is right and one is wrong. What is this mistake called?",
+     "What is the mistake called when halfway is picked as the truth?"
+    ],
+    [
+     "A false dilemma pretends only two choices exist. Saying the truth must be halfway between them is called what?",
+     "Appeal to popularity goes with the crowd. Going with the halfway answer is called what?",
+     "A false analogy compares unlike things. Always picking the middle answer is called what?"
+    ]
+   ],
+   "practice": [
+    "What fallacy says the right answer is always in the middle?",
+    "'One says the sky is blue, one says green, so it is teal.' Which fallacy?"
+   ],
+   "sealed": [
+    [
+     "Which fallacy splits the difference and calls it the truth?",
+     "'You say two plus two is four, I say six, so it is five.' What fallacy?"
+    ],
+    [
+     "Two wrong answers do not average to a right one. Which fallacy forgets this?",
+     "What do we call believing the truth is always halfway?"
+    ],
+    [
+     "A compromise is handy, but it does not prove facts. Which fallacy forgets this?",
+     "Which fallacy picks the point halfway between two claims as true?"
+    ],
+    [
+     "Name the fallacy that thinks meeting in the middle proves a fact.",
+     "'One says the box is empty, one says full, so it is half full.' What fallacy?"
+    ],
+    [
+     "Which fallacy averages two wrong guesses and calls it right?",
+     "What fallacy treats a fair deal as if it proves a fact?"
+    ],
+    [
+     "Which fallacy says the answer must sit between two sides?",
+     "Halfway between two claims is called the truth. Name the fallacy."
+    ],
+    [
+     "'Some say ten, some say zero, so the answer must be five.' Which fallacy?",
+     "Which fallacy forgets that both guesses could be wrong?"
+    ],
+    [
+     "What fallacy uses a compromise as proof?",
+     "Which fallacy always lands halfway between two claims?"
+    ],
+    [
+     "Two bad guesses are averaged into an answer. Which fallacy?",
+     "What fallacy confuses a good compromise with a true fact?"
+    ]
+   ]
+  }
+ ]
+}

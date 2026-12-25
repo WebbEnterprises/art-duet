@@ -1,13 +1,13 @@
 #!/usr/bin/env python3
 """The Crow, run from an agent's own computer. No web page and no API keys needed:
-the agent writes complete chapters itself (see skill/SKILL.md), this script does the ART math on the CPU.
+the agent writes complete chapters itself (see docs/PROCESS.md, sections 1 and 6), this script does the ART math on the CPU.
 
   python crow.py check  CHAPTERS            what each chapter still lacks for the settings
   python crow.py run    --model DIR --chapters CHAPTERS [--settings FILE] [--name NAME]
   python crow.py status [RUN_ID]            where a run stands (newest if no id)
   python crow.py settings                   every setting with its default and a plain explanation
 
-CHAPTERS is a folder of chapter files (.json or .md, see the chapter format in skill/SKILL.md) or one file.
+CHAPTERS is a folder of chapter files (.json or .md, see the chapters in art_server/duet_trainer_v10/chapters/ for the format) or one file.
 Runs live in ./crow-data/runs/<id>/ (set ART_DATA_DIR to move it). API roles are optional: set
 ART_ROLE_<ROLE>_PROVIDER/_MODEL/_API_KEY only if you want the script to write missing parts or grade by meaning itself."""
 import argparse, json, os, sys
