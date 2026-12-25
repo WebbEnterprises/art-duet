@@ -172,6 +172,7 @@ blueprint, with the disk, the password, the secret and the helper keys.
 | `docs/TRY-IT-WITHOUT-KEYS.md` | The stand-in helper and the one-command short lesson. |
 | `docs/ADDING-A-TRAINER-VERSION.md` | How a later trainer (V11 and on) drops in as one folder. |
 | `docs/WHATS-INSIDE.md` | Every folder, what was left out of this release, and how the package was checked. |
+| `CHANGELOG.md` | What's new: each version and what it added, newest first. |
 
 ## Tests
 
