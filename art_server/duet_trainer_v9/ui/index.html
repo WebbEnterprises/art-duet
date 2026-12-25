@@ -1,0 +1,39 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ART Trainer · The Crow</title>
+<link rel="icon" href="__BASE__/icons/duet.svg"><link rel="stylesheet" href="__BASE__/duet-trainer-v9/style.css"></head>
+<body data-base="__BASE__">
+<header><img src="__BASE__/icons/duet.svg" alt=""><h1>Duet Trainer <span>v9</span></h1><nav class="tabs" role="tablist" aria-label="Choose a trainer" id="tabs"></nav><a class="back" href="__BASE__/"><span>Back to </span>The Crow</a></header>
+<main>
+<section id="controls" aria-label="Lesson controls"><div id="row"></div><p id="say" role="status"></p></section>
+
+<section id="start" aria-labelledby="h-start">
+<div class="hero">
+<div class="hero-text"><h2 id="h-start">Start a lesson</h2><p id="plan"></p>
+<div class="quick"><label><span>Model</span><select id="quick-model"></select></label><label><span>Chapter</span><select id="quick-chapter"></select></label>
+<fieldset class="switch"><legend>Answers</legend><label><input type="radio" name="answers" value="short" checked><span>Short</span></label><label><input type="radio" name="answers" value="long"><span>Long</span></label><small id="answers-note"></small></fieldset>
+<fieldset class="switch"><legend>Repairs</legend><label><input type="radio" name="fixing" value="strategic" checked><span>Strategic</span></label><label><input type="radio" name="fixing" value="grouped"><span>Grouped</span></label><small id="fixing-note"></small></fieldset>
+<label class="check"><input type="checkbox" id="general"> <span>Check general knowledge first<small id="general-note"></small></span></label></div>
+<p id="missing" class="note"></p>
+<p id="time" class="hint"></p></div>
+<ol class="path" aria-label="What happens in a lesson"><li><b>It asks</b><span>Finds the ideas your model misses most.</span></li><li><b>It teaches</b><span>Writes the right answers into a copy of the model.</span></li><li><b>It repairs</b><span>Adjusts any old answer that moved.</span></li><li><b>It proves it</b><span>Gives a sealed exam with new questions.</span></li></ol>
+</div>
+<details id="setup"><summary>Choose agents, chapters and limits</summary>
+<div class="steps">
+<div class="step"><h3>Model</h3><div id="models"></div><p class="hint">The model you pick is only read. What it learns is saved as a new version.</p></div>
+<div class="step"><h3>Chapters</h3><div class="row"><button type="button" id="all" class="link">Choose all</button><button type="button" id="none" class="link">Clear</button><span id="picked"></span></div><div id="chapters"></div><div id="order"></div></div>
+<div class="step"><h3>Agents</h3><div id="agents"></div><p class="hint">They work with the keys saved on The Crow. Keys are never shown here.</p></div>
+<div class="step"><h3>How much</h3><label class="check"><input type="checkbox" id="short"> <span>Short lesson<small>Three ideas it misses, then a sealed exam. It keeps fixing its misses until they are right.</small></span></label>
+<label class="check"><input type="checkbox" id="prerun"> <span>Pre-run test questions<small>Asks every question once before the first repair. Off: it goes straight to the questions and fixes each miss when it meets it.</small></span></label>
+<label class="check"><input type="checkbox" id="deep"> <span>Deep training<small>After an exam with a miss, it goes through every question of the lesson again. Off: only the missed ones join the list, get fixed, and a new exam follows.</small></span></label>
+<label class="check"><input type="checkbox" id="cache"> <span>Caching<small>Keeps the old answers' halfway results in memory, so each check is faster. Off: every check runs the whole model. The results are the same.</small></span></label>
+<label class="field">Name for this lesson<input type="text" id="name" maxlength="80" placeholder="Optional"></label><details><summary>More settings</summary><div id="more"></div></details></div>
+</div>
+<div class="go"><button type="button" id="keep" class="plain">Save these choices</button></div></details>
+</section>
+
+<section id="live" aria-labelledby="h-live"><h2 id="h-live">Lessons</h2><div id="run"></div><div id="runs"></div><p id="aloud" class="sr" role="status"></p></section>
+<section aria-labelledby="h-saved" id="saved"><h2 id="h-saved">Saved versions</h2><div id="versions"></div></section>
+<section aria-labelledby="h-admin" id="admin"><h2 id="h-admin" class="sr">Admin</h2><details id="admin-box"><summary>Admin: helper calls</summary><p class="hint">Every call to a helper is counted, whether there is a limit or not.</p>
+<fieldset class="way"><legend>Most calls for one lesson</legend><label class="check"><input type="radio" name="limit" value="none" checked> <span>No limit<small>A lesson never ends because it ran out of calls.</small></span></label><label class="check"><input type="radio" name="limit" value="some"> <span>Set a limit<small>It counts from the next lesson you start.</small></span></label><label class="num" id="limit-box" hidden><span>Calls</span><input type="number" id="limit" min="12" value="60"></label></fieldset>
+<div class="go"><button type="button" id="limit-save" class="plain">Save the limit</button><span id="limit-said" class="hint" role="status"></span></div><div id="tally"></div></details></section>
+<section aria-labelledby="h-links"><h2 id="h-links">How it works</h2><div class="links" id="links"></div></section>
+</main><script src="__BASE__/duet-trainer-v9/app.js"></script></body></html>

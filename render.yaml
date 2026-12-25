@@ -1,0 +1,26 @@
+# ART · Duet on Render: one web service that serves the pages and runs one lesson at a time.
+# A 0.8B model peaks near 10 GB of memory while it is taught, so the plan below has 4 CPUs and 16 GB.
+# You can change the plan, the region and the disk size here or later in the dashboard.
+services:
+  - type: web
+    name: art-duet
+    runtime: docker
+    plan: 4c-16g
+    autoDeploy: false
+    healthCheckPath: /healthz
+    disk:
+      name: art-data
+      mountPath: /var/data
+      sizeGB: 30              # the model (about 2 GB), every lesson's saves and each taught model
+    envVars:
+      - key: ART_BASE_PATH
+        value: ""
+      - key: ART_WORKERS      # lessons at once; keep 1 unless the machine has memory for more
+        value: "1"
+      - key: ART_PASSWORD     # made for you; read it in the dashboard under Environment, or put your own there
+        generateValue: true
+      - key: ART_SECRET       # made for you; signs the sign-in and locks the helper keys you save on the Keys page
+        generateValue: true
+      - key: ART_RESIDENT_ORIGIN   # recommended: your site's own address, for example https://your-name.onrender.com
+        sync: false
+      # Helper keys: paste them on the site's Keys page after you sign in. Nothing else is needed here.

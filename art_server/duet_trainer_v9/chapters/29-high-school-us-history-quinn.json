@@ -1,0 +1,1618 @@
+{
+ "title": "MMLU 29: High School U.S. History",
+ "level": "second grade",
+ "concepts": [
+  {
+   "id": "george_washington",
+   "term": "George Washington",
+   "forms": [
+    "George Washington",
+    "Washington",
+    "President Washington",
+    "General Washington"
+   ],
+   "rivals": [
+    "Thomas Jefferson",
+    "Abraham Lincoln",
+    "Franklin Roosevelt"
+   ],
+   "meaning": "Who was the first president of the United States?",
+   "statements": [
+    "Who was the first president of the United States?",
+    "Who was the leader of the Continental Army?",
+    "Which president had a home named Mount Vernon?"
+   ],
+   "teach": [
+    [
+     "Who was the first president of the United States?",
+     "Which man was the very first US president?",
+     "Name the first US president."
+    ],
+    [
+     "Who was the leader of the Continental Army?",
+     "The Continental Army was led by whom?",
+     "Name the general who led the Continental Army."
+    ],
+    [
+     "Which president had a home named Mount Vernon?",
+     "Mount Vernon was the home of which president?",
+     "Name the president who lived at Mount Vernon."
+    ]
+   ],
+   "lessons": [
+    [
+     "Lists of American presidents always start with one name at the top. Whose name is it?",
+     "Who led the American army in the war for independence?",
+     "Who is called the father of his country in the United States?"
+    ],
+    [
+     "Whose face is on the one-dollar bill?",
+     "Whose face is on the quarter coin?",
+     "On Presidents' Day, kids learn about the very first president. Who was it?"
+    ],
+    [
+     "Who crossed the icy Delaware River with his army in 1776?",
+     "Who was the American general at Valley Forge?",
+     "Mount Vernon in Virginia was the home of which first president?"
+    ],
+    [
+     "Thomas Jefferson was the third president. Who was the first?",
+     "Abraham Lincoln is on the penny. Who is on the dollar bill?",
+     "Jefferson wrote the Declaration. Who led the army in the war?"
+    ]
+   ],
+   "practice": [
+    "Who was the nation's first president?",
+    "Which general was in charge of the Continental Army?"
+   ],
+   "sealed": [
+    [
+     "Which president came first in US history?",
+     "Who lived in a home named Mount Vernon?"
+    ],
+    [
+     "Name the man who commanded the Continental Army.",
+     "Who became president of the United States before anyone else?"
+    ],
+    [
+     "Mount Vernon was whose home?",
+     "Which leader was the first person to be US president?"
+    ],
+    [
+     "Who was the general of the Continental Army?",
+     "Which president's home was Mount Vernon?"
+    ],
+    [
+     "The first US president was who?",
+     "Name the leader whose house was called Mount Vernon."
+    ],
+    [
+     "Which American led the Continental Army?",
+     "Who was number one in the line of US presidents?"
+    ],
+    [
+     "Name the president who also led the Continental Army.",
+     "Whose house had the name Mount Vernon?"
+    ],
+    [
+     "Who was the first leader to serve as US president?",
+     "The Continental Army had which man as its leader?"
+    ],
+    [
+     "Which founding leader lived at Mount Vernon?",
+     "Who held the job of US president first?"
+    ]
+   ]
+  },
+  {
+   "id": "thomas_jefferson",
+   "term": "Thomas Jefferson",
+   "forms": [
+    "Thomas Jefferson",
+    "Jefferson",
+    "President Jefferson"
+   ],
+   "rivals": [
+    "George Washington",
+    "Abraham Lincoln",
+    "Franklin Roosevelt"
+   ],
+   "meaning": "Who wrote most of the first draft of the Declaration of Independence?",
+   "statements": [
+    "Who wrote most of the first draft of the Declaration of Independence?",
+    "Who was president number 3 in the United States?",
+    "Whose home was Monticello?"
+   ],
+   "teach": [
+    [
+     "Who wrote most of the first draft of the Declaration of Independence?",
+     "The main draft of the Declaration of Independence was written by whom?",
+     "Name the writer of the Declaration of Independence's main draft."
+    ],
+    [
+     "Who was president number 3 in the United States?",
+     "Which man was the third president of the United States?",
+     "Name the third US president."
+    ],
+    [
+     "Whose home was Monticello?",
+     "Monticello was the home of which president?",
+     "Name the president who lived at Monticello."
+    ]
+   ],
+   "lessons": [
+    [
+     "Who wrote the Declaration of Independence?",
+     "Which founding father became the nation's third president?",
+     "Which president bought Louisiana from France?"
+    ],
+    [
+     "Whose face is on the nickel?",
+     "Whose home is called Monticello?",
+     "A class reads the words 'all men are created equal.' Who wrote them?"
+    ],
+    [
+     "Who sent Lewis and Clark to explore the West?",
+     "Which founding father started the University of Virginia?",
+     "Who was president when the Louisiana Purchase happened in 1803?"
+    ],
+    [
+     "George Washington was the first president. Who was the third?",
+     "Washington is on the quarter. Who is on the nickel?",
+     "Washington led the army. Who wrote the words that broke away from Britain?"
+    ]
+   ],
+   "practice": [
+    "Which founder was the main writer of the Declaration of Independence?",
+    "Who lived at Monticello?"
+   ],
+   "sealed": [
+    [
+     "Who was president number three?",
+     "Which leader's home was called Monticello?"
+    ],
+    [
+     "Name the main writer of the Declaration of Independence.",
+     "Who served as the third president of the United States?"
+    ],
+    [
+     "Monticello was whose home?",
+     "Who did most of the writing on the Declaration of Independence?"
+    ],
+    [
+     "Which president came third?",
+     "Name the founder whose home was Monticello."
+    ],
+    [
+     "The Declaration of Independence was mostly drafted by whom?",
+     "Which man was the country's third president?"
+    ],
+    [
+     "Who lived in the house called Monticello?",
+     "Which founder drafted most of the Declaration of Independence?"
+    ],
+    [
+     "Name the third person to be US president.",
+     "Whose house was named Monticello?"
+    ],
+    [
+     "Who wrote the main draft of the paper that declared independence?",
+     "Which president lived at Monticello?"
+    ],
+    [
+     "The third US president was who?",
+     "Name the man who drafted the Declaration of Independence."
+    ]
+   ]
+  },
+  {
+   "id": "declaration_of_independence",
+   "term": "Declaration of Independence",
+   "forms": [
+    "Declaration of Independence",
+    "the Declaration",
+    "Declaration"
+   ],
+   "rivals": [
+    "Emancipation Proclamation",
+    "Treaty of Paris",
+    "Gettysburg Address"
+   ],
+   "meaning": "Which document announced that the colonies were breaking away from Britain?",
+   "statements": [
+    "Which document announced that the colonies were breaking away from Britain?",
+    "What document did Congress adopt on July 4, 1776?",
+    "Which document did Thomas Jefferson write the main draft of?"
+   ],
+   "teach": [
+    [
+     "Which document announced that the colonies were breaking away from Britain?",
+     "What document told the world the colonies were leaving British rule?",
+     "Name the document saying the colonies were splitting from Britain."
+    ],
+    [
+     "What document did Congress adopt on July 4, 1776?",
+     "On July 4, 1776, Congress approved which document?",
+     "Name the document Congress adopted on July 4, 1776."
+    ],
+    [
+     "Which document did Thomas Jefferson write the main draft of?",
+     "Thomas Jefferson was the main drafter of what document?",
+     "Name the document whose main draft came from Thomas Jefferson."
+    ]
+   ],
+   "lessons": [
+    [
+     "What paper said the colonies were free from Britain in 1776?",
+     "What document was approved on July 4, 1776?",
+     "What famous paper says 'all men are created equal'?"
+    ],
+    [
+     "On the Fourth of July, Americans celebrate what document?",
+     "John Hancock signed his name very big on what paper?",
+     "A class visits the National Archives to see the paper from July 4, 1776. What is it?"
+    ],
+    [
+     "Thomas Jefferson wrote which famous document?",
+     "What document told King George the colonies would rule themselves?",
+     "Which paper listed the colonists' complaints against the British king?"
+    ],
+    [
+     "The Constitution set up the government. What paper broke away from Britain?",
+     "The Emancipation Proclamation freed people in the South. What 1776 paper freed the colonies from Britain?",
+     "The Bill of Rights lists freedoms. What paper announced independence?"
+    ]
+   ],
+   "practice": [
+    "What document said the colonies were free from Britain?",
+    "Which document do Americans celebrate every Fourth of July?"
+   ],
+   "sealed": [
+    [
+     "Which document did Congress approve in July 1776?",
+     "What document did Thomas Jefferson mainly draft?"
+    ],
+    [
+     "Name the document that broke the colonies away from Britain.",
+     "Which famous document dates from July 4, 1776?"
+    ],
+    [
+     "What document was adopted by Congress in 1776?",
+     "Thomas Jefferson wrote most of which document?"
+    ],
+    [
+     "Which document announced the colonies were free of Britain?",
+     "On July 4, 1776, what did Congress adopt?"
+    ],
+    [
+     "Name the document Thomas Jefferson drafted for Congress.",
+     "What document said the colonies were done with British rule?"
+    ],
+    [
+     "Which document is tied to the date July 4, 1776?",
+     "What paper told Britain the colonies were going their own way?"
+    ],
+    [
+     "What document from 1776 did Thomas Jefferson help write?",
+     "Which document did Congress accept on the Fourth of July, 1776?"
+    ],
+    [
+     "Name the document that announced a break with Britain.",
+     "The main writer of this 1776 document was Thomas Jefferson. Name it."
+    ],
+    [
+     "Which document marks the birthday of the United States?",
+     "What did the colonies use to announce their split from Britain?"
+    ]
+   ]
+  },
+  {
+   "id": "boston_tea_party",
+   "term": "Boston Tea Party",
+   "forms": [
+    "Boston Tea Party",
+    "Tea Party"
+   ],
+   "rivals": [
+    "American Revolution",
+    "Declaration of Independence",
+    "bus boycott"
+   ],
+   "meaning": "What protest took place in Boston in 1773?",
+   "statements": [
+    "What protest took place in Boston in 1773?",
+    "In which protest did people board ships in Boston Harbor?",
+    "In which protest were chests of tea dumped into the water?"
+   ],
+   "teach": [
+    [
+     "What protest took place in Boston in 1773?",
+     "Which protest happened in the year 1773?",
+     "Name the 1773 protest."
+    ],
+    [
+     "In which protest did people board ships in Boston Harbor?",
+     "Protesters climbed onto ships in Boston Harbor. What was the protest called?",
+     "Name the protest where ships in Boston Harbor were boarded."
+    ],
+    [
+     "In which protest were chests of tea dumped into the water?",
+     "Protesters threw chests of tea into the harbor. What was this event?",
+     "Name the protest where tea was dumped into the water."
+    ]
+   ],
+   "lessons": [
+    [
+     "What was it called when colonists dumped British tea into Boston Harbor?",
+     "In 1773, angry colonists threw chests of tea into the sea. What was that event?",
+     "What protest against a tax on tea happened in Boston in 1773?"
+    ],
+    [
+     "Colonists dressed in disguise and threw 342 chests of tea off ships at night. What event was it?",
+     "A class acts out colonists tossing tea into the harbor. What event are they acting out?",
+     "Which protest filled Boston Harbor with tea?"
+    ],
+    [
+     "Which tea protest made King George angry and pushed the colonies toward war?",
+     "The Sons of Liberty dumped tea in which famous protest?",
+     "Which event in a harbor happened in 1773, before the war for independence?"
+    ],
+    [
+     "The Declaration came in 1776. What tea protest came in 1773?",
+     "The American Revolution was a war. What earlier protest dumped tea?",
+     "Paul Revere's ride was in 1775. Which tea protest was two years before?"
+    ]
+   ],
+   "practice": [
+    "What protest ended with tea in the harbor?",
+    "Which 1773 protest happened on ships in Boston?"
+   ],
+   "sealed": [
+    [
+     "Which protest in 1773 threw tea into the sea?",
+     "Name the event where protesters went onto ships in Boston Harbor."
+    ],
+    [
+     "What do we call the protest when tea was tossed into Boston Harbor?",
+     "Which colonial protest happened in 1773?"
+    ],
+    [
+     "Chests of tea went into the water during which protest?",
+     "What protest had people boarding ships in Boston?"
+    ],
+    [
+     "Name the protest from the year 1773.",
+     "Which protest dumped a ship's tea into the water?"
+    ],
+    [
+     "In 1773, colonists protested in Boston Harbor. What was it called?",
+     "What event saw chests of tea thrown overboard?"
+    ],
+    [
+     "Which protest took place on ships in Boston Harbor?",
+     "Name the protest where colonists dumped tea."
+    ],
+    [
+     "What 1773 protest got people onto ships in the harbor?",
+     "Which protest left tea floating in Boston Harbor?"
+    ],
+    [
+     "Name the event when protesters dumped tea chests into the harbor.",
+     "Which famous protest happened in Boston in 1773?"
+    ],
+    [
+     "What protest is famous for tea thrown into the water?",
+     "Protesters boarded ships in 1773. Which protest was this?"
+    ]
+   ]
+  },
+  {
+   "id": "american_revolution",
+   "term": "American Revolution",
+   "forms": [
+    "American Revolution",
+    "Revolution",
+    "Revolutionary War",
+    "American Revolutionary War",
+    "War of Independence"
+   ],
+   "rivals": [
+    "American Civil War",
+    "Boston Tea Party",
+    "Declaration of Independence"
+   ],
+   "meaning": "Which war freed 13 colonies from British rule?",
+   "statements": [
+    "Which war freed 13 colonies from British rule?",
+    "Which war began with fighting at Lexington and Concord in 1775?",
+    "Which war was ended by the 1783 Treaty of Paris?"
+   ],
+   "teach": [
+    [
+     "Which war freed 13 colonies from British rule?",
+     "What war ended British rule over the 13 colonies?",
+     "Name the war that made 13 colonies free from Britain."
+    ],
+    [
+     "Which war began with fighting at Lexington and Concord in 1775?",
+     "Fighting broke out at Lexington and Concord in 1775. What war started?",
+     "Name the war that started in 1775."
+    ],
+    [
+     "Which war was ended by the 1783 Treaty of Paris?",
+     "The Treaty of Paris in 1783 ended what war?",
+     "Name the war that ended in 1783."
+    ]
+   ],
+   "lessons": [
+    [
+     "What war did the colonies fight to be free from Britain?",
+     "What was the war from 1775 to 1783 between the colonies and Britain?",
+     "What war made the United States an independent country?"
+    ],
+    [
+     "George Washington led the army in which war?",
+     "Paul Revere's ride warned that the British were coming at the start of which war?",
+     "Minutemen fought redcoats in which war?"
+    ],
+    [
+     "The battles of Lexington and Concord started which war?",
+     "Which war had its last big battle at Yorktown, Virginia?",
+     "Which war was fought for American independence?"
+    ],
+    [
+     "The Civil War was North against South. What war was colonies against Britain?",
+     "The Boston Tea Party was a protest. What war came after it?",
+     "The Civil War was in the 1860s. Which war was in the 1770s?"
+    ]
+   ],
+   "practice": [
+    "What war did the 13 colonies fight to be free of Britain?",
+    "Which war started at Lexington and Concord?"
+   ],
+   "sealed": [
+    [
+     "What war began in 1775?",
+     "Which war did the 1783 Treaty of Paris bring to an end?"
+    ],
+    [
+     "Name the war that freed the 13 colonies.",
+     "Battles at Lexington and Concord started which war?"
+    ],
+    [
+     "Which war ended with a treaty signed in Paris in 1783?",
+     "What war made the colonies free from British rule?"
+    ],
+    [
+     "Name the war that started at Lexington and Concord.",
+     "Which war lasted from 1775 to 1783?"
+    ],
+    [
+     "What war did the colonies win against Britain?",
+     "The fighting at Lexington and Concord began what?"
+    ],
+    [
+     "Which war ended with the Treaty of Paris?",
+     "Name the war that ended British rule in 13 colonies."
+    ],
+    [
+     "In 1775, which war began?",
+     "What war came to an end in 1783?"
+    ],
+    [
+     "Which war won freedom for the 13 colonies?",
+     "The first shots at Lexington and Concord started which war?"
+    ],
+    [
+     "Name the war the Treaty of Paris ended in 1783.",
+     "What war broke 13 colonies free from British rule?"
+    ]
+   ]
+  },
+  {
+   "id": "louisiana_purchase",
+   "term": "Louisiana Purchase",
+   "forms": [
+    "Louisiana Purchase"
+   ],
+   "rivals": [
+    "Treaty of Paris",
+    "Declaration of Independence",
+    "New Deal"
+   ],
+   "meaning": "What land deal happened in 1803?",
+   "statements": [
+    "What land deal happened in 1803?",
+    "Which land deal did the United States make with France?",
+    "Which deal nearly doubled the size of the country?"
+   ],
+   "teach": [
+    [
+     "What land deal happened in 1803?",
+     "Which big land deal took place in 1803?",
+     "Name the land deal of 1803."
+    ],
+    [
+     "Which land deal did the United States make with France?",
+     "The United States bought land from France in what deal?",
+     "Name the deal where the United States bought land from France."
+    ],
+    [
+     "Which deal nearly doubled the size of the country?",
+     "What land deal made the United States almost twice as big?",
+     "Name the deal that almost doubled the nation in size."
+    ]
+   ],
+   "lessons": [
+    [
+     "What was it called when the United States bought a huge land from France in 1803?",
+     "What deal doubled the size of the United States in 1803?",
+     "What land deal did Thomas Jefferson make with France?"
+    ],
+    [
+     "The US paid France about 15 million dollars for land west of the Mississippi. What was it called?",
+     "Lewis and Clark explored land the US had just bought. What was that purchase called?",
+     "A map shows a big middle chunk of the US bought from Napoleon. What is it called?"
+    ],
+    [
+     "Which 1803 deal gave the US the city of New Orleans?",
+     "Which land purchase from Napoleon's France came in 1803?",
+     "Which deal moved the US border west to the Rocky Mountains?"
+    ],
+    [
+     "The Declaration was a paper. What was the big land deal of 1803?",
+     "The Boston Tea Party was a protest. What was Jefferson's land deal?",
+     "The Revolution won independence. What deal doubled the nation's size?"
+    ]
+   ],
+   "practice": [
+    "What deal bought a huge piece of land from France?",
+    "Which 1803 deal made the country much bigger?"
+   ],
+   "sealed": [
+    [
+     "Which deal in 1803 nearly doubled the United States?",
+     "Name the 1803 deal with France for land."
+    ],
+    [
+     "What land deal with France almost doubled the country?",
+     "Which deal happened in 1803?"
+    ],
+    [
+     "Name the land deal that made the nation nearly twice its size.",
+     "The United States bought land from France in which deal?"
+    ],
+    [
+     "What deal from 1803 added lots of land to the country?",
+     "Which land deal was made with France?"
+    ],
+    [
+     "Name the deal that bought land from France in 1803.",
+     "What deal made the United States about twice as large?"
+    ],
+    [
+     "Which famous land deal is from the year 1803?",
+     "France sold land to the United States in what deal?"
+    ],
+    [
+     "What was the 1803 land deal called?",
+     "Which deal nearly doubled how big the country was?"
+    ],
+    [
+     "Name the deal where France sold a big area of land.",
+     "What 1803 deal grew the country to almost double?"
+    ],
+    [
+     "Which land deal with France happened in 1803?",
+     "What deal almost doubled the size of the United States?"
+    ]
+   ]
+  },
+  {
+   "id": "harriet_tubman",
+   "term": "Harriet Tubman",
+   "forms": [
+    "Harriet Tubman",
+    "Tubman",
+    "Harriet"
+   ],
+   "rivals": [
+    "Rosa Parks",
+    "Martin Luther King Jr.",
+    "Abraham Lincoln"
+   ],
+   "meaning": "Which woman escaped slavery in Maryland?",
+   "statements": [
+    "Which woman escaped slavery in Maryland?",
+    "Who led many people to freedom on the Underground Railroad?",
+    "Which woman worked as a scout for the Union?"
+   ],
+   "teach": [
+    [
+     "Which woman escaped slavery in Maryland?",
+     "Who ran away from slavery in Maryland?",
+     "Name the woman who broke free from slavery in Maryland."
+    ],
+    [
+     "Who led many people to freedom on the Underground Railroad?",
+     "Which woman helped others escape on the Underground Railroad?",
+     "Name the guide who brought people to freedom on the Underground Railroad."
+    ],
+    [
+     "Which woman worked as a scout for the Union?",
+     "Who was a Union scout in the Civil War?",
+     "Name the woman who scouted for the Union."
+    ]
+   ],
+   "lessons": [
+    [
+     "Who escaped slavery and then led many others to freedom?",
+     "Which brave woman was a famous conductor on the Underground Railroad?",
+     "Who was called 'Moses' for leading enslaved people north to freedom?"
+    ],
+    [
+     "A class reads about a woman who went back south many times to free people. Who was she?",
+     "Who led people at night by following the North Star to freedom?",
+     "Who said she never lost a passenger on the Underground Railroad?"
+    ],
+    [
+     "Which woman from Maryland escaped slavery in 1849?",
+     "Who served as a scout and spy for the Union in the Civil War after leading people to freedom?",
+     "Which famous woman led enslaved people through the woods to freedom?"
+    ],
+    [
+     "Rosa Parks stayed in her bus seat. Who led people on the Underground Railroad?",
+     "Abraham Lincoln was president. Which woman was a conductor helping people escape slavery?",
+     "The Underground Railroad was the secret path. Who was its most famous conductor?"
+    ]
+   ],
+   "practice": [
+    "Who was a famous guide on the Underground Railroad?",
+    "Which woman escaped slavery and then helped others escape?"
+   ],
+   "sealed": [
+    [
+     "Which woman ran away from slavery in Maryland?",
+     "The Union army had which brave woman as a scout?"
+    ],
+    [
+     "Name the woman who led enslaved people to freedom.",
+     "Who escaped slavery in Maryland and became a guide?"
+    ],
+    [
+     "Who scouted for the Union army?",
+     "Which woman guided people along the Underground Railroad?"
+    ],
+    [
+     "Name the famous conductor of the Underground Railroad.",
+     "Who escaped from slavery in the state of Maryland?"
+    ],
+    [
+     "Which woman worked as a Union scout?",
+     "Who helped others reach freedom on secret routes?"
+    ],
+    [
+     "Name the woman who was born enslaved in Maryland and escaped.",
+     "Who served the Union as a scout?"
+    ],
+    [
+     "Which guide led people to freedom on the Underground Railroad?",
+     "Who got away from slavery in Maryland?"
+    ],
+    [
+     "Name the woman who scouted for the Union side.",
+     "Who helped many enslaved people escape to freedom?"
+    ],
+    [
+     "Which famous woman escaped slavery and led others out?",
+     "Who was a scout for the Union in the Civil War?"
+    ]
+   ]
+  },
+  {
+   "id": "underground_railroad",
+   "term": "Underground Railroad",
+   "forms": [
+    "Underground Railroad"
+   ],
+   "rivals": [
+    "Reconstruction",
+    "Emancipation Proclamation",
+    "American Civil War"
+   ],
+   "meaning": "What helped enslaved people escape to freedom?",
+   "statements": [
+    "What helped enslaved people escape to freedom?",
+    "What network had safe homes and secret routes for escape?",
+    "Harriet Tubman was a helper on what?"
+   ],
+   "teach": [
+    [
+     "What helped enslaved people escape to freedom?",
+     "Which secret network helped enslaved people get away?",
+     "Name the network that helped enslaved people escape."
+    ],
+    [
+     "What network had safe homes and secret routes for escape?",
+     "Safe houses and hidden paths were part of what?",
+     "Name the escape network of safe homes and secret routes."
+    ],
+    [
+     "Harriet Tubman was a helper on what?",
+     "Which escape network had Harriet Tubman as a helper?",
+     "Name the escape network Harriet Tubman helped with."
+    ]
+   ],
+   "lessons": [
+    [
+     "What was the secret network that helped enslaved people escape to freedom?",
+     "What secret routes and safe houses helped people escape slavery?",
+     "What was called a railroad but had no trains, only secret paths to freedom?"
+    ],
+    [
+     "Helpers hid escaping people in barns and cellars along secret routes. What was the network called?",
+     "A family hides people escaping slavery in their attic for one night. Their home was part of what network?",
+     "Harriet Tubman was a conductor on what?"
+    ],
+    [
+     "Safe houses were called 'stations' on which secret network?",
+     "Which secret network led enslaved people north to free states and Canada?",
+     "Which hidden network had 'conductors' and 'passengers' but no rails?"
+    ],
+    [
+     "Harriet Tubman was a person. What was the secret network she worked on?",
+     "The Emancipation Proclamation was a paper. What was the secret escape network?",
+     "A real railroad has trains. What secret 'railroad' helped people escape slavery?"
+    ]
+   ],
+   "practice": [
+    "What was the secret way enslaved people escaped to freedom?",
+    "Which network hid people in safe homes along secret paths?"
+   ],
+   "sealed": [
+    [
+     "What was the hidden network that led enslaved people north to freedom?",
+     "Harriet Tubman guided people along what?"
+    ],
+    [
+     "Name the secret network of safe houses for escaping slavery.",
+     "Which network helped enslaved people run away?"
+    ],
+    [
+     "What escape network was not really a train?",
+     "Harriet Tubman was one of the helpers on which network?"
+    ],
+    [
+     "Secret routes helped enslaved people escape. What was this network called?",
+     "Name the network that helped people flee slavery."
+    ],
+    [
+     "What had safe homes where escaping people could hide?",
+     "Which network did Harriet Tubman help run?"
+    ],
+    [
+     "Name the network Harriet Tubman worked on.",
+     "What network used hidden paths to help enslaved people?"
+    ],
+    [
+     "Which secret system helped enslaved people find freedom?",
+     "Safe homes along secret routes made up what?"
+    ],
+    [
+     "What network had helpers like Harriet Tubman?",
+     "Enslaved people escaped with help from what secret network?"
+    ],
+    [
+     "Name the network of secret routes to freedom.",
+     "Which network had safe homes for people escaping slavery?"
+    ]
+   ]
+  },
+  {
+   "id": "abraham_lincoln",
+   "term": "Abraham Lincoln",
+   "forms": [
+    "Abraham Lincoln",
+    "Lincoln",
+    "President Lincoln",
+    "Abe Lincoln"
+   ],
+   "rivals": [
+    "George Washington",
+    "Thomas Jefferson",
+    "Franklin Roosevelt"
+   ],
+   "meaning": "Who was the 16th US president?",
+   "statements": [
+    "Who was the 16th US president?",
+    "Which president was the Union's leader in the Civil War?",
+    "Who gave the Gettysburg Address?"
+   ],
+   "teach": [
+    [
+     "Who was the 16th US president?",
+     "Which man was the 16th president of the United States?",
+     "Name the 16th US president."
+    ],
+    [
+     "Which president was the Union's leader in the Civil War?",
+     "The Union was led by which president in the Civil War?",
+     "Name the president who guided the Union through the Civil War."
+    ],
+    [
+     "Who gave the Gettysburg Address?",
+     "The Gettysburg Address was given by which president?",
+     "Name the president who spoke the Gettysburg Address."
+    ]
+   ],
+   "lessons": [
+    [
+     "Union soldiers in blue fought the Confederates in the 1860s. Who was their commander in chief in the White House?",
+     "Which man from Illinois became the 16th president?",
+     "Which president signed the Emancipation Proclamation?"
+    ],
+    [
+     "Whose face is on the penny?",
+     "Which president is called Honest Abe?",
+     "A tall president wore a stovepipe hat. Who was he?"
+    ],
+    [
+     "A short speech that begins 'Four score and seven years ago' was given by which president?",
+     "Which president grew up in a log cabin and led the nation through the Civil War?",
+     "Which president kept the country together in the 1860s?"
+    ],
+    [
+     "Washington led the country first. Who led it as number 16, in wartime?",
+     "Jefferson is on the nickel. Who is on the penny?",
+     "Martin Luther King Jr. gave the 'I Have a Dream' speech. Which president gave a short famous speech at a Pennsylvania battlefield in 1863?"
+    ]
+   ],
+   "practice": [
+    "Which president gave a famous speech at Gettysburg?",
+    "Who was president number 16?"
+   ],
+   "sealed": [
+    [
+     "Who was the president during the Civil War?",
+     "Which president is known for the Gettysburg Address?"
+    ],
+    [
+     "Name president number 16.",
+     "Who led the Union side in the Civil War?"
+    ],
+    [
+     "Which president made the speech called the Gettysburg Address?",
+     "Who was the sixteenth president?"
+    ],
+    [
+     "Name the Union leader during the Civil War.",
+     "Who spoke at Gettysburg in a famous address?"
+    ],
+    [
+     "Which president came 16th?",
+     "The Gettysburg Address was a speech by whom?"
+    ],
+    [
+     "Who was the Union's president in the Civil War?",
+     "Name the president who gave the Gettysburg Address."
+    ],
+    [
+     "Which president led the North in the Civil War?",
+     "Who was the 16th person to be US president?"
+    ],
+    [
+     "Name the president famous for a speech at Gettysburg.",
+     "Which leader headed the Union in the Civil War?"
+    ],
+    [
+     "The 16th US president was who?",
+     "Who gave a short, famous speech at Gettysburg?"
+    ]
+   ]
+  },
+  {
+   "id": "american_civil_war",
+   "term": "American Civil War",
+   "forms": [
+    "American Civil War",
+    "Civil War",
+    "War Between the States"
+   ],
+   "rivals": [
+    "American Revolution",
+    "Reconstruction",
+    "Great Depression"
+   ],
+   "meaning": "What war lasted from 1861 to 1865?",
+   "statements": [
+    "What war lasted from 1861 to 1865?",
+    "In which war did the Union fight the Confederacy?",
+    "Which war had slavery as its central cause?"
+   ],
+   "teach": [
+    [
+     "What war lasted from 1861 to 1865?",
+     "Which American war went from 1861 until 1865?",
+     "Name the war that ran from 1861 to 1865."
+    ],
+    [
+     "In which war did the Union fight the Confederacy?",
+     "The Union and the Confederacy fought in what war?",
+     "Name the war between the Union and the Confederacy."
+    ],
+    [
+     "Which war had slavery as its central cause?",
+     "Slavery was the main cause of what American war?",
+     "Name the war that slavery mainly caused."
+    ]
+   ],
+   "lessons": [
+    [
+     "General Grant and General Lee led armies against each other in which war?",
+     "What war was fought between the Union and the Confederacy?",
+     "Which war split the United States in two?"
+    ],
+    [
+     "Abraham Lincoln was president during which war?",
+     "Soldiers in blue fought soldiers in gray in which war?",
+     "A class learns about the Battle of Gettysburg. Which war was it part of?"
+    ],
+    [
+     "Which war began at Fort Sumter in 1861?",
+     "Which war ended slavery in the United States?",
+     "Which American war had the most American deaths?"
+    ],
+    [
+     "The Revolution was against Britain. What war was North against South?",
+     "Reconstruction came after it. What war was it?",
+     "The Great Depression was hard times. Which 1860s war divided the nation?"
+    ]
+   ],
+   "practice": [
+    "What war did the North and South fight from 1861 to 1865?",
+    "Which war was fought mostly over slavery?"
+   ],
+   "sealed": [
+    [
+     "Which war began in 1861?",
+     "What war did the Confederacy fight against the Union?"
+    ],
+    [
+     "Name the war that ended in 1865.",
+     "Slavery was at the heart of which war?"
+    ],
+    [
+     "What war split the Union and the Confederacy?",
+     "Which war lasted four years, from 1861 to 1865?"
+    ],
+    [
+     "Name the war mainly caused by slavery.",
+     "The Confederacy fought in what war?"
+    ],
+    [
+     "Which war happened between 1861 and 1865?",
+     "What war did the Union win against the Confederacy?"
+    ],
+    [
+     "Name the American war fought over slavery.",
+     "In what war were the Union and Confederacy enemies?"
+    ],
+    [
+     "What war was going on in 1863?",
+     "Which war had slavery as its main cause?"
+    ],
+    [
+     "Name the war where the Union faced the Confederacy.",
+     "Which war came to an end in 1865?"
+    ],
+    [
+     "What war did Americans fight against each other from 1861 to 1865?",
+     "Slavery was the central reason for what war?"
+    ]
+   ]
+  },
+  {
+   "id": "emancipation_proclamation",
+   "term": "Emancipation Proclamation",
+   "forms": [
+    "Emancipation Proclamation",
+    "Proclamation"
+   ],
+   "rivals": [
+    "Declaration of Independence",
+    "Gettysburg Address",
+    "Reconstruction"
+   ],
+   "meaning": "What order did Lincoln issue during the Civil War?",
+   "statements": [
+    "What order did Lincoln issue during the Civil War?",
+    "Which order started to count on January 1, 1863?",
+    "Which order declared enslaved people free in areas still rebelling?"
+   ],
+   "teach": [
+    [
+     "What order did Lincoln issue during the Civil War?",
+     "Which order did President Lincoln give during the Civil War?",
+     "Name the order Lincoln issued in the Civil War."
+    ],
+    [
+     "Which order started to count on January 1, 1863?",
+     "What order went into effect on New Year's Day, 1863?",
+     "Name the order that started on January 1, 1863."
+    ],
+    [
+     "Which order declared enslaved people free in areas still rebelling?",
+     "What order said enslaved people in rebel areas were free?",
+     "Name the order that freed enslaved people in areas in rebellion."
+    ]
+   ],
+   "lessons": [
+    [
+     "What order did Lincoln sign to free enslaved people in the South?",
+     "What 1863 paper said enslaved people in the rebel states were free?",
+     "What famous order by Abraham Lincoln began freeing enslaved people?"
+    ],
+    [
+     "On January 1, 1863, a Lincoln order said people held in slavery in the Confederacy were free. What was it?",
+     "A class reads about the Lincoln order that turned the war into a fight for freedom. What was it?",
+     "Which Lincoln order let Black soldiers join the Union army?"
+    ],
+    [
+     "Which document made ending slavery a goal of the Civil War?",
+     "Which wartime order by the 16th president dealt with freedom from slavery?",
+     "What order is Lincoln most remembered for about slavery?"
+    ],
+    [
+     "The Gettysburg Address was a speech. What was Lincoln's 1863 freedom order?",
+     "The Declaration freed the colonies. What freed people in the Confederate states?",
+     "The 13th Amendment ended slavery everywhere. What earlier Lincoln order freed people in the rebel states?"
+    ]
+   ],
+   "practice": [
+    "What order from Lincoln declared enslaved people free?",
+    "Which order began on January 1, 1863?"
+   ],
+   "sealed": [
+    [
+     "What famous order did Lincoln sign to free enslaved people?",
+     "Which order started in January 1863?"
+    ],
+    [
+     "Name the order that declared enslaved people in rebel states free.",
+     "What did Lincoln issue during the war to free enslaved people?"
+    ],
+    [
+     "Which order became law on the first day of 1863?",
+     "What order freed enslaved people in areas still fighting the Union?"
+    ],
+    [
+     "Name Lincoln's order that declared freedom for enslaved people.",
+     "What order took effect in 1863?"
+    ],
+    [
+     "Which order said enslaved people in rebelling areas were free?",
+     "Name the order Lincoln gave in 1863."
+    ],
+    [
+     "What order did Lincoln issue to free people in rebel areas?",
+     "Which order went into effect January 1, 1863?"
+    ],
+    [
+     "Name the order that freed enslaved people where rebellion went on.",
+     "Lincoln issued what order during the Civil War?"
+    ],
+    [
+     "What order began on New Year's Day in 1863?",
+     "Which of Lincoln's orders freed enslaved people in the rebel South?"
+    ],
+    [
+     "Name the 1863 order that declared enslaved people free.",
+     "What order is Lincoln famous for issuing in the Civil War?"
+    ]
+   ]
+  },
+  {
+   "id": "reconstruction",
+   "term": "Reconstruction",
+   "forms": [
+    "Reconstruction",
+    "Reconstruction era"
+   ],
+   "rivals": [
+    "American Civil War",
+    "Emancipation Proclamation",
+    "New Deal"
+   ],
+   "meaning": "What period came right after the Civil War?",
+   "statements": [
+    "What period came right after the Civil War?",
+    "In which period did Southern states get their full places in Congress back?",
+    "In which period did new amendments expand rights for formerly enslaved people?"
+   ],
+   "teach": [
+    [
+     "What period came right after the Civil War?",
+     "Which time period followed the American Civil War?",
+     "Name the period after the Civil War."
+    ],
+    [
+     "In which period did Southern states get their full places in Congress back?",
+     "Southern states rejoined Congress fully in what period?",
+     "Name the period when Southern states came back to Congress."
+    ],
+    [
+     "In which period did new amendments expand rights for formerly enslaved people?",
+     "New amendments gave more rights to formerly enslaved people in what period?",
+     "Name the period when new amendments added rights for freed people."
+    ]
+   ],
+   "lessons": [
+    [
+     "What was the time of rebuilding the South after the Civil War?",
+     "What period from 1865 to 1877 brought the Southern states back into the Union?",
+     "What was the era right after the Civil War called?"
+    ],
+    [
+     "After the war, towns, roads and farms in the South were rebuilt. What was that time called?",
+     "A class learns about rebuilding the country after North and South stopped fighting. What period is that?",
+     "Freed people first voted and went to new schools in which time after the Civil War?"
+    ],
+    [
+     "The 13th, 14th and 15th Amendments came during which period?",
+     "Which era after the Civil War ended in 1877?",
+     "Which time tried to rebuild the nation and protect freed people?"
+    ],
+    [
+     "The Civil War was the fighting. What was the rebuilding after it?",
+     "The Great Depression was hard times in the 1930s. What was the 1865 to 1877 rebuilding time?",
+     "The Emancipation Proclamation was an order. What was the period after the war?"
+    ]
+   ],
+   "practice": [
+    "What period rebuilt the nation after the Civil War?",
+    "In which period did freed people gain rights from new amendments?"
+   ],
+   "sealed": [
+    [
+     "Which period began when the Civil War ended?",
+     "Name the time when Southern states got back their full seats in Congress."
+    ],
+    [
+     "What period brought new amendments for formerly enslaved people?",
+     "Which period came after 1865, following the war?"
+    ],
+    [
+     "Name the period that followed the Civil War.",
+     "When did Southern states rejoin Congress? Name the period."
+    ],
+    [
+     "Which period added amendments that expanded rights?",
+     "What era came after the Civil War ended?"
+    ],
+    [
+     "Name the era when Southern states returned to Congress.",
+     "In what period did formerly enslaved people get new rights?"
+    ],
+    [
+     "What period of rebuilding came after the Civil War?",
+     "Which era gave new rights to freed people through amendments?"
+    ],
+    [
+     "Name the period when the South went back to Congress.",
+     "What time came after the Union won the war?"
+    ],
+    [
+     "Which era followed the war between the Union and the Confederacy?",
+     "New amendments expanded rights in which period?"
+    ],
+    [
+     "Name the period of new amendments after the Civil War.",
+     "In which era did Southern states take full roles in Congress again?"
+    ]
+   ]
+  },
+  {
+   "id": "great_depression",
+   "term": "Great Depression",
+   "forms": [
+    "Great Depression",
+    "Depression"
+   ],
+   "rivals": [
+    "New Deal",
+    "Reconstruction",
+    "American Civil War"
+   ],
+   "meaning": "What deep economic slump hurt the whole country?",
+   "statements": [
+    "What deep economic slump hurt the whole country?",
+    "What slump started in the United States in 1929?",
+    "During what did many Americans lose their jobs and savings?"
+   ],
+   "teach": [
+    [
+     "What deep economic slump hurt the whole country?",
+     "Which very bad slump in the economy do we study in history?",
+     "Name the deep slump in the economy."
+    ],
+    [
+     "What slump started in the United States in 1929?",
+     "Which economic slump started in 1929?",
+     "Name the slump that began in 1929."
+    ],
+    [
+     "During what did many Americans lose their jobs and savings?",
+     "Many people lost jobs and savings in which hard time?",
+     "Name the hard time when many Americans lost their jobs."
+    ]
+   ],
+   "lessons": [
+    [
+     "What was the time of very hard times and few jobs in the 1930s?",
+     "What period started after the stock market crash of 1929?",
+     "What was the worst money crisis in US history?"
+    ],
+    [
+     "Many families waited in bread lines for food in the 1930s. What was that time called?",
+     "Grandma's parents lost their jobs and their farm in the 1930s. What hard time was it?",
+     "Dust storms and lost jobs hit America in the 1930s. What period was it?"
+    ],
+    [
+     "Which hard time did the New Deal try to fix?",
+     "Banks closed and many people lost their savings in which period?",
+     "Which hard time ended around when World War II began?"
+    ],
+    [
+     "The New Deal was the plan. What hard time was it for?",
+     "Reconstruction was after the Civil War. What hard time came in the 1930s?",
+     "The stock market crash was one day in 1929. What long hard time followed?"
+    ]
+   ],
+   "practice": [
+    "What hard time in the economy started in 1929?",
+    "During which slump did lots of Americans lose their money?"
+   ],
+   "sealed": [
+    [
+     "What hard times began in the year 1929?",
+     "Name the slump when many Americans lost their savings."
+    ],
+    [
+     "What deep slump hit the economy starting in 1929?",
+     "Many Americans lost their jobs during what?"
+    ],
+    [
+     "Name the deep economic slump that started in the United States.",
+     "In which hard time did people lose their savings?"
+    ],
+    [
+     "What economic crisis started in 1929?",
+     "During which slump were many Americans out of work?"
+    ],
+    [
+     "Name the hard time that began in 1929.",
+     "Which slump took away many people's jobs and savings?"
+    ],
+    [
+     "What was the deep slump in the 1930s called?",
+     "Which hard time made many Americans lose their jobs?"
+    ],
+    [
+     "Name the economic slump that hit the United States in 1929.",
+     "Savings and jobs were lost by many during what?"
+    ],
+    [
+     "What deep economic slump came before the New Deal?",
+     "In what slump did many Americans lose their savings?"
+    ],
+    [
+     "Name the worst economic slump in US history.",
+     "What started in 1929 and cost many people their jobs?"
+    ]
+   ]
+  },
+  {
+   "id": "new_deal",
+   "term": "New Deal",
+   "forms": [
+    "New Deal"
+   ],
+   "rivals": [
+    "Great Depression",
+    "Reconstruction",
+    "Louisiana Purchase"
+   ],
+   "meaning": "What did Franklin Roosevelt start in 1933?",
+   "statements": [
+    "What did Franklin Roosevelt start in 1933?",
+    "Which set of programs gave jobs to many people?",
+    "Under which programs did Social Security start?"
+   ],
+   "teach": [
+    [
+     "What did Franklin Roosevelt start in 1933?",
+     "In 1933, Franklin Roosevelt began which set of programs?",
+     "Name the programs Franklin Roosevelt started in 1933."
+    ],
+    [
+     "Which set of programs gave jobs to many people?",
+     "Many people got work from what set of programs?",
+     "Name the programs that put many people to work."
+    ],
+    [
+     "Under which programs did Social Security start?",
+     "Social Security first came from what set of programs?",
+     "Name the programs that started Social Security."
+    ]
+   ],
+   "lessons": [
+    [
+     "What were President Franklin Roosevelt's programs to fix the Great Depression?",
+     "What plan made jobs building roads, dams and parks in the 1930s?",
+     "What was FDR's set of programs to help people in the 1930s?"
+    ],
+    [
+     "Young men planted trees in the 1930s through a government job program. It was part of what plan?",
+     "Social Security started in 1935 as part of what plan?",
+     "A great-grandpa got a job building a bridge with government help in the 1930s. What plan made that job?"
+    ],
+    [
+     "Which plan created the CCC and the WPA?",
+     "Which plan did Roosevelt promise to the American people in 1932?",
+     "Which programs tried to bring relief, recovery and reform?"
+    ],
+    [
+     "The Great Depression was the problem. What was Roosevelt's answer?",
+     "The Marshall Plan helped Europe. What 1930s plan helped Americans?",
+     "Reconstruction rebuilt the South. What programs helped America out of the 1930s hard times?"
+    ]
+   ],
+   "practice": [
+    "What programs did Franklin Roosevelt create to help people find work?",
+    "Which programs gave us Social Security?"
+   ],
+   "sealed": [
+    [
+     "What did Franklin Roosevelt begin in 1933 to help the country?",
+     "Which programs started Social Security?"
+    ],
+    [
+     "Name Franklin Roosevelt's set of programs.",
+     "What set of programs gave jobs to many Americans?"
+    ],
+    [
+     "Which 1933 programs were started by Franklin Roosevelt?",
+     "Social Security started as part of what?"
+    ],
+    [
+     "What programs put many people back to work?",
+     "Name the programs that began in 1933."
+    ],
+    [
+     "Franklin Roosevelt started what in 1933?",
+     "Which programs created Social Security?"
+    ],
+    [
+     "Name the programs that gave work to many people.",
+     "What set of programs did Franklin Roosevelt begin?"
+    ],
+    [
+     "What programs began Social Security?",
+     "Which set of programs started in 1933?"
+    ],
+    [
+     "Name the programs that brought Social Security.",
+     "What did Franklin Roosevelt create to give people work?"
+    ],
+    [
+     "Which programs from 1933 helped people get jobs?",
+     "Under what programs did Social Security begin?"
+    ]
+   ]
+  },
+  {
+   "id": "rosa_parks",
+   "term": "Rosa Parks",
+   "forms": [
+    "Rosa Parks",
+    "Parks",
+    "Rosa"
+   ],
+   "rivals": [
+    "Harriet Tubman",
+    "Martin Luther King Jr.",
+    "Abraham Lincoln"
+   ],
+   "meaning": "Who challenged unfair rules about bus seats?",
+   "statements": [
+    "Who challenged unfair rules about bus seats?",
+    "Which woman was taken to jail in Montgomery in 1955?",
+    "Which woman's arrest got a bus boycott going?"
+   ],
+   "teach": [
+    [
+     "Who challenged unfair rules about bus seats?",
+     "Which woman stood up to unfair bus seating rules?",
+     "Name the woman who fought unfair rules about where to sit on buses."
+    ],
+    [
+     "Which woman was taken to jail in Montgomery in 1955?",
+     "In 1955, police in Montgomery arrested which woman?",
+     "Name the woman arrested in Montgomery in 1955."
+    ],
+    [
+     "Which woman's arrest got a bus boycott going?",
+     "A bus boycott began after which woman's arrest?",
+     "Name the woman whose arrest led to a bus boycott."
+    ]
+   ],
+   "lessons": [
+    [
+     "Who refused to give up her bus seat in Montgomery in 1955?",
+     "Which woman's bus protest started the Montgomery Bus Boycott?",
+     "Who is called the first lady of civil rights?"
+    ],
+    [
+     "A class reads about a woman who stayed seated on a bus when told to move. Who was she?",
+     "A seamstress would not stand up and give her seat away on a bus in Alabama. Who was she?",
+     "Who was arrested for not giving up her bus seat?"
+    ],
+    [
+     "Which woman from Alabama helped end bus segregation by staying seated?",
+     "Whose arrest led Black riders to stop using Montgomery buses for over a year?",
+     "Who quietly said no on a city bus in 1955?"
+    ],
+    [
+     "Martin Luther King Jr. gave speeches. Who stayed in her bus seat?",
+     "Harriet Tubman led people north. Who protested on a bus in Montgomery?",
+     "The boycott was the protest. Who sat still on the bus to start it?"
+    ]
+   ],
+   "practice": [
+    "Who would not follow unfair seating rules on a bus?",
+    "Which woman's arrest sparked a bus boycott?"
+   ],
+   "sealed": [
+    [
+     "Who refused an unfair bus seating rule in Montgomery?",
+     "Which woman's arrest led people to stop riding buses?"
+    ],
+    [
+     "Name the woman arrested in 1955 for her bus seat.",
+     "Who challenged the unfair seating rules on buses?"
+    ],
+    [
+     "Which woman's arrest in Montgomery started a boycott?",
+     "Who stood up to unfair rules about bus seats?"
+    ],
+    [
+     "Name the woman who was jailed in Montgomery in 1955.",
+     "Whose arrest helped begin a boycott of buses?"
+    ],
+    [
+     "Who broke an unfair bus rule in 1955?",
+     "Name the woman linked to the Montgomery bus boycott."
+    ],
+    [
+     "Which woman was arrested in Montgomery?",
+     "Who pushed back on unfair seating rules on a bus?"
+    ],
+    [
+     "Name the woman whose arrest sparked the bus boycott.",
+     "Who took a stand against unfair bus seating?"
+    ],
+    [
+     "Which woman did police arrest in 1955 in Montgomery?",
+     "Who helped start a bus boycott by being arrested?"
+    ],
+    [
+     "Name the woman who challenged where people had to sit on buses.",
+     "A boycott of buses followed whose arrest?"
+    ]
+   ]
+  },
+  {
+   "id": "martin_luther_king_jr",
+   "term": "Martin Luther King Jr.",
+   "forms": [
+    "Martin Luther King Jr.",
+    "Martin Luther King",
+    "Dr. King",
+    "King",
+    "MLK"
+   ],
+   "rivals": [
+    "Rosa Parks",
+    "Abraham Lincoln",
+    "Harriet Tubman"
+   ],
+   "meaning": "Who led peaceful protests for civil rights?",
+   "statements": [
+    "Who led peaceful protests for civil rights?",
+    "Whose famous speech was called I Have a Dream?",
+    "Which civil rights leader received the Nobel Peace Prize in 1964?"
+   ],
+   "teach": [
+    [
+     "Who led peaceful protests for civil rights?",
+     "Which leader guided peaceful civil rights protests?",
+     "Name the leader of peaceful civil rights protests."
+    ],
+    [
+     "Whose famous speech was called I Have a Dream?",
+     "The I Have a Dream speech was given by whom?",
+     "Name the leader who spoke the words I Have a Dream."
+    ],
+    [
+     "Which civil rights leader received the Nobel Peace Prize in 1964?",
+     "In 1964, the Nobel Peace Prize went to which civil rights leader?",
+     "Name the civil rights leader given the 1964 Nobel Peace Prize."
+    ]
+   ],
+   "lessons": [
+    [
+     "Who gave the 'I Have a Dream' speech?",
+     "Which pastor led peaceful marches for civil rights in the 1960s?",
+     "Who won the Nobel Peace Prize in 1964 for peaceful civil rights work?"
+    ],
+    [
+     "We have a holiday in January for which civil rights leader?",
+     "A class reads a speech about children being judged by their character, not skin color. Who gave it?",
+     "Who spoke last and most famously at the 1963 March on Washington?"
+    ],
+    [
+     "Which leader taught nonviolence, like Gandhi, in the US?",
+     "Who led the Montgomery Bus Boycott as a young minister?",
+     "Who wrote the Letter from Birmingham Jail?"
+    ],
+    [
+     "Rosa Parks stayed in her seat. Which pastor shared a dream at the Lincoln Memorial?",
+     "Abraham Lincoln signed a freedom order. Which pastor led the 1960s civil rights marches?",
+     "Harriet Tubman led people out of slavery. Who led peaceful marches for equal rights?"
+    ]
+   ],
+   "practice": [
+    "Which civil rights leader is famous for the I Have a Dream speech?",
+    "Who led marches for civil rights without violence?"
+   ],
+   "sealed": [
+    [
+     "Who led civil rights marches that were peaceful?",
+     "Which leader got the Nobel Peace Prize in 1964?"
+    ],
+    [
+     "Name the man who gave the speech I Have a Dream.",
+     "Who was a peaceful leader of civil rights protests?"
+    ],
+    [
+     "The 1964 Nobel Peace Prize was won by which civil rights leader?",
+     "Who led protests for civil rights without fighting?"
+    ],
+    [
+     "Name the speaker of I Have a Dream.",
+     "Which civil rights leader earned the Nobel Peace Prize?"
+    ],
+    [
+     "Who is known for leading peaceful civil rights protests?",
+     "I Have a Dream was a speech by whom?"
+    ],
+    [
+     "Name the civil rights leader who won a Nobel Peace Prize in 1964.",
+     "Who gave a famous speech about a dream?"
+    ],
+    [
+     "Which leader marched peacefully for civil rights?",
+     "Who gave the famous I Have a Dream speech in Washington?"
+    ],
+    [
+     "Name the leader honored with the Nobel Peace Prize in 1964.",
+     "Who led peaceful protests to win civil rights?"
+    ],
+    [
+     "Which civil rights leader said I Have a Dream?",
+     "Who led nonviolent civil rights protests?"
+    ]
+   ]
+  }
+ ]
+}

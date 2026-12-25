@@ -1,0 +1,8 @@
+# your own settings and secrets
+.env
+# the data folder: models, lessons, saved keys
+art-data/
+# Python
+.venv/
+__pycache__/
+*.pyc

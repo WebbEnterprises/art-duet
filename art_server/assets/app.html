@@ -1,0 +1,307 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Crow · ART</title><link rel="icon" href="__BASE__/crow.svg">
+<style>
+:root{color-scheme:dark light;--bg:#0f1216;--card:#171b21;--card2:#1d232b;--line:#2a313b;--text:#e8ecf1;--muted:#9aa4b2;--accent:#f2c14e;--accent2:#5b8cc9;--good:#4cc38a;--bad:#ff7b72;--warn:#e3b341}
+@media (prefers-color-scheme:light){:root{--bg:#f4f5f7;--card:#fff;--card2:#f7f8fa;--line:#dde1e6;--text:#14171c;--muted:#5b6472;--accent:#b07d10;--accent2:#2f63a3;--good:#1a7f4b;--bad:#c2372f;--warn:#9a6a00}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:15px/1.5 system-ui,-apple-system,Segoe UI,sans-serif}
+header{display:flex;align-items:center;gap:12px;padding:14px 20px;border-bottom:1px solid var(--line);position:sticky;top:0;background:var(--bg);z-index:5}
+header img{width:40px;height:40px}header h1{font-size:18px;margin:0}header small{color:var(--muted);display:block;font-size:12px}
+nav{margin-left:auto;display:flex;gap:4px;flex-wrap:wrap}nav button{background:none;border:1px solid transparent;color:var(--muted);padding:7px 12px;border-radius:9px;cursor:pointer;font-size:14px}
+nav button.on{color:var(--text);border-color:var(--line);background:var(--card)}
+main{max-width:1060px;margin:0 auto;padding:20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;margin-bottom:16px}
+.card h2{font-size:16px;margin:0 0 12px}.card h3{font-size:14px;margin:16px 0 8px;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.row{display:flex;gap:12px;flex-wrap:wrap;align-items:center}.grow{flex:1;min-width:200px}
+label.f{display:block;font-size:13px;color:var(--muted);margin:10px 0 4px}
+input,select,textarea{width:100%;padding:9px 10px;border-radius:9px;border:1px solid var(--line);background:var(--card2);color:var(--text);font:inherit}
+textarea{min-height:90px;font-family:ui-monospace,Menlo,monospace;font-size:13px}
+button.b{padding:9px 16px;border-radius:10px;border:1px solid var(--line);background:var(--card2);color:var(--text);cursor:pointer;font:inherit}
+button.p{background:var(--accent);border-color:var(--accent);color:#111;font-weight:600}button.d{color:var(--bad)}
+button:disabled{opacity:.5;cursor:default}
+.muted{color:var(--muted)}.small{font-size:13px}.good{color:var(--good)}.bad{color:var(--bad)}.warn{color:var(--warn)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:4px 18px}
+.set{display:flex;align-items:flex-end;gap:6px}.set>div{flex:1}
+.i{display:inline-grid;place-items:center;width:18px;height:18px;border-radius:50%;border:1px solid var(--muted);color:var(--muted);font-size:11px;font-weight:700;cursor:pointer;margin-left:5px;user-select:none;vertical-align:1px;background:none;padding:0}
+.i:hover,.i:focus{border-color:var(--accent);color:var(--accent)}
+.pop{position:fixed;z-index:50;max-width:340px;background:var(--card);border:1px solid var(--accent);border-radius:12px;padding:14px;box-shadow:0 10px 30px rgba(0,0,0,.35);font-size:14px}
+.pop b{display:block;margin-bottom:4px}.pop .ex{margin-top:8px;padding:8px 10px;border-radius:8px;background:var(--card2);font-size:13px;white-space:pre-line}
+.est{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin-top:12px}
+.est div{background:var(--card2);border-radius:10px;padding:10px}.est b{display:block;font-size:20px}.est span{font-size:12px;color:var(--muted)}
+table{width:100%;border-collapse:collapse;font-size:14px}th,td{text-align:left;padding:7px 8px;border-bottom:1px solid var(--line)}th{color:var(--muted);font-weight:500;font-size:12px}
+.pill{display:inline-block;padding:2px 9px;border-radius:99px;font-size:12px;border:1px solid var(--line)}
+.pill.running{color:var(--accent);border-color:var(--accent)}.pill.done{color:var(--good);border-color:var(--good)}.pill.failed,.pill.stopped{color:var(--bad);border-color:var(--bad)}.pill.review,.pill.paused{color:var(--warn);border-color:var(--warn)}
+.bar{height:8px;background:var(--card2);border-radius:99px;overflow:hidden;min-width:80px}.bar i{display:block;height:100%;background:var(--accent2)}
+.bar i.ok{background:var(--good)}
+pre.log{max-height:340px;overflow:auto;background:var(--card2);padding:12px;border-radius:10px;font-size:12px;white-space:pre-wrap}
+.list>div{display:flex;gap:10px;align-items:center;padding:9px 0;border-bottom:1px solid var(--line)}.list>div:last-child{border:0}
+.chk{display:flex;gap:8px;align-items:center;margin:6px 0}.chk input{width:auto}
+details summary{cursor:pointer;color:var(--muted);margin:8px 0}
+.empty{color:var(--muted);padding:20px;text-align:center}
+.cc{border:1px solid var(--line);border-radius:12px;padding:12px;margin:10px 0;background:var(--card2)}.cc.approved{border-color:var(--good)}.cc.rejected{opacity:.55}
+.q{font-size:12px;color:var(--muted);margin-left:14px}.kc{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;align-items:center}.kc img,.kc .dot{width:34px;height:34px;border-radius:50%}.ar{display:grid;grid-template-columns:1fr 1.1fr 1.6fr auto;gap:8px;align-items:center;margin:6px 0}@media (max-width:640px){.ar{grid-template-columns:1fr 1fr}}.ag{display:grid;grid-template-columns:1.1fr 1.1fr 1.3fr 1.5fr auto;gap:8px;align-items:center;margin:6px 0}@media (max-width:640px){.ag{grid-template-columns:1fr 1fr}}
+.toast{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:var(--card);border:1px solid var(--line);padding:10px 16px;border-radius:10px;z-index:60}
+@media (max-width:640px){header{flex-wrap:wrap}nav{margin-left:0;width:100%}main{padding:12px}}
+</style></head><body>
+<header><a href="__BASE__/" style="display:contents"><img src="__BASE__/crow.svg" alt=""></a><div><h1>The Crow</h1><small>ART · Activation rehabilitation training</small></div>
+<nav><button data-t="runs" class="on">Runs</button><button data-t="new">New run</button><button data-t="models">Models</button><button data-t="files">From files</button><button data-t="keys">Keys</button><button data-t="agents">Agents</button><button data-t="data">Training data</button>__TRAINER_LINKS__
+<form method="post" action="__BASE__/logout" style="margin:0"><button>Sign out</button></form></nav></header>
+<main id="main"></main>
+<footer id="crow-version" style="text-align:center;opacity:.6;font-size:12px;padding:18px 0">The Crow v1.0</footer>
+<script>
+const B="__BASE__";let INFO=null,tab="runs",timer=null,openRun=null;
+const $=(s,e=document)=>e.querySelector(s),h=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[c]);
+async function api(p,o={}){const r=await fetch(B+p,{headers:o.body&&!(o.body instanceof FormData)?{"content-type":"application/json"}:{},...o});
+ if(r.status==401){location=B+"/login";return}const t=await r.text();let j;try{j=JSON.parse(t)}catch{j=t}
+ if(!r.ok)throw new Error(j&&j.detail?j.detail:("Error "+r.status));return j}
+function toast(m){const d=document.createElement("div");d.className="toast";d.textContent=m;document.body.appendChild(d);setTimeout(()=>d.remove(),3500)}
+function info(k){const x=INFO.help[k];return x?`<button type="button" class="i" data-help="${k}" aria-label="What is ${h(x.label)}?">i</button>`:""}
+document.addEventListener("click",e=>{const b=e.target.closest("[data-help]");document.querySelectorAll(".pop").forEach(p=>p.remove());if(!b)return;
+ const x=INFO.help[b.dataset.help],p=document.createElement("div");p.className="pop";p.innerHTML=`<b>${h(x.label)}</b>${h(x.text)}${x.example?`<div class="ex">${h(x.example)}</div>`:""}`;
+ document.body.appendChild(p);const r=b.getBoundingClientRect();p.style.left=Math.max(8,Math.min(innerWidth-p.offsetWidth-8,r.left-20))+"px";
+ p.style.top=(r.bottom+p.offsetHeight+12<innerHeight?r.bottom+8:Math.max(8,r.top-p.offsetHeight-8))+"px";e.stopPropagation()});
+document.querySelectorAll("nav button[data-t]").forEach(b=>b.onclick=()=>show(b.dataset.t));
+function show(t,arg){tab=t;clearInterval(timer);document.querySelectorAll("nav button[data-t]").forEach(b=>b.classList.toggle("on",b.dataset.t==t||(t=="run"&&b.dataset.t=="runs")));
+ ({runs:Runs,new:NewRun,models:Models,data:Data,run:Run,files:Files,fset:FSet,keys:Keys,agents:Agents})[t](arg)}
+const pct=(a)=>a&&a[1]?Math.round(100*a[0]/a[1]):null;
+const sc=a=>a?`${a[0]}/${a[1]}${a[1]?` <span class="muted">(${pct(a)}%)</span>`:""}`:"–";
+
+// ---------- runs ----------
+async function Runs(){const L=await api("/api/runs");$("#main").innerHTML=`<div class="card"><div class="row"><h2 class="grow" style="margin:0">Runs</h2><button class="b p" onclick="show('new')">New run</button></div>
+ ${L.length?`<table><tr><th>Run</th><th>State</th><th>Where it is</th><th></th></tr>${L.map(r=>`<tr><td><a href="#" onclick="show('run','${r.id}');return false">${h(r.name)}</a><div class="muted small">${h(r.id)}</div></td>
+ <td><span class="pill ${h(r.status.state)}">${h(r.status.state)}</span></td><td class="small">${r.status.chapter?`Chapter ${r.status.chapter}${r.status.round?`, round ${r.status.round}`:""}: `:""}${h(r.status.phase||"")}</td>
+ <td><button class="b" onclick="show('run','${r.id}')">Open</button></td></tr>`).join("")}</table>`:`<div class="empty">No runs yet. Add a model, add training data or type a topic, and press Run.</div>`}</div>`;
+ timer=setInterval(()=>tab=="runs"&&Runs(),8000)}
+
+async function Run(id){openRun=id;let R;try{R=await api("/api/runs/"+id)}catch(e){$("#main").innerHTML=`<div class="card bad">${h(e.message)}</div>`;return}
+ const st=R.status||{},S=R.settings||{},thr=S.pass_threshold||90;
+ const rows=R.chapters.flatMap(c=>[`<tr><td colspan="5"><b>Chapter ${c.chapter}: ${h(c.title)}</b> <span class="muted small">old score ${sc(c.old_score)}${c.status?` · ${h(c.status)}`:""}</span></td></tr>`,
+   ...c.rounds.map(x=>{const f=pct(x.fresh);return `<tr><td>Round ${x.round}</td><td>${sc(x.fresh)}<div class="bar"><i class="${f>=thr?"ok":""}" style="width:${f||0}%"></i></div></td><td>${sc(x.taught)}</td><td>${sc(x.protected)}</td><td class="small muted">${Math.round((x.secs_round||0)/6)/10} min${x.credited?` · ${x.credited} by meaning`:""}${x.overseer?` · overseer: ${h(x.overseer.join("; "))}`:""}</td></tr>`})]).join("");
+ const use=R.usage||{},cost=Object.values(use).reduce((a,u)=>a+(u.dollars||0),0),M=R.metrics||{};
+ const can=["paused","stopped","failed","review"].includes(st.state);
+ $("#main").innerHTML=`<div class="card"><div class="row"><div class="grow"><h2 style="margin:0">${h(R.run.name)}</h2><div class="muted small">${h(R.run.id)} · model ${h((R.run.model||"").split("/").pop())}${R.run.topic?` · topic: ${h(R.run.topic)}`:""}</div></div>
+  <span class="pill ${h(st.state)}">${h(st.state)}</span></div>
+  <p>${st.chapter?`Chapter ${st.chapter} of ${st.chapters}${st.round?`, round ${st.round}`:""}: `:""}${h(st.phase||"")}</p>
+  <div class="row">${st.state=="running"||st.state=="queued"?`<button class="b" onclick="act('pause')">Pause after this step</button><button class="b d" onclick="act('stop')">Stop</button>`:""}
+  ${st.state=="review"?`<button class="b p" onclick="act('approve')">Approve and run</button>`:""}${can&&st.state!="review"?`<button class="b p" onclick="act('resume')">Resume</button>`:""}
+  <button class="b" onclick="location=B+'/api/runs/${id}/download/results'">Download results</button>
+  ${R.has_model?`<button class="b" onclick="location=B+'/api/runs/${id}/download/model'">Download taught model</button>`:""}
+  ${R.ggufs.map(g=>`<button class="b" onclick="location=B+'/api/runs/${id}/download/${g}'">Download ${h(g)}</button>`).join("")}
+  ${st.state!="running"?`<button class="b d" onclick="delRun()">Delete</button>`:""}</div></div>
+  ${st.state=="review"?`<div class="card" id="rev"><h2>Review the chapters before teaching</h2><div class="muted small">Edit anything, save, then press Approve and run.</div><div id="revbody">Loading…</div></div>`:""}
+  <div class="card"><h2>Rounds</h2>${rows?`<table><tr><th></th><th>New questions (pass at ${thr}%)</th><th>Taught wordings</th><th>Protected answers kept</th><th></th></tr>${rows}</table>`:`<div class="empty">Scores show here after the first round.</div>`}</div>
+  <div class="card"><h2>Cost and machine time</h2><div class="est"><div><b>${M.cpu_hours!=null?M.cpu_hours.toFixed(2):"–"}</b><span>CPU hours</span></div><div><b>${M.wall_hours!=null?M.wall_hours.toFixed(2):"–"}</b><span>hours running</span></div>
+   <div><b>${M.model?M.model.billions+"B":"–"}</b><span>model size</span></div><div><b>$${cost.toFixed(2)}</b><span>API spend so far</span></div></div>
+   ${Object.keys(use).length?`<table style="margin-top:12px"><tr><th>Role</th><th>Model</th><th>Calls</th><th>Tokens in / out</th><th>Cost</th></tr>${Object.entries(use).map(([k,u])=>`<tr><td>${roleName(k)}</td><td>${h(u.model)}</td><td>${u.calls}</td><td>${u.input_tokens.toLocaleString()} / ${u.output_tokens.toLocaleString()}</td><td>$${(u.dollars||0).toFixed(2)}</td></tr>`).join("")}</table>`:""}</div>
+  <div class="card"><h2>Log</h2><pre class="log" id="log">${h(R.log)}</pre></div>
+  <div class="card"><details><summary>Settings used</summary><pre class="log">${h(JSON.stringify(S,null,1))}</pre></details></div>`;
+ const lg=$("#log");lg.scrollTop=lg.scrollHeight;if(st.state=="review")loadReview(id);
+ if(["running","queued"].includes(st.state))timer=setInterval(()=>tab=="run"&&openRun==id&&Run(id),6000)}
+async function act(a){try{await api(`/api/runs/${openRun}/${a}`,{method:"POST"});toast({pause:"It will pause after the current step.",stop:"Stopping after the current step.",resume:"Back in the queue.",approve:"Approved; teaching starts."}[a]);setTimeout(()=>Run(openRun),800)}catch(e){toast(e.message)}}
+async function delRun(){if(!confirm("Delete this run and all its results?"))return;await api("/api/runs/"+openRun,{method:"DELETE"});show("runs")}
+async function loadReview(id){const C=await api(`/api/runs/${id}/chapters`);$("#revbody").innerHTML=C.map((c,i)=>`<h3>${h(c.chapter.title)} · ${c.chapter.concepts.length} concepts</h3>
+ ${c.review?`<p class="small">Overseer: ${h(c.review.summary||"")}</p>`:""}${c.problems.length?`<p class="small warn">${c.problems.slice(0,8).map(h).join("<br>")}</p>`:""}
+ <textarea id="cj${i}" style="min-height:260px">${h(JSON.stringify(c.chapter,null,1))}</textarea><div class="row" style="margin-top:8px"><button class="b" onclick="saveCh('${id}','${c.file}',${i})">Save chapter</button></div>`).join("")}
+async function saveCh(id,f,i){try{const r=await api(`/api/runs/${id}/chapters/${f}`,{method:"PUT",body:$("#cj"+i).value});toast(r.problems.length?`Saved, with ${r.problems.length} notes`:"Saved")}catch(e){toast("Not saved: "+e.message)}}
+const roleName=k=>({BUILDER:"Chapter builder",LESSON:"Lesson writer",SEALED:"Sealed-question writer",GRADER:"Grader (by meaning)",OVERSEER:"Overseer"})[k]||k;
+
+// ---------- new run ----------
+const GROUPS=[["Pass rule",["pass_threshold","protected_must_hold","max_rounds"]],["Lessons and questions",["wordings_per_statement","scenes_per_concept","practice_per_concept","sealed_sets","sealed_per_concept","concepts_per_chapter","level"]],
+ ["Grading",["grade_by_meaning","overseer_audits_credits"]],["The fix",["passes_per_round","meaning_fold_first_pass","contest","general_prompts","protect_everyday","capped_blocks","auto_cap_rel"]],
+ ["Overseer limits",["max_round_minutes","max_ram_percent"]],["Results",["export_full_model","export_gguf","gguf_type","threads"]]];
+function field(k,v){const d=INFO.defaults[k],lab=(INFO.help[k]||{label:k}).label;
+ if(typeof d=="boolean")return `<div class="chk"><input type="checkbox" id="s_${k}" ${v?"checked":""}><label for="s_${k}">${h(lab)}</label>${info(k)}</div>`;
+ if(k=="pass_threshold")return `<div><label class="f">${h(lab)}${info(k)}</label><select id="s_${k}">${[80,85,90,95,100].map(x=>`<option ${x==v?"selected":""} value="${x}">${x}%${x==d?" (default)":""}</option>`).join("")}</select></div>`;
+ if(k=="gguf_type")return `<div><label class="f">${h(lab)}${info(k)}</label><select id="s_${k}">${["q8_0","f16","bf16"].map(x=>`<option ${x==v?"selected":""}>${x}</option>`).join("")}</select></div>`;
+ return `<div><label class="f">${h(lab)}${info(k)} <span class="muted small">default ${h(String(d===""?"none":d))}</span></label><input id="s_${k}" type="${typeof d=="number"?"number":"text"}" value="${h(v)}" ${typeof d=="number"?`step="${Number.isInteger(d)?1:0.01}"`:""}></div>`}
+function readSettings(){const o={};for(const k in INFO.defaults){const e=$("#s_"+k);if(!e)continue;const d=INFO.defaults[k];o[k]=typeof d=="boolean"?e.checked:typeof d=="number"?Number(e.value):e.value}return o}
+async function NewRun(){const [M,DA]=await Promise.all([api("/api/models"),api("/api/data")]);const ok=M.filter(m=>!m.problem&&!m.fetching);
+ const roles=INFO.roles;
+ $("#main").innerHTML=`<div class="card"><h2>1. Model</h2>${ok.length?`<select id="m">${ok.map(m=>`<option value="${h(m.name)}">${h(m.name)} (${m.gb} GB)</option>`).join("")}</select>`:`<div class="muted">No model ready yet. Add one on the <a href="#" onclick="show('models');return false">Models</a> tab.</div>`}</div>
+ <div class="card"><h2>2. What it should learn</h2><div class="muted small">Pick chapter files, or type a topic and the chapter builder writes the chapter.</div>
+  ${DA.length?`<div class="list" style="margin-top:8px">${DA.map(d=>`<div><input type="checkbox" class="dch" value="${h(d.name)}" ${d.error?"disabled":""} style="width:auto"><div class="grow">${h(d.title||d.name)} <span class="muted small">${h(d.name)}${d.concepts!=null?` · ${d.concepts} concepts`:""}${d.missing&&d.missing.length?` · writers will add: ${d.missing.join(", ")}`:""}</span>${d.error?`<div class="bad small">${h(d.error)}</div>`:""}${(d.blocking||[]).length?`<div class="warn small">${d.blocking.map(h).join("<br>")}</div>`:""}</div></div>`).join("")}</div>`:""}
+  <label class="f">Or a topic${roles.BUILDER.provider=="none"?` <span class="warn small">(the chapter builder has no API set up)</span>`:""}</label>
+  <textarea id="topic" placeholder="e.g. Teach it the four kinds of species interactions: mutualism, commensalism, parasitism, competition."></textarea>
+  <div class="chk"><input type="checkbox" id="review" checked><label for="review">Let me review and edit the chapters before teaching starts</label></div></div>
+ <div class="card"><h2>3. Settings</h2><div class="muted small">Defaults are the method Little Quinn is taught with. Tap <span class="i" style="cursor:default">i</span> for what each one means.</div>
+  ${GROUPS.map(([g,ks])=>`<h3>${g}</h3><div class="grid">${ks.map(k=>field(k,INFO.defaults[k])).join("")}</div>`).join("")}
+  <h3>What these settings mean for one chapter</h3><div class="row small muted">Concepts in the chapter <input id="ncon" type="number" value="16" style="width:80px"></div><div class="est" id="est"></div>
+  <div class="row" style="margin-top:12px"><button class="b" onclick="resetS()">Back to defaults</button></div></div>
+ <div class="card"><h2>4. API roles</h2><div class="row small muted"><div class="grow">Who does each job is set on the Agents page.</div><button class="b" onclick="show('agents')">Agents</button></div><table><tr><th>Role</th><th>Agent</th><th>Provider</th><th>Model</th><th>Key</th></tr>${Object.entries(roles).map(([k,r])=>`<tr><td>${roleName(k)}</td><td>${h(r.agent||"–")}</td><td>${h(r.ai?({claude:"Claude",openai:"OpenAI",xai:"xAI"})[r.ai]:r.provider)}</td><td>${h(r.model||"–")}</td><td>${r.key_set?`<span class="good">set</span>`:r.provider=="none"?"–":`<span class="bad">missing</span>`}</td></tr>`).join("")}</table>
+  <details><summary>Use different providers or my own keys for this run</summary><div class="muted small">Keys are stored encrypted for this run only, used by its worker, never shown or logged, and deleted when the run ends.${INFO.byo_keys?"":` <span class="warn">This server has no ART_SECRET set, so it can't hold per-run keys.</span>`}</div>
+  ${Object.keys(roles).map(k=>`<h3>${roleName(k)}</h3><div class="grid"><div><label class="f">Provider</label><select id="r_${k}_provider"><option value="">server default</option><option>anthropic</option><option>openai</option></select></div>
+   <div><label class="f">Model</label><input id="r_${k}_model" placeholder="server default"></div><div><label class="f">API key</label><input id="r_${k}_api_key" type="password" autocomplete="off"></div><div><label class="f">Base URL (OpenAI-compatible)</label><input id="r_${k}_base_url" placeholder="https://api.openai.com/v1"></div></div>`).join("")}</details></div>
+ <div class="card"><div class="row"><input id="rname" class="grow" placeholder="Name this run (optional)"><button class="b p" id="go" ${ok.length?"":"disabled"} onclick="startRun()">Run</button></div></div>`;
+ document.querySelectorAll("#main input,#main select").forEach(e=>e.addEventListener("input",est));est()}
+function resetS(){for(const k in INFO.defaults){const e=$("#s_"+k);if(!e)continue;typeof INFO.defaults[k]=="boolean"?e.checked=INFO.defaults[k]:e.value=INFO.defaults[k]}est()}
+function readRoles(){const o={};for(const k in INFO.roles){const v={};["provider","model","api_key","base_url"].forEach(f=>{const e=$(`#r_${k}_${f}`);if(e&&e.value.trim())v[f]=e.value.trim()});if(Object.keys(v).length)o[k]=v}return o}
+let estT;function est(){clearTimeout(estT);estT=setTimeout(async()=>{const e=await api("/api/estimate",{method:"POST",body:JSON.stringify({settings:readSettings(),concepts:Number($("#ncon").value)||16,roles:Object.fromEntries(Object.entries(readRoles()).map(([k,v])=>[k,{provider:v.provider,model:v.model}]))})});
+ $("#est").innerHTML=`<div><b>${e.taught_questions}</b><span>taught wordings written</span></div><div><b>${e.sealed_questions}</b><span>sealed questions written</span></div><div><b>${e.writer_output_tokens.toLocaleString()}</b><span>tokens the writers produce</span></div>
+ <div><b>${e.writer_dollars_per_chapter!=null?"$"+e.writer_dollars_per_chapter:"?"}</b><span>writing cost per chapter (rough)</span></div><div><b>~${e.round_minutes} min</b><span>asking time per round on a 0.8B model, 4 cores (rough)</span></div>`},250)}
+async function startRun(){const b={model:$("#m")&&$("#m").value,data:[...document.querySelectorAll(".dch:checked")].map(x=>x.value),topic:$("#topic").value,review:$("#review").checked,settings:readSettings(),roles:readRoles(),name:$("#rname").value};
+ $("#go").disabled=true;try{const r=await api("/api/runs",{method:"POST",body:JSON.stringify(b)});show("run",r.id)}catch(e){toast(e.message);$("#go").disabled=false}}
+
+// ---------- models ----------
+async function Models(){const M=await api("/api/models");$("#main").innerHTML=`<div class="card"><h2>Models</h2><div class="muted small">ART edits full-precision weights, so add the model's original Hugging Face folder (config.json, tokenizer files, .safetensors), not a GGUF. The server can make a GGUF of the taught model at the end.</div>
+ <div class="list" style="margin-top:8px">${M.length?M.map(m=>`<div><div class="grow"><b>${h(m.name)}</b> <span class="muted small">${m.gb} GB</span>${m.fetching?` <span class="warn small">downloading…</span>`:m.problem?`<div class="bad small">${h(m.problem)}</div>`:` <span class="good small">ready</span>`}</div><button class="b d" onclick="delModel('${h(m.name)}')">Remove</button></div>`).join(""):`<div class="empty">No models yet.</div>`}</div></div>
+ <div class="card"><h2>Download from Hugging Face</h2><div class="row"><input id="repo" class="grow" placeholder="owner/model, e.g. Qwen/Qwen3.5-0.8B"><input id="rev" style="max-width:220px" placeholder="revision (optional)"><button class="b p" onclick="fetchM()">Download</button></div></div>
+ <div class="card"><h2>Upload a model folder</h2><div class="row"><input id="mname" class="grow" placeholder="Name for this model"><input id="mfiles" type="file" webkitdirectory multiple class="grow"><button class="b p" onclick="upM()">Upload</button></div><div id="upst" class="small muted"></div></div>`;
+ if(M.some(m=>m.fetching))timer=setInterval(()=>tab=="models"&&Models(),5000)}
+async function fetchM(){try{await api("/api/models/fetch",{method:"POST",body:JSON.stringify({repo:$("#repo").value,revision:$("#rev").value})});toast("Downloading");Models()}catch(e){toast(e.message)}}
+async function delModel(n){if(confirm("Remove "+n+"?")){await api("/api/models/"+encodeURIComponent(n),{method:"DELETE"});Models()}}
+function upM(){const fs=[...$("#mfiles").files],n=$("#mname").value.trim();if(!fs.length||!n)return toast("Pick a folder and a name");const fd=new FormData();fd.append("name",n);
+ fs.forEach(f=>{fd.append("files",f);fd.append("paths",f.webkitRelativePath||f.name)});const x=new XMLHttpRequest();x.open("POST",B+"/api/models/upload");
+ x.upload.onprogress=e=>$("#upst").textContent=`Uploading… ${Math.round(100*e.loaded/e.total)}%`;x.onload=()=>{let r={};try{r=JSON.parse(x.responseText)}catch{};$("#upst").textContent=r.problem||"Uploaded and ready.";setTimeout(Models,1500)};x.send(fd)}
+
+// ---------- data ----------
+async function Data(){const DA=await api("/api/data");$("#main").innerHTML=`<div class="card"><h2>Training data</h2><div class="muted small">One file per chapter: JSON, or markdown like the example below. Only the statements of truth are required; the lesson writer and sealed-question writer fill in the rest.</div>
+ <div class="list" style="margin-top:8px">${DA.length?DA.map(d=>`<div><div class="grow"><b>${h(d.title||d.name)}</b> <span class="muted small">${h(d.name)}${d.concepts!=null?` · ${d.concepts} concepts`:""}</span>${d.error?`<div class="bad small">${h(d.error)}</div>`:""}${(d.blocking||[]).length?`<div class="warn small">${d.blocking.map(h).join("<br>")}</div>`:""}</div><button class="b" onclick="editD('${h(d.name)}')">Edit</button><button class="b d" onclick="delD('${h(d.name)}')">Remove</button></div>`).join(""):`<div class="empty">No chapter files yet.</div>`}</div></div>
+ <div class="card"><h2>Upload chapter files</h2><div class="row"><input id="dfiles" type="file" multiple accept=".json,.md,.txt" class="grow"><button class="b p" onclick="upD()">Upload</button></div>
+ <details><summary>Markdown example</summary><pre class="log"># Food chains
+## producer
+forms: producer, autotroph
+rivals: consumer, decomposer
+meaning: a living thing that makes its own food
+- A producer makes its own food from sunlight.
+- Plants and algae are producers.
+
+## decomposer
+forms: decomposer
+meaning: a living thing that breaks down dead things
+- A decomposer breaks down dead plants and animals.
+- Mushrooms and worms are decomposers.</pre></details></div><div id="ed"></div>`}
+async function upD(){const fd=new FormData();[...$("#dfiles").files].forEach(f=>fd.append("files",f));try{const r=await api("/api/data/upload",{method:"POST",body:fd});const bad=r.filter(x=>x.error);toast(bad.length?bad[0].error:"Uploaded");Data()}catch(e){toast(e.message)}}
+async function delD(n){if(confirm("Remove "+n+"?")){await api("/api/data/"+encodeURIComponent(n),{method:"DELETE"});Data()}}
+async function editD(n){const c=await api("/api/data/"+encodeURIComponent(n));$("#ed").innerHTML=`<div class="card"><h2>${h(n)}</h2><textarea id="dj" style="min-height:380px">${h(JSON.stringify(c,null,1))}</textarea><div class="row" style="margin-top:8px"><button class="b p" onclick="saveD('${h(n)}')">Save</button><span id="dprob" class="small warn"></span></div></div>`;$("#ed").scrollIntoView({behavior:"smooth"})}
+async function saveD(n){try{const r=await api("/api/data/"+encodeURIComponent(n),{method:"PUT",body:$("#dj").value});$("#dprob").innerHTML=r.problems.slice(0,8).map(h).join("<br>");toast("Saved as "+r.name);Data()}catch(e){toast("Not saved: "+e.message)}}
+
+// ---------- from files: uploads turned into chapters by a team of agents (propose and review) ----------
+const FHELP={
+ f_material:{label:"Your material",text:"Upload what the model should learn from: spreadsheets, CSV exports, menus, price lists, policies, notes, PDFs or Word files. You can also just type details about your business. The agents only use facts these files state. Everything here is sent to the AI companies whose keys you add, so leave out passwords, card numbers and customers' private details.",example:"menu.csv: product, price, notes\nSunrise Coffee, $4, beans roasted on Mondays"},
+ f_agents:{label:"Agents",text:"The agents come from the Agents page, with the keys on the Keys page: Claude, OpenAI or xAI (Grok). Every proposing agent reads every part of your files and proposes concepts, so two or three agents give you different views of the same material. A proposal is always checked by a different agent than the one who wrote it, when you have more than one.",example:"Duet proposes \"Sunrise Coffee\"\nGrokbot checks every fact against the file\nDot checks it reads at the right level"},
+ f_key:{label:"API key",text:"Stored encrypted on this server, used only for these calls, never shown again or written to logs. Leave it blank to keep the saved key, or to use a key the server already has."},
+ f_decider:{label:"Decider",text:"When more than one agent proposed the same concept, the decider picks or merges the checked versions into one. It can only use statements that passed the fact check, and it may keep none.",example:"Two versions of \"Sunrise Coffee\" → one concept with the 4 clearest checked statements"},
+ f_level:{label:"Reading level",text:"How simply the statements are written. Small models learn best at second-grade wording, one fact per sentence.",example:"second grade: \"Sunrise Coffee costs four dollars.\""},
+ f_per:{label:"Concepts per part",text:"The most concepts one agent may propose from one part of your files. Fewer means tighter, more central concepts."},
+ f_size:{label:"Concepts per chapter",text:"Approved concepts are split into chapter files of this size for the teaching run. 16 matches how Little Quinn's chapters are taught."},
+ f_quote:{label:"Backed by a quote",text:"Every statement must come with an exact quote from your file. The server checks the quote word for word before any agent reviews it, and drops the statement if the quote isn't there. It also drops anything that looks like a card, account or ID number."}};
+let FS=null;
+async function Files(){Object.assign(INFO.help,FHELP);const L=await api("/api/sources");FS=L;
+ $("#main").innerHTML=`<div class="card"><h2>Teach from your files ${info("f_material")}</h2><div class="muted small">Upload your own material, and a team of AI agents turns it into training data: each proposes concepts with statements of truth, another checks every fact against your file, another checks the wording, and you approve what goes in.</div>
+ <div class="list" style="margin-top:8px">${L.sets.length?L.sets.map(x=>`<div><div class="grow"><b>${h(x.name)}</b> <span class="muted small">${x.files} files · ${x.concepts} concepts · ${x.approved} approved</span></div><span class="pill ${h((x.state||{}).state||"")}">${h((x.state||{}).state||"new")}</span><button class="b" onclick="show('fset','${x.id}')">Open</button></div>`).join(""):`<div class="empty">No sets yet.</div>`}</div></div>
+ <div class="card"><h2>New set</h2><label class="f">Name</label><input id="fsn" placeholder="Corner Cafe menu and policies">
+ <label class="f">Reading level ${info("f_level")}</label><select id="fsl">${L.levels.map(l=>`<option>${h(l)}</option>`).join("")}</select>
+ <label class="f">Details about your business (optional)</label><textarea id="fsd" placeholder="We open at 7 AM every day. Refunds within 14 days with a receipt."></textarea>
+ <div class="row" style="margin-top:10px"><button class="b p" onclick="newFS()">Create</button></div></div>`}
+async function newFS(){try{const r=await api("/api/sources",{method:"POST",body:JSON.stringify({name:$("#fsn").value,level:$("#fsl").value,notes:$("#fsd").value})});show("fset",r.id)}catch(e){toast(e.message)}}
+const provOpts=(sel)=>Object.entries(FS.providers).map(([k,v])=>`<option value="${k}" ${k==sel?"selected":""}>${h(v.label)}</option>`).join("");
+function agRow(a){a=a||{provider:"anthropic"};return `<div class="ag" data-id="${h(a.id||"")}"><input class="an" placeholder="Name" value="${h(a.name||"")}">
+ <select class="ap" onchange="this.parentNode.querySelector('.am').placeholder=FS.providers[this.value].model||'model name'">${provOpts(a.provider)}</select>
+ <input class="am" placeholder="${h(FS.providers[a.provider].model||"model name")}" value="${h(a.model||"")}">
+ <input class="ak" type="password" autocomplete="off" placeholder="${a.key_set?(a.key_from=="server"?"using the server's key":"key saved"):"API key"}">
+ <button class="b d" onclick="this.parentNode.remove()" aria-label="Remove agent">✕</button>
+ ${a.provider=="custom"||!a.id?`<input class="au" placeholder="Base URL (other OpenAI-compatible only)" value="${h(a.base_url||"")}" style="grid-column:1/-2">`:""}</div>`}
+async function FSet(id){if(!FS)FS=await api("/api/sources");Object.assign(INFO.help,FHELP);const S=await api("/api/sources/"+id);const st=S.state||{},busy=st.state=="working";
+ const est=S.agents.length&&S.files.length&&!busy?await api(`/api/sources/${id}/estimate`).catch(()=>null):null;
+ const cs=S.concepts||[],nA=cs.filter(c=>c.status=="approved").length;
+ $("#main").innerHTML=`<div class="card"><div class="row"><h2 class="grow" style="margin:0">${h(S.name)}</h2><button class="b" onclick="show('files')">All sets</button><button class="b d" onclick="delFS('${id}')">Delete set</button></div></div>
+ <div class="card"><h2>1. Your material ${info("f_material")}</h2><div class="list">${S.files.length?S.files.map(f=>`<div><div class="grow">${h(f.name)} <span class="muted small">${f.kb} KB</span></div><button class="b d" onclick="unFile('${id}','${h(f.name)}')">Remove</button></div>`).join(""):`<div class="empty">No files yet.</div>`}</div>
+ <div class="row" style="margin-top:8px"><input id="ffiles" type="file" multiple accept=".csv,.tsv,.xlsx,.txt,.md,.json,.pdf,.docx,.html,.htm" class="grow"><button class="b" onclick="upFS('${id}')">Upload</button></div>
+ <label class="f">Details about your business</label><textarea id="fnotes">${h(S.notes)}</textarea><div class="row" style="margin-top:6px"><button class="b" onclick="saveNotes('${id}')">Save details</button></div></div>
+ <div class="card"><h2>2. Agents ${info("f_agents")}</h2>${S.team.own?`<div class="muted small">This set has its own agents. One row per AI. Key ${info("f_key")}</div>${S.agents.some(a=>a.key_set)?"":`<div class="small warn" style="margin-top:6px">Add an API key for at least one AI (Claude, OpenAI or xAI), then press Save. The agents can't read your files without one.</div>`}<div id="ags">${(S.agents.length?S.agents:[null]).map(agRow).join("")}</div>
+ <div class="row" style="margin-top:8px"><button class="b" onclick="$('#ags').insertAdjacentHTML('beforeend',agRow())">Add agent</button>
+ <div class="grow"></div><label class="small muted">Decider ${info("f_decider")}</label><select id="fdec" style="width:auto">${S.agents.map(a=>`<option value="${a.id}" ${a.decider?"selected":""}>${h(a.name)}</option>`).join("")}</select></div>`
+ :`${S.agents.some(a=>a.key_set)?"":`<div class="small warn" style="margin-bottom:6px">Add a key for at least one AI on the <a href="#" onclick="show('keys');return false">Keys</a> page. The agents can't read your files without one.</div>`}
+ <table><tr><th>Agent</th><th>AI and model</th><th>Job here</th><th>Key</th></tr>${S.agents.map(a=>`<tr><td>${h(a.name)}</td><td class="small">${h(({anthropic:"Claude",openai:"OpenAI",xai:"xAI"})[a.provider]||a.provider)} · ${h(a.model)}</td>
+ <td class="small">${[a.proposer?"proposes":"",a.decider?"decides":"",S.team.accuracy==a.id?"checks facts":"",S.team.improvement==a.id?"checks wording":""].filter(Boolean).join(", ")||"–"}</td><td>${a.key_set?`<span class="good">set</span>`:`<span class="bad">missing</span>`}</td></tr>`).join("")}</table>
+ <div class="row small muted" style="margin-top:6px"><div class="grow">Checks go to ${S.team.accuracy=="auto"?"a different agent from the one who proposed":"the agents picked on the Agents page, never the one who proposed"}.</div><button class="b" onclick="show('agents')">Change on the Agents page</button></div>`}
+ <div class="grid" style="margin-top:8px"><div><label class="f">Reading level ${info("f_level")}</label><select id="flv">${FS.levels.map(l=>`<option ${l==S.settings.level?"selected":""}>${h(l)}</option>`).join("")}</select></div>
+ <div><label class="f">Concepts per part ${info("f_per")}</label><input id="fpc" type="number" min="1" max="15" value="${S.settings.per_chunk}"></div>
+ <div><label class="f">Concepts per chapter ${info("f_size")}</label><input id="fcs" type="number" min="1" max="40" value="${S.settings.chapter_size}"></div></div>
+ <div class="row" style="margin-top:10px"><button class="b p" onclick="saveAg('${id}')">${S.team.own?"Save agents and settings":"Save settings"}</button></div></div>
+ <div class="card"><h2>3. Build</h2>${est?`<div class="est"><div><b>${est.chunks}</b><span>parts of your files</span></div><div><b>${est.agents}</b><span>agents</span></div><div><b>~${est.calls}</b><span>API calls at most</span></div><div><b>${est.dollars!=null?"$"+est.dollars:"–"}</b><span>rough cost${est.dollars==null?" (price unknown for some models)":""}</span></div></div>`:""}
+ <div class="row" style="margin-top:10px"><span class="pill ${h(st.state||"")}">${h(st.state||"new")}</span><div class="grow small muted">${h(st.phase||"")}</div>${busy?`<button class="b d" onclick="stopFS('${id}')">Stop</button>`:`<button class="b p" onclick="buildFS('${id}')" ${S.agents.some(a=>a.key_set)&&S.files.length?"":"disabled"} title="${S.agents.some(a=>a.key_set)?(S.files.length?"":"Add a file or business details first"):(S.team.own?"Add an API key in step 2 first":"Add a key on the Keys page first")}">${cs.length?"Build again":"Build"}</button>`}</div>
+ ${st.progress!=null?`<div class="bar" style="margin-top:8px"><i style="width:${st.progress}%"></i></div>`:""}
+ ${Object.keys(S.usage||{}).length?`<table style="margin-top:10px"><tr><th>Agent and job</th><th>Calls</th><th>Tokens in / out</th><th>Cost</th></tr>${Object.entries(S.usage).map(([k,u])=>`<tr><td>${h(k)}</td><td>${u.calls}</td><td>${u.input_tokens.toLocaleString()} / ${u.output_tokens.toLocaleString()}</td><td>${u.dollars?"$"+u.dollars.toFixed(2):"–"}</td></tr>`).join("")}</table>`:""}
+ ${S.log?`<details ${busy?"open":""}><summary>Log</summary><pre class="log">${h(S.log)}</pre></details>`:""}</div>
+ <div class="card"><h2>4. Review ${info("f_quote")}</h2>${cs.length?`<div class="row"><div class="grow small">${cs.length} concepts · <b>${nA}</b> approved</div><button class="b" onclick="apAll('${id}')">Approve all without problems</button><button class="b p" onclick="mkCh('${id}')" ${nA?"":"disabled"}>Make chapter files</button></div>
+ ${cs.map(c=>cCard(id,c)).join("")}${(S.built||[]).length?`<div class="small good" style="margin-top:8px">Last made: ${S.built[0].files.map(h).join(", ")} (in Training data, ready for a new run)</div>`:""}`:`<div class="empty">Concepts appear here after a build.</div>`}</div>`;
+ if(busy)timer=setInterval(async()=>{if(tab!="fset"){clearInterval(timer);return}const x=await api("/api/sources/"+id).catch(()=>null);if(x&&x.state.state!="working"){clearInterval(timer);FSet(id)}else if(x){const p=$("#main .bar i");if(p)p.style.width=(x.state.progress||0)+"%";const ph=$("#main .grow.small.muted");if(ph)ph.textContent=x.state.phase||""}},3000)}
+function cCard(id,c){return `<div class="cc ${h(c.status)}" id="cc-${c.id}"><div class="row"><b class="grow">${h(c.term)}</b><span class="pill ${c.status=="approved"?"done":c.status=="rejected"?"failed":"review"}">${h(c.status)}</span></div>
+ <div class="small muted">${h(c.meaning)}${(c.forms||[]).length>1?` · also: ${c.forms.slice(1).map(h).join(", ")}`:""}${(c.rivals||[]).length?` · not to be confused with: ${c.rivals.map(h).join(", ")}`:""}</div>
+ <ul style="margin:8px 0 4px 18px;padding:0">${c.statements.map(s=>`<li>${h(s.text)}${s.quote?`<div class="q">“${h(s.quote)}” · ${h(s.file||"")}</div>`:s.edited_by_owner?`<div class="q">written by you</div>`:""}</li>`).join("")}</ul>
+ <div class="small muted">Proposed by ${c.proposed_by.map(h).join(", ")} · checked by ${c.reviewed_by.map(h).join(", ")}${c.decided_by?` · merged by ${h(c.decided_by)}`:""}</div>
+ ${(c.problems||[]).length?`<div class="small warn">${c.problems.slice(0,4).map(h).join("<br>")}</div>`:""}
+ <div class="row" style="margin-top:8px"><button class="b" onclick="setC('${id}','${c.id}',{status:'approved'})">Approve</button><button class="b" onclick="edC('${id}','${c.id}')">Edit</button><button class="b d" onclick="setC('${id}','${c.id}',{status:'rejected'})">Reject</button></div><div id="ce-${c.id}"></div></div>`}
+async function setC(id,cid,b){try{await api(`/api/sources/${id}/concepts/${cid}`,{method:"PUT",body:JSON.stringify(b)});FSet(id)}catch(e){toast(e.message)}}
+async function edC(id,cid){const S=await api("/api/sources/"+id),c=S.concepts.find(x=>x.id==cid);$("#ce-"+cid).innerHTML=`<label class="f">Term</label><input id="et-${cid}" value="${h(c.term)}"><label class="f">Meaning (without the term)</label><input id="em-${cid}" value="${h(c.meaning)}">
+ <label class="f">Statements, one per line</label><textarea id="es-${cid}">${h(c.statements.map(s=>s.text).join("\n"))}</textarea><div class="row" style="margin-top:6px"><button class="b p" onclick="setC('${id}','${cid}',{term:$('#et-${cid}').value,meaning:$('#em-${cid}').value,statements:$('#es-${cid}').value.split('\\n'),status:'approved'})">Save and approve</button></div>`}
+async function apAll(id){const r=await api(`/api/sources/${id}/approve-all`,{method:"POST"});toast(r.changed+" approved");FSet(id)}
+async function mkCh(id){try{const r=await api(`/api/sources/${id}/chapters`,{method:"POST"});toast("Made "+r.files.map(f=>f.name).join(", "));FSet(id)}catch(e){toast(e.message)}}
+async function upFS(id){const fd=new FormData();[...$("#ffiles").files].forEach(f=>fd.append("files",f));if(![...fd].length)return toast("Pick a file first");try{const r=await api(`/api/sources/${id}/files`,{method:"POST",body:fd});const bad=r.filter(x=>x.error);toast(bad.length?bad[0].name+": "+bad[0].error:"Uploaded");FSet(id)}catch(e){toast(e.message)}}
+async function unFile(id,n){await api(`/api/sources/${id}/files/`+encodeURIComponent(n),{method:"DELETE"});FSet(id)}
+async function saveNotes(id){await api("/api/sources/"+id,{method:"PUT",body:JSON.stringify({notes:$("#fnotes").value})});toast("Saved");FSet(id)}
+async function saveAg(id){if(!$("#ags")){try{await api("/api/sources/"+id,{method:"PUT",body:JSON.stringify({settings:{level:$("#flv").value,per_chunk:$("#fpc").value,chapter_size:$("#fcs").value}})});toast("Saved");FSet(id)}catch(e){toast(e.message)}return}
+ const ags=[...document.querySelectorAll("#ags .ag")].map(r=>({id:r.dataset.id||undefined,name:$(".an",r).value,provider:$(".ap",r).value,model:$(".am",r).value,api_key:$(".ak",r).value,base_url:$(".au",r)?$(".au",r).value:""}));
+ const dec=$("#fdec")?$("#fdec").value:"";try{await api("/api/sources/"+id,{method:"PUT",body:JSON.stringify({agents:ags,settings:{level:$("#flv").value,per_chunk:$("#fpc").value,chapter_size:$("#fcs").value,decider:dec}})});toast("Saved");FSet(id)}catch(e){toast(e.message)}}
+async function buildFS(id){try{await api(`/api/sources/${id}/build`,{method:"POST"});FSet(id)}catch(e){toast(e.message)}}
+async function stopFS(id){await api(`/api/sources/${id}/stop`,{method:"POST"});toast("Stopping after the calls under way");setTimeout(()=>FSet(id),1500)}
+async function delFS(id){if(confirm("Delete this set, its files and its saved keys?")){await api("/api/sources/"+id,{method:"DELETE"});show("files")}}
+
+
+// ---------- keys and agent assignment (keys in one place, then pick which AI does each job) ----------
+const KHELP={
+ k_keys:{label:"Your AI keys",text:"Add a key for each AI you have. You only need one; with two or three, the agents give you different points of view when they propose and check. On a server the keys are stored encrypted on its disk. In the desktop app they stay in your computer's own credential store. A saved key is never shown again, sent to the page or written to logs.",example:"Claude key → Duet\nOpenAI key → Dot\nxAI key → Grokbot"},
+ k_test:{label:"Test",text:"Asks the AI's server for its list of models with your key. It uses no tokens, so it costs nothing, and it fills the model drop-downs on the Agents page."},
+ a_agents:{label:"Agents",text:"An agent is a name, the AI it runs on and the model. You can have two agents on the same AI with different models, for example a fast one for checking and a stronger one for deciding.",example:"Duet · Claude · claude-opus-5-5\nDot · OpenAI · gpt-4.1-mini"},
+ a_BUILDER:{label:"Chapter builder",text:"Writes a chapter from a topic you type: concepts one at a time, with statements of truth at the model's level."},
+ a_LESSON:{label:"Lesson writer",text:"Writes the lessons the model learns from: each statement in several wordings, and everyday scenes for each concept."},
+ a_SEALED:{label:"Sealed-question writer",text:"Writes the fresh test questions. It never sees the lessons, so the questions test understanding, not memory. Using a different agent from the lesson writer gives a fairer test."},
+ a_GRADER:{label:"Grader",text:"Marks answers by meaning: if the wording means the right answer, it counts."},
+ a_OVERSEER:{label:"Overseer",text:"Checks that lessons and questions fit the model's size and level, that sealed questions stay unseen, and that the run stays inside its limits. It can pause a round, but never changes the model itself."},
+ a_prop:{label:"Proposers",text:"Every proposer reads every part of your files and proposes concepts. More proposers means more points of view, and more calls."},
+ a_acc:{label:"Fact checker",text:"Checks every statement against your file. Automatic means a different agent from the one who proposed it, whenever you have more than one. If you pick one agent, it still never checks its own proposals."},
+ a_imp:{label:"Wording checker",text:"Checks that each statement is clear, one fact per sentence, at the reading level you picked. Automatic works like the fact checker."},
+ a_dec:{label:"Decider",text:"When several proposers found the same concept, picks or merges the checked versions into one. It can only use statements that passed the fact check."}};
+const AIICON={claude:`<img src="${B}/icons/duet.svg" alt="">`,
+ openai:`<img src="${B}/icons/dot.png" alt="">`,xai:`<img src="${B}/icons/grokbot.png" alt="">`};
+const when=t=>t?new Date(t).toLocaleString([], {month:"short",day:"numeric",hour:"numeric",minute:"2-digit"}):"";
+async function Keys(){Object.assign(INFO.help,KHELP);const K=await api("/api/keys");
+ $("#main").innerHTML=`<div class="card"><h2>Keys ${info("k_keys")}</h2><div class="muted small">${K.desktop?"Your keys stay on this computer, in its own credential store.":"Your keys are stored encrypted on this server and used only for your runs."} A saved key is never shown again.</div>
+ ${K.can_save?"":`<div class="warn small" style="margin-top:6px">This server has no ART_SECRET set, so it can't save keys. Keys set in the server's settings still work.</div>`}</div>
+ ${Object.entries(K.ais).map(([ai,x])=>`<div class="card"><div class="kc">${AIICON[ai]}<div><h3 style="margin:0">${h(x.label)}</h3>
+  <div class="small">${x.source=="saved"?`<span class="good">Key saved</span> <span class="muted">${h(when(x.saved_at))}</span>`:x.source=="server"?`<span class="good">Using the server's key</span>`:`<span class="muted">No key yet. Get one at ${h(x.where)}.</span>`}
+  ${x.test?` · <span class="${x.test.ok?"good":"bad"}">${h(x.test.message)}</span>`:""}</div></div></div>
+  <div class="row" style="margin-top:10px"><input id="k_${ai}" type="password" autocomplete="off" class="grow" placeholder="${x.source=="saved"?"Paste a new key to replace the saved one":"Paste your "+h(x.short)+" API key"}">
+  <button class="b p" onclick="saveKey('${ai}')" ${K.can_save?"":"disabled"}>Save</button>${x.set?`<button class="b" onclick="testKey('${ai}')">Test ${info("k_test")}</button>`:""}${x.source=="saved"?`<button class="b d" onclick="delKey('${ai}')">Remove</button>`:""}</div></div>`).join("")}
+ <div class="card"><div class="row"><div class="grow small muted">Next, choose which AI does each job.</div><button class="b p" onclick="show('agents')">Agents</button></div></div>`}
+async function saveKey(ai){const e=$("#k_"+ai),v=e.value.trim();if(!v)return toast("Paste the key first");e.value="";try{const r=await api("/api/keys/"+ai,{method:"PUT",body:JSON.stringify({key:v})});toast(r.test&&r.test.ok?"Saved. "+r.test.message:"Saved. "+(r.test?r.test.message:""));INFO=await api("/api/info");Keys()}catch(x){toast(x.message)}}
+async function testKey(ai){toast("Testing…");const r=await api(`/api/keys/${ai}/test`,{method:"POST"});toast(r.message);Keys()}
+async function delKey(ai){if(!confirm("Remove this saved key?"))return;await api("/api/keys/"+ai,{method:"DELETE"});INFO=await api("/api/info");Keys()}
+let AG=null;
+function agOpts(sel,auto){return (auto?`<option value="auto" ${sel=="auto"?"selected":""}>Automatic (another agent)</option>`:"")+AG.agents.map(a=>`<option value="${h(a.id)}" ${a.id==sel?"selected":""}>${h(a.name)} · ${h(AG.ais[a.ai].short)}</option>`).join("")}
+function modelSel(a){const L=[...new Set([a.model,...(AG.keys[a.ai].models||[])].filter(Boolean))];
+ return `<select class="xm">${L.map(m=>`<option ${m==a.model?"selected":""}>${h(m)}</option>`).join("")}<option value="__other">Other…</option></select>`}
+function arRow(a){return `<div class="ar" data-id="${h(a.id)}"><input class="xn" value="${h(a.name)}" placeholder="Name">
+ <select class="xa" onchange="arAi(this)">${Object.entries(AG.ais).map(([k,v])=>`<option value="${k}" ${k==a.ai?"selected":""}>${h(v.short)}${AG.keys[k].set?"":" (no key yet)"}</option>`).join("")}</select>
+ <span class="xmw">${modelSel(a)}</span><button class="b d" onclick="this.parentNode.remove()" aria-label="Remove agent">✕</button></div>`}
+function arAi(sel){const r=sel.parentNode,ai=sel.value;$(".xmw",r).innerHTML=modelSel({ai,model:AG.ais[ai].model})}
+document.addEventListener("change",e=>{if(e.target.classList.contains("xm")&&e.target.value=="__other"){const i=document.createElement("input");i.className="xm";i.placeholder="Model name, as the AI company writes it";e.target.replaceWith(i);i.focus()}});
+function readAG(){const agents=[...document.querySelectorAll("#ars .ar")].map(r=>({id:r.dataset.id,name:$(".xn",r).value,ai:$(".xa",r).value,model:$(".xm",r).value}));
+ return {agents,roles:Object.fromEntries(AG.teach_roles.map(k=>[k,$("#ro_"+k).value])),files:{proposers:[...document.querySelectorAll(".prp:checked")].map(x=>x.value),accuracy:$("#fa_acc").value,improvement:$("#fa_imp").value,decider:$("#fa_dec").value}}}
+async function Agents(){Object.assign(INFO.help,KHELP);AG=await api("/api/agents");const noKey=!Object.values(AG.keys).some(k=>k.set);
+ $("#main").innerHTML=`<div class="card"><h2>Agents ${info("a_agents")}</h2><div class="muted small">Give each agent an AI and a model, then pick which agent does each job below. Models appear in the list after you test a key on the <a href="#" onclick="show('keys');return false">Keys</a> page.</div>
+ ${noKey?`<div class="warn small" style="margin-top:6px">No AI key yet. Add one on the Keys page first.</div>`:""}
+ <div id="ars">${AG.agents.map(arRow).join("")}</div><div class="row" style="margin-top:8px"><button class="b" onclick="addAr()">Add agent</button></div></div>
+ <div class="card"><h2>Teaching run</h2><div class="grid">${AG.teach_roles.map(k=>`<div><label class="f">${roleName(k)} ${info("a_"+k)}</label><select id="ro_${k}">${agOpts(AG.roles[k])}</select></div>`).join("")}</div></div>
+ <div class="card"><h2>Teach from files</h2><label class="f">Proposers ${info("a_prop")}</label><div class="row">${AG.agents.map(a=>`<label class="chk" style="margin:0 12px 0 0"><input type="checkbox" class="prp" value="${h(a.id)}" ${AG.files.proposers.includes(a.id)?"checked":""}>${h(a.name)}</label>`).join("")}</div>
+ <div class="grid" style="margin-top:8px"><div><label class="f">Fact checker ${info("a_acc")}</label><select id="fa_acc">${agOpts(AG.files.accuracy,1)}</select></div>
+ <div><label class="f">Wording checker ${info("a_imp")}</label><select id="fa_imp">${agOpts(AG.files.improvement,1)}</select></div>
+ <div><label class="f">Decider ${info("a_dec")}</label><select id="fa_dec">${agOpts(AG.files.decider)}</select></div></div></div>
+ <div class="card"><div class="row"><div class="grow small muted">${AG.saved?"Saved "+h(when(AG.saved_at))+".":"Not saved yet. Until you save, runs use the server's settings."}</div><button class="b p" onclick="saveAG()">Save</button></div></div>`}
+function addAr(){const ai=Object.keys(AG.keys).find(k=>AG.keys[k].set)||"claude",id=ai+"-"+Math.random().toString(36).slice(2,6);
+ const a={id,name:"",ai,model:AG.ais[ai].model};AG.agents.push(a);$("#ars").insertAdjacentHTML("beforeend",arRow(a))}
+async function saveAG(){const b=readAG();if(!b.agents.length)return toast("Keep at least one agent");
+ const ids=new Set(b.agents.map(a=>a.id));for(const k in b.roles)if(!ids.has(b.roles[k]))b.roles[k]=b.agents[0].id;
+ try{await api("/api/agents",{method:"PUT",body:JSON.stringify(b)});INFO=await api("/api/info");toast("Saved");Agents()}catch(e){toast(e.message)}}
+api("/api/info").then(i=>{INFO=i;show("runs")});
+</script></body></html>

@@ -1,0 +1,19 @@
+# torch is installed separately in the Dockerfile from PyTorch's CPU-only index (much smaller than the default build)
+transformers>=5.0
+safetensors
+tokenizers
+huggingface_hub
+accelerate
+anthropic>=2.20
+httpx
+fastapi
+uvicorn[standard]
+python-multipart
+cryptography
+psutil
+gguf
+sentencepiece
+numpy
+pypdf
+openpyxl
+python-docx

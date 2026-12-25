@@ -1,0 +1,16 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Crow · ART</title><link rel="icon" href="__BASE__/crow.svg">
+<style>
+:root{color-scheme:dark light;--bg:#0f1216;--card:#171b21;--line:#2a313b;--text:#e8ecf1;--muted:#9aa4b2;--accent:#f2c14e}
+@media (prefers-color-scheme:light){:root{--bg:#f4f5f7;--card:#fff;--line:#dde1e6;--text:#14171c;--muted:#5b6472;--accent:#b07d10}}
+body{margin:0;min-height:100vh;display:grid;place-items:center;background:var(--bg);color:var(--text);font:16px/1.5 system-ui,-apple-system,Segoe UI,sans-serif}
+form{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:32px;width:min(340px,88vw);text-align:center}
+img{width:76px}h1{font-size:20px;margin:8px 0 2px}p{color:var(--muted);margin:0 0 20px;font-size:14px}
+input{width:100%;box-sizing:border-box;padding:12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--text);font-size:16px}
+button{margin-top:12px;width:100%;padding:12px;border:0;border-radius:10px;background:var(--accent);color:#111;font-weight:600;font-size:16px;cursor:pointer}
+.err{color:#ff7b72;font-size:14px;margin-top:10px;display:none}
+</style></head><body>
+<form method="post" action="__BASE__/login"><a href="__BASE__/"><img src="__BASE__/crow.svg" alt=""></a><h1>The Crow</h1><p>ART · Activation rehabilitation training</p>
+<input type="password" name="password" placeholder="Password" autofocus autocomplete="current-password"><button>Sign in</button>
+<div class="err" id="e">That password didn't match.</div></form>
+<script>if(location.search.includes('wrong'))document.getElementById('e').style.display='block'</script><footer id="crow-version" style="text-align:center;opacity:.6;font-size:12px;padding:18px 0">The Crow v1.0</footer></body></html>

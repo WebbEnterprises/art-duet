@@ -1,0 +1,27 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ART · Duet</title><link rel="icon" href="__BASE__/crow.svg">
+<meta name="description" content="ART · Duet: teach a small language model on a CPU by editing its weights directly, and watch it learn.">
+<style>
+:root{color-scheme:dark light;--bg:#0f1216;--card:#171b21;--line:#2a313b;--text:#e8ecf1;--muted:#9aa4b2;--accent:#f2c14e}
+@media (prefers-color-scheme:light){:root{--bg:#f4f5f7;--card:#fff;--line:#dde1e6;--text:#14171c;--muted:#5b6472;--accent:#b07d10}}
+*{box-sizing:border-box}body{margin:0;min-height:100vh;display:grid;place-items:center;background:var(--bg);color:var(--text);font:16px/1.55 system-ui,-apple-system,Segoe UI,sans-serif}
+main{width:min(760px,92vw);padding:40px 0 24px;text-align:center}
+img{width:92px}h1{font-size:30px;margin:10px 0 4px;letter-spacing:-.01em}.sub{color:var(--muted);margin:0 auto 26px;max-width:56ch}
+.doors{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;text-align:left}
+.door{display:block;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px;color:inherit;text-decoration:none}
+.door:hover,.door:focus-visible{border-color:var(--accent);outline:none}
+.door h2{font-size:19px;margin:0 0 6px}.door p{margin:0 0 14px;color:var(--muted);font-size:15px}
+.go{display:inline-block;padding:9px 14px;border-radius:10px;background:var(--accent);color:#111;font-weight:600;font-size:15px}
+.door.plain .go{background:transparent;color:var(--accent);border:1px solid var(--accent)}
+.how{margin:26px auto 0;max-width:60ch;color:var(--muted);font-size:14px}
+footer{margin-top:30px;color:var(--muted);font-size:13px}
+</style></head><body>
+<main><img src="__BASE__/crow.svg" alt=""><h1>ART · Duet</h1>
+<p class="sub">Activation rehabilitation training. A small language model is taught on an ordinary CPU by changing a few of its weights at a time, while helper AIs write the questions, grade the answers and check each other.</p>
+<div class="doors">
+<a class="door" href="__BASE__/watch/"><h2>Watch it learn</h2><p>The public page. It shows the lesson that is running, or replays a finished one. View only: nothing there can start or change a lesson.</p><span class="go">Open the watch page</span></a>
+<a class="door plain" href="__TRAINER_PATH__"><h2>Trainer</h2><p>The admin view, behind the sign-in. Pick a model and a chapter, start a lesson, follow every question and repair, and download the taught model.</p><span class="go">Sign in to __TRAINER_TITLE__</span></a>
+</div>
+<p class="how">New here? The steps for getting the model from Hugging Face, adding helper keys and starting a first lesson are in README.md and the docs folder of the package this site was started from.</p>
+<footer>ART · Duet, by The Crow AI · A WEBB Enterprises offering to open source AI · December 25, 2026, Christmas Day</footer></main>
+</body></html>

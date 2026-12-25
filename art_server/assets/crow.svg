@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Crow">
+  <path d="M6 51 Q32 47 60 49" fill="none" stroke="#8a6f4e" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M41 49 L35 38 M45 49 L40 38" stroke="#d9a441" stroke-width="1.6" stroke-linecap="round"/>
+  <path d="M21 37 C22 28 28 22 36 20 C38 14 44 11 50 13 C53 14 54.5 15.5 55 16.5 L63.5 20.5 L55.5 24 C55 30 52 35 45 39 C38 43 28 45 19 44 L8 50.5 L1.5 49 L3 46 L13 40 Z" fill="#16191f" stroke="#2c3440" stroke-width="0.8" stroke-linejoin="round"/>
+  <path d="M22 37 C27 30 34 27 41 28 C36 33 30 37 22 37 Z" fill="#2a3a52"/>
+  <path d="M25 36 C30 32 35 30 40 30.5" fill="none" stroke="#3f5a7d" stroke-width="0.9" stroke-linecap="round"/>
+  <circle cx="50.5" cy="17.5" r="1.9" fill="#f2c14e"/>
+  <circle cx="51" cy="17.2" r="0.7" fill="#16191f"/>
+</svg>

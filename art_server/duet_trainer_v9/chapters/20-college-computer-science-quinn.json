@@ -1,0 +1,1619 @@
+{
+ "title": "MMLU 20: College Computer Science",
+ "level": "second grade",
+ "concepts": [
+  {
+   "id": "array",
+   "term": "array",
+   "forms": [
+    "array",
+    "arrays"
+   ],
+   "rivals": [
+    "linked list",
+    "hash table",
+    "queue"
+   ],
+   "meaning": "What keeps items in numbered slots?",
+   "statements": [
+    "What keeps items in numbered slots?",
+    "In which structure can an index pick one item directly?",
+    "A row of scores can be kept in what?"
+   ],
+   "teach": [
+    [
+     "What keeps items in numbered slots?",
+     "Items sit in numbered slots in which structure?",
+     "Name the structure that keeps items in numbered slots."
+    ],
+    [
+     "In which structure can an index pick one item directly?",
+     "An index selects one item right away. In what structure?",
+     "Name the structure where an index can grab one item directly."
+    ],
+    [
+     "A row of scores can be kept in what?",
+     "What structure can hold a row of scores?",
+     "Name a structure that can store a row of scores."
+    ]
+   ],
+   "lessons": [
+    [
+     "An egg carton holds eggs in a row of numbered spots, all the same size. In a program, a row of numbered boxes like that is called what?",
+     "A program keeps 10 test scores side by side in numbered slots. What is that called?",
+     "What is a list of items stored side by side in numbered positions called?"
+    ],
+    [
+     "A row of school lockers, each with a number, holds one thing each. In computing, what is this like?",
+     "Numbered slots in a row that each hold one value are called what?",
+     "What do we call a fixed row of memory slots you reach by position number?"
+    ],
+    [
+     "A pill box has slots for Monday through Sunday in a row. In a program, a row of slots like that is called what?",
+     "Seven values stored in seven slots next to each other make what?",
+     "What is the data structure that stores items in a row, each with a position number?"
+    ],
+    [
+     "A linked list has items joined by pointers. A row of items side by side in numbered slots is called what?",
+     "An index is the slot number. The whole row of numbered slots is called what?",
+     "A hash table finds items by key. A row of items found by position number is called what?"
+    ]
+   ],
+   "practice": [
+    "Which structure stores items in slots with numbers?",
+    "You want to keep a row of test scores. What structure can hold them?"
+   ],
+   "sealed": [
+    [
+     "Each item has its own numbered slot. What structure is this?",
+     "With an index you can jump right to one item. What structure lets you do this?"
+    ],
+    [
+     "Ten scores in a row are stored in one structure. What is it?",
+     "What do we call a structure of numbered slots?"
+    ],
+    [
+     "Which structure lets you pick slot 3 directly?",
+     "Where could you keep a row of game scores?"
+    ],
+    [
+     "Name the structure with numbered slots for items.",
+     "Which structure lets an index reach one item without walking through the rest?"
+    ],
+    [
+     "A row of numbers sits in slots 0, 1, 2 and so on. What holds them?",
+     "Items are lined up in slots with numbers. What is this structure called?"
+    ],
+    [
+     "What structure lets you get one item straight away by its index?",
+     "What could store the scores of a whole row of players?"
+    ],
+    [
+     "Which structure gives every item a numbered place?",
+     "Name the structure where an index selects an item directly."
+    ],
+    [
+     "A teacher stores a row of quiz scores in one structure. Which one?",
+     "Numbered slots hold the items in what?"
+    ],
+    [
+     "What lets you go straight to an item with an index number?",
+     "Name a structure good for keeping a row of scores."
+    ]
+   ]
+  },
+  {
+   "id": "index",
+   "term": "index",
+   "forms": [
+    "index",
+    "indexes",
+    "indices",
+    "array index"
+   ],
+   "rivals": [
+    "key",
+    "root",
+    "vertex"
+   ],
+   "meaning": "What gives the position of an item in an array?",
+   "statements": [
+    "What gives the position of an item in an array?",
+    "Many computer languages start the first one at zero. What is it?",
+    "A bad one may point past the end of an array. What is it?"
+   ],
+   "teach": [
+    [
+     "What gives the position of an item in an array?",
+     "The position of an item in an array is given by what?",
+     "Name the number that tells where an item is in an array."
+    ],
+    [
+     "Many computer languages start the first one at zero. What is it?",
+     "In many languages, what starts at zero for the first item?",
+     "Name the number that starts at zero in many computer languages."
+    ],
+    [
+     "A bad one may point past the end of an array. What is it?",
+     "What can point past the end of an array if it is bad?",
+     "Name what may go past the end of an array when it is wrong."
+    ]
+   ],
+   "lessons": [
+    [
+     "In a row of lockers, you find yours by its number, 5. In a list, what is that position number called?",
+     "In a list of names, the number that tells which spot a name is in is called what?",
+     "What is the position number of an item in an array called?"
+    ],
+    [
+     "In many programs, the first box in a list is number 0, the next is 1. What are these numbers called?",
+     "The number used to reach one item in an array is called what?",
+     "What do we call the slot number you use to get an item from an array?"
+    ],
+    [
+     "A kid asks for scores[3] to get the fourth score. What is the 3 called?",
+     "The number in the square brackets that picks an item is called what?",
+     "What is the number that says where an item sits in a list called?"
+    ],
+    [
+     "The array is the whole row of slots. The number of one slot is called what?",
+     "The value is what's in the box. The box's number is called what?",
+     "A key is used in a hash table. In an array, the position number is called what?"
+    ]
+   ],
+   "practice": [
+    "What tells you where an item sits in an array?",
+    "The first slot of an array is often number zero. What is that number called?"
+   ],
+   "sealed": [
+    [
+     "Which number shows where an item is in an array?",
+     "In many languages, the first one is 0, not 1. What is it?"
+    ],
+    [
+     "If it is too big, it points past the end of the array. What is it?",
+     "What do we call an item's position number in an array?"
+    ],
+    [
+     "Slot 0 is the first one in many languages. What is the 0?",
+     "An array has 5 items, but you ask for item 9. What is bad?"
+    ],
+    [
+     "Name the number that marks an item's place in an array.",
+     "What often begins at zero for the first item of an array?"
+    ],
+    [
+     "What goes wrong when it points beyond the last slot of an array?",
+     "An item sits at position 4 in an array. What is the 4 called?"
+    ],
+    [
+     "Many languages count it from zero. What is it?",
+     "A wrong one can reach past the end of an array. What is it?"
+    ],
+    [
+     "Which number tells the spot of an item in an array?",
+     "In many computer languages, the first item's what is zero?"
+    ],
+    [
+     "What points past the last slot when it is too large?",
+     "Name the position number of an item in an array."
+    ],
+    [
+     "Zero is the first one in many languages. Name it.",
+     "Name what can point outside the end of an array when it is bad."
+    ]
+   ]
+  },
+  {
+   "id": "linked_list",
+   "term": "linked list",
+   "forms": [
+    "linked list",
+    "linked lists"
+   ],
+   "rivals": [
+    "array",
+    "tree",
+    "queue"
+   ],
+   "meaning": "Its items point to other items. What structure is it?",
+   "statements": [
+    "Its items point to other items. What structure is it?",
+    "In a simple one, each item leads to the next. What is it?",
+    "Its items can sit far apart in memory. What structure is it?"
+   ],
+   "teach": [
+    [
+     "Its items point to other items. What structure is it?",
+     "In which structure do items point to other items?",
+     "Name the structure whose items point to other items."
+    ],
+    [
+     "In a simple one, each item leads to the next. What is it?",
+     "Each item leads to the next one in which simple structure?",
+     "Name the simple structure where every item leads to the next."
+    ],
+    [
+     "Its items can sit far apart in memory. What structure is it?",
+     "In which structure can items be far apart in memory?",
+     "Name the structure whose items may be spread far apart in memory."
+    ]
+   ],
+   "lessons": [
+    [
+     "A scavenger hunt has clues where each clue tells you where the next one is. A data structure like that is called what?",
+     "Items where each one points to the next, like a chain, make what?",
+     "What is a list where each item holds a pointer to the next item called?"
+    ],
+    [
+     "Kids in a conga line each hold the shoulders of the kid in front, one after another. In computing, what is a chain like that?",
+     "A chain of items joined by pointers, not stored side by side, is called what?",
+     "What do we call a sequence of items each pointing to the next?"
+    ],
+    [
+     "A train has cars hooked one to the next. In a program, items hooked one to the next are called what?",
+     "Each car knows only the car after it. What data structure is this like?",
+     "What is the data structure made of items joined one after another by pointers?"
+    ],
+    [
+     "An array keeps items side by side in numbered slots. Items joined by pointers one to the next make what?",
+     "An array uses an index. Which structure follows pointers from one item to the next?",
+     "A tree branches out. A single chain of items, each pointing to the next, is called what?"
+    ]
+   ],
+   "practice": [
+    "Which structure is made of items that point to other items?",
+    "What structure can keep its items scattered across memory?"
+   ],
+   "sealed": [
+    [
+     "Each item holds a pointer to another item. What structure is this?",
+     "Item A leads to item B, and B leads to C. What structure is this?"
+    ],
+    [
+     "Its items do not need to sit side by side in memory. What is it?",
+     "What structure is built from items pointing at other items?"
+    ],
+    [
+     "Following each item to the next, you walk through which structure?",
+     "Which structure's items can be far from each other in memory?"
+    ],
+    [
+     "Name the structure made of items that point onward.",
+     "In which simple structure does every item lead on to the next one?"
+    ],
+    [
+     "Items scattered around memory can still form which structure?",
+     "What do we call a chain of items that point to other items?"
+    ],
+    [
+     "Which structure works like a chain, each item leading to the next?",
+     "Name the structure that does not need its items next to each other in memory."
+    ],
+    [
+     "Which structure connects items by having them point to other items?",
+     "Name a simple structure in which an item leads to the item after it."
+    ],
+    [
+     "The items are far apart in memory but still joined by pointers. What structure?",
+     "Items that point to the next item make up what?"
+    ],
+    [
+     "What structure has each item lead you to the next one?",
+     "Spread across memory, its items stay joined by pointers. What is it?"
+    ]
+   ]
+  },
+  {
+   "id": "stack",
+   "term": "stack",
+   "forms": [
+    "stack",
+    "stacks"
+   ],
+   "rivals": [
+    "queue",
+    "array",
+    "linked list"
+   ],
+   "meaning": "Which structure takes out the newest item first?",
+   "statements": [
+    "Which structure takes out the newest item first?",
+    "To push means to add to the top of what?",
+    "Removing the top item is called popping. From what structure?"
+   ],
+   "teach": [
+    [
+     "Which structure takes out the newest item first?",
+     "The newest item comes out first. What structure is this?",
+     "Name the structure that removes the newest item first."
+    ],
+    [
+     "To push means to add to the top of what?",
+     "Pushing adds an item to the top of which structure?",
+     "Name the structure you push items onto the top of."
+    ],
+    [
+     "Removing the top item is called popping. From what structure?",
+     "Popping removes the top item from what?",
+     "Name the structure that you pop the top item off."
+    ]
+   ],
+   "lessons": [
+    [
+     "A pile of plates: you put new ones on top and take from the top. In computing, what is this called?",
+     "Last in, first out, like plates in a pile. What data structure is that?",
+     "What is a data structure where the last item added is the first one taken out called?"
+    ],
+    [
+     "A kid piles books and always takes the top one first. What data structure is this like?",
+     "Adding and removing only at the top is how what data structure works?",
+     "What do we call a last-in-first-out structure?"
+    ],
+    [
+     "The undo button removes your most recent change first. What data structure keeps track of that?",
+     "Push puts an item on top, pop takes the top off. What structure uses push and pop?",
+     "What is the LIFO data structure called?"
+    ],
+    [
+     "A queue is first in, first out. A structure that is last in, first out is called what?",
+     "A line at the store is a queue. A pile of plates is called what?",
+     "In a queue you leave from the front. In which structure do you take from the top?"
+    ]
+   ],
+   "practice": [
+    "What structure lets the last item put in be the first out?",
+    "You push a plate on top and pop one off the top. What structure is this like?"
+   ],
+   "sealed": [
+    [
+     "The item added last is taken out first. What structure is this?",
+     "Adding to the top of it is called pushing. What is it?"
+    ],
+    [
+     "Taking the top item off is popping. What structure has popping?",
+     "What structure always removes its newest item first?"
+    ],
+    [
+     "Which structure do you push onto?",
+     "Which structure do you pop from?"
+    ],
+    [
+     "Plates piled up, newest on top, work like what structure?",
+     "Name the structure where push puts an item on top."
+    ],
+    [
+     "Name the structure where pop takes the top item away.",
+     "Newest in, first out. What structure works this way?"
+    ],
+    [
+     "Where do you push an item onto the top?",
+     "Which structure gives up its top item when you pop?"
+    ],
+    [
+     "Which structure hands back the most recent item first?",
+     "Push adds to the top of which structure?"
+    ],
+    [
+     "What structure loses its top item when popped?",
+     "Name the structure that takes the newest item out before the others."
+    ],
+    [
+     "Books piled up are taken from the top first. Which structure is this like?",
+     "What has items pushed onto its top and popped off its top?"
+    ]
+   ]
+  },
+  {
+   "id": "queue",
+   "term": "queue",
+   "forms": [
+    "queue",
+    "queues"
+   ],
+   "rivals": [
+    "stack",
+    "linked list"
+   ],
+   "meaning": "Which structure removes the oldest waiting item first?",
+   "statements": [
+    "Which structure removes the oldest waiting item first?",
+    "New items join the back of what?",
+    "A line at a shop works like what?"
+   ],
+   "teach": [
+    [
+     "Which structure removes the oldest waiting item first?",
+     "The oldest waiting item leaves first. What structure is this?",
+     "Name the structure that takes out the oldest waiting item first."
+    ],
+    [
+     "New items join the back of what?",
+     "Which structure has new items join at the back?",
+     "Name the structure where new items go to the back."
+    ],
+    [
+     "A line at a shop works like what?",
+     "What structure is like a line at a shop?",
+     "Name the structure that works like a shop line."
+    ]
+   ],
+   "lessons": [
+    [
+     "Kids wait in a line for the slide. The first one in line goes first. In computing, what is this called?",
+     "First in, first out, like a line at the store. What data structure is that?",
+     "What is a data structure where the first item added is the first one taken out called?"
+    ],
+    [
+     "A printer prints papers in the order they were sent. What data structure keeps them in order?",
+     "Joining at the back and leaving from the front is how what structure works?",
+     "What do we call a first-in-first-out structure?"
+    ],
+    [
+     "Cars wait at a drive-through and get served in the order they came. What data structure is this like?",
+     "Items added at the back and removed at the front make what?",
+     "What is the FIFO data structure called?"
+    ],
+    [
+     "A stack is last in, first out. A structure that is first in, first out is called what?",
+     "A pile of plates is a stack. A line of kids waiting their turn is called what?",
+     "In a stack you take from the top. In which structure do you take from the front?"
+    ]
+   ],
+   "practice": [
+    "What structure lets the first item in be the first out?",
+    "People wait in a line at a store. What structure is this like?"
+   ],
+   "sealed": [
+    [
+     "The item that waited longest goes first. What structure is this?",
+     "Where do new items go? To the back. Of what structure?"
+    ],
+    [
+     "Kids waiting for the slide in a line act like what structure?",
+     "What structure always removes its oldest waiting item first?"
+    ],
+    [
+     "Which structure adds new items at the back?",
+     "A checkout line works like which structure?"
+    ],
+    [
+     "First in, first out. What structure works this way?",
+     "Name the structure that new items join at the back."
+    ],
+    [
+     "Which structure is like people lined up at a shop?",
+     "The oldest item is taken out before newer ones. Which structure?"
+    ],
+    [
+     "A new item lines up at the back of what?",
+     "Name the structure that works like waiting in line."
+    ],
+    [
+     "Which structure lets the longest-waiting item out first?",
+     "Joining at the back is how items enter which structure?"
+    ],
+    [
+     "What structure acts like a line of shoppers?",
+     "Name the structure that serves the oldest waiting item first."
+    ],
+    [
+     "In which structure does a newcomer go to the back?",
+     "Waiting your turn at a shop is like being in what structure?"
+    ]
+   ]
+  },
+  {
+   "id": "tree",
+   "term": "tree",
+   "forms": [
+    "tree",
+    "trees",
+    "rooted tree"
+   ],
+   "rivals": [
+    "graph",
+    "linked list",
+    "root"
+   ],
+   "meaning": "What is a branching structure with one top node?",
+   "statements": [
+    "What is a branching structure with one top node?",
+    "Every node below the top has one parent. What structure is this?",
+    "Which structure has no closed paths?"
+   ],
+   "teach": [
+    [
+     "What is a branching structure with one top node?",
+     "A branching structure has one top node. What is it called?",
+     "Name the branching structure that has one top node."
+    ],
+    [
+     "Every node below the top has one parent. What structure is this?",
+     "In which structure does each node below the top have one parent?",
+     "Name the structure where every lower node has one parent."
+    ],
+    [
+     "Which structure has no closed paths?",
+     "A structure has no closed paths. What is it?",
+     "Name the structure that never has a closed path."
+    ]
+   ],
+   "lessons": [
+    [
+     "A family chart starts with Grandma at the top, then her kids, then their kids, branching down. In computing, what is this shape called?",
+     "A structure with one top item that branches into children, which branch again, is called what?",
+     "What is a data structure with a top node and branches of child nodes called?"
+    ],
+    [
+     "Folders on a computer: one main folder holds folders, which hold more folders. What structure is that?",
+     "A top folder branching down into smaller folders makes what data structure?",
+     "What do we call a branching structure with parents and children and no loops?"
+    ],
+    [
+     "A school chart: the principal at the top, teachers below, students below them. What structure is that?",
+     "A chart that branches down from one boss, with no loops, is called what?",
+     "What is a hierarchy of parent and child nodes called in computing?"
+    ],
+    [
+     "A graph can have loops. A branching structure with one top and no loops is called what?",
+     "A linked list is one chain. A structure that branches into many children is called what?",
+     "The root is its top and leaves are its ends. What is the whole branching structure called?"
+    ]
+   ],
+   "practice": [
+    "What structure branches out from one top node?",
+    "In what structure does each node under the top have exactly one parent?"
+   ],
+   "sealed": [
+    [
+     "It branches out and has a single top node. What structure is it?",
+     "Each node under the top has just one parent. What structure is this?"
+    ],
+    [
+     "You can never walk in a closed loop in this structure. What is it?",
+     "Which structure has branches and one node at the top?"
+    ],
+    [
+     "Name the structure where no node below the top has two parents.",
+     "What structure has no paths that close back on themselves?"
+    ],
+    [
+     "A family chart with one person at the top branches down. What structure is it like?",
+     "Which structure gives each lower node exactly one parent?"
+    ],
+    [
+     "Which branching structure contains no closed paths?",
+     "What do we call a branching structure that starts at one top node?"
+    ],
+    [
+     "Below the top, every node has one parent. Name the structure.",
+     "No closed paths are allowed in what structure?"
+    ],
+    [
+     "Name the structure with a single node at the top and branches below.",
+     "In what structure does every node except the top have one parent?"
+    ],
+    [
+     "Which structure never loops back around?",
+     "A structure branches down from one top node. Name it."
+    ],
+    [
+     "Which structure has one parent for each node under the top?",
+     "What branching structure has no loops?"
+    ]
+   ]
+  },
+  {
+   "id": "root",
+   "term": "root",
+   "forms": [
+    "root",
+    "roots",
+    "root node"
+   ],
+   "rivals": [
+    "leaf",
+    "parent",
+    "vertex"
+   ],
+   "meaning": "What is the top node in a tree?",
+   "statements": [
+    "What is the top node in a tree?",
+    "Which node in a tree has no parent?",
+    "A tree search can begin at which node?"
+   ],
+   "teach": [
+    [
+     "What is the top node in a tree?",
+     "The top node of a tree is called what?",
+     "Name the node at the top of a tree."
+    ],
+    [
+     "Which node in a tree has no parent?",
+     "This node has no parent. What is it?",
+     "Name the tree node that has no parent."
+    ],
+    [
+     "A tree search can begin at which node?",
+     "Where can a search of a tree begin?",
+     "Name the node where a tree search can start."
+    ]
+   ],
+   "lessons": [
+    [
+     "In a family chart, Grandma is at the very top with no one above her. In computing, what is that top spot called?",
+     "The one node at the top of a tree, with no parent, is called what?",
+     "What is the topmost node of a tree called?"
+    ],
+    [
+     "On a computer, the main folder that holds all other folders is at the top. What is it called in tree terms?",
+     "The starting node where every path in a tree begins is called what?",
+     "What do we call the node of a tree that has no parent?"
+    ],
+    [
+     "In a school chart, the principal is at the top above everyone. What is that top node called?",
+     "The node you start from when you walk down a tree is called what?",
+     "What is the first node of a tree called?"
+    ],
+    [
+     "A leaf is a node with no children at the bottom. The node at the very top with no parent is called what?",
+     "Leaves are the ends of the branches. What is the single top node called?",
+     "The tree is the whole thing. Its topmost node is called what?"
+    ]
+   ],
+   "practice": [
+    "What do we call the node at the very top of a tree?",
+    "Which tree node has nothing above it as a parent?"
+   ],
+   "sealed": [
+    [
+     "Which node sits at the top of a tree?",
+     "Every node has a parent except one. Which one?"
+    ],
+    [
+     "You start a tree search at the top. What node is that?",
+     "What is the name of a tree's highest node?"
+    ],
+    [
+     "Which node of a tree is nobody's child?",
+     "From which node can a search through a tree begin?"
+    ],
+    [
+     "Name the one node at the top of a tree.",
+     "No parent sits above this node. What is it?"
+    ],
+    [
+     "A search starts at the top node of the tree. Name that node.",
+     "The highest node in a tree is its what?"
+    ],
+    [
+     "What node in a tree has no node above it?",
+     "Where does a tree search often start? Name the node."
+    ],
+    [
+     "Name the node a tree grows down from.",
+     "Which tree node is the only one without a parent?"
+    ],
+    [
+     "Which node is a good place to begin searching a tree?",
+     "What do we call the topmost node of a tree?"
+    ],
+    [
+     "Name the node with no parent in a tree.",
+     "A search of the tree can begin at its what?"
+    ]
+   ]
+  },
+  {
+   "id": "leaf",
+   "term": "leaf",
+   "forms": [
+    "leaf",
+    "leaves",
+    "leaf node"
+   ],
+   "rivals": [
+    "root",
+    "edge",
+    "vertex"
+   ],
+   "meaning": "What is a tree node with no children?",
+   "statements": [
+    "What is a tree node with no children?",
+    "What marks the end of a branch in a tree?",
+    "A tree has one node. It is the root and also a what?"
+   ],
+   "teach": [
+    [
+     "What is a tree node with no children?",
+     "A tree node has no children. What is it called?",
+     "Name the tree node that has no children."
+    ],
+    [
+     "What marks the end of a branch in a tree?",
+     "The end of a branch in a tree is marked by what node?",
+     "Name the node found at the end of a branch."
+    ],
+    [
+     "A tree has one node. It is the root and also a what?",
+     "In a one-node tree, the single node is both root and what?",
+     "Name what the only node of a one-node tree is, besides the root."
+    ]
+   ],
+   "lessons": [
+    [
+     "In a family chart, the youngest kids at the bottom have no kids of their own. In computing, what is a node like that called?",
+     "A node in a tree with no children is called what?",
+     "What is a node at the end of a branch, with no children, called?"
+    ],
+    [
+     "On a computer, a folder with only files and no folders inside is at the end of a branch. What is it called in tree terms?",
+     "The end points at the bottom of a tree are called what?",
+     "What do we call a tree node that has nothing below it?"
+    ],
+    [
+     "In a school chart, the students at the bottom have no one below them. What are those nodes called?",
+     "The nodes where the branches stop are called what?",
+     "What is a childless node in a tree called?"
+    ],
+    [
+     "The root is the top node with no parent. A node at the bottom with no children is called what?",
+     "The root starts the tree. What is a node where a branch ends called?",
+     "A parent node has children. A node with no children is called what?"
+    ]
+   ],
+   "practice": [
+    "Which tree node has no child nodes below it?",
+    "What node do you reach at the end of a branch?"
+   ],
+   "sealed": [
+    [
+     "This node has no children under it. What is it?",
+     "A branch of a tree ends at which kind of node?"
+    ],
+    [
+     "A tree with only one node: that node is the root and a what?",
+     "What do we call a node with zero children?"
+    ],
+    [
+     "Name the node at the tip of a branch.",
+     "The lone node of a tiny tree is both root and what?"
+    ],
+    [
+     "Which tree node has nothing hanging below it?",
+     "You follow a branch down until it stops. What node is there?"
+    ],
+    [
+     "Name a tree node without children.",
+     "What node ends a branch?"
+    ],
+    [
+     "One node alone makes a tree. Besides root, what is that node?",
+     "Which kind of node has no child nodes?"
+    ],
+    [
+     "Which node is at the bottom end of a branch?",
+     "A tree has one node only. Name the other role of that node besides root."
+    ],
+    [
+     "Nodes with no children are called what?",
+     "Where does a branch of a tree end? At what node?"
+    ],
+    [
+     "Which tree node has no children at all?",
+     "A one-node tree has a node that is the root and also what?"
+    ]
+   ]
+  },
+  {
+   "id": "graph",
+   "term": "graph",
+   "forms": [
+    "graph",
+    "graphs"
+   ],
+   "rivals": [
+    "tree",
+    "linked list",
+    "hash table"
+   ],
+   "meaning": "What represents objects and the links between them?",
+   "statements": [
+    "What represents objects and the links between them?",
+    "What can show cities joined by roads?",
+    "Which structure may contain cycles?"
+   ],
+   "teach": [
+    [
+     "What represents objects and the links between them?",
+     "Objects and the links between them are shown by what?",
+     "Name the structure that shows objects and their links."
+    ],
+    [
+     "What can show cities joined by roads?",
+     "Cities joined by roads can be shown with what?",
+     "Name the structure that can show roads joining cities."
+    ],
+    [
+     "Which structure may contain cycles?",
+     "Cycles may be found in what structure?",
+     "Name the structure that is allowed to have cycles."
+    ]
+   ],
+   "lessons": [
+    [
+     "A map shows towns as dots and roads as lines between them. In computing, what is this kind of structure called?",
+     "Dots joined by lines, where any dot can connect to any other, make what?",
+     "What is a structure made of vertices connected by edges called?"
+    ],
+    [
+     "A chart of friends shows each kid as a dot and draws a line between friends. What is that called?",
+     "A network of people and their friendships is what data structure?",
+     "What do we call a set of points with lines joining some pairs?"
+    ],
+    [
+     "A subway map shows stations as dots and tracks as lines, with loops. What structure is that?",
+     "Stations and tracks drawn as dots and lines make what?",
+     "What is the structure used to model networks like maps and friendships called?"
+    ],
+    [
+     "A tree branches with no loops. A structure of dots and lines that can have loops is called what?",
+     "A vertex is a dot and an edge is a line. The whole set of them is called what?",
+     "A linked list is one chain. A web of dots connected any way you like is called what?"
+    ]
+   ],
+   "practice": [
+    "What structure shows things and the links that join them?",
+    "A map of towns and roads can be drawn as what structure?"
+   ],
+   "sealed": [
+    [
+     "It shows objects and how they are linked. What is it?",
+     "A drawing of cities with roads between them is what structure?"
+    ],
+    [
+     "Unlike a tree, this structure may contain cycles. What is it?",
+     "What structure is made of objects and links?"
+    ],
+    [
+     "Towns as dots and roads as lines make what?",
+     "Which structure can have a path that loops back to where it started?"
+    ],
+    [
+     "Name the structure for objects and the links among them.",
+     "What could show which cities have roads between them?"
+    ],
+    [
+     "A structure contains a cycle. What could it be?",
+     "Friends and who knows whom can be shown as what structure?"
+    ],
+    [
+     "Which structure can map roads joining cities?",
+     "Which structure may hold cycles?"
+    ],
+    [
+     "What represents things and the connections between them?",
+     "Name the structure that can show a road map of cities."
+    ],
+    [
+     "Name a structure that can go around in cycles.",
+     "Objects joined by links make up what?"
+    ],
+    [
+     "What can picture cities and the roads that join them?",
+     "Which structure does not forbid cycles?"
+    ]
+   ]
+  },
+  {
+   "id": "vertex",
+   "term": "vertex",
+   "forms": [
+    "vertex",
+    "vertices",
+    "vertexes",
+    "node",
+    "nodes"
+   ],
+   "rivals": [
+    "edge",
+    "root",
+    "leaf"
+   ],
+   "meaning": "What represents one object in a graph?",
+   "statements": [
+    "What represents one object in a graph?",
+    "An edge can join one of these to another. What is it?",
+    "A city can be one of these in a road graph. What is it?"
+   ],
+   "teach": [
+    [
+     "What represents one object in a graph?",
+     "One object in a graph is shown by what?",
+     "Name the part of a graph that stands for one object."
+    ],
+    [
+     "An edge can join one of these to another. What is it?",
+     "What does an edge join together in a graph?",
+     "Name the graph parts that an edge joins."
+    ],
+    [
+     "A city can be one of these in a road graph. What is it?",
+     "In a road graph, what can a city be?",
+     "Name what a city is in a graph of roads."
+    ]
+   ],
+   "lessons": [
+    [
+     "On a map, each town is a dot and roads join the dots. In graph terms, what is each town called?",
+     "A dot in a graph is called what?",
+     "What is a point in a graph called?"
+    ],
+    [
+     "In a friend chart, each kid is a dot. What is each kid's dot called?",
+     "The things being connected in a graph are called what?",
+     "What do we call one of the dots that lines join in a graph?"
+    ],
+    [
+     "On a subway map, each station is a point. What is a station called in graph terms?",
+     "A corner point where graph lines meet is called what?",
+     "What is the basic point unit of a graph called?"
+    ],
+    [
+     "An edge is a line in a graph. The dot it joins is called what?",
+     "The roads are edges. What are the towns called?",
+     "The graph is the whole map. One point on it is called what?"
+    ]
+   ],
+   "practice": [
+    "What part of a graph stands for a single object?",
+    "In a graph of cities and roads, each city is a what?"
+   ],
+   "sealed": [
+    [
+     "Each object in a graph is drawn as one of these. What is it?",
+     "An edge runs from one of these to another. What are they?"
+    ],
+    [
+     "On a road graph, a city is shown as a what?",
+     "What is the graph part for one object?"
+    ],
+    [
+     "Edges connect what in a graph?",
+     "A town is a dot on a road graph. What is the dot called?"
+    ],
+    [
+     "Name the point in a graph that stands for an object.",
+     "What sits at each end of an edge?"
+    ],
+    [
+     "A city on a road graph is one what?",
+     "Which part of a graph stands for a single thing?"
+    ],
+    [
+     "Name what an edge links in a graph.",
+     "Cities become what in a graph of roads?"
+    ],
+    [
+     "What do we call one object's spot in a graph?",
+     "An edge joins two of these. Name them."
+    ],
+    [
+     "In a road graph, what is each city?",
+     "Which graph part shows one object?"
+    ],
+    [
+     "Which graph parts can an edge connect?",
+     "Name what each city is when roads are drawn as a graph."
+    ]
+   ]
+  },
+  {
+   "id": "edge",
+   "term": "edge",
+   "forms": [
+    "edge",
+    "edges",
+    "link",
+    "links",
+    "directed edge"
+   ],
+   "rivals": [
+    "vertex",
+    "graph",
+    "leaf"
+   ],
+   "meaning": "What connects vertices in a graph?",
+   "statements": [
+    "What connects vertices in a graph?",
+    "What can stand for a road joining cities?",
+    "A directed one has an arrow showing its direction. A directed what?"
+   ],
+   "teach": [
+    [
+     "What connects vertices in a graph?",
+     "Vertices in a graph are connected by what?",
+     "Name the graph part that connects vertices."
+    ],
+    [
+     "What can stand for a road joining cities?",
+     "A road joining two cities can be shown as what in a graph?",
+     "Name the graph part that can stand for a road between cities."
+    ],
+    [
+     "A directed one has an arrow showing its direction. A directed what?",
+     "What graph part, when directed, has an arrow showing its direction?",
+     "Name the graph part that shows direction with an arrow when it is directed."
+    ]
+   ],
+   "lessons": [
+    [
+     "On a map, towns are dots and roads join them. In graph terms, what is each road called?",
+     "A line joining two dots in a graph is called what?",
+     "What is a connection between two vertices called?"
+    ],
+    [
+     "In a friend chart, a line between two kids shows they are friends. What is that line called?",
+     "The lines in a graph are called what?",
+     "What do we call a line between two points in a graph?"
+    ],
+    [
+     "On a subway map, the track between two stations is a line. What is it called in graph terms?",
+     "The connection between two stations in a graph is called what?",
+     "What is the part of a graph that joins two vertices called?"
+    ],
+    [
+     "A vertex is a dot. A line joining two dots is called what?",
+     "The towns are vertices. What are the roads called?",
+     "A graph has dots and lines. What is one line called?"
+    ]
+   ],
+   "practice": [
+    "What joins one vertex to another in a graph?",
+    "In a road graph, what stands for each road?"
+   ],
+   "sealed": [
+    [
+     "Two vertices are joined. What joins them?",
+     "A road between two cities is drawn as one of these. What is it?"
+    ],
+    [
+     "This one has an arrow, so it shows a direction. A directed what?",
+     "What is the line between vertices in a graph?"
+    ],
+    [
+     "Roads in a road graph are shown as what?",
+     "Which graph part can carry an arrow to show which way it goes?"
+    ],
+    [
+     "Name the part of a graph that connects two vertices.",
+     "What stands for a road in a graph of cities?"
+    ],
+    [
+     "An arrow on one shows its direction. What is it?",
+     "Which part of a graph runs between vertices?"
+    ],
+    [
+     "A one-way street can be drawn as a directed what?",
+     "Name what connects the vertices of a graph."
+    ],
+    [
+     "What in a graph can stand for a road joining towns?",
+     "Which graph part has an arrow when it is directed?"
+    ],
+    [
+     "What do we call the connection between two vertices?",
+     "Name the graph part that can be a road between two cities."
+    ],
+    [
+     "An arrow tells which way it points. Name this graph part.",
+     "What joins vertices together in a graph?"
+    ]
+   ]
+  },
+  {
+   "id": "binary_search",
+   "term": "binary search",
+   "forms": [
+    "binary search",
+    "binary searching"
+   ],
+   "rivals": [
+    "linear search",
+    "hash table"
+   ],
+   "meaning": "Which search looks at the middle of sorted data?",
+   "statements": [
+    "Which search looks at the middle of sorted data?",
+    "Which search can rule out half the remaining items in one step?",
+    "Which search needs an order it can use?"
+   ],
+   "teach": [
+    [
+     "Which search looks at the middle of sorted data?",
+     "A search checks the middle of sorted data. What search is it?",
+     "Name the search that looks at the middle of sorted data."
+    ],
+    [
+     "Which search can rule out half the remaining items in one step?",
+     "Half the remaining items are ruled out in one step. What search does that?",
+     "Name the search that throws out half the items each step."
+    ],
+    [
+     "Which search needs an order it can use?",
+     "A search needs the data in an order. Which search is it?",
+     "Name the search that only works when there is an order to use."
+    ]
+   ],
+   "lessons": [
+    [
+     "To find a word in a dictionary, a kid opens to the middle, then goes left or right half, again and again. What is this called?",
+     "Checking the middle of a sorted list and throwing away half each time is called what?",
+     "What is the search that keeps cutting a sorted list in half called?"
+    ],
+    [
+     "In a guess-the-number game from 1 to 100, you guess 50, then 25 or 75, halving each time. What is this method called?",
+     "Halving the guesses each time with too-high or too-low hints is what search?",
+     "What do we call searching a sorted list by halving it each step?"
+    ],
+    [
+     "A kid looks for page 300 in a big book by opening near the middle and splitting the rest in half. What is this called?",
+     "A search that only works on sorted data and halves it each time is called what?",
+     "What is the fast search for sorted arrays called?"
+    ],
+    [
+     "Linear search checks one by one. Checking the middle and cutting the list in half each time is called what?",
+     "A linear search works on any list. Which search needs a sorted list and halves it?",
+     "Checking every item is slow. What search halves a sorted list each step?"
+    ]
+   ],
+   "practice": [
+    "What search starts in the middle of sorted data?",
+    "Which search cuts the items left in half with each step?"
+   ],
+   "sealed": [
+    [
+     "You check the middle item of a sorted list first. What search is this?",
+     "Each step gets rid of half of what is left. Which search is it?"
+    ],
+    [
+     "This search will not work unless the data is in order. What is it?",
+     "Which search jumps to the middle of sorted data?"
+    ],
+    [
+     "Looking up a word in a dictionary by opening to the middle is like which search?",
+     "What search halves the remaining items each step?"
+    ],
+    [
+     "Name the search that needs sorted data.",
+     "Which search begins by checking the middle?"
+    ],
+    [
+     "Which search must have an order to work with?",
+     "Half the leftover items are gone after one step. What search?"
+    ],
+    [
+     "Name the search that looks in the middle of ordered data.",
+     "What search depends on the data being sorted?"
+    ],
+    [
+     "Guess a number from 1 to 100 by always picking the middle. Which search is this?",
+     "Which search removes half the remaining choices at once?"
+    ],
+    [
+     "Name the search that needs data in a usable order.",
+     "Sorted data lets you check the middle first. Which search does that?"
+    ],
+    [
+     "Which search cuts the problem in half every step?",
+     "What search cannot work on data with no order?"
+    ]
+   ]
+  },
+  {
+   "id": "linear_search",
+   "term": "linear search",
+   "forms": [
+    "linear search",
+    "sequential search"
+   ],
+   "rivals": [
+    "binary search"
+   ],
+   "meaning": "Which search checks items in order, one at a time?",
+   "statements": [
+    "Which search checks items in order, one at a time?",
+    "Which search can work on unsorted data?",
+    "Which search may need to check every item?"
+   ],
+   "teach": [
+    [
+     "Which search checks items in order, one at a time?",
+     "Items are checked one at a time in order. What search is this?",
+     "Name the search that checks each item in turn."
+    ],
+    [
+     "Which search can work on unsorted data?",
+     "The data is not sorted. Which search still works?",
+     "Name the search that works even when data is unsorted."
+    ],
+    [
+     "Which search may need to check every item?",
+     "Every item might have to be checked in which search?",
+     "Name the search that may look at all the items."
+    ]
+   ],
+   "lessons": [
+    [
+     "A kid looks for a red sock by checking each sock in the drawer one at a time. What is this called?",
+     "Checking every item from start to end until you find the one you want is called what?",
+     "What is the search that checks items one by one called?"
+    ],
+    [
+     "To find a name on an unsorted list, a kid reads every name from the top down. What method is that?",
+     "Going through a list in order, item by item, is called what?",
+     "What do we call searching by looking at each item in turn?"
+    ],
+    [
+     "A kid searches a messy toy box by picking up toys one by one. What kind of search is that?",
+     "A search that works even on unsorted lists, checking one at a time, is called what?",
+     "What is the simplest search that checks every item called?"
+    ],
+    [
+     "Binary search halves a sorted list. Checking each item one by one from the start is called what?",
+     "Binary search needs sorted data. Which search just checks every item in turn?",
+     "Halving is binary search. Going one by one is called what?"
+    ]
+   ],
+   "practice": [
+    "What search looks at items one by one from the start?",
+    "Which search does not need the data to be sorted?"
+   ],
+   "sealed": [
+    [
+     "You look at the first item, then the second, then the third. What search is this?",
+     "The items are all mixed up, with no order. Which search can still find one?"
+    ],
+    [
+     "The item you want is last, so you check them all. What search did that?",
+     "What search goes through items one at a time?"
+    ],
+    [
+     "Which search is fine with unsorted data?",
+     "In the worst case, this search checks every item. What is it?"
+    ],
+    [
+     "Name the search that checks items one after another.",
+     "Messy, unsorted data can still be searched with what?"
+    ],
+    [
+     "Which search might have to look through the whole list?",
+     "Checking each card in a pile until you find yours is which search?"
+    ],
+    [
+     "What search works without sorting first?",
+     "Name the search that can end up checking all the items."
+    ],
+    [
+     "Which search moves through the items in order, one by one?",
+     "Name a search that does not care if data is sorted."
+    ],
+    [
+     "What search may touch every item before it is done?",
+     "One item at a time, from first to last. Which search is this?"
+    ],
+    [
+     "Which search can be used when the data has no order?",
+     "What search might check each and every item?"
+    ]
+   ]
+  },
+  {
+   "id": "recursion",
+   "term": "recursion",
+   "forms": [
+    "recursion",
+    "recursive",
+    "recurse",
+    "recursing",
+    "recursively"
+   ],
+   "rivals": [
+    "base case",
+    "stack",
+    "linear search"
+   ],
+   "meaning": "What happens when a function calls itself?",
+   "statements": [
+    "What happens when a function calls itself?",
+    "What often solves a smaller version of the same problem?",
+    "A stopping rule helps what finish?"
+   ],
+   "teach": [
+    [
+     "What happens when a function calls itself?",
+     "A function calls itself, directly or through another function. What is this?",
+     "Name what happens when a function calls itself."
+    ],
+    [
+     "What often solves a smaller version of the same problem?",
+     "Solving a smaller version of the same problem is often done by what?",
+     "Name the method that solves a smaller copy of the same problem."
+    ],
+    [
+     "A stopping rule helps what finish?",
+     "What needs a stopping rule to finish?",
+     "Name the method that a stopping rule helps to finish."
+    ]
+   ],
+   "lessons": [
+    [
+     "Two mirrors face each other and show a picture inside a picture inside a picture. In programming, a function that calls itself is like this. What is it called?",
+     "A function that solves a problem by calling itself on a smaller version is using what?",
+     "What is it called when a function calls itself?"
+    ],
+    [
+     "To count stairs, a kid says, \"It's 1 plus the count of the rest of the stairs,\" until none are left. What idea is this?",
+     "Solving a problem by solving a smaller copy of the same problem is called what?",
+     "What do we call a method that repeats by calling itself?"
+    ],
+    [
+     "Russian dolls: open one and there's a smaller one inside, until the tiniest. In programming, what idea is that like?",
+     "A function that keeps calling a smaller version of itself until it hits a stop is using what?",
+     "What is the programming idea of self-calling functions called?"
+    ],
+    [
+     "A loop repeats with for or while. A function that repeats by calling itself is using what?",
+     "The base case is where it stops. What is the whole idea of a function calling itself called?",
+     "A stack keeps track of calls. What is it called when a function calls itself again and again?"
+    ]
+   ],
+   "practice": [
+    "What is it called when a function calls itself?",
+    "What method tackles a smaller version of the same problem?"
+   ],
+   "sealed": [
+    [
+     "A function uses itself to get its work done. What is this called?",
+     "A big problem is solved by solving a smaller copy of it. What method is this?"
+    ],
+    [
+     "Without a stopping rule, it might never finish. What is it?",
+     "Function A calls B, and B calls A again. What is this?"
+    ],
+    [
+     "What do we call a function calling itself?",
+     "Which method breaks a problem into a smaller version of itself?"
+    ],
+    [
+     "What method needs a stopping rule so it can end?",
+     "Name what happens when a function calls itself through another function."
+    ],
+    [
+     "Solving the same problem, but smaller each time, is called what?",
+     "A stopping rule lets what come to an end?"
+    ],
+    [
+     "Name the method where a function calls itself.",
+     "Which method keeps working on smaller versions of one problem?"
+    ],
+    [
+     "Name what a stopping rule helps finish.",
+     "A function that calls itself is using what?"
+    ],
+    [
+     "What method often shrinks a problem into a smaller copy?",
+     "What could go on forever without a stopping rule?"
+    ],
+    [
+     "When a function calls itself directly, what is happening?",
+     "To solve a problem, it solves a smaller version first. What is it?"
+    ]
+   ]
+  },
+  {
+   "id": "base_case",
+   "term": "base case",
+   "forms": [
+    "base case",
+    "base cases",
+    "stopping case"
+   ],
+   "rivals": [
+    "recursion",
+    "root",
+    "index"
+   ],
+   "meaning": "What gives an answer without another recursive call?",
+   "statements": [
+    "What gives an answer without another recursive call?",
+    "A recursive function should move toward what?",
+    "Zero can be this for a countdown. What is it?"
+   ],
+   "teach": [
+    [
+     "What gives an answer without another recursive call?",
+     "Which case answers without making another recursive call?",
+     "Name the case that gives an answer with no further recursive call."
+    ],
+    [
+     "A recursive function should move toward what?",
+     "What should each step of a recursive function move toward?",
+     "Name the case that a recursive function should keep moving toward."
+    ],
+    [
+     "Zero can be this for a countdown. What is it?",
+     "For a countdown, zero can be the what?",
+     "Name what zero can be in a recursive countdown."
+    ]
+   ],
+   "lessons": [
+    [
+     "Opening nested dolls, you stop at the tiniest doll that doesn't open. In a self-calling function, what is that stop called?",
+     "The simplest case where a self-calling function stops and answers right away is called what?",
+     "What is the case that stops recursion called?"
+    ],
+    [
+     "Counting down stairs, you stop when there are 0 stairs left. What is \"0 stairs left\" called in recursion?",
+     "The point where a recursive count stops calling itself is called what?",
+     "What do we call the smallest problem a recursive function solves directly?"
+    ],
+    [
+     "A function says, \"If the list is empty, answer 0; otherwise call myself on a shorter list.\" What is \"list is empty\" called?",
+     "The part of a recursive function that does not call itself is called what?",
+     "What is the end condition of a recursive function called?"
+    ],
+    [
+     "Recursion is a function calling itself. The case where it stops calling itself is called what?",
+     "The recursive case makes a smaller call. The case that ends the calls is called what?",
+     "Without it, recursion would go on forever. What is the case where the calls stop called?"
+    ]
+   ],
+   "practice": [
+    "Which case answers right away with no more recursive calls?",
+    "A recursive countdown stops at zero. What is zero for it?"
+   ],
+   "sealed": [
+    [
+     "This case returns an answer and makes no more recursive calls. What is it?",
+     "Each recursive call should get closer to what?"
+    ],
+    [
+     "A countdown reaches zero and stops. What is zero there?",
+     "What do we call the case that ends the recursive calls?"
+    ],
+    [
+     "Which case should a recursive function aim for?",
+     "In a countdown, what can zero be?"
+    ],
+    [
+     "Name the case with an answer and no recursive call.",
+     "A recursive function moves step by step toward which case?"
+    ],
+    [
+     "Counting down 3, 2, 1, 0 stops at 0. What is the 0?",
+     "Which case needs no further recursive call to answer?"
+    ],
+    [
+     "Name the case each recursive step should head toward.",
+     "Zero ends a recursive countdown. What role does zero play?"
+    ],
+    [
+     "What is the simple case that answers without calling again?",
+     "What case should recursive calls get nearer to?"
+    ],
+    [
+     "Name what zero is in a countdown that calls itself.",
+     "The recursion stops at which case?"
+    ],
+    [
+     "Which case gives back an answer directly, with no more recursive calls?",
+     "A recursive function must keep moving toward what case to finish?"
+    ]
+   ]
+  },
+  {
+   "id": "hash_table",
+   "term": "hash table",
+   "forms": [
+    "hash table",
+    "hash tables",
+    "hash map",
+    "hashmap"
+   ],
+   "rivals": [
+    "array",
+    "linked list",
+    "stack"
+   ],
+   "meaning": "What stores values under keys?",
+   "statements": [
+    "What stores values under keys?",
+    "Which structure uses a function to choose a bucket from a key?",
+    "In which structure can two keys share a bucket?"
+   ],
+   "teach": [
+    [
+     "What stores values under keys?",
+     "Values are stored under keys in which structure?",
+     "Name the structure that keeps values under keys."
+    ],
+    [
+     "Which structure uses a function to choose a bucket from a key?",
+     "A function picks a storage bucket from a key. In what structure?",
+     "Name the structure that turns a key into a bucket choice with a function."
+    ],
+    [
+     "In which structure can two keys share a bucket?",
+     "Two keys land in the same bucket. What structure is this?",
+     "Name the structure where two keys may share one bucket."
+    ]
+   ],
+   "lessons": [
+    [
+     "A coat check gives you a ticket number and finds your coat right away by that number. In programming, what is a structure like that?",
+     "A structure that stores items by key and jumps straight to them is called what?",
+     "What is a data structure that maps keys to values using a hash function called?"
+    ],
+    [
+     "A dictionary app finds a word's meaning instantly by the word itself. What data structure does it use?",
+     "Looking up a value by its key in almost one step uses what?",
+     "What do we call a key-value store that uses hashing?"
+    ],
+    [
+     "A school keeps student info by student name and finds anyone instantly. What structure is that?",
+     "Turning a key into a slot number so you can find it fast is how what works?",
+     "What is the fast key-to-value lookup structure called?"
+    ],
+    [
+     "An array finds items by position number. A structure that finds items by key is called what?",
+     "Linear search checks one by one. Which structure jumps right to an item by its key?",
+     "A tree keeps items in branches. A structure that uses a hash function to store keys is called what?"
+    ]
+   ],
+   "practice": [
+    "What structure saves each value under a key?",
+    "Which structure picks a bucket for each key using a function?"
+   ],
+   "sealed": [
+    [
+     "You look up a value by its key. What structure holds it?",
+     "A key goes into a function, and out comes a bucket. What structure uses this?"
+    ],
+    [
+     "Sometimes two keys end up in one bucket. In what structure?",
+     "What structure files values under keys?"
+    ],
+    [
+     "Which structure places items in buckets chosen from their keys?",
+     "Two different keys share a bucket. What structure allows this?"
+    ],
+    [
+     "Name the structure that stores a value for each key.",
+     "Which structure uses a function on a key to pick where to store?"
+    ],
+    [
+     "Name the structure where keys can collide in one bucket.",
+     "A phone book saved by name, with a number for each name, works like what structure?"
+    ],
+    [
+     "What structure has buckets chosen by a function of the key?",
+     "Which structure can put two keys in the same bucket?"
+    ],
+    [
+     "Values kept under keys are found in what structure?",
+     "Name the structure that finds a storage bucket from a key."
+    ],
+    [
+     "What structure may have more than one key in a bucket?",
+     "Which structure lets you store and find values by key?"
+    ],
+    [
+     "Name the structure whose function maps keys to buckets.",
+     "In what structure might one bucket hold two keys?"
+    ]
+   ]
+  }
+ ]
+}

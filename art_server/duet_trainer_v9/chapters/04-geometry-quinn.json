@@ -1,0 +1,616 @@
+{
+ "title": "MMLU 4: Geometry",
+ "level": "second grade",
+ "concepts": [
+  {
+   "id": "radius",
+   "term": "radius",
+   "forms": [
+    "radius",
+    "radii"
+   ],
+   "rivals": [
+    "diameter"
+   ],
+   "meaning": "The distance from a circle's center to its edge has a name. What is it?",
+   "statements": [
+    "The distance from a circle's center to its edge has a name. What is it?",
+    "A straight segment goes from a circle's center to its rim. What is it called?",
+    "A wheel spoke goes from the center to the rim. Which part of a circle does it show?"
+   ],
+   "teach": [
+    [
+     "The distance from a circle's center to its edge has a name. What is it?",
+     "Which word means the distance from the center of a circle to its edge?",
+     "Start at the center of a circle and stop at its edge. Tell what this distance is called."
+    ],
+    [
+     "A straight segment goes from a circle's center to its rim. What is it called?",
+     "What is any straight segment from the center of a circle to its rim?",
+     "From the center of a circle to its rim, any straight segment has the same name. Tell the name."
+    ],
+    [
+     "A wheel spoke goes from the center to the rim. Which part of a circle does it show?",
+     "What does a spoke from the center of a wheel to its rim show?",
+     "Think of a wheel as a circle. A spoke from its center to its rim shows what?"
+    ]
+   ],
+   "lessons": [],
+   "practice": [
+    "The distance from the center of a circle to its edge is called what?",
+    "A spoke runs from the center of a wheel to its rim. What does it show?"
+   ],
+   "sealed": [
+    [
+     "Name the distance from the center of a circle to its edge.",
+     "Name any straight segment that joins a circle's center to its rim."
+    ],
+    [
+     "On a wheel, what does a spoke from the center to the rim show?",
+     "You measure from the center of a circle to its edge. What is that distance called?"
+    ],
+    [
+     "Draw a straight segment from the center of a circle to the rim. What have you drawn?",
+     "A wheel has a spoke from its center to its rim. The spoke shows what?"
+    ],
+    [
+     "From the center of a circle out to the edge: what is this distance?",
+     "A straight segment starts at a circle's center and ends at its rim. What is it?"
+    ],
+    [
+     "Which circle word does a wheel spoke from center to rim show?",
+     "What is the word for how far it is from a circle's center to its edge?"
+    ],
+    [
+     "What do we call a straight segment from the center of a circle to the rim?",
+     "Look at a spoke going from the center of a wheel to the rim. Which circle part is it like?"
+    ],
+    [
+     "The edge of a circle is some distance from the center. What is that distance called?",
+     "Which word names a straight segment going from a circle's center to its rim?"
+    ],
+    [
+     "The spoke of a wheel reaches from the center to the rim. Name what it shows.",
+     "How far is it from the center of a circle to its edge? Name that measure."
+    ],
+    [
+     "One end is at a circle's center and the other is on the rim. What is this straight segment?",
+     "What part of a circle is shown by a wheel spoke from the center to the rim?"
+    ]
+   ]
+  },
+  {
+   "id": "diameter",
+   "term": "diameter",
+   "forms": [
+    "diameter"
+   ],
+   "rivals": [
+    "radius",
+    "radii"
+   ],
+   "meaning": "The distance across a circle through its center has a name. What is it?",
+   "statements": [
+    "The distance across a circle through its center has a name. What is it?",
+    "The longest straight segment joining two points on a circle is called what?",
+    "A plate measures 24 centimeters straight across its center. Which measure is 24 centimeters?"
+   ],
+   "teach": [
+    [
+     "The distance across a circle through its center has a name. What is it?",
+     "Which word means the distance all the way across a circle through the center?",
+     "Go across a circle and pass through its center. Tell what this distance is called."
+    ],
+    [
+     "The longest straight segment joining two points on a circle is called what?",
+     "Two points on a circle are joined by the longest straight segment. What is that segment?",
+     "If you join two points on a circle with the longest straight segment, what have you drawn?"
+    ],
+    [
+     "A plate measures 24 centimeters straight across its center. Which measure is 24 centimeters?",
+     "A plate is 24 centimeters straight across its center. What is that measure called?",
+     "If a plate is 24 centimeters straight across its center, 24 centimeters is the plate's what?"
+    ]
+   ],
+   "lessons": [],
+   "practice": [
+    "The distance across a circle through its center is called what?",
+    "What is the longest straight segment joining two points on a circle?"
+   ],
+   "sealed": [
+    [
+     "Name the distance across a circle through its center.",
+     "Name the longest straight segment that joins two points on a circle."
+    ],
+    [
+     "A plate is 24 centimeters straight across the center. The plate has a what of 24 centimeters?",
+     "You measure across a circle, passing through its center. What is that distance called?"
+    ],
+    [
+     "Which straight segment joining two points on a circle is the longest?",
+     "Straight across its center, a plate measures 24 centimeters. Name that measure."
+    ],
+    [
+     "From one side of a circle to the other through the center: what is this distance?",
+     "A straight segment joins two points on a circle and is the longest one. What is it?"
+    ],
+    [
+     "A plate measures 24 centimeters straight across its center. What is 24 centimeters for this plate?",
+     "What is the word for how far it is across a circle through its center?"
+    ],
+    [
+     "What do we call the longest straight segment between two points on a circle?",
+     "Measuring a plate straight across its center gives 24 centimeters. What did you measure?"
+    ],
+    [
+     "A circle is measured across, going through the center. What is that distance called?",
+     "Of all straight segments joining two points on a circle, the longest is the circle's what?"
+    ],
+    [
+     "The measure straight across the center of a plate is 24 centimeters. What is this measure called?",
+     "How far is it across a circle through the center? Name that measure."
+    ],
+    [
+     "The longest straight segment you can draw between two points on a circle has what name?",
+     "You find 24 centimeters straight across the center of a plate. Which circle measure is that?"
+    ]
+   ]
+  },
+  {
+   "id": "perimeter",
+   "term": "perimeter",
+   "forms": [
+    "perimeter"
+   ],
+   "rivals": [
+    "area"
+   ],
+   "meaning": "The total distance around a flat shape has a name. What is it?",
+   "statements": [
+    "The total distance around a flat shape has a name. What is it?",
+    "You add the lengths of all the sides of a polygon. What do you get?",
+    "A square with sides of three meters has a what of twelve meters?"
+   ],
+   "teach": [
+    [
+     "The total distance around a flat shape has a name. What is it?",
+     "Which word means the total distance around a flat shape?",
+     "If you trace all the way around a flat shape, the total distance is the shape's what?"
+    ],
+    [
+     "You add the lengths of all the sides of a polygon. What do you get?",
+     "What does adding up all the side lengths of a polygon give?",
+     "To find this measure of a polygon, you add the lengths of all its sides. What is the measure?"
+    ],
+    [
+     "A square with sides of three meters has a what of twelve meters?",
+     "Each side of a square is three meters. Which measure of the square is twelve meters?",
+     "Twelve meters is one measure of a square whose sides are three meters. What is the measure called?"
+    ]
+   ],
+   "lessons": [],
+   "practice": [
+    "What is the total distance around a flat shape called?",
+    "Adding the lengths of all sides of a polygon gives what?"
+   ],
+   "sealed": [
+    [
+     "Name the total distance around a flat shape.",
+     "Name what you find by adding the lengths of all sides of a polygon."
+    ],
+    [
+     "A square has sides of three meters. Twelve meters is its what?",
+     "You measure all the way around a flat shape. What is that total distance called?"
+    ],
+    [
+     "The lengths of all sides of a polygon are added together. What does the sum give?",
+     "For a square with three meter sides, what measure is twelve meters?"
+    ],
+    [
+     "The whole distance around a flat shape is called what?",
+     "Add every side length of a polygon. Which measure have you found?"
+    ],
+    [
+     "A square with sides of three meters measures twelve meters. Which measure is that?",
+     "What is the word for how far it is around a flat shape in total?"
+    ],
+    [
+     "What do we call the sum of the lengths of all sides of a polygon?",
+     "Twelve meters is which measure of a square with sides of three meters?"
+    ],
+    [
+     "A flat shape has a total distance around it. What is that distance called?",
+     "A polygon's side lengths are all added up. The answer is the polygon's what?"
+    ],
+    [
+     "Sides of three meters give a square a what of twelve meters?",
+     "How far is it all the way around a flat shape? Name that measure."
+    ],
+    [
+     "Which measure of a polygon comes from adding the lengths of all its sides?",
+     "The sides of a square are three meters long, so twelve meters is the square's what?"
+    ]
+   ]
+  },
+  {
+   "id": "area",
+   "term": "area",
+   "forms": [
+    "area"
+   ],
+   "rivals": [
+    "perimeter"
+   ],
+   "meaning": "The space inside a flat shape is measured by what?",
+   "statements": [
+    "The space inside a flat shape is measured by what?",
+    "You count the unit squares that cover a surface. What do you get?",
+    "A rug two meters wide and three meters long has a what of six square meters?"
+   ],
+   "teach": [
+    [
+     "The space inside a flat shape is measured by what?",
+     "Which word names the measure of the space inside a flat shape?",
+     "If you measure the space inside a flat shape, what are you finding?"
+    ],
+    [
+     "You count the unit squares that cover a surface. What do you get?",
+     "What does counting the unit squares covering a surface give?",
+     "To find this measure of a surface, you count the unit squares that cover it. What is the measure?"
+    ],
+    [
+     "A rug two meters wide and three meters long has a what of six square meters?",
+     "A rug is two meters wide and three meters long. Which measure of the rug is six square meters?",
+     "Six square meters is one measure of a rug two meters wide and three meters long. What is the measure called?"
+    ]
+   ],
+   "lessons": [],
+   "practice": [
+    "What measures the space inside a flat shape?",
+    "Counting the unit squares that cover a surface gives what?"
+   ],
+   "sealed": [
+    [
+     "Name the measure of the space inside a flat shape.",
+     "Name what you find by counting the unit squares that cover a surface."
+    ],
+    [
+     "A rug is two meters wide and three meters long. Six square meters is its what?",
+     "You measure the space inside a flat shape. What is that measure called?"
+    ],
+    [
+     "Unit squares cover a surface and you count them. What does the count give?",
+     "For a rug two meters wide and three meters long, what measure is six square meters?"
+    ],
+    [
+     "The amount of space inside a flat shape is called what?",
+     "Count every unit square covering a surface. Which measure have you found?"
+    ],
+    [
+     "Six square meters is which measure of a rug two meters wide and three meters long?",
+     "What is the word for how much space is inside a flat shape?"
+    ],
+    [
+     "What do we call the number of unit squares that cover a surface?",
+     "Two meters wide and three meters long gives a rug a what of six square meters?"
+    ],
+    [
+     "A flat shape has space inside it. What measures that space?",
+     "The unit squares covering a surface are counted. The answer is the surface's what?"
+    ],
+    [
+     "A rug two meters wide and three meters long measures six square meters. Which measure is that?",
+     "How much space is inside a flat shape? Name that measure."
+    ],
+    [
+     "Which measure of a surface comes from counting the unit squares that cover it?",
+     "A rug is three meters long and two meters wide, so six square meters is the rug's what?"
+    ]
+   ]
+  },
+  {
+   "id": "parallel",
+   "term": "parallel",
+   "forms": [
+    "parallel"
+   ],
+   "rivals": [
+    "perpendicular"
+   ],
+   "meaning": "Which kind of lines in a plane stay the same distance apart?",
+   "statements": [
+    "Which kind of lines in a plane stay the same distance apart?",
+    "Two straight lines on a flat page never meet when extended. What are they called?",
+    "The opposite sides of a rectangle are what kind of lines?"
+   ],
+   "teach": [
+    [
+     "Which kind of lines in a plane stay the same distance apart?",
+     "Two lines in a plane always stay the same distance apart. What are they called?",
+     "If two lines in a plane are the same distance apart everywhere, what kind of lines are they?"
+    ],
+    [
+     "Two straight lines on a flat page never meet when extended. What are they called?",
+     "What do we call two straight lines on a flat page that never meet, even when extended?",
+     "If two straight lines on a flat page are extended and still never meet, what word describes them?"
+    ],
+    [
+     "The opposite sides of a rectangle are what kind of lines?",
+     "How do the opposite sides of a rectangle run? Give the geometry word.",
+     "A rectangle has opposite sides. Tell which kind of lines they are."
+    ]
+   ],
+   "lessons": [],
+   "practice": [
+    "Lines in a plane that stay the same distance apart are called what?",
+    "What word describes the opposite sides of a rectangle?"
+   ],
+   "sealed": [
+    [
+     "Name the lines in a plane that stay the same distance apart.",
+     "Name two straight lines on a flat page that never meet when extended."
+    ],
+    [
+     "Name the word for how the opposite sides of a rectangle run.",
+     "What kind of lines in a plane keep the same distance between them?"
+    ],
+    [
+     "On a flat page, two straight lines are extended and never meet. What kind of lines are they?",
+     "Look at the opposite sides of a rectangle. What kind of lines are they?"
+    ],
+    [
+     "Some lines in a plane stay the same distance apart. What word describes them?",
+     "Which word describes two straight lines on a flat page that never meet when extended?"
+    ],
+    [
+     "Which geometry word fits the opposite sides of a rectangle?",
+     "What is the word for lines in a plane that are always the same distance apart?"
+    ],
+    [
+     "Two straight lines on a flat page go on and on and never meet. What are they?",
+     "In a rectangle, the opposite sides are what to each other?"
+    ],
+    [
+     "In a plane, two lines stay the same distance apart the whole way. What kind of lines are they?",
+     "You extend two straight lines on a flat page, and they never meet. What word fits them?"
+    ],
+    [
+     "Opposite sides of a rectangle are an example of what kind of lines?",
+     "The distance between two lines in a plane stays the same. What are the lines called?"
+    ],
+    [
+     "Straight lines on a flat page that never meet when extended are what kind of lines?",
+     "Pick any two opposite sides of a rectangle. What kind of lines are they?"
+    ]
+   ]
+  },
+  {
+   "id": "perpendicular",
+   "term": "perpendicular",
+   "forms": [
+    "perpendicular"
+   ],
+   "rivals": [
+    "parallel"
+   ],
+   "meaning": "Which kind of lines meet at a right angle?",
+   "statements": [
+    "Which kind of lines meet at a right angle?",
+    "Two straight lines cross at exactly 90 degrees. What are they called?",
+    "The two edges that meet at the corner of a square are what kind of lines?"
+   ],
+   "teach": [
+    [
+     "Which kind of lines meet at a right angle?",
+     "Two lines meet at a right angle. What are they called?",
+     "Give the geometry word for lines when they meet at a right angle."
+    ],
+    [
+     "Two straight lines cross at exactly 90 degrees. What are they called?",
+     "What do we call two straight lines that cross at exactly 90 degrees?",
+     "The crossing angle of two straight lines is exactly 90 degrees. So the lines are what?"
+    ],
+    [
+     "The two edges that meet at the corner of a square are what kind of lines?",
+     "How do the two edges at a square's corner meet? Give the geometry word.",
+     "A square has a corner where two edges meet. Tell which kind of lines those edges are."
+    ]
+   ],
+   "lessons": [],
+   "practice": [
+    "Lines that meet at a right angle are called what?",
+    "What word describes the two edges that meet at the corner of a square?"
+   ],
+   "sealed": [
+    [
+     "Name the lines that meet at a right angle.",
+     "Name two straight lines that cross at exactly 90 degrees."
+    ],
+    [
+     "Name the word for the two edges that meet at the corner of a square.",
+     "What kind of lines make a right angle where they meet?"
+    ],
+    [
+     "Two straight lines cross, and the angle is exactly 90 degrees. What kind of lines are they?",
+     "Look at the two edges meeting at a square's corner. What kind of lines are they?"
+    ],
+    [
+     "Some lines meet at a right angle. What word describes them?",
+     "Which word describes two straight lines crossing at exactly 90 degrees?"
+    ],
+    [
+     "Which geometry word fits the two edges that meet at a square's corner?",
+     "What is the word for lines that come together at a right angle?"
+    ],
+    [
+     "When two straight lines cross at exactly 90 degrees, what are they?",
+     "In a square, the two edges that meet at a corner are what to each other?"
+    ],
+    [
+     "Two lines meet, and the angle between them is a right angle. What kind of lines are they?",
+     "Straight lines that cross each other at exactly 90 degrees are what kind of lines?"
+    ],
+    [
+     "Two edges of a square meet at a corner. They are an example of what kind of lines?",
+     "A right angle is formed where two lines meet. What are the lines called?"
+    ],
+    [
+     "Exactly 90 degrees is the angle where two straight lines cross. What word fits the lines?",
+     "Pick a corner of a square. The two edges meeting there are what kind of lines?"
+    ]
+   ]
+  },
+  {
+   "id": "acute",
+   "term": "acute",
+   "forms": [
+    "acute"
+   ],
+   "rivals": [
+    "obtuse"
+   ],
+   "meaning": "Which kind of angle measures more than zero degrees and less than 90 degrees?",
+   "statements": [
+    "Which kind of angle measures more than zero degrees and less than 90 degrees?",
+    "An angle is smaller than a right angle but larger than zero. What kind is it?",
+    "At one o'clock, the smaller angle between the clock hands is what kind of angle?"
+   ],
+   "teach": [
+    [
+     "Which kind of angle measures more than zero degrees and less than 90 degrees?",
+     "An angle measures less than 90 degrees and more than zero. What is it called?",
+     "If an angle measures more than zero degrees and less than 90 degrees, what kind is it?"
+    ],
+    [
+     "An angle is smaller than a right angle but larger than zero. What kind is it?",
+     "What do we call an angle smaller than a right angle and larger than zero?",
+     "Larger than zero, smaller than a right angle: an angle like this is which kind?"
+    ],
+    [
+     "At one o'clock, the smaller angle between the clock hands is what kind of angle?",
+     "The clock says one o'clock. What kind of angle is the smaller one between its hands?",
+     "Look at the smaller angle between the hands of a clock at one o'clock. Tell which kind it is."
+    ]
+   ],
+   "lessons": [],
+   "practice": [
+    "Angles that measure more than zero degrees and less than 90 degrees are called what?",
+    "What kind of angle is the smaller angle between clock hands at one o'clock?"
+   ],
+   "sealed": [
+    [
+     "Name the angles that measure more than zero degrees and less than 90 degrees.",
+     "Name an angle that is smaller than a right angle but larger than zero."
+    ],
+    [
+     "Name the kind of angle that is the smaller one between clock hands at one o'clock.",
+     "What kind of angle is between zero and 90 degrees?"
+    ],
+    [
+     "An angle is larger than zero and smaller than a right angle. What kind of angle is it?",
+     "Clock hands at one o'clock have a smaller angle between them. What kind of angle is it?"
+    ],
+    [
+     "An angle is more than zero degrees and less than 90 degrees. What word describes it?",
+     "Which word describes an angle smaller than a right angle but larger than zero?"
+    ],
+    [
+     "Which word fits the smaller angle between clock hands at one o'clock?",
+     "What is the word for an angle that measures less than 90 degrees but more than zero?"
+    ],
+    [
+     "What kind of angle is smaller than a right angle and still larger than zero?",
+     "It is one o'clock. The smaller angle between the hands of the clock is what kind?"
+    ],
+    [
+     "Angles bigger than zero degrees and under 90 degrees are what kind of angles?",
+     "If an angle is larger than zero but smaller than a right angle, what is it called?"
+    ],
+    [
+     "The hands of a clock point to one o'clock. What is the smaller angle between them called?",
+     "Some angles measure more than zero and less than 90 degrees. What are they called?"
+    ],
+    [
+     "A right angle is bigger than this angle, and the angle is larger than zero. What kind is it?",
+     "When a clock shows one o'clock, the smaller angle between its hands is an example of what?"
+    ]
+   ]
+  },
+  {
+   "id": "obtuse",
+   "term": "obtuse",
+   "forms": [
+    "obtuse"
+   ],
+   "rivals": [
+    "acute"
+   ],
+   "meaning": "Which kind of angle measures more than 90 degrees and less than 180 degrees?",
+   "statements": [
+    "Which kind of angle measures more than 90 degrees and less than 180 degrees?",
+    "An angle is wider than a right angle but narrower than a straight angle. What kind is it?",
+    "At four o'clock, the smaller angle between the clock hands is what kind of angle?"
+   ],
+   "teach": [
+    [
+     "Which kind of angle measures more than 90 degrees and less than 180 degrees?",
+     "An angle measures less than 180 degrees and more than 90. What is it called?",
+     "If an angle measures more than 90 degrees and less than 180 degrees, what kind is it?"
+    ],
+    [
+     "An angle is wider than a right angle but narrower than a straight angle. What kind is it?",
+     "What do we call an angle wider than a right angle and narrower than a straight angle?",
+     "Wider than a right angle, narrower than a straight angle: an angle like this is which kind?"
+    ],
+    [
+     "At four o'clock, the smaller angle between the clock hands is what kind of angle?",
+     "The clock says four o'clock. What kind of angle is the smaller one between its hands?",
+     "Look at the smaller angle between the hands of a clock at four o'clock. Tell which kind it is."
+    ]
+   ],
+   "lessons": [],
+   "practice": [
+    "Angles that measure more than 90 degrees and less than 180 degrees are called what?",
+    "What kind of angle is the smaller angle between clock hands at four o'clock?"
+   ],
+   "sealed": [
+    [
+     "Name the angles that measure more than 90 degrees and less than 180 degrees.",
+     "Name an angle that is wider than a right angle but narrower than a straight angle."
+    ],
+    [
+     "Name the kind of angle that is the smaller one between clock hands at four o'clock.",
+     "What kind of angle is between 90 and 180 degrees?"
+    ],
+    [
+     "An angle is narrower than a straight angle and wider than a right angle. What kind of angle is it?",
+     "Clock hands at four o'clock have a smaller angle between them. What kind of angle is it?"
+    ],
+    [
+     "An angle is more than 90 degrees and less than 180 degrees. What word describes it?",
+     "Which word describes an angle wider than a right angle but narrower than a straight angle?"
+    ],
+    [
+     "Which word fits the smaller angle between clock hands at four o'clock?",
+     "What is the word for an angle that measures less than 180 degrees but more than 90?"
+    ],
+    [
+     "What kind of angle is wider than a right angle and still narrower than a straight angle?",
+     "It is four o'clock. The smaller angle between the hands of the clock is what kind?"
+    ],
+    [
+     "Angles bigger than 90 degrees and under 180 degrees are what kind of angles?",
+     "If an angle is wider than a right angle but narrower than a straight angle, what is it called?"
+    ],
+    [
+     "The hands of a clock point to four o'clock. What is the smaller angle between them called?",
+     "Some angles measure more than 90 and less than 180 degrees. What are they called?"
+    ],
+    [
+     "A straight angle is wider than this angle, and a right angle is narrower. What kind is it?",
+     "When a clock shows four o'clock, the smaller angle between its hands is an example of what?"
+    ]
+   ]
+  }
+ ]
+}

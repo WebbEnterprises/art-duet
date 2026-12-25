@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Watch it learn</title>
+<meta name="description" content="Watch a small AI learn, live. Helper AIs ask the questions. Each wrong answer is fixed by changing a few of its weights, and a floating map shows what it knows.">
+<meta name="color-scheme" content="dark">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="/" aria-label="The Crow, home"><span class="mark" aria-hidden="true"></span><span class="bn">The Crow</span></a>
+  <h1 class="title">Watch it learn</h1>
+  <span class="subj" id="subj"></span>
+  <span class="pill" id="mode"><i aria-hidden="true"></i><b id="modeText">Loading</b></span>
+  <span class="clock" id="clock">00:00</span>
+  <button class="ib" id="aboutBtn" type="button" aria-expanded="false" aria-controls="about" aria-label="What you are watching"><span class="ii" aria-hidden="true">i</span><span class="it">About</span></button>
+  <button class="ib" id="menuBtn" type="button" aria-expanded="false" aria-controls="menu" aria-label="Menu" hidden><span class="bars" aria-hidden="true"><i></i><i></i><i></i></span></button>
+  <div class="pop" id="about" hidden>
+    <p class="eyebrow">Many minds, one learner</p>
+    <p class="lede" id="lede">Getting the lesson.</p>
+    <h2 class="poph">What you are watching</h2>
+    <dl>
+      <dt>The learner</dt><dd id="primerLearner">A small AI. Everything it knows sits in numbers called weights.</dd>
+      <dt>Blocks</dt><dd id="primerBlocks">The weights sit in blocks, stacked like floors. Every question passes through all of them.</dd>
+      <dt>The helpers</dt><dd>Five other AIs work around it: a teacher, an exam writer, a grader, a reviewer and a question checker. They write the questions, read the answers and check each other's work.</dd>
+      <dt>A repair</dt><dd>When an answer is wrong, a few weights in one block are changed until the right answer comes out. One change can move another answer, so its earlier answers are asked again.</dd>
+      <dt>Exams</dt><dd>New questions on the same ideas. They show it learned the idea, not just the words.</dd>
+      <dt>Colors</dt><dd><i class="d wrong"></i>Wrong <i class="d redo"></i>Being fixed <i class="d right"></i>Right</dd>
+    </dl>
+  </div>
+  <div class="pop menu" id="menu" hidden>
+    <p class="pickrow" id="pickrow" hidden><label for="pick">Watching</label><select id="pick"></select></p>
+    
+  </div>
+</header>
+<main>
+  <section class="console" aria-label="The lesson right now">
+    <article class="panel now" id="now">
+      <header class="nowhead"><span class="tag" id="phase">Starting</span><span class="idea" id="nowIdea"></span></header>
+      <p class="q" id="nowQ">The first question is on its way.</p>
+      <p class="say" id="nowSay"></p>
+      <div class="inside">
+        <h3>Inside the learner right now</h3>
+        <ol class="rail" id="rail"></ol>
+        <div class="scopebox"><canvas id="scope" role="img" aria-label="A drawing of the learner's blocks in a row. It shows a question passing through them and which block is changed in a repair."></canvas></div>
+        <p class="what"><b id="whatTitle"></b><span id="whatText"></span></p>
+        <p class="fine">The block numbers and the counts are real. Where the sparks sit is a drawing.</p>
+      </div>
+      <div class="rows">
+        <div class="row"><h3 id="stripName">Lesson questions</h3><div class="strip" id="strip"></div></div>
+        <div class="row"><h3>Exams on questions it has never seen</h3><div class="exams" id="exams"></div><p class="fine" id="examNote" hidden>Each exam has new questions, so scores can go up and down.</p></div>
+      </div>
+    </article>
+    <aside class="side">
+      <div class="tiles" id="tiles"></div>
+      <div class="panel feed"><h3>Just now</h3><ul id="feed"></ul></div>
+    </aside>
+  </section>
+
+  <section class="mapwrap" aria-label="The map of what it is learning">
+    <header class="maphead">
+      <div>
+        <h2>The map of what it is learning</h2>
+        <p>The learner is the light in the middle, with its helpers circling it. Every dot is a question. A line joins two right answers on the same idea.</p>
+      </div>
+      <ul class="legend">
+        <li><i class="d wrong"></i>Wrong</li>
+        <li><i class="d redo"></i>Being fixed</li>
+        <li><i class="d right"></i>Right</li>
+        <li><i class="d wait"></i>Not asked yet</li>
+      </ul>
+    </header>
+    <div class="stage" id="stage">
+      <canvas id="map" role="img" aria-label="Floating 3D map of the lesson's questions"></canvas>
+      <div class="tip" id="tip" hidden></div>
+      <div class="zoom"><button type="button" id="zin" aria-label="Zoom in">+</button><button type="button" id="zout" aria-label="Zoom out">&minus;</button></div>
+      <p class="hint" id="hint">Drag to turn it. Tap a dot to see that question's history.</p>
+      <aside class="card" id="card" hidden></aside>
+    </div>
+  </section>
+</main>
+
+<div class="time" id="time">
+  <span class="when" id="when">00:00</span>
+  <div class="bar" id="bar"><i id="fill"></i><div id="marks"></div><input type="range" id="seek" min="0" max="1000" value="0" aria-label="Look at another moment of this lesson"></div>
+  <span class="total" id="total">00:00</span>
+  <button type="button" class="golive" id="golive" hidden>Back to now</button>
+</div>
+
+<footer class="foot">
+  <p><b>View only.</b> This page shows what the server is working on. Nothing here can start, stop or change a lesson.</p>
+</footer>
+<script src="map.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

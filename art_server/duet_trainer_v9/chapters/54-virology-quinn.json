@@ -1,0 +1,1628 @@
+{
+ "title": "MMLU 54: Virology",
+ "level": "second grade",
+ "concepts": [
+  {
+   "id": "virology",
+   "term": "virology",
+   "forms": [
+    "virology"
+   ],
+   "rivals": [
+    "epidemiology",
+    "public health",
+    "immune system"
+   ],
+   "meaning": "The study of viruses is called what?",
+   "statements": [
+    "The study of viruses is called what?",
+    "Which part of the study of tiny germs looks at viruses?",
+    "Learning how viruses affect living things is part of what science?"
+   ],
+   "teach": [
+    [
+     "The study of viruses is called what?",
+     "What science studies viruses?",
+     "Name the study of viruses."
+    ],
+    [
+     "Which part of the study of tiny germs looks at viruses?",
+     "The study of tiny germs has one part about viruses. What is it?",
+     "Name the branch of germ study that focuses on viruses."
+    ],
+    [
+     "Learning how viruses affect living things is part of what science?",
+     "Which science looks at what viruses do to living things?",
+     "Name the field that learns how viruses affect plants and animals."
+    ]
+   ],
+   "lessons": [
+    [
+     "A scientist looks at tiny germs called viruses under a powerful microscope to learn how they make people sick. What science is this?",
+     "Studying viruses and how they cause illness is which science?",
+     "What is the science that studies viruses called?"
+    ],
+    [
+     "At a lab, researchers learn how a virus gets into cells and makes copies of itself. What field are they working in?",
+     "Learning how viruses enter cells and copy themselves is part of what science?",
+     "What branch of biology is all about viruses?"
+    ],
+    [
+     "A college student wants to study viruses for her whole career. What science should she study?",
+     "A person who wants to spend a career learning about viruses studies what?",
+     "What do we call the study of viruses and the diseases they cause?"
+    ],
+    [
+     "Epidemiology studies how diseases move through groups of people. The science that studies viruses themselves is called what?",
+     "A virus is the tiny germ. The science that studies those germs is called what?",
+     "Not the germ itself, but the science of viruses. What is it called?"
+    ]
+   ],
+   "practice": [
+    "A scientist who studies viruses works in what field?",
+    "What science is all about viruses?"
+   ],
+   "sealed": [
+    [
+     "What field studies viruses?",
+     "How viruses change living things is studied in what science?"
+    ],
+    [
+     "Name the branch of germ science about viruses.",
+     "Which science would study how a virus makes an animal sick?"
+    ],
+    [
+     "What do we call the science of viruses?",
+     "The study of tiny germs includes which part about viruses?"
+    ],
+    [
+     "Which science learns how viruses act on living things?",
+     "Name the field of viruses."
+    ],
+    [
+     "Viruses are the main topic of what science?",
+     "What part of germ study is only about viruses?"
+    ],
+    [
+     "Name the science that asks how viruses affect living things.",
+     "What is the virus branch of germ science called?"
+    ],
+    [
+     "Which field of science is the study of viruses?",
+     "Studying what viruses do to plants is part of what?"
+    ],
+    [
+     "What study looks closely at viruses?",
+     "Name the part of tiny germ science that studies viruses."
+    ],
+    [
+     "What science studies viruses and how they harm living things?",
+     "Which study of viruses is one part of germ science?"
+    ]
+   ]
+  },
+  {
+   "id": "virus",
+   "term": "virus",
+   "forms": [
+    "virus",
+    "viruses",
+    "viral germ"
+   ],
+   "rivals": [
+    "bacteria",
+    "germ",
+    "antibody"
+   ],
+   "meaning": "What tiny germ needs a living cell to make copies of itself?",
+   "statements": [
+    "What tiny germ needs a living cell to make copies of itself?",
+    "What germ is much smaller than most bacteria?",
+    "What kind of germ can cause flu?"
+   ],
+   "teach": [
+    [
+     "What tiny germ needs a living cell to make copies of itself?",
+     "Which germ cannot copy itself without a living cell?",
+     "Name the tiny germ that copies itself inside living cells."
+    ],
+    [
+     "What germ is much smaller than most bacteria?",
+     "Which tiny germ is far smaller than bacteria?",
+     "Name the germ that is much tinier than most bacteria."
+    ],
+    [
+     "What kind of germ can cause flu?",
+     "Flu is caused by which tiny germ?",
+     "Name the tiny germs that can cause illnesses like flu."
+    ]
+   ],
+   "lessons": [
+    [
+     "A tiny germ, much smaller than bacteria, gets inside the cells of your nose and makes copies of itself. What kind of germ is it?",
+     "A germ so small it can only make copies of itself inside living cells is called a what?",
+     "What is a tiny germ that can only multiply inside the cells of a living thing called?"
+    ],
+    [
+     "The doctor says antibiotics will not help Sam's sore throat because it is caused by this kind of germ. What kind of germ is it?",
+     "Antibiotics do not work against this tiny germ. What kind of germ is it?",
+     "What kind of germ causes colds and the flu?"
+    ],
+    [
+     "The germ that causes chickenpox is so tiny you need a special microscope to see it. What kind of germ is it?",
+     "Chickenpox is caused by a very tiny germ that lives inside cells. What is it called?",
+     "What is the smallest kind of germ, which takes over cells to make copies of itself?"
+    ],
+    [
+     "Bacteria are tiny living cells. An even smaller germ that needs your cells to make copies of itself is called a what?",
+     "Virology is the science. The tiny germ it studies is called a what?",
+     "Not a bacterium, but a much smaller germ that copies itself inside cells. What is it called?"
+    ]
+   ],
+   "practice": [
+    "What tiny germ has to get inside a cell to multiply?",
+    "What kind of germ causes colds and flu?"
+   ],
+   "sealed": [
+    [
+     "Which germ must use a living cell to copy itself?",
+     "What tiny germs are even smaller than bacteria?"
+    ],
+    [
+     "Name a germ that can make you sick with flu.",
+     "What germ makes copies only inside a living cell?"
+    ],
+    [
+     "Which germ is many times smaller than a bacterium?",
+     "What tiny germ can cause flu and other illnesses?"
+    ],
+    [
+     "What germ needs a living cell to multiply?",
+     "Name the germ that is much tinier than bacteria."
+    ],
+    [
+     "Flu comes from what kind of germ?",
+     "Which germ cannot make copies on its own?"
+    ],
+    [
+     "Name the tiny germ that copies itself using a cell.",
+     "What germ is so small that most bacteria are much bigger?"
+    ],
+    [
+     "Which tiny germs cause illnesses such as the flu?",
+     "What germ takes over a living cell to make more of itself?"
+    ],
+    [
+     "What is smaller than most bacteria and causes sickness?",
+     "Name the germ that must be inside a living cell to copy itself."
+    ],
+    [
+     "What tiny germ gives people flu?",
+     "Which germ is much smaller than bacteria and needs cells to copy?"
+    ]
+   ]
+  },
+  {
+   "id": "infection",
+   "term": "infection",
+   "forms": [
+    "infection",
+    "infections",
+    "infected",
+    "being infected"
+   ],
+   "rivals": [
+    "outbreak",
+    "contagious illness",
+    "transmission"
+   ],
+   "meaning": "Germs enter the body and multiply. What can happen?",
+   "statements": [
+    "Germs enter the body and multiply. What can happen?",
+    "Germs can grow in you with no clear signs. What is that?",
+    "Different kinds of germs can cause what?"
+   ],
+   "teach": [
+    [
+     "Germs enter the body and multiply. What can happen?",
+     "What do we call germs getting in the body and multiplying?",
+     "Name what happens when germs get inside and grow in number."
+    ],
+    [
+     "Germs can grow in you with no clear signs. What is that?",
+     "Some of these have no clear signs. What are they?",
+     "Name a germ problem that can have no clear signs."
+    ],
+    [
+     "Different kinds of germs can cause what?",
+     "Bacteria and viruses can both cause what?",
+     "Name what many kinds of germs can cause in the body."
+    ]
+   ],
+   "lessons": [
+    [
+     "Germs got into a cut on Leo's knee, and now it is red, warm and sore. What is it called when germs get in and grow in the body?",
+     "Germs getting into the body and growing there is called what?",
+     "What is it called when germs enter the body and multiply?"
+    ],
+    [
+     "Ana has an earache and the doctor says germs are growing in her ear. What does she have?",
+     "Germs growing inside the ear and causing pain is an ear what?",
+     "What do we call germs invading part of the body and making it sick?"
+    ],
+    [
+     "A virus got into Dad's nose and throat and began to multiply. What has started in his body?",
+     "When a virus gets into your body and starts making copies, you have a what?",
+     "What is the name for germs invading and growing in the body?"
+    ],
+    [
+     "Transmission is how germs pass from one person to another. Germs getting into the body and growing there is called what?",
+     "A contagious illness can pass between people. The germs actually growing inside one person's body is called a what?",
+     "Not the passing of germs, but germs growing inside your body. What is it called?"
+    ]
+   ],
+   "practice": [
+    "A cut gets red and swollen because germs got in. What does it have?",
+    "What starts when germs get inside you and grow?"
+   ],
+   "sealed": [
+    [
+     "What is it called when germs get in and multiply?",
+     "Viruses, bacteria and other germs can all cause what?"
+    ],
+    [
+     "A person may have this and show no signs. What is it?",
+     "Germs entered the body and are growing. Name this."
+    ],
+    [
+     "Which word names germs multiplying inside the body?",
+     "Many kinds of germs can lead to what?"
+    ],
+    [
+     "You can have one without clear signs. One what?",
+     "What do germs cause by entering the body and multiplying?"
+    ],
+    [
+     "Name the problem caused when germs grow inside the body.",
+     "What can different germs, like viruses and bacteria, cause?"
+    ],
+    [
+     "What do we call germs settling in and growing in the body?",
+     "Some germs grow inside you quietly with no signs. What do you have?"
+    ],
+    [
+     "Germs got into a cut and multiplied. What is in the cut?",
+     "Name what many different germs can cause."
+    ],
+    [
+     "What happens when germs get past the body's outside and grow?",
+     "Which germ problem can have no clear signs?"
+    ],
+    [
+     "What is germs multiplying in your body called?",
+     "Viruses and bacteria can each cause one. One what?"
+    ]
+   ]
+  },
+  {
+   "id": "contagious_illness",
+   "term": "contagious illness",
+   "forms": [
+    "contagious illness",
+    "contagious",
+    "contagious disease",
+    "catching",
+    "infectious illness",
+    "infectious disease",
+    "infectious"
+   ],
+   "rivals": [
+    "infection",
+    "outbreak",
+    "pandemic"
+   ],
+   "meaning": "An illness that can spread from one person to another is called what?",
+   "statements": [
+    "An illness that can spread from one person to another is called what?",
+    "Colds pass from person to person. What kind of illness is a cold?",
+    "Many illnesses never pass to others. What kind of illness does pass?"
+   ],
+   "teach": [
+    [
+     "An illness that can spread from one person to another is called what?",
+     "What kind of illness can pass from person to person?",
+     "Name the kind of illness that spreads between people."
+    ],
+    [
+     "Colds pass from person to person. What kind of illness is a cold?",
+     "A cold goes from one kid to another. What kind of illness is that?",
+     "Name the kind of illness a cold is, since people can pass it on."
+    ],
+    [
+     "Many illnesses never pass to others. What kind of illness does pass?",
+     "Not every illness spreads. What do we call one that does?",
+     "Name the kind of illness that, unlike some, can be passed to others."
+    ]
+   ],
+   "lessons": [
+    [
+     "Chickenpox can pass from one kid to another in class. What is an illness that can pass between people called?",
+     "An illness that can pass from person to person is called what?",
+     "What is a sickness that can pass from one person to another called?"
+    ],
+    [
+     "Mom keeps Mia home from school so she will not give her sickness to other kids. What kind of illness does Mia have?",
+     "Staying home so others will not get your sickness means you have what kind of illness?",
+     "What do we call a disease that other people can get from you?"
+    ],
+    [
+     "A broken arm cannot pass to other people, but strep throat can. What kind of illness is strep throat?",
+     "Strep throat can pass to other people. What kind of illness is it?",
+     "What is an illness that can move from one person to another called?"
+    ],
+    [
+     "Transmission is how the germ moves. An illness that can move from person to person is called what?",
+     "An infection is germs growing in one body. An illness that others can get from you is called what?",
+     "Not a broken bone, but a sickness others can get from you. What is it called?"
+    ]
+   ],
+   "practice": [
+    "What do we call a sickness you can catch from someone?",
+    "Chickenpox spreads from child to child. What kind of illness is it?"
+   ],
+   "sealed": [
+    [
+     "What kind of illness can you catch from another person?",
+     "A cold spreads through a class. What kind of illness is it?"
+    ],
+    [
+     "Name an illness that passes from one person to the next.",
+     "Some sicknesses do not spread. What do we call one that does?"
+    ],
+    [
+     "Which kind of illness spreads between people?",
+     "Since you can catch a cold from a friend, what kind of illness is it?"
+    ],
+    [
+     "What kind of sickness passes from someone sick to someone well?",
+     "Name the kind of illness that is not kept to one person."
+    ],
+    [
+     "What do we call an illness that spreads to others?",
+     "The common cold is passed around. What kind of illness does that make it?"
+    ],
+    [
+     "Which illnesses can be passed on, unlike some others?",
+     "Name a sickness that goes from person to person."
+    ],
+    [
+     "A sickness that one person can give to another is what kind?",
+     "What kind of illness is a cold that a sister catches from a brother?"
+    ],
+    [
+     "What kind of illness spreads from one person to another person?",
+     "A broken arm cannot spread, but a cold can. What kind of illness is a cold?"
+    ],
+    [
+     "Name the kind of illness you can get from a sick classmate.",
+     "Which kind of illness can move between people?"
+    ]
+   ]
+  },
+  {
+   "id": "transmission",
+   "term": "transmission",
+   "forms": [
+    "transmission",
+    "transmitting",
+    "spread",
+    "spreading"
+   ],
+   "rivals": [
+    "infection",
+    "outbreak",
+    "contagious illness"
+   ],
+   "meaning": "The passing of a germ from one person to another is called what?",
+   "statements": [
+    "The passing of a germ from one person to another is called what?",
+    "A germ passes between people. What is this called?",
+    "Public health workers study how diseases pass along. What do they study?"
+   ],
+   "teach": [
+    [
+     "The passing of a germ from one person to another is called what?",
+     "What do we call a germ moving from one place to another?",
+     "Name the passing of germs from person to person."
+    ],
+    [
+     "A germ passes between people. What is this called?",
+     "Germs moving between people is called what?",
+     "Name the passing of a germ among people."
+    ],
+    [
+     "Public health workers study how diseases pass along. What do they study?",
+     "What do public health workers study about how illness moves?",
+     "Name what health workers study about diseases passing between people."
+    ]
+   ],
+   "lessons": [
+    [
+     "Jake sneezes without covering his mouth, and germs reach his friend. What is the passing of germs from one person to another called?",
+     "Germs going from one person to another, like by a sneeze, is called what?",
+     "What is the passing of germs from one person to another called?"
+    ],
+    [
+     "Germs can go from hand to doorknob to another hand. What is this passing of germs called?",
+     "Germs moving from a doorknob to someone's hand is one way of germ what?",
+     "What do we call the way a germ moves from one person or thing to another?"
+    ],
+    [
+     "Mosquitoes can carry some viruses from one person to another. What is this passing of germs called?",
+     "A mosquito carrying a virus from one person to another is a kind of what?",
+     "What is the word for how germs get passed from one host to another?"
+    ],
+    [
+     "An infection is germs growing in a body. The passing of germs from one person to the next is called what?",
+     "An outbreak is many sick people in one place. The way germs move from person to person is called what?",
+     "Not being sick, but germs being passed between people. What is that called?"
+    ]
+   ],
+   "practice": [
+    "A sneeze sends germs to a friend. What is this passing called?",
+    "What is the word for germs getting from one person to another?"
+   ],
+   "sealed": [
+    [
+     "What is the passing of germs from place to place?",
+     "Health workers track how diseases move. What are they tracking?"
+    ],
+    [
+     "Name the passing of a germ from a sick person to a well one.",
+     "Which word means germs going between people?"
+    ],
+    [
+     "A germ moves from a doorknob to a hand. What is that called?",
+     "What do public health workers learn about how diseases move?"
+    ],
+    [
+     "What do we call a germ getting from one person to another?",
+     "Name what public health workers study about disease movement."
+    ],
+    [
+     "Germs pass from one child to another. Name this.",
+     "What is the scientific word for germs passing along?"
+    ],
+    [
+     "Which word names how a germ gets from one person to another?",
+     "Public health teams study disease what?"
+    ],
+    [
+     "Name the movement of germs between people.",
+     "What is it when a germ passes from one place to a new place?"
+    ],
+    [
+     "How illness moves between people is called what?",
+     "What do health workers study to learn how a disease gets around?"
+    ],
+    [
+     "What is the passing along of a germ called?",
+     "A germ goes from a sick person to you. What has happened?"
+    ]
+   ]
+  },
+  {
+   "id": "outbreak",
+   "term": "outbreak",
+   "forms": [
+    "outbreak",
+    "outbreaks"
+   ],
+   "rivals": [
+    "pandemic",
+    "epidemic",
+    "infection"
+   ],
+   "meaning": "More cases of an illness than expected in one place and time is called what?",
+   "statements": [
+    "More cases of an illness than expected in one place and time is called what?",
+    "Many kids at one school get sick at once. What is this called?",
+    "Health teams count cases to spot what?"
+   ],
+   "teach": [
+    [
+     "More cases of an illness than expected in one place and time is called what?",
+     "What do we call a surprise rise in cases in one place?",
+     "Name more sickness than expected in a place at one time."
+    ],
+    [
+     "Many kids at one school get sick at once. What is this called?",
+     "Which rise in cases can happen in just one school?",
+     "Name the sudden rise in illness that can happen at a single school."
+    ],
+    [
+     "Health teams count cases to spot what?",
+     "Public health teams notice an unusual rise in cases. What have they found?",
+     "Name what health teams look for by counting cases."
+    ]
+   ],
+   "lessons": [
+    [
+     "Suddenly, 20 kids at one school get sick with the same stomach bug in one week. What is this sudden rise in sick people called?",
+     "Many people in one place getting the same illness all at once is called a what?",
+     "What is a sudden rise in cases of a disease in one area called?"
+    ],
+    [
+     "The news says many people in one town got sick from the same virus this month. What is this called?",
+     "A town where lots of people suddenly have the same illness is having a what?",
+     "What do we call a sudden burst of illness in one community?"
+    ],
+    [
+     "On a cruise ship, many passengers got sick with the same virus in a few days. What happened on the ship?",
+     "Many people on one ship getting the same illness in a few days is called a what?",
+     "What is it called when more people than usual get the same disease in one place at one time?"
+    ],
+    [
+     "A pandemic covers the whole world. A sudden rise in illness in just one town or school is called a what?",
+     "Not a worldwide disease, but many sick people in one place. What is it called?",
+     "Transmission is how germs pass. A sudden group of cases in one place is called a what?"
+    ]
+   ],
+   "practice": [
+    "Lots of people in one town get sick in the same week. What is it?",
+    "What is a sudden jump in sick people in one place?"
+   ],
+   "sealed": [
+    [
+     "What is an unexpected number of cases in one place and time?",
+     "Half a class is sick with the same illness. What is it?"
+    ],
+    [
+     "Counting cases helps health teams catch what?",
+     "Name a rise in cases bigger than expected."
+    ],
+    [
+     "A single school can have one. What is it?",
+     "What do we call too many cases in one place at one time?"
+    ],
+    [
+     "Health teams spot an unusual jump in cases. What did they spot?",
+     "Name the event when one school has many sick students."
+    ],
+    [
+     "More sick people than usual in one area is called what?",
+     "What can counting cases help health teams notice?"
+    ],
+    [
+     "Name the rise in illness found in one school.",
+     "What is it when cases rise more than expected?"
+    ],
+    [
+     "Which event means more cases than expected for a place and time?",
+     "Public health teams count cases to notice what?"
+    ],
+    [
+     "A camp has many kids sick at once. What is that?",
+     "What word names a sudden rise in illness in one place?"
+    ],
+    [
+     "Name what happens when a place has more cases than expected.",
+     "Health workers see unusual rises in cases. What do they call one?"
+    ]
+   ]
+  },
+  {
+   "id": "pandemic",
+   "term": "pandemic",
+   "forms": [
+    "pandemic",
+    "pandemics"
+   ],
+   "rivals": [
+    "outbreak",
+    "epidemic",
+    "infection"
+   ],
+   "meaning": "An epidemic that crosses many countries is called what?",
+   "statements": [
+    "An epidemic that crosses many countries is called what?",
+    "What kind of spread affects huge numbers of people?",
+    "Which word tells us a disease has spread very far?"
+   ],
+   "teach": [
+    [
+     "An epidemic that crosses many countries is called what?",
+     "What do we call an illness spreading over many continents?",
+     "Name an epidemic that reaches many countries."
+    ],
+    [
+     "What kind of spread affects huge numbers of people?",
+     "Large numbers of people get sick across the world in what?",
+     "Name the worldwide illness that affects very many people."
+    ],
+    [
+     "Which word tells us a disease has spread very far?",
+     "What word describes how far a disease has reached across the world?",
+     "Name the word that shows a disease spread across continents."
+    ]
+   ],
+   "lessons": [
+    [
+     "In 2020, the COVID-19 virus made people sick in almost every country around the world. What is a worldwide disease like this called?",
+     "A disease that spreads across many countries around the world is called a what?",
+     "What is an outbreak of disease that spreads around the whole world called?"
+    ],
+    [
+     "In 1918, a flu virus made people sick on every continent. What kind of event was this?",
+     "A flu that made people sick all over the world in 1918 was a what?",
+     "What do we call a disease outbreak that reaches many countries and continents?"
+    ],
+    [
+     "Schools closed in many countries at the same time because one virus was everywhere. What is a worldwide outbreak called?",
+     "One virus causing illness in many countries at once is called a what?",
+     "What is the word for a global disease outbreak?"
+    ],
+    [
+     "An outbreak is many sick people in one place. A disease that reaches the whole world is called a what?",
+     "Not one town or one school, but the whole world. What is that kind of disease event called?",
+     "Epidemiology studies diseases in groups. A disease that sweeps across the whole world is called a what?"
+    ]
+   ],
+   "practice": [
+    "What is an illness spreading around the whole world called?",
+    "A disease reaches every continent. What is it now?"
+   ],
+   "sealed": [
+    [
+     "What is a disease that spreads over many countries?",
+     "Millions of people across the world get sick. What is this?"
+    ],
+    [
+     "Name the word for an epidemic that crosses continents.",
+     "Which word shows a disease has spread across much of the world?"
+    ],
+    [
+     "What affects large numbers of people in many countries?",
+     "An epidemic grows to cover many continents. What does it become?"
+    ],
+    [
+     "Which word tells how far a disease has spread, across the world?",
+     "Name a worldwide spread of illness."
+    ],
+    [
+     "What do we call illness spreading to many continents?",
+     "Huge numbers of people in many lands are sick. Name this."
+    ],
+    [
+     "Name an epidemic that has gone across many lands.",
+     "What word means a disease has spread very widely?"
+    ],
+    [
+     "Which word names a disease that has reached many countries?",
+     "What affects great numbers of people around the globe?"
+    ],
+    [
+     "An illness spreads from one continent to many others. What is it?",
+     "Name the word for how far a disease went: across the world."
+    ],
+    [
+     "What is an epidemic that spreads across the globe called?",
+     "A sickness hits very many people in many nations. What is it?"
+    ]
+   ]
+  },
+  {
+   "id": "immune_system",
+   "term": "immune system",
+   "forms": [
+    "immune system",
+    "immune systems",
+    "immune defenses",
+    "immune defences"
+   ],
+   "rivals": [
+    "antibody",
+    "white blood cell",
+    "vaccine"
+   ],
+   "meaning": "What is the network of defenses in the body called?",
+   "statements": [
+    "What is the network of defenses in the body called?",
+    "Which body system includes cells that fight germs?",
+    "What system can remember germs it has seen before?"
+   ],
+   "teach": [
+    [
+     "What is the network of defenses in the body called?",
+     "The body has a network that defends it. What is it?",
+     "Name the body's network of defenses."
+    ],
+    [
+     "Which body system includes cells that fight germs?",
+     "Germ-fighting cells are part of what system?",
+     "Name the system with cells that fight germs."
+    ],
+    [
+     "What system can remember germs it has seen before?",
+     "Which body system remembers old germs?",
+     "Name the system that can remember germs from before."
+    ]
+   ],
+   "lessons": [
+    [
+     "When germs get inside your body, a team of cells and organs fights them off. What is this body defense team called?",
+     "The body's team that fights germs is called the what?",
+     "What is the body system that protects you from germs called?"
+    ],
+    [
+     "Ana got a cold, but in a week her body fought it off and she felt better. Which body system fought the germs?",
+     "Your body fights off a cold by itself. Which body system does this?",
+     "What do we call the body's defense system against illness?"
+    ],
+    [
+     "White blood cells, antibodies and parts of your blood all work together to fight germs. What is this team called?",
+     "White blood cells and antibodies are both parts of which body system?",
+     "What body system includes white blood cells and antibodies?"
+    ],
+    [
+     "An antibody is one tiny part. The whole body team that fights germs is called the what?",
+     "Immunity is being protected from a disease. The body system that gives that protection is called the what?",
+     "Not one white blood cell, but the whole germ-fighting system. What is it called?"
+    ]
+   ],
+   "practice": [
+    "What helps your body fight off sickness?",
+    "What body system keeps you from getting sick?"
+   ],
+   "sealed": [
+    [
+     "What is the body's defense network?",
+     "Which system remembers a germ the second time it comes?"
+    ],
+    [
+     "Name the system that has germ-fighting cells.",
+     "What network in the body protects against germs?"
+    ],
+    [
+     "What remembers germs your body met before?",
+     "Which system is made of defenses inside the body?"
+    ],
+    [
+     "Cells that fight germs belong to what?",
+     "Name the system that remembers germs seen in the past."
+    ],
+    [
+     "What do we call the body's network for fighting germs?",
+     "Which body system recognizes a germ it already met?"
+    ],
+    [
+     "Name the defense network inside your body.",
+     "What includes the cells that battle germs?"
+    ],
+    [
+     "What body system fights germs and remembers them?",
+     "The defenses of the body form what network?"
+    ],
+    [
+     "Which system uses cells to fight off germs?",
+     "Name the system that keeps a memory of old germs."
+    ],
+    [
+     "What is the network that defends the body called?",
+     "Which system of the body fights germs with cells?"
+    ]
+   ]
+  },
+  {
+   "id": "antibody",
+   "term": "antibody",
+   "forms": [
+    "antibody",
+    "antibodies"
+   ],
+   "rivals": [
+    "white blood cell",
+    "vaccine",
+    "immune system"
+   ],
+   "meaning": "What protein is made by the body's defenses?",
+   "statements": [
+    "What protein is made by the body's defenses?",
+    "What can stick to a matching target on a germ?",
+    "Some of these proteins help block viruses. What are they?"
+   ],
+   "teach": [
+    [
+     "What protein is made by the body's defenses?",
+     "The body's defenses make a protein. What is it?",
+     "Name the protein made by the body's defenses."
+    ],
+    [
+     "What can stick to a matching target on a germ?",
+     "Which protein sticks to a germ that matches it?",
+     "Name the protein that sticks to a matching spot on a germ."
+    ],
+    [
+     "Some of these proteins help block viruses. What are they?",
+     "Which proteins can help the body block viruses?",
+     "Name the proteins that help stop viruses."
+    ]
+   ],
+   "lessons": [
+    [
+     "After you have chickenpox, your body keeps tiny Y-shaped proteins that stick to that virus. What are these proteins called?",
+     "Tiny Y-shaped proteins that grab onto germs are called what?",
+     "What is a Y-shaped protein made by the body that sticks to a germ called?"
+    ],
+    [
+     "Your body makes special proteins that fit one germ like a key fits a lock. What are these proteins called?",
+     "A protein made to match and grab one kind of germ is called what?",
+     "What do we call germ-grabbing proteins made by the immune system?"
+    ],
+    [
+     "A blood test shows Mom has proteins that fight measles, so she is protected. What are these proteins called?",
+     "Proteins in the blood that protect you from measles are called what?",
+     "What are the proteins in the blood that mark germs so the body can destroy them?"
+    ],
+    [
+     "White blood cells are germ-fighting cells. The Y-shaped proteins some of them make to stick to germs are called what?",
+     "Not a cell, but a Y-shaped protein that latches onto germs. What is it called?",
+     "A vaccine teaches the body. The germ-grabbing proteins the body makes are called what?"
+    ]
+   ],
+   "practice": [
+    "What protein grabs onto germs?",
+    "After a vaccine, the body makes what proteins?"
+   ],
+   "sealed": [
+    [
+     "What protein do the body's defenses make to fight germs?",
+     "Which protein sticks onto a germ's matching target?"
+    ],
+    [
+     "Name a protein that helps block viruses.",
+     "What protein is made by the immune system?"
+    ],
+    [
+     "What sticks to a germ like a key in a lock?",
+     "Some of these help keep viruses out. What are they?"
+    ],
+    [
+     "Name the defense protein the body makes.",
+     "What protein attaches to a matching spot on a germ?"
+    ],
+    [
+     "Which proteins from the body help block viruses?",
+     "What is a protein made by your defenses called?"
+    ],
+    [
+     "Name what sticks to a matching target on a germ.",
+     "What defense proteins can stop viruses?"
+    ],
+    [
+     "Which protein does the body make to grab germs?",
+     "What helps block viruses by sticking to them?"
+    ],
+    [
+     "What protein comes from the body's defenses?",
+     "Name the protein that latches onto a matching germ."
+    ],
+    [
+     "Which proteins can block a virus?",
+     "What do we call the germ-grabbing protein the body makes?"
+    ]
+   ]
+  },
+  {
+   "id": "white_blood_cell",
+   "term": "white blood cell",
+   "forms": [
+    "white blood cell",
+    "white blood cells",
+    "white cell",
+    "white cells",
+    "leukocyte",
+    "leukocytes"
+   ],
+   "rivals": [
+    "antibody",
+    "red blood cell",
+    "immune system"
+   ],
+   "meaning": "What blood cell helps protect the body from germs?",
+   "statements": [
+    "What blood cell helps protect the body from germs?",
+    "These defense cells come in several types. What are they?",
+    "Which defense cells travel in the blood to where they are needed?"
+   ],
+   "teach": [
+    [
+     "What blood cell helps protect the body from germs?",
+     "Which cell in the blood guards the body against germs?",
+     "Name the blood cell that protects you from germs."
+    ],
+    [
+     "These defense cells come in several types. What are they?",
+     "Which defense cells come in several kinds?",
+     "Name the defense cells that come in more than one kind."
+    ],
+    [
+     "Which defense cells travel in the blood to where they are needed?",
+     "What cells ride the blood to places that need help?",
+     "Name the defense cells that move through blood to where they are needed."
+    ]
+   ],
+   "lessons": [
+    [
+     "Inside your blood, some cells act like soldiers that find and eat germs. What are these cells called?",
+     "Blood cells that fight germs like soldiers are called what?",
+     "What kind of blood cell fights infection?"
+    ],
+    [
+     "When Sam has an infection, the doctor's blood test shows he has more germ-fighting cells than usual. What cells went up?",
+     "During an infection, the number of germ-fighting cells in your blood goes up. What are those cells called?",
+     "What do we call the blood cells that protect the body from germs?"
+    ],
+    [
+     "Pus in a sore cut is made partly of germ-fighting blood cells that died fighting. What are those cells called?",
+     "The germ-fighting cells found in pus are called what?",
+     "Which blood cells are part of the immune system and fight germs?"
+    ],
+    [
+     "Red blood cells carry oxygen. The blood cells that fight germs are called what?",
+     "An antibody is a protein. The blood cell that fights germs and can make antibodies is called what?",
+     "Not the cells that carry oxygen, but the cells that fight germs. What are they called?"
+    ]
+   ],
+   "practice": [
+    "What cells fight germs in your blood?",
+    "What cell rushes to a cut to fight germs?"
+   ],
+   "sealed": [
+    [
+     "Which blood cell fights germs?",
+     "Several kinds of these cells defend the body. What are they?"
+    ],
+    [
+     "Name the cell that moves in blood to where it is needed.",
+     "What blood cell protects you from germs?"
+    ],
+    [
+     "What defense cells come in several kinds?",
+     "Which cells travel through blood to fight germs?"
+    ],
+    [
+     "Name the blood cells that guard against germs.",
+     "What cells travel in blood to where help is needed?"
+    ],
+    [
+     "What cell in blood helps keep germs away?",
+     "There are a few kinds of these germ fighters. Name them."
+    ],
+    [
+     "Which cells go through the blood to places that need defense?",
+     "Name a cell that protects the body from germs."
+    ],
+    [
+     "What blood cells are the body's germ fighters?",
+     "Which defense cells have several different kinds?"
+    ],
+    [
+     "What cells carried by blood go where they are needed?",
+     "Name the defense cells found in blood."
+    ],
+    [
+     "Which blood cell defends the body?",
+     "What cells can travel to any part of the body that needs protection?"
+    ]
+   ]
+  },
+  {
+   "id": "vaccine",
+   "term": "vaccine",
+   "forms": [
+    "vaccine",
+    "vaccines",
+    "vaccination",
+    "vaccinations",
+    "immunization"
+   ],
+   "rivals": [
+    "antibody",
+    "immunity",
+    "virus"
+   ],
+   "meaning": "What helps the immune system learn to recognize a threat?",
+   "statements": [
+    "What helps the immune system learn to recognize a threat?",
+    "Many of these help protect against disease. What are they?",
+    "Which disease protection is sometimes given as a shot?"
+   ],
+   "teach": [
+    [
+     "What helps the immune system learn to recognize a threat?",
+     "Which medicine teaches the body's defenses to spot a germ?",
+     "Name what helps the immune system learn a threat."
+    ],
+    [
+     "Many of these help protect against disease. What are they?",
+     "What can protect you against a disease before you catch it?",
+     "Name what helps protect people against diseases."
+    ],
+    [
+     "Which disease protection is sometimes given as a shot?",
+     "Some of these are given as shots. What are they?",
+     "Name the protection a doctor may give as a shot."
+    ]
+   ],
+   "lessons": [
+    [
+     "At her checkup, Lily gets a shot that teaches her body to fight measles before she ever catches it. What is the shot called?",
+     "A shot that trains your body to fight a germ before you get sick is called a what?",
+     "What is medicine that trains the immune system to fight a disease called?"
+    ],
+    [
+     "Every fall, many families get a shot to protect them from the flu. What is the shot called?",
+     "A yearly shot that helps protect you from the flu is called a what?",
+     "What do we call a shot that helps your body build protection against a disease?"
+    ],
+    [
+     "Polio used to make many kids sick, but now a shot protects them. What is that kind of shot called?",
+     "A shot that protects kids from polio is called a what?",
+     "What is something given, often as a shot, to help the body build protection before getting sick?"
+    ],
+    [
+     "Immunity is being protected from a disease. A shot that helps you build that protection is called a what?",
+     "An antibody is a protein your body makes. A shot that teaches your body to make it is called a what?",
+     "Not medicine to cure you after you are sick, but a shot that protects you before. What is it called?"
+    ]
+   ],
+   "practice": [
+    "What do you get at the doctor so you will not catch measles?",
+    "What teaches your body to fight a germ before you meet it?"
+   ],
+   "sealed": [
+    [
+     "What teaches the immune system to recognize a germ?",
+     "A nurse gives you a shot to protect you from disease. What is in it?"
+    ],
+    [
+     "Name what can protect against diseases like measles.",
+     "Which helps the body learn to spot a threat?"
+    ],
+    [
+     "What is given as a shot to help prevent disease?",
+     "What helps your defenses learn what a germ looks like?"
+    ],
+    [
+     "Name what helps the immune system get ready for a threat.",
+     "Many of these protect us from disease. What are they?"
+    ],
+    [
+     "What can a doctor give in a shot to prevent sickness?",
+     "Which helps protect people from getting a disease?"
+    ],
+    [
+     "What helps your body recognize a threat before it strikes?",
+     "Name the protection that is sometimes a shot."
+    ],
+    [
+     "What do we get to protect against diseases like polio?",
+     "Which helps the immune system learn a new threat?"
+    ],
+    [
+     "Name what helps the body learn to recognize germs.",
+     "Some of these are shots at the doctor. What are they?"
+    ],
+    [
+     "What protects against disease by training the immune system?",
+     "A shot that helps prevent disease is called a what?"
+    ]
+   ]
+  },
+  {
+   "id": "immunity",
+   "term": "immunity",
+   "forms": [
+    "immunity",
+    "being immune"
+   ],
+   "rivals": [
+    "vaccine",
+    "immune system",
+    "antibody"
+   ],
+   "meaning": "Having protection against a disease is called what?",
+   "statements": [
+    "Having protection against a disease is called what?",
+    "The immune system gives you what against disease?",
+    "The amount of this protection can change over time. What is it?"
+   ],
+   "teach": [
+    [
+     "Having protection against a disease is called what?",
+     "What word means being protected from a disease?",
+     "Name the protection a person has against a disease."
+    ],
+    [
+     "The immune system gives you what against disease?",
+     "What protection does the immune system provide?",
+     "Name the protection that comes from the immune system."
+    ],
+    [
+     "The amount of this protection can change over time. What is it?",
+     "Which protection against disease can grow weaker over time?",
+     "Name the protection that can change with time."
+    ]
+   ],
+   "lessons": [
+    [
+     "Mia had chickenpox when she was five. Now her body is protected and she will not get very sick from it again. What does she have?",
+     "Being protected from a disease because your body already knows how to fight it is called what?",
+     "What is the body's protection against a disease called?"
+    ],
+    [
+     "After getting the measles shot, Jake's body is protected from measles. What did he gain?",
+     "The protection from a disease that you get from a shot or from being sick before is called what?",
+     "What do we call the body's ability to resist a certain disease?"
+    ],
+    [
+     "A baby gets some protection from germs through its mother's milk. What is this protection called?",
+     "Protection from germs that a baby gets from its mother is a kind of what?",
+     "What is it called when your body can resist a germ and not get sick?"
+    ],
+    [
+     "The immune system is the body's defense team. The protection it gives you against a certain disease is called what?",
+     "A vaccine is the shot. The protection you have after getting it is called what?",
+     "Not the shot and not the germ-fighting team, but the protection itself. What is it called?"
+    ]
+   ],
+   "practice": [
+    "After having chickenpox, you will not catch it again. What do you have?",
+    "What do you have when a disease cannot make you sick?"
+   ],
+   "sealed": [
+    [
+     "What is protection against a disease called?",
+     "This protection can fade over time. What is it?"
+    ],
+    [
+     "What does the immune system give you against disease?",
+     "Name being protected from a disease."
+    ],
+    [
+     "Which word names protection that can change over time?",
+     "What do you have when you are safe from a disease?"
+    ],
+    [
+     "Your defenses give you protection against a disease. What is that called?",
+     "Name the protection that can get weaker as years pass."
+    ],
+    [
+     "What is the word for having protection from a disease?",
+     "The immune system provides what?"
+    ],
+    [
+     "Name the protection whose amount can change.",
+     "What does a person have if a disease cannot harm them?"
+    ],
+    [
+     "What protection comes from your immune system?",
+     "How protected you are can change over time. What is that protection called?"
+    ],
+    [
+     "Name the disease protection your body's defenses give.",
+     "Which word means protection against a disease?"
+    ],
+    [
+     "What can change over time, like protection from a disease?",
+     "A disease no longer makes you sick. What do you have?"
+    ]
+   ]
+  },
+  {
+   "id": "common_cold",
+   "term": "common cold",
+   "forms": [
+    "common cold",
+    "cold",
+    "a cold",
+    "colds",
+    "head cold"
+   ],
+   "rivals": [
+    "influenza",
+    "flu",
+    "allergy"
+   ],
+   "meaning": "What frequent illness is caused by viruses?",
+   "statements": [
+    "What frequent illness is caused by viruses?",
+    "Which illness often affects the nose and throat?",
+    "Many different viruses can cause which illness?"
+   ],
+   "teach": [
+    [
+     "What frequent illness is caused by viruses?",
+     "Which everyday illness do viruses cause?",
+     "Name a frequent illness caused by viruses."
+    ],
+    [
+     "Which illness often affects the nose and throat?",
+     "A runny nose and sore throat are signs of what illness?",
+     "Name the illness that often hits the nose and throat."
+    ],
+    [
+     "Many different viruses can cause which illness?",
+     "Which illness can come from many different viruses?",
+     "Name the illness that many viruses can cause."
+    ]
+   ],
+   "lessons": [
+    [
+     "Sam has a runny nose, sneezes a lot and has a mild sore throat for a few days. What mild virus illness does he likely have?",
+     "A runny nose, sneezing and a scratchy throat for about a week are signs of what mild illness?",
+     "What is the most common mild virus illness of the nose and throat called?"
+    ],
+    [
+     "Kids get this mild illness many times each year, with sniffles and sneezes. What is it called?",
+     "A mild illness with sniffles and sneezes that kids get a few times a year is called what?",
+     "What is a mild illness of the nose and throat caused by viruses like rhinovirus?"
+    ],
+    [
+     "Mom has a stuffy nose and a little cough, but no high fever and she still feels okay. What mild illness does she likely have?",
+     "A stuffy nose and a little cough, without a high fever, is most likely what illness?",
+     "What do we call a mild virus illness that gives a stuffy nose and sneezing?"
+    ],
+    [
+     "Influenza comes on fast with a high fever and body aches. A milder illness with just sniffles and sneezes is called what?",
+     "Not the flu with a high fever, but a mild illness of the nose with sneezes. What is it called?",
+     "A pandemic is worldwide. The everyday mild illness with a runny nose is called what?"
+    ]
+   ],
+   "practice": [
+    "What illness gives you sniffles and a scratchy throat?",
+    "What is the most frequent illness that makes noses run?"
+   ],
+   "sealed": [
+    [
+     "What is a frequent virus illness of the nose and throat?",
+     "Lots of different viruses cause what illness?"
+    ],
+    [
+     "Name the illness that gives you a stuffy nose.",
+     "What frequent illness do viruses cause?"
+    ],
+    [
+     "Which illness can be caused by many kinds of viruses?",
+     "A sore throat and runny nose often mean what?"
+    ],
+    [
+     "What do kids catch often that affects the nose?",
+     "Name an illness that many different viruses can cause."
+    ],
+    [
+     "What illness often makes you sneeze and sniffle?",
+     "Which frequent illness comes from viruses?"
+    ],
+    [
+     "Name the illness of the nose and throat that is very frequent.",
+     "What illness is not caused by one virus but by many?"
+    ],
+    [
+     "What sickness is caused by viruses and is very frequent?",
+     "Which illness mostly affects your nose and throat?"
+    ],
+    [
+     "Many viruses can give you what illness?",
+     "Name the frequent illness that brings sniffles."
+    ],
+    [
+     "What illness do many people get each year with a runny nose?",
+     "Which virus illness often affects the throat?"
+    ]
+   ]
+  },
+  {
+   "id": "influenza",
+   "term": "influenza",
+   "forms": [
+    "influenza",
+    "flu",
+    "the flu"
+   ],
+   "rivals": [
+    "common cold",
+    "cold",
+    "pneumonia"
+   ],
+   "meaning": "What is the full name of the illness that brings fever and aches each winter?",
+   "statements": [
+    "What is the full name of the illness that brings fever and aches each winter?",
+    "Which illness of fever and aches is caused by viruses?",
+    "What illness affects the parts of the body used for breathing?"
+   ],
+   "teach": [
+    [
+     "What is the full name of the illness that brings fever and aches each winter?",
+     "What long name do doctors use for the illness called by a short name?",
+     "Name the full name of the winter illness people get shots for."
+    ],
+    [
+     "Which illness of fever and aches is caused by viruses?",
+     "Viruses cause this winter illness. What is its full name?",
+     "Name the virus illness that brings fever and aches."
+    ],
+    [
+     "What illness affects the parts of the body used for breathing?",
+     "Which virus illness affects the lungs and airways?",
+     "Name the illness that affects the body's breathing parts."
+    ]
+   ],
+   "lessons": [
+    [
+     "Dad suddenly gets a high fever, chills, body aches and feels very tired. The doctor says a seasonal virus caused it. What illness does he have?",
+     "A sudden high fever, chills and aching muscles caused by a seasonal virus is what illness?",
+     "What is the virus illness that brings a sudden fever, body aches and tiredness, often in winter?"
+    ],
+    [
+     "Each fall, doctors offer a yearly shot to protect against this winter virus illness. What illness is it?",
+     "A yearly shot is given to protect against which winter virus illness?",
+     "What illness needs a new shot every year because its virus keeps changing?"
+    ],
+    [
+     "The school nurse says many kids are out sick with fever and aches from a virus that comes every winter. What illness is it?",
+     "A virus illness with fever and aches that goes around every winter is called what?",
+     "What is the illness that a yearly winter shot is meant to prevent, with fever, chills and aches?"
+    ],
+    [
+     "A common cold is mild with sniffles. A stronger virus illness with high fever and body aches is called what?",
+     "Not the mild sniffles, but the illness with a sudden high fever and aches. What is it called?",
+     "A vaccine is given every year for it. What virus illness with fever and aches is this?"
+    ]
+   ],
+   "practice": [
+    "What illness can give you fever, chills and a cough?",
+    "A yearly shot helps protect against what illness?"
+   ],
+   "sealed": [
+    [
+     "What is the full name for the illness with fever, aches and cough?",
+     "Which virus illness affects breathing parts like the lungs?"
+    ],
+    [
+     "Name the illness caused by viruses that gives fever and chills.",
+     "What is the long name of the winter fever illness?"
+    ],
+    [
+     "What illness hits the nose, throat and lungs with fever?",
+     "Viruses cause which illness with body aches?"
+    ],
+    [
+     "Name the illness that affects breathing and brings fever.",
+     "What do doctors call the fever illness by its full name?"
+    ],
+    [
+     "Which illness of the airways is caused by viruses?",
+     "Name the full name of a common winter illness."
+    ],
+    [
+     "What virus illness makes it hard to breathe and gives fever?",
+     "What full name do doctors give the illness with chills and aches?"
+    ],
+    [
+     "Which illness affects the parts of the body we breathe with?",
+     "Name the virus illness with fever and aches."
+    ],
+    [
+     "What illness do yearly shots help prevent?",
+     "What is the full name of the fever illness caught from viruses?"
+    ],
+    [
+     "Name the illness that affects breathing parts and comes from viruses.",
+     "Which illness, caused by viruses, brings fever and body aches?"
+    ]
+   ]
+  },
+  {
+   "id": "public_health",
+   "term": "public health",
+   "forms": [
+    "public health",
+    "community health"
+   ],
+   "rivals": [
+    "epidemiology",
+    "virology",
+    "immune system"
+   ],
+   "meaning": "What field focuses on the health of whole communities?",
+   "statements": [
+    "What field focuses on the health of whole communities?",
+    "Efforts to prevent disease are part of what field?",
+    "Clean drinking water for a town is an example of what?"
+   ],
+   "teach": [
+    [
+     "What field focuses on the health of whole communities?",
+     "Keeping a whole community healthy is the job of what field?",
+     "Name the field that cares for the health of whole communities."
+    ],
+    [
+     "Efforts to prevent disease are part of what field?",
+     "Which field works to stop diseases before they start?",
+     "Name the field that includes efforts to prevent disease."
+    ],
+    [
+     "Clean drinking water for a town is an example of what?",
+     "Safe tap water for a whole town is a win for what field?",
+     "Name the field that makes sure a town has clean water."
+    ]
+   ],
+   "lessons": [
+    [
+     "The city makes sure tap water is clean and safe for everyone to drink. What kind of work protects the health of a whole community?",
+     "Keeping a whole town's drinking water clean is part of what kind of work?",
+     "What is the work of protecting the health of whole communities called?"
+    ],
+    [
+     "Posters at school remind everyone to wash hands and cover coughs. This keeps the whole town healthier. What field is this part of?",
+     "Handwashing posters for everyone in a town are part of what field?",
+     "What do we call efforts to keep whole groups of people healthy?"
+    ],
+    [
+     "Health workers set up free shot clinics so many people in the area can get protected. What field is this?",
+     "Free clinics that protect many people in an area are part of what field?",
+     "What is the field that works to prevent disease across a population?"
+    ],
+    [
+     "A doctor treats one patient at a time. Work that keeps a whole community healthy is called what?",
+     "Epidemiology tracks how diseases move. The bigger work of keeping whole communities healthy is called what?",
+     "Not care for one person, but care for the health of everyone in a town or country. What is it called?"
+    ]
+   ],
+   "practice": [
+    "Which field works to keep whole towns healthy?",
+    "Programs to stop diseases from spreading in a city are part of what?"
+   ],
+   "sealed": [
+    [
+     "What field cares about the health of entire communities?",
+     "Giving a town clean drinking water is part of what?"
+    ],
+    [
+     "Name the field that works to prevent disease.",
+     "What field looks after the health of a whole community?"
+    ],
+    [
+     "Clean water for everyone in a town is an example of what?",
+     "Which field tries to keep diseases from happening?"
+    ],
+    [
+     "What field protects the health of whole groups of people?",
+     "Name the field behind clean drinking water for towns."
+    ],
+    [
+     "Preventing disease in a community is part of what field?",
+     "What is the health of a whole community called?"
+    ],
+    [
+     "Name the field that focuses on communities, not just one patient.",
+     "Safe drinking water for a city is a job of what field?"
+    ],
+    [
+     "What field thinks about the health of everyone in a town?",
+     "Efforts to stop disease before it starts belong to what field?"
+    ],
+    [
+     "What field makes sure a town's water is clean to drink?",
+     "Name the field that focuses on whole communities' health."
+    ],
+    [
+     "Which field includes work to prevent diseases?",
+     "What field is about keeping a whole community well?"
+    ]
+   ]
+  },
+  {
+   "id": "epidemiology",
+   "term": "epidemiology",
+   "forms": [
+    "epidemiology",
+    "epidemiologist"
+   ],
+   "rivals": [
+    "virology",
+    "public health",
+    "pandemic"
+   ],
+   "meaning": "What science studies patterns of illness in groups of people?",
+   "statements": [
+    "What science studies patterns of illness in groups of people?",
+    "Which science asks who gets sick and when?",
+    "What science looks at where cases of disease happen?"
+   ],
+   "teach": [
+    [
+     "What science studies patterns of illness in groups of people?",
+     "Which study looks at how illness shows up in groups?",
+     "Name the study of illness patterns in groups of people."
+    ],
+    [
+     "Which science asks who gets sick and when?",
+     "Who gets sick, and when? What study asks this?",
+     "Name the science that asks who gets sick and at what time."
+    ],
+    [
+     "What science looks at where cases of disease happen?",
+     "Which study maps where sick people are found?",
+     "Name the science that looks at where disease cases occur."
+    ]
+   ],
+   "lessons": [
+    [
+     "Disease detectives track who got sick, where and when, to find out how an illness moved through a town. What science is this?",
+     "Tracking who gets sick, where and when, to learn how a disease moves through people is what science?",
+     "What is the study of how diseases spread in groups of people called?"
+    ],
+    [
+     "During an outbreak, scientists map every sick person to find where it started. What science are they using?",
+     "Mapping sick people to find where an outbreak began uses what science?",
+     "What science studies patterns of disease in populations?"
+    ],
+    [
+     "Scientists count how many people get the flu each week to see if it is rising. What field is this?",
+     "Counting weekly flu cases to spot a rise is part of what science?",
+     "What do we call the science of tracking disease in communities?"
+    ],
+    [
+     "Virology studies viruses themselves. The science of how diseases move through groups of people is called what?",
+     "Public health keeps communities healthy. The science that tracks disease patterns in groups is called what?",
+     "Not the study of germs under a microscope, but the study of disease in whole populations. What is it called?"
+    ]
+   ],
+   "practice": [
+    "What science tracks how illnesses show up in a whole town?",
+    "Scientists map where people got sick. What science is this?"
+   ],
+   "sealed": [
+    [
+     "What study looks for patterns of sickness in groups?",
+     "Which science asks where disease cases happen?"
+    ],
+    [
+     "Name the science that asks who gets sick.",
+     "What science studies when and where illness appears in groups?"
+    ],
+    [
+     "Which science looks at illness patterns among people?",
+     "Finding where cases occur is part of what science?"
+    ],
+    [
+     "What do we call the study of who gets sick and when?",
+     "Name the science that studies where disease cases are."
+    ],
+    [
+     "Patterns of illness in groups are studied in what science?",
+     "Which study asks when people get sick?"
+    ],
+    [
+     "Name the science of disease patterns in groups of people.",
+     "What study maps where cases of disease show up?"
+    ],
+    [
+     "Which science studies who gets ill in a group?",
+     "Where and when people got sick is studied in what?"
+    ],
+    [
+     "What science studies sickness patterns in crowds of people?",
+     "Name the study that looks at where cases occur."
+    ],
+    [
+     "What science asks who got sick, when, and where?",
+     "Which study looks at illness across groups, not one patient?"
+    ]
+   ]
+  }
+ ]
+}

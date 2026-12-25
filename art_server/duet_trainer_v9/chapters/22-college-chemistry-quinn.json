@@ -1,0 +1,1621 @@
+{
+ "title": "MMLU 22: College Chemistry",
+ "level": "second grade",
+ "concepts": [
+  {
+   "id": "ion",
+   "term": "ion",
+   "forms": [
+    "ion",
+    "ions",
+    "charged atom",
+    "charged particle"
+   ],
+   "rivals": [
+    "isotope",
+    "molecule",
+    "proton"
+   ],
+   "meaning": "An atom or a group of atoms carries an electric charge. What is it called?",
+   "statements": [
+    "An atom or a group of atoms carries an electric charge. What is it called?",
+    "An atom gains an electron. What can it form?",
+    "It has unequal numbers of electrons and protons. What is it?"
+   ],
+   "teach": [
+    [
+     "An atom or a group of atoms carries an electric charge. What is it called?",
+     "Which word names an atom with an electric charge, or a group of atoms with one?",
+     "Name an atom, or group of atoms, that has an electric charge."
+    ],
+    [
+     "An atom gains an electron. What can it form?",
+     "What can form when an atom gains an electron?",
+     "Name what an atom can become by gaining an electron."
+    ],
+    [
+     "It has unequal numbers of electrons and protons. What is it?",
+     "Which particle has unequal numbers of electrons and protons?",
+     "Name the particle with unequal numbers of electrons and protons."
+    ]
+   ],
+   "lessons": [
+    [
+     "In salt water, the sodium atoms have lost an electron and now carry a charge. What is an atom with a charge called?",
+     "An atom that has gained or lost electrons so it has a plus or minus charge is called what?",
+     "What is an atom or group of atoms with an electric charge called?"
+    ],
+    [
+     "Sports drinks have salts that break into charged bits in water to help your body. What is each charged bit called?",
+     "A tiny bit in a sports drink that carries a plus or minus charge is called what?",
+     "What do we call an atom that is not neutral because its electrons don't match its protons?"
+    ],
+    [
+     "When salt melts into water, it splits into pieces that carry charges. What is each piece called?",
+     "Sodium with a plus charge and chloride with a minus charge are each called what?",
+     "What is the general name for an atom that carries a charge, whether plus or minus?"
+    ],
+    [
+     "A cation has a plus charge and an anion has a minus charge. What is the name for both kinds together?",
+     "An isotope differs in neutrons. An atom that differs because it gained or lost electrons is called what?",
+     "An ionic bond holds two of them together. What are the charged atoms called?"
+    ]
+   ],
+   "practice": [
+    "What is an atom that carries an electric charge called?",
+    "An atom gains one extra electron. What does it become?"
+   ],
+   "sealed": [
+    [
+     "A group of atoms has an electric charge. What is it called?",
+     "Its electrons and protons are not equal in number. What is this particle called?"
+    ],
+    [
+     "What can an atom become when it gains an electron?",
+     "An atom has an electric charge. What do we call it now?"
+    ],
+    [
+     "The numbers of electrons and protons do not match. What kind of particle is this?",
+     "Electric charge is carried by this atom. What is it called?"
+    ],
+    [
+     "One atom takes in an electron. What does it form?",
+     "A particle has unequal counts of electrons and protons. Name it."
+    ],
+    [
+     "What do we call a group of atoms that carries an electric charge?",
+     "Gaining an electron can turn an atom into what?"
+    ],
+    [
+     "Name a particle whose electron count and proton count are different.",
+     "Name an atom that has an electric charge."
+    ],
+    [
+     "An atom grabs an electron. What can form?",
+     "What is the name for an atom whose protons and electrons are unequal?"
+    ],
+    [
+     "It is an atom with an electric charge. What is it?",
+     "An electron joins an atom. What kind of particle can that make?"
+    ],
+    [
+     "Which particle does not have equal numbers of electrons and protons?",
+     "Atoms in a group can carry an electric charge together. What is the group called?"
+    ]
+   ]
+  },
+  {
+   "id": "cation",
+   "term": "cation",
+   "forms": [
+    "cation",
+    "cations",
+    "positive ion",
+    "positively charged ion"
+   ],
+   "rivals": [
+    "anion",
+    "negative ion",
+    "isotope"
+   ],
+   "meaning": "An ion has a positive charge. What is it called?",
+   "statements": [
+    "An ion has a positive charge. What is it called?",
+    "An ion has more protons than electrons. What kind of ion is it?",
+    "A neutral atom loses electrons. What ion can form?"
+   ],
+   "teach": [
+    [
+     "An ion has a positive charge. What is it called?",
+     "Which word names an ion with a positive charge?",
+     "Name an ion that carries a positive charge."
+    ],
+    [
+     "An ion has more protons than electrons. What kind of ion is it?",
+     "Which ion has more protons than electrons?",
+     "Name the ion that has more protons than electrons."
+    ],
+    [
+     "A neutral atom loses electrons. What ion can form?",
+     "What ion can form when a neutral atom loses electrons?",
+     "Name the ion formed when a neutral atom loses electrons."
+    ]
+   ],
+   "lessons": [
+    [
+     "In table salt, sodium loses one electron and becomes plus charged. What is a plus-charged atom called?",
+     "An atom that lost electrons and now has a plus charge is called what?",
+     "What is an ion with a plus charge called?"
+    ],
+    [
+     "In a sports drink, potassium carries a plus charge. What kind of ion is it?",
+     "A plus-charged ion like potassium is called what?",
+     "What do we call an atom with more protons than electrons?"
+    ],
+    [
+     "Calcium in milk can lose two electrons and get a 2+ charge. What is that kind of ion called?",
+     "An ion with a 2+ charge is called what?",
+     "What is any ion with a plus charge called?"
+    ],
+    [
+     "An anion has a minus charge. An ion with a plus charge is called what?",
+     "In salt, chloride is the anion. What is sodium, the plus one, called?",
+     "Gaining electrons makes an anion. Losing electrons makes what?"
+    ]
+   ],
+   "practice": [
+    "What is an ion with a plus charge called?",
+    "A neutral atom loses electrons. What kind of ion can it become?"
+   ],
+   "sealed": [
+    [
+     "Which kind of ion has a positive charge?",
+     "This ion holds more protons than electrons. What is it?"
+    ],
+    [
+     "An atom with no charge gives away electrons. What can it turn into?",
+     "What do we call an ion whose charge is positive?"
+    ],
+    [
+     "Protons outnumber electrons in this ion. Name it.",
+     "Which ion can come from a neutral atom that loses electrons?"
+    ],
+    [
+     "What is the name for an ion carrying a positive charge?",
+     "More protons than electrons: which kind of ion is that?"
+    ],
+    [
+     "Losing electrons can turn a neutral atom into which ion?",
+     "An ion is charged positively. What is it called?"
+    ],
+    [
+     "Which ion has fewer electrons than protons?",
+     "Which ion can a neutral atom form by losing some electrons?"
+    ],
+    [
+     "Name the kind of ion that has a positive charge.",
+     "An ion has extra protons compared with electrons. What is this ion?"
+    ],
+    [
+     "A neutral atom drops some electrons. What ion results?",
+     "The charge on this ion is positive. What do we call it?"
+    ],
+    [
+     "What ion has a greater number of protons than electrons?",
+     "What ion forms when electrons are lost by a neutral atom?"
+    ]
+   ]
+  },
+  {
+   "id": "anion",
+   "term": "anion",
+   "forms": [
+    "anion",
+    "anions",
+    "negative ion",
+    "negatively charged ion"
+   ],
+   "rivals": [
+    "cation",
+    "positive ion",
+    "isotope"
+   ],
+   "meaning": "An ion has a negative charge. What is it called?",
+   "statements": [
+    "An ion has a negative charge. What is it called?",
+    "An ion has more electrons than protons. What kind of ion is it?",
+    "A neutral atom gains electrons. What ion can form?"
+   ],
+   "teach": [
+    [
+     "An ion has a negative charge. What is it called?",
+     "Which word names an ion with a negative charge?",
+     "Name an ion that carries a negative charge."
+    ],
+    [
+     "An ion has more electrons than protons. What kind of ion is it?",
+     "Which ion has more electrons than protons?",
+     "Name the ion that has more electrons than protons."
+    ],
+    [
+     "A neutral atom gains electrons. What ion can form?",
+     "What ion can form when a neutral atom gains electrons?",
+     "Name the ion formed when a neutral atom gains electrons."
+    ]
+   ],
+   "lessons": [
+    [
+     "In table salt, chlorine gains one electron and becomes minus charged. What is a minus-charged atom called?",
+     "An atom that gained electrons and now has a minus charge is called what?",
+     "What is an ion with a minus charge called?"
+    ],
+    [
+     "In salt water, chloride carries a minus charge. What kind of ion is it?",
+     "A minus-charged ion like chloride is called what?",
+     "What do we call an atom with more electrons than protons?"
+    ],
+    [
+     "In toothpaste, fluoride carries a minus charge. What kind of ion is fluoride?",
+     "An ion with a 1- charge is called what?",
+     "What is any ion with a minus charge called?"
+    ],
+    [
+     "A cation has a plus charge. An ion with a minus charge is called what?",
+     "In salt, sodium is the cation. What is chloride, the minus one, called?",
+     "Losing electrons makes a cation. Gaining electrons makes what?"
+    ]
+   ],
+   "practice": [
+    "What is an ion with a minus charge called?",
+    "A neutral atom gains electrons. What kind of ion can it become?"
+   ],
+   "sealed": [
+    [
+     "Which kind of ion has a negative charge?",
+     "This ion holds more electrons than protons. What is it?"
+    ],
+    [
+     "An atom with no charge takes on extra electrons. What can it turn into?",
+     "What do we call an ion whose charge is negative?"
+    ],
+    [
+     "Electrons outnumber protons in this ion. Name it.",
+     "Which ion can come from a neutral atom that gains electrons?"
+    ],
+    [
+     "What is the name for an ion carrying a negative charge?",
+     "More electrons than protons: which kind of ion is that?"
+    ],
+    [
+     "Gaining electrons can turn a neutral atom into which ion?",
+     "An ion is charged negatively. What is it called?"
+    ],
+    [
+     "Which ion has fewer protons than electrons?",
+     "Which ion can a neutral atom form by picking up some electrons?"
+    ],
+    [
+     "Name the kind of ion that has a negative charge.",
+     "An ion has extra electrons compared with protons. What is this ion?"
+    ],
+    [
+     "A neutral atom collects some electrons. What ion results?",
+     "The charge on this ion is negative. What do we call it?"
+    ],
+    [
+     "What ion has a greater number of electrons than protons?",
+     "What ion forms when electrons are gained by a neutral atom?"
+    ]
+   ]
+  },
+  {
+   "id": "isotope",
+   "term": "isotope",
+   "forms": [
+    "isotope",
+    "isotopes"
+   ],
+   "rivals": [
+    "ion",
+    "element",
+    "atomic number"
+   ],
+   "meaning": "A form of an element has a particular neutron count. What is it called?",
+   "statements": [
+    "A form of an element has a particular neutron count. What is it called?",
+    "It shares its proton count with other forms of its element. What is it?",
+    "It can weigh more than another form of the same element. What is it?"
+   ],
+   "teach": [
+    [
+     "A form of an element has a particular neutron count. What is it called?",
+     "Which word names a form of an element with a particular neutron count?",
+     "Name a form of an element with a particular neutron count."
+    ],
+    [
+     "It shares its proton count with other forms of its element. What is it?",
+     "What form of an element has a proton count shared with other forms of that element?",
+     "Name the form of an element that shares a proton count with its other forms."
+    ],
+    [
+     "It can weigh more than another form of the same element. What is it?",
+     "Which form of an element can weigh more than another form of it?",
+     "Name the form of an element that can be heavier than another form of it."
+    ]
+   ],
+   "lessons": [
+    [
+     "Two carbon atoms both have 6 protons, but one has 6 neutrons and one has 8. What are these versions called?",
+     "Atoms of the same element with different numbers of neutrons are called what?",
+     "What are forms of an element with the same protons but different neutrons called?"
+    ],
+    [
+     "Scientists date old bones using carbon-14, a heavier kind of carbon. What is carbon-14 called?",
+     "Carbon-12 and carbon-14 are two versions of carbon. What are they called?",
+     "What do we call atoms of one element that differ in mass because of neutrons?"
+    ],
+    [
+     "Some hydrogen atoms have a neutron and some don't. What are these different kinds called?",
+     "Hydrogen with no neutron and hydrogen with one neutron are both hydrogen. What are they called?",
+     "What is one of several forms of the same element called?"
+    ],
+    [
+     "An ion differs in electrons. An atom that differs only in neutrons is called what?",
+     "The atomic number stays the same. If the mass number changes, the atom is a different what?",
+     "A cation lost electrons. Carbon-14 has extra neutrons. What is carbon-14 called?"
+    ]
+   ],
+   "practice": [
+    "What is a form of an element with a certain number of neutrons?",
+    "Two forms of one element have different weights. What is each form called?"
+   ],
+   "sealed": [
+    [
+     "An element comes in forms with different neutron counts. What is each form?",
+     "Forms of the same element have the same number of protons. What is each form called?"
+    ],
+    [
+     "One form of an element is heavier than another form. What are these forms called?",
+     "What is a version of an element with its own number of neutrons?"
+    ],
+    [
+     "Name a form of an element set apart by how many neutrons it has.",
+     "Which form of an element keeps the same proton count as its other forms?"
+    ],
+    [
+     "What do we call a form of an element with a particular number of neutrons?",
+     "This form of an element can weigh more than another form. Name it."
+    ],
+    [
+     "It has the same proton count as other forms of its element. What is it?",
+     "Neutron count sets one form of an element apart. What is that form called?"
+    ],
+    [
+     "Which word names one form of an element that is heavier than another form?",
+     "Forms of one element differ only in neutrons. What is each form?"
+    ],
+    [
+     "Name a form of an element that shares its proton count with the element's other forms.",
+     "An element has a heavy form and a light form. What is each called?"
+    ],
+    [
+     "A form of an element has a set number of neutrons. What do we call it?",
+     "Which form of an element has the same protons as the element's other forms?"
+    ],
+    [
+     "What can weigh more than another form of the same element?",
+     "Each neutron count gives an element a different what?"
+    ]
+   ]
+  },
+  {
+   "id": "atomic_number",
+   "term": "atomic number",
+   "forms": [
+    "atomic number",
+    "proton number",
+    "number of protons"
+   ],
+   "rivals": [
+    "mass number",
+    "isotope",
+    "atomic mass"
+   ],
+   "meaning": "What is the count of protons in an atom's center called?",
+   "statements": [
+    "What is the count of protons in an atom's center called?",
+    "Which number sets which element an atom is?",
+    "It is six for carbon and eight for oxygen. What is it?"
+   ],
+   "teach": [
+    [
+     "What is the count of protons in an atom's center called?",
+     "Which number tells how many protons are in an atom's center?",
+     "Name the number that counts protons in an atom's center."
+    ],
+    [
+     "Which number sets which element an atom is?",
+     "What number decides an atom's element?",
+     "Name the number that sets which element an atom is."
+    ],
+    [
+     "It is six for carbon and eight for oxygen. What is it?",
+     "What number is six for carbon and eight for oxygen?",
+     "Name the number that is six for carbon and eight for oxygen."
+    ]
+   ],
+   "lessons": [
+    [
+     "Every carbon atom has 6 protons, and that is why carbon is number 6 on the periodic table. What is the 6 called?",
+     "How many protons an atom has, which tells what element it is, is called what?",
+     "What is the count of protons in an atom called?"
+    ],
+    [
+     "Oxygen is number 8 on the periodic table because it has 8 protons. What is 8 called?",
+     "The number in the corner of each box on the periodic table is called what?",
+     "What do we call the number that decides which element an atom is?"
+    ],
+    [
+     "Hydrogen has just 1 proton, so it comes first on the periodic table. What is the 1 called?",
+     "The order number of an element on the periodic table is called what?",
+     "What is the number that counts the protons in the nucleus called?"
+    ],
+    [
+     "The mass number counts protons plus neutrons. The count of just protons is called what?",
+     "Isotopes have the same one of these but different mass numbers. What stays the same?",
+     "Carbon-14 has a mass number of 14. What is its 6, the count of protons, called?"
+    ]
+   ],
+   "practice": [
+    "What tells how many protons are in the center of an atom?",
+    "Carbon has six. Oxygen has eight. Six and eight are each what?"
+   ],
+   "sealed": [
+    [
+     "What number counts the protons in an atom's center?",
+     "Which number decides what element an atom is?"
+    ],
+    [
+     "For carbon it is six. What is it?",
+     "How many protons sit in the center of an atom? What is that count called?"
+    ],
+    [
+     "For oxygen this number is eight. What number is it?",
+     "Name the number that sets an atom's element."
+    ],
+    [
+     "What is the proton count in the center of an atom called?",
+     "Carbon's is six and oxygen's is eight. What is it?"
+    ],
+    [
+     "Which number tells you an atom's element?",
+     "The center of an atom holds protons. What do we call how many there are?"
+    ],
+    [
+     "What number is six for carbon?",
+     "Change this number and the atom becomes a different element. What number is it?"
+    ],
+    [
+     "Name the count of protons in the center of an atom.",
+     "What number is eight for oxygen?"
+    ],
+    [
+     "Which number fixes what element an atom is?",
+     "What do we call how many protons are in an atom's nucleus?"
+    ],
+    [
+     "Six for carbon, eight for oxygen. Name this number.",
+     "An atom's element is set by which number?"
+    ]
+   ]
+  },
+  {
+   "id": "mass_number",
+   "term": "mass number",
+   "forms": [
+    "mass number",
+    "nucleon number"
+   ],
+   "rivals": [
+    "atomic number",
+    "isotope",
+    "atomic mass"
+   ],
+   "meaning": "The total number of protons and neutrons in an atom is called what?",
+   "statements": [
+    "The total number of protons and neutrons in an atom is called what?",
+    "It counts the heavy particles in one nucleus. What is it?",
+    "It is twelve for carbon-12. What is it?"
+   ],
+   "teach": [
+    [
+     "The total number of protons and neutrons in an atom is called what?",
+     "Which number is the total of protons and neutrons in an atom?",
+     "Name the total number of protons and neutrons in an atom."
+    ],
+    [
+     "It counts the heavy particles in one nucleus. What is it?",
+     "Which number counts heavy particles in one nucleus?",
+     "Name the number that counts the heavy particles in one nucleus."
+    ],
+    [
+     "It is twelve for carbon-12. What is it?",
+     "For carbon-12, what number is twelve?",
+     "Name the number that is twelve for carbon-12."
+    ]
+   ],
+   "lessons": [
+    [
+     "A carbon atom has 6 protons and 6 neutrons, so we call it carbon-12. What is the 12 called?",
+     "Protons plus neutrons in an atom add up to what number?",
+     "What is the total of protons and neutrons in an atom called?"
+    ],
+    [
+     "Carbon-14 has 6 protons and 8 neutrons. What is the 14 called?",
+     "The number after the dash in carbon-14 is called what?",
+     "What do we call the number of heavy particles in an atom's nucleus?"
+    ],
+    [
+     "An oxygen atom has 8 protons and 8 neutrons, which add to 16. What is 16 called?",
+     "Adding up the particles in the nucleus gives what number?",
+     "What is the count of all protons and neutrons together called?"
+    ],
+    [
+     "The atomic number counts protons only. The number that counts protons and neutrons is called what?",
+     "Isotopes share an atomic number but have different what?",
+     "Electrons are left out of it. Protons plus neutrons make what number?"
+    ]
+   ],
+   "practice": [
+    "What is the total of protons and neutrons in an atom called?",
+    "For carbon-12, this number is twelve. What number is it?"
+   ],
+   "sealed": [
+    [
+     "Add an atom's protons and neutrons together. What number do you get?",
+     "What number counts the heavy particles in one nucleus?"
+    ],
+    [
+     "Carbon-12 has twelve for this number. What is it?",
+     "Which number is the sum of protons and neutrons in an atom?"
+    ],
+    [
+     "What number tells how many heavy particles are in one nucleus?",
+     "The twelve in carbon-12 is which number?"
+    ],
+    [
+     "What do we call protons plus neutrons in an atom?",
+     "Heavy particles in a nucleus are counted by which number?"
+    ],
+    [
+     "Which number is twelve for carbon-12?",
+     "Name the total count of protons and neutrons in an atom."
+    ],
+    [
+     "Name the count of heavy particles inside one nucleus.",
+     "An atom's protons and neutrons are added up. What is the total called?"
+    ],
+    [
+     "What number is written after carbon in carbon-12?",
+     "What number gives the protons and neutrons together in an atom?"
+    ],
+    [
+     "Count the protons and the neutrons in a nucleus. What is that count called?",
+     "What number does the 12 in carbon-12 stand for?"
+    ],
+    [
+     "One nucleus has heavy particles. Which number tells how many?",
+     "What is the protons-plus-neutrons number of an atom called?"
+    ]
+   ]
+  },
+  {
+   "id": "covalent_bond",
+   "term": "covalent bond",
+   "forms": [
+    "covalent bond",
+    "covalent",
+    "covalent bonding"
+   ],
+   "rivals": [
+    "ionic bond",
+    "ionic",
+    "hydrogen bond"
+   ],
+   "meaning": "Atoms share electrons and make a link. What is the link called?",
+   "statements": [
+    "Atoms share electrons and make a link. What is the link called?",
+    "It holds the two hydrogen atoms together in hydrogen gas. What is it?",
+    "It can involve one or more shared pairs of electrons. What bond is it?"
+   ],
+   "teach": [
+    [
+     "Atoms share electrons and make a link. What is the link called?",
+     "Which bond is a link made when atoms share electrons?",
+     "Name the link made when atoms share electrons."
+    ],
+    [
+     "It holds the two hydrogen atoms together in hydrogen gas. What is it?",
+     "Which bond holds the two hydrogen atoms together in hydrogen gas?",
+     "Name the bond that holds the two hydrogen atoms together in hydrogen gas."
+    ],
+    [
+     "It can involve one or more shared pairs of electrons. What bond is it?",
+     "Which bond can involve one or more shared pairs of electrons?",
+     "Name the bond that can involve one or more shared pairs of electrons."
+    ]
+   ],
+   "lessons": [
+    [
+     "In a water molecule, oxygen and hydrogen share electrons to hold together. What is this kind of bond called?",
+     "Two atoms sharing a pair of electrons are joined by what bond?",
+     "What is a bond formed when atoms share electrons called?"
+    ],
+    [
+     "In sugar, carbon, hydrogen, and oxygen atoms hold together by sharing electrons. What bonds are those?",
+     "Sharing electrons, like two kids sharing a toy, makes what kind of bond?",
+     "What do we call the electron-sharing bond between nonmetal atoms?"
+    ],
+    [
+     "Two oxygen atoms in the air we breathe share electrons to make one oxygen molecule. What bond holds them?",
+     "The bond in an oxygen molecule, made by sharing electrons, is called what?",
+     "What is the bond that holds atoms together in most molecules by sharing?"
+    ],
+    [
+     "An ionic bond forms when electrons move from one atom to another. When atoms share electrons, the bond is called what?",
+     "Salt is held by ionic bonds. Water is held by what bonds?",
+     "An ionic bond is a give and take. A bond based on sharing is called what?"
+    ]
+   ],
+   "practice": [
+    "What link forms when atoms share electrons?",
+    "What holds the two atoms together in hydrogen gas?"
+   ],
+   "sealed": [
+    [
+     "Two atoms share electrons. What link do they make?",
+     "Which bond can use one shared pair of electrons, or more?"
+    ],
+    [
+     "The two hydrogen atoms in hydrogen gas are held by what bond?",
+     "What do we call a link made by sharing electrons?"
+    ],
+    [
+     "Which bond can have more than one shared pair of electrons?",
+     "Atoms join by sharing electrons. Name the bond."
+    ],
+    [
+     "Name the bond that holds hydrogen gas together.",
+     "Sharing electrons makes which kind of link between atoms?"
+    ],
+    [
+     "What bond is made of shared pairs of electrons?",
+     "In hydrogen gas, which link joins the two atoms?"
+    ],
+    [
+     "What kind of bond forms when electrons are shared between atoms?",
+     "A bond has two shared pairs of electrons. What kind of bond is it?"
+    ],
+    [
+     "Hydrogen gas has two atoms linked together. Which bond links them?",
+     "Electrons are shared by two atoms. What joins them?"
+    ],
+    [
+     "Shared electron pairs, one or several, make up which bond?",
+     "What link do atoms make by sharing electrons with each other?"
+    ],
+    [
+     "Which bond keeps the pair of hydrogen atoms together in hydrogen gas?",
+     "What do we call a bond where atoms share electrons?"
+    ]
+   ]
+  },
+  {
+   "id": "ionic_bond",
+   "term": "ionic bond",
+   "forms": [
+    "ionic bond",
+    "ionic",
+    "ionic bonding"
+   ],
+   "rivals": [
+    "covalent bond",
+    "covalent",
+    "metallic bond"
+   ],
+   "meaning": "A link is caused by attraction between opposite ions. What is it called?",
+   "statements": [
+    "A link is caused by attraction between opposite ions. What is it called?",
+    "It holds sodium and chloride together in table salt. What is it?",
+    "It depends on attraction between positive and negative charges. What bond is it?"
+   ],
+   "teach": [
+    [
+     "A link is caused by attraction between opposite ions. What is it called?",
+     "Which bond is a link caused by attraction between opposite ions?",
+     "Name the link caused by attraction between opposite ions."
+    ],
+    [
+     "It holds sodium and chloride together in table salt. What is it?",
+     "Which bond holds sodium and chloride together in table salt?",
+     "Name the bond that holds sodium and chloride together in table salt."
+    ],
+    [
+     "It depends on attraction between positive and negative charges. What bond is it?",
+     "Which bond depends on attraction between positive and negative charges?",
+     "Name the bond that depends on attraction between positive and negative charges."
+    ]
+   ],
+   "lessons": [
+    [
+     "In table salt, sodium gives an electron to chlorine, and the plus and minus ions stick together. What is that bond called?",
+     "A bond made by plus and minus ions pulling on each other is called what?",
+     "What is a bond formed when one atom gives electrons to another called?"
+    ],
+    [
+     "Salt crystals are held together by opposite charges attracting. What kind of bond is that?",
+     "Opposite charges holding a cation and an anion together make what bond?",
+     "What do we call the bond between a metal ion and a nonmetal ion?"
+    ],
+    [
+     "Like two magnets sticking, a plus ion and a minus ion hold tight. What bond is that?",
+     "The bond from electron transfer and charge attraction is called what?",
+     "What is the bond that holds salts together called?"
+    ],
+    [
+     "A covalent bond shares electrons. A bond formed by giving away electrons and charge attraction is called what?",
+     "Water is held by covalent bonds. Salt is held by what bonds?",
+     "A covalent bond is sharing. A bond that is a give and take of electrons is called what?"
+    ]
+   ],
+   "practice": [
+    "What link comes from the pull between opposite ions?",
+    "What holds sodium and chloride together in table salt?"
+   ],
+   "sealed": [
+    [
+     "Opposite ions attract each other. What link does that make?",
+     "Which bond depends on positive and negative charges pulling together?"
+    ],
+    [
+     "In table salt, which bond joins sodium and chloride?",
+     "What do we call a link caused by attraction between opposite ions?"
+    ],
+    [
+     "Positive and negative charges attract to make which bond?",
+     "Name the bond in table salt."
+    ],
+    [
+     "What bond forms from the attraction of opposite ions?",
+     "Sodium and chloride stick together in salt. What bond holds them?"
+    ],
+    [
+     "Which bond needs attraction between a positive charge and a negative charge?",
+     "A positive ion and a negative ion pull together. What link forms?"
+    ],
+    [
+     "Name the link caused by opposite ions attracting.",
+     "What bond keeps sodium and chloride together?"
+    ],
+    [
+     "Table salt is held together by which kind of bond?",
+     "This bond depends on opposite charges attracting. What is it?"
+    ],
+    [
+     "What link between ions comes from their opposite charges?",
+     "Which bond holds sodium with chloride in salt?"
+    ],
+    [
+     "Attraction between plus and minus charges makes what bond?",
+     "Ions with opposite charges hold on to each other. Name that bond."
+    ]
+   ]
+  },
+  {
+   "id": "catalyst",
+   "term": "catalyst",
+   "forms": [
+    "catalyst",
+    "catalysts"
+   ],
+   "rivals": [
+    "activation energy",
+    "enzyme",
+    "reactant"
+   ],
+   "meaning": "A substance speeds up a reaction without being used up overall. What is it called?",
+   "statements": [
+    "A substance speeds up a reaction without being used up overall. What is it called?",
+    "It allows a reaction to follow an easier path. What is it?",
+    "It can help many rounds of the same chemical change. What is it?"
+   ],
+   "teach": [
+    [
+     "A substance speeds up a reaction without being used up overall. What is it called?",
+     "Which substance speeds up a reaction without being used up overall?",
+     "Name the substance that speeds up a reaction without being used up overall."
+    ],
+    [
+     "It allows a reaction to follow an easier path. What is it?",
+     "Which substance allows a reaction to follow an easier path?",
+     "Name the substance that allows a reaction to follow an easier path."
+    ],
+    [
+     "It can help many rounds of the same chemical change. What is it?",
+     "Which substance can help many rounds of the same chemical change?",
+     "Name the substance that can help many rounds of the same chemical change."
+    ]
+   ],
+   "lessons": [
+    [
+     "Spit in your mouth has something that speeds up breaking down bread, but it isn't used up. What is something like that called?",
+     "A substance that speeds up a reaction without being used up is called what?",
+     "What is a substance that makes a reaction go faster without being changed called?"
+    ],
+    [
+     "A car part has metal that helps turn harmful exhaust into safer gas faster. What is that metal acting as?",
+     "Something that lowers the energy needed so a reaction goes faster is called what?",
+     "What do we call a helper that speeds up a reaction and comes out unchanged?"
+    ],
+    [
+     "A pinch of special powder makes hydrogen peroxide fizz into oxygen much faster, and the powder is still there after. What is the powder acting as?",
+     "Enzymes in living things speed up reactions. What is any speed-up helper called?",
+     "What is a reaction speeder called?"
+    ],
+    [
+     "Activation energy is the push a reaction needs to start. What is the substance that lowers that push called?",
+     "Heat can speed up a reaction. What is a substance that speeds it up without being used up called?",
+     "A reactant gets used up. A substance that helps but is not used up is called what?"
+    ]
+   ],
+   "practice": [
+    "What speeds up a reaction but is not used up?",
+    "What lets a reaction take an easier path?"
+   ],
+   "sealed": [
+    [
+     "A substance makes a reaction go faster and is still there at the end. What is it?",
+     "Which substance can help the same chemical change happen many times?"
+    ],
+    [
+     "What gives a reaction an easier path to follow?",
+     "Name a substance that speeds up a reaction without getting used up."
+    ],
+    [
+     "A reaction goes faster, and the helper is not used up. What is the helper?",
+     "What can help many rounds of one chemical change?"
+    ],
+    [
+     "Which substance opens an easier path for a reaction?",
+     "What do we call something that speeds a reaction and is not used up overall?"
+    ],
+    [
+     "A substance helps the same reaction again and again. What is it?",
+     "A reaction finds an easier path thanks to what substance?"
+    ],
+    [
+     "What speeds up a chemical reaction while staying unused overall?",
+     "Name a substance that lets a reaction follow an easier path."
+    ],
+    [
+     "Round after round of the same chemical change can be helped by what?",
+     "What kind of substance makes a reaction quicker without being used up?"
+    ],
+    [
+     "Which helper makes a reaction faster and comes out unchanged overall?",
+     "What allows a reaction to go by an easier route?"
+    ],
+    [
+     "A chemical change happens many times with help from one substance. What is it?",
+     "A reaction speeds up because of a substance that is not used up. Name the substance."
+    ]
+   ]
+  },
+  {
+   "id": "activation_energy",
+   "term": "activation energy",
+   "forms": [
+    "activation energy",
+    "activation barrier",
+    "energy of activation"
+   ],
+   "rivals": [
+    "catalyst",
+    "kinetic energy",
+    "equilibrium"
+   ],
+   "meaning": "It is the energy barrier to starting a chemical reaction. What is it?",
+   "statements": [
+    "It is the energy barrier to starting a chemical reaction. What is it?",
+    "It can be lowered by a catalyst. What is it?",
+    "It is often drawn as a hill on a reaction chart. What is it?"
+   ],
+   "teach": [
+    [
+     "It is the energy barrier to starting a chemical reaction. What is it?",
+     "Which energy is the barrier to starting a chemical reaction?",
+     "Name the energy barrier to starting a chemical reaction."
+    ],
+    [
+     "It can be lowered by a catalyst. What is it?",
+     "Which energy barrier can be lowered by a catalyst?",
+     "Name the energy that can be lowered by a catalyst."
+    ],
+    [
+     "It is often drawn as a hill on a reaction chart. What is it?",
+     "Which energy is often drawn as a hill on a reaction chart?",
+     "Name the energy often drawn as a hill on a reaction chart."
+    ]
+   ],
+   "lessons": [
+    [
+     "A match won't light until you strike it. The energy from the strike to get it started is called what?",
+     "The starting push of energy a reaction needs before it can go is called what?",
+     "What is the minimum energy needed to start a chemical reaction called?"
+    ],
+    [
+     "Paper doesn't burn by itself, but a flame gets it going. What is that needed energy called?",
+     "The energy hill a reaction must climb before it can happen is called what?",
+     "What do we call the energy barrier that must be crossed to start a reaction?"
+    ],
+    [
+     "Like pushing a sled to the top of a hill before it slides down, a reaction needs a start. What is that called?",
+     "The push that gets a reaction over the hill is called what?",
+     "What is the energy needed to get a reaction started called?"
+    ],
+    [
+     "A catalyst lowers it. What is the starting energy a reaction needs called?",
+     "Equilibrium is when a reaction is balanced. The energy needed to start the reaction is called what?",
+     "Density is mass per volume. The energy hump a reaction must get over is called what?"
+    ]
+   ],
+   "practice": [
+    "What energy must be overcome to start a chemical reaction?",
+    "What is often drawn as a hill on a reaction chart?"
+   ],
+   "sealed": [
+    [
+     "A reaction must get over an energy barrier to start. What is that barrier called?",
+     "What can a catalyst lower?"
+    ],
+    [
+     "On a reaction chart, which energy looks like a hill?",
+     "What do we call the energy needed to get a chemical reaction started?"
+    ],
+    [
+     "A catalyst makes this energy smaller. What is it?",
+     "Name the energy hump a reaction must climb to begin."
+    ],
+    [
+     "What is the energy barrier at the start of a reaction called?",
+     "A hill on a reaction chart shows what?"
+    ],
+    [
+     "Which energy barrier does a catalyst bring down?",
+     "Starting a chemical reaction needs enough energy to pass a barrier. What is the barrier?"
+    ],
+    [
+     "What energy is pictured as a hill when we chart a reaction?",
+     "Name the barrier of energy that stands before a reaction starts."
+    ],
+    [
+     "What gets lower when a catalyst is added to a reaction?",
+     "Which energy must a reaction have to get going?"
+    ],
+    [
+     "A reaction chart often shows a hill. What does the hill stand for?",
+     "Name the energy that a catalyst can lower."
+    ],
+    [
+     "Before a reaction starts, it must clear an energy barrier. Name it.",
+     "Which energy is drawn like a hill on a chart of a reaction?"
+    ]
+   ]
+  },
+  {
+   "id": "equilibrium",
+   "term": "equilibrium",
+   "forms": [
+    "equilibrium",
+    "chemical equilibrium",
+    "dynamic equilibrium"
+   ],
+   "rivals": [
+    "catalyst",
+    "concentration",
+    "oxidation"
+   ],
+   "meaning": "It is a balance between forward and backward reactions. What is it?",
+   "statements": [
+    "It is a balance between forward and backward reactions. What is it?",
+    "It happens when opposite reaction rates match. What is it?",
+    "It keeps amounts steady even as reactions go on. What is it?"
+   ],
+   "teach": [
+    [
+     "It is a balance between forward and backward reactions. What is it?",
+     "Which state is a balance between forward and backward reactions?",
+     "Name the balance between forward and backward reactions."
+    ],
+    [
+     "It happens when opposite reaction rates match. What is it?",
+     "Which state happens when opposite reaction rates match?",
+     "Name the state that happens when opposite reaction rates match."
+    ],
+    [
+     "It keeps amounts steady even as reactions go on. What is it?",
+     "Which state keeps amounts steady even as reactions go on?",
+     "Name the state that keeps amounts steady even as reactions go on."
+    ]
+   ],
+   "lessons": [
+    [
+     "In a closed soda bottle, gas goes into the drink and comes out at the same rate, so nothing seems to change. What is that state called?",
+     "When the forward and backward reactions go at the same speed, what state is reached?",
+     "What is the state where a reversible reaction's forward and reverse rates are equal called?"
+    ],
+    [
+     "Water in a sealed jar evaporates and condenses at the same rate. What is that balance called?",
+     "When the amounts stop changing because both directions are even, what is it called?",
+     "What do we call a balanced state in a reaction that goes both ways?"
+    ],
+    [
+     "Like two kids passing balls back and forth at the same speed, a reaction is balanced. What is that called?",
+     "A reaction that still moves both ways but looks unchanged is at what?",
+     "What is the balance point of a reversible reaction called?"
+    ],
+    [
+     "A catalyst helps a reaction reach it faster. What is the balanced state called?",
+     "Concentration is how much is dissolved. When the concentrations stop changing in a two-way reaction, it is at what?",
+     "Activation energy starts a reaction. The steady balanced state at the end is called what?"
+    ]
+   ],
+   "practice": [
+    "What is the balance between forward and backward reactions called?",
+    "Forward and backward reaction rates become equal. What has been reached?"
+   ],
+   "sealed": [
+    [
+     "Forward and backward reactions are in balance. What is this state called?",
+     "Amounts stay steady while reactions keep going. What state is this?"
+    ],
+    [
+     "Opposite reaction rates match. What happens then?",
+     "What do we call a balance of forward and backward reactions?"
+    ],
+    [
+     "Reactions go on, but amounts do not change. Name this state.",
+     "The forward rate equals the backward rate. What is this state?"
+    ],
+    [
+     "Which state is a balance between a reaction and its reverse?",
+     "What keeps amounts steady even as reactions continue?"
+    ],
+    [
+     "What state is reached when opposite reaction rates are the same?",
+     "Name the state where a reaction and its reverse are balanced."
+    ],
+    [
+     "Amounts hold steady though reactions never stop. What is this called?",
+     "A reaction goes forward and backward at equal rates. Name this state."
+    ],
+    [
+     "What is the name for forward and backward reactions balancing each other?",
+     "When do opposite reaction rates match? Name that state."
+    ],
+    [
+     "Name the state where reactions continue but amounts stay steady.",
+     "Forward and backward reactions balance out. What is reached?"
+    ],
+    [
+     "Which state has matching rates for opposite reactions?",
+     "What state keeps the amounts steady while both reactions run?"
+    ]
+   ]
+  },
+  {
+   "id": "oxidation",
+   "term": "oxidation",
+   "forms": [
+    "oxidation",
+    "oxidize",
+    "oxidized",
+    "oxidizing",
+    "oxidise",
+    "oxidised"
+   ],
+   "rivals": [
+    "reduction",
+    "reduce",
+    "ionization"
+   ],
+   "meaning": "It is the loss of electrons in a chemical change. What is it?",
+   "statements": [
+    "It is the loss of electrons in a chemical change. What is it?",
+    "It makes an atom's charge more positive when it loses electrons. What is it?",
+    "It happens to iron when it rusts. What is it?"
+   ],
+   "teach": [
+    [
+     "It is the loss of electrons in a chemical change. What is it?",
+     "Which change is the loss of electrons in a chemical change?",
+     "Name the loss of electrons in a chemical change."
+    ],
+    [
+     "It makes an atom's charge more positive when it loses electrons. What is it?",
+     "Which change makes an atom's charge more positive as it loses electrons?",
+     "Name the change that makes an atom's charge more positive by losing electrons."
+    ],
+    [
+     "It happens to iron when it rusts. What is it?",
+     "Which change happens to iron when it rusts?",
+     "Name the change that happens to iron when it rusts."
+    ]
+   ],
+   "lessons": [
+    [
+     "An old iron bike left in the rain turns orange and flaky. What is the chemical change of iron losing electrons called?",
+     "When iron rusts, it loses electrons to oxygen. What is losing electrons called?",
+     "What is a reaction where a substance loses electrons called?"
+    ],
+    [
+     "A cut apple turns brown when air touches it. What kind of reaction with oxygen is that?",
+     "Browning of an apple by reacting with oxygen is called what?",
+     "What do we call a substance combining with oxygen or losing electrons?"
+    ],
+    [
+     "A shiny copper penny slowly turns dull brown in air. What is that reaction called?",
+     "The change that makes metal lose its shine by reacting with oxygen is called what?",
+     "What is the electron-losing half of a redox reaction called?"
+    ],
+    [
+     "Reduction is gaining electrons. Losing electrons is called what?",
+     "In redox, one substance gains electrons and one loses them. What is the losing called?",
+     "Reduction and its partner always happen together. What is the partner where electrons are lost?"
+    ]
+   ],
+   "practice": [
+    "What is the loss of electrons in a chemical change called?",
+    "What happens to iron as it rusts?"
+   ],
+   "sealed": [
+    [
+     "An atom loses electrons in a chemical change. What is this called?",
+     "Iron rusts. Which chemical change is happening to it?"
+    ],
+    [
+     "Losing electrons makes an atom's charge more positive. What is this change?",
+     "What do we call electrons being lost in a reaction?"
+    ],
+    [
+     "Rust forms on iron because of which change?",
+     "Name the change in which an atom gives up electrons."
+    ],
+    [
+     "Which change raises an atom's charge by taking electrons away?",
+     "What is the name for losing electrons during a chemical change?"
+    ],
+    [
+     "A rusting nail is going through what change?",
+     "An atom's charge becomes more positive as electrons leave. Name this."
+    ],
+    [
+     "What change takes electrons away from an atom?",
+     "What happens to iron that turns to rust?"
+    ],
+    [
+     "Name the chemical change that is a loss of electrons.",
+     "What change makes a charge more positive through losing electrons?"
+    ],
+    [
+     "Iron turns rusty. Name the change.",
+     "Electrons leave an atom during a reaction. What is that called?"
+    ],
+    [
+     "Which change leaves an atom with fewer electrons?",
+     "What change does iron undergo when it rusts?"
+    ]
+   ]
+  },
+  {
+   "id": "reduction",
+   "term": "reduction",
+   "forms": [
+    "reduction",
+    "reduce",
+    "reduced",
+    "reducing"
+   ],
+   "rivals": [
+    "oxidation",
+    "oxidize",
+    "ionization"
+   ],
+   "meaning": "It is the gain of electrons in a chemical change. What is it?",
+   "statements": [
+    "It is the gain of electrons in a chemical change. What is it?",
+    "It can turn a positive metal ion into a neutral atom. What is it?",
+    "It lowers the charge of an ion that takes in electrons. What is it?"
+   ],
+   "teach": [
+    [
+     "It is the gain of electrons in a chemical change. What is it?",
+     "Which change is the gain of electrons in a chemical change?",
+     "Name the gain of electrons in a chemical change."
+    ],
+    [
+     "It can turn a positive metal ion into a neutral atom. What is it?",
+     "Which change can turn a positive metal ion into a neutral atom?",
+     "Name the change that can turn a positive metal ion into a neutral atom."
+    ],
+    [
+     "It lowers the charge of an ion that takes in electrons. What is it?",
+     "Which change lowers the charge of an ion that takes in electrons?",
+     "Name the change that lowers the charge of an ion taking in electrons."
+    ]
+   ],
+   "lessons": [
+    [
+     "To get iron metal from rock, people heat iron ore so the iron gains electrons back. What is gaining electrons called?",
+     "When iron in ore gets its electrons back and becomes metal, what is that change called?",
+     "What is a reaction where a substance gains electrons called?"
+    ],
+    [
+     "In a battery, one side takes in electrons. What is taking in electrons called?",
+     "The side of a reaction where electrons are gained is called what?",
+     "What do we call a substance gaining electrons?"
+    ],
+    [
+     "Copper ions in a solution gain electrons and become shiny copper metal. What is that change called?",
+     "Turning metal ions back into metal by adding electrons is called what?",
+     "What is the electron-gaining half of a redox reaction called?"
+    ],
+    [
+     "Oxidation is losing electrons. Gaining electrons is called what?",
+     "Rusting is oxidation. Turning rust back into iron is called what?",
+     "In redox, one substance loses electrons. What is it called when the other gains them?"
+    ]
+   ],
+   "practice": [
+    "What is the gain of electrons in a chemical change called?",
+    "A positive metal ion becomes a neutral atom. What change was it?"
+   ],
+   "sealed": [
+    [
+     "An atom gains electrons in a chemical change. What is this called?",
+     "A neutral atom is made from a positive metal ion. What change did that?"
+    ],
+    [
+     "An ion takes in electrons and its charge goes down. What is this change?",
+     "What do we call electrons being gained in a reaction?"
+    ],
+    [
+     "A metal ion with a plus charge becomes a plain atom. Name the change.",
+     "Name the change in which an atom picks up electrons."
+    ],
+    [
+     "Which change lowers an ion's charge by adding electrons?",
+     "What is the name for gaining electrons during a chemical change?"
+    ],
+    [
+     "A positive metal ion turns into a neutral atom through what change?",
+     "An ion's charge drops as electrons come in. Name this."
+    ],
+    [
+     "What change gives electrons to an atom?",
+     "What change makes a positive metal ion neutral?"
+    ],
+    [
+     "Name the chemical change that is a gain of electrons.",
+     "What change lowers a charge by taking in electrons?"
+    ],
+    [
+     "A metal ion loses its positive charge and becomes an atom. Name the change.",
+     "Electrons join an atom during a reaction. What is that called?"
+    ],
+    [
+     "Which change leaves an atom with more electrons?",
+     "Which change brings an ion's charge down by electrons coming in?"
+    ]
+   ]
+  },
+  {
+   "id": "concentration",
+   "term": "concentration",
+   "forms": [
+    "concentration",
+    "concentrations"
+   ],
+   "rivals": [
+    "solubility",
+    "density"
+   ],
+   "meaning": "It measures how much solute is in a given amount of solution. What is it?",
+   "statements": [
+    "It measures how much solute is in a given amount of solution. What is it?",
+    "It can be given in grams per liter. What is it?",
+    "It falls when the same dissolved amount spreads through more water. What is it?"
+   ],
+   "teach": [
+    [
+     "It measures how much solute is in a given amount of solution. What is it?",
+     "Which measure tells how much solute is in a given amount of solution?",
+     "Name the measure of how much solute is in a given amount of solution."
+    ],
+    [
+     "It can be given in grams per liter. What is it?",
+     "Which measure can be given in grams per liter?",
+     "Name the measure that can be given in grams per liter."
+    ],
+    [
+     "It falls when the same dissolved amount spreads through more water. What is it?",
+     "Which measure falls when the same dissolved amount spreads through more water?",
+     "Name the measure that falls when the same dissolved amount spreads through more water."
+    ]
+   ],
+   "lessons": [
+    [
+     "A kid makes lemonade with lots of powder and little water, so it tastes strong. How much powder is in the water is called what?",
+     "The amount of a substance in a certain amount of liquid is called what?",
+     "What is the amount of solute in a given amount of solution called?"
+    ],
+    [
+     "Adding more water to juice makes it weaker. What goes down when you add water?",
+     "How strong or weak a drink mix is, in chemistry, is called what?",
+     "What do we call how much stuff is dissolved per amount of liquid?"
+    ],
+    [
+     "Salty ocean water has more salt per cup than tap water. What is higher in ocean water?",
+     "The measure of how much salt is packed into each cup of water is called what?",
+     "What is the strength of a solution called?"
+    ],
+    [
+     "Solubility is the most that can dissolve. How much is actually dissolved per amount of liquid is called what?",
+     "Density is mass per volume. Amount of dissolved stuff per volume of solution is called what?",
+     "Equilibrium is balance. How much solute is in each liter is called what?"
+    ]
+   ],
+   "practice": [
+    "What measures how much solute is in an amount of solution?",
+    "What can be given in grams per liter?"
+   ],
+   "sealed": [
+    [
+     "How much solute is in a certain amount of solution? What is that measure called?",
+     "The same dissolved amount spreads through more water. What goes down?"
+    ],
+    [
+     "Which measure can be written in grams per liter?",
+     "What do we call the amount of solute in a given amount of solution?"
+    ],
+    [
+     "Add more water to the same dissolved sugar. Which measure falls?",
+     "Name the measure of solute in a set amount of solution."
+    ],
+    [
+     "Grams per liter is one way to give what?",
+     "What tells how much solute a solution holds per amount?"
+    ],
+    [
+     "What drops when a dissolved amount is spread through more water?",
+     "Which measure tells how crowded the solute is in a solution?"
+    ],
+    [
+     "A label says grams per liter. Which measure is shown?",
+     "A solution has a certain amount of solute in it. What do we call that measure?"
+    ],
+    [
+     "What measure gets smaller as the same solute spreads through more water?",
+     "What do we measure by how much solute is in a given amount of solution?"
+    ],
+    [
+     "What could be listed as five grams per liter?",
+     "Which measure goes down if you water down a solution?"
+    ],
+    [
+     "Name what falls when more water holds the same dissolved amount.",
+     "Which measure compares solute to the amount of solution?"
+    ]
+   ]
+  },
+  {
+   "id": "solubility",
+   "term": "solubility",
+   "forms": [
+    "solubility"
+   ],
+   "rivals": [
+    "concentration",
+    "density",
+    "saturation"
+   ],
+   "meaning": "It is the greatest amount of a substance that can dissolve in a fixed amount of liquid. What is it?",
+   "statements": [
+    "It is the greatest amount of a substance that can dissolve in a fixed amount of liquid. What is it?",
+    "It can change when temperature changes. What dissolving limit is it?",
+    "It sets the limit for how much sugar dissolves in a cup of water. What is it?"
+   ],
+   "teach": [
+    [
+     "It is the greatest amount of a substance that can dissolve in a fixed amount of liquid. What is it?",
+     "Which word means the greatest amount that can dissolve in a fixed amount of liquid?",
+     "Name the greatest amount of a substance that can dissolve in a fixed amount of liquid."
+    ],
+    [
+     "It can change when temperature changes. What dissolving limit is it?",
+     "Which dissolving limit can change when temperature changes?",
+     "Name the dissolving limit that can change when temperature changes."
+    ],
+    [
+     "It sets the limit for how much sugar dissolves in a cup of water. What is it?",
+     "Which property sets the limit for how much sugar dissolves in a cup of water?",
+     "Name what sets the limit for how much sugar dissolves in a cup of water."
+    ]
+   ],
+   "lessons": [
+    [
+     "A kid keeps stirring sugar into tea until no more will dissolve. The most that can dissolve is called what?",
+     "How much of something can dissolve in a liquid is called what?",
+     "What is the greatest amount of a substance that can dissolve in a solvent called?"
+    ],
+    [
+     "Sugar dissolves in water, but sand does not. What property tells how well something dissolves?",
+     "The ability of a substance to dissolve is called what?",
+     "What do we call how easily a substance dissolves?"
+    ],
+    [
+     "More sugar dissolves in hot tea than in iced tea. What goes up when the tea is hot?",
+     "The dissolving limit that changes with temperature is called what?",
+     "What is the property that tells how much solute a solvent can hold called?"
+    ],
+    [
+     "Concentration is how much is dissolved now. The most that can dissolve is called what?",
+     "Density tells if something floats. What tells how much of it can dissolve?",
+     "A catalyst speeds reactions. The property that tells whether salt will dissolve in water is called what?"
+    ]
+   ],
+   "practice": [
+    "What is the most of a substance that can dissolve in a set amount of liquid?",
+    "What dissolving limit can change when the temperature changes?"
+   ],
+   "sealed": [
+    [
+     "Only so much sugar will dissolve in a cup of water. What sets that limit?",
+     "The greatest amount that can dissolve in a fixed amount of liquid is called what?"
+    ],
+    [
+     "Temperature changes, and the dissolving limit changes. What is that limit called?",
+     "Name the most of a substance that a fixed amount of liquid can dissolve."
+    ],
+    [
+     "How much sugar can go into a cup of water and dissolve? What sets that?",
+     "Which limit on dissolving can change with temperature?"
+    ],
+    [
+     "What is the top amount of a substance that will dissolve under set conditions?",
+     "Name what limits the sugar that dissolves in a cup of water."
+    ],
+    [
+     "What can shift when the temperature of a liquid changes, so more or less will dissolve?",
+     "Under set conditions, how much can dissolve at most? What is that called?"
+    ],
+    [
+     "Which limit tells how much sugar a cup of water can dissolve?",
+     "What do we call the greatest amount that dissolves in a fixed amount of liquid?"
+    ],
+    [
+     "Heat the liquid, and this dissolving limit may change. What is it?",
+     "A fixed amount of liquid can dissolve only so much. What is that amount called?"
+    ],
+    [
+     "What sets how much of a substance can dissolve before no more will?",
+     "Warming water can change how much can dissolve. What is that called?"
+    ],
+    [
+     "Sugar stops dissolving in a cup of water at a limit. What is the limit called?",
+     "Which amount is the most that can dissolve under set conditions?"
+    ]
+   ]
+  },
+  {
+   "id": "density",
+   "term": "density",
+   "forms": [
+    "density",
+    "densities"
+   ],
+   "rivals": [
+    "mass",
+    "concentration",
+    "volume"
+   ],
+   "meaning": "It is the amount of mass in a given volume. What is it?",
+   "statements": [
+    "It is the amount of mass in a given volume. What is it?",
+    "It is found by dividing mass by volume. What is it?",
+    "It can be measured in grams per cubic centimeter. What is it?"
+   ],
+   "teach": [
+    [
+     "It is the amount of mass in a given volume. What is it?",
+     "Which measure is the amount of mass in a given volume?",
+     "Name the amount of mass in a given volume."
+    ],
+    [
+     "It is found by dividing mass by volume. What is it?",
+     "Which measure is found by dividing mass by volume?",
+     "Name the measure found by dividing mass by volume."
+    ],
+    [
+     "It can be measured in grams per cubic centimeter. What is it?",
+     "Which measure can be measured in grams per cubic centimeter?",
+     "Name what can be measured in grams per cubic centimeter."
+    ]
+   ],
+   "lessons": [
+    [
+     "A kid pours oil into water and the oil floats on top. Oil has less mass in each cup than water. What is that property called?",
+     "Mass divided by volume is called what?",
+     "What is the amount of mass in a certain volume called?"
+    ],
+    [
+     "A rock sinks and a cork floats in a pool. What property explains which one sinks?",
+     "How tightly packed the matter in something is, is called what?",
+     "What do we call how heavy something is for its size?"
+    ],
+    [
+     "A small bag of sand weighs more than a big bag of feathers. What property is higher for sand?",
+     "Packing more mass into the same space raises what?",
+     "What is mass per unit volume called?"
+    ],
+    [
+     "Mass is how much matter. Mass divided by volume is called what?",
+     "Solubility is how much dissolves. What tells whether something floats or sinks in water?",
+     "Concentration is solute per volume. Mass per volume of a material is called what?"
+    ]
+   ],
+   "practice": [
+    "What is the amount of mass in a given volume called?",
+    "You divide mass by volume. What do you find?"
+   ],
+   "sealed": [
+    [
+     "How much mass is packed into a certain volume? What is that called?",
+     "Which measure can be given in grams per cubic centimeter?"
+    ],
+    [
+     "Mass divided by volume gives what?",
+     "What do we call mass per volume?"
+    ],
+    [
+     "Grams per cubic centimeter is a unit for what?",
+     "A given volume holds some mass. What do we call that amount?"
+    ],
+    [
+     "What do you get when you divide an object's mass by its volume?",
+     "Which measure tells how much mass fits in a given space?"
+    ],
+    [
+     "What is measured in grams per cubic centimeter?",
+     "Name what you find by dividing mass by volume."
+    ],
+    [
+     "What measure compares mass to volume?",
+     "A rock has a certain mass in each cubic centimeter. What is that called?"
+    ],
+    [
+     "Divide the mass by the volume. Which measure is the answer?",
+     "What is the mass in each bit of volume called?"
+    ],
+    [
+     "Name a measure that can be in grams per cubic centimeter.",
+     "What tells the mass found in a given volume?"
+    ],
+    [
+     "Which measure is mass over volume?",
+     "Grams per cubic centimeter can describe which property?"
+    ]
+   ]
+  }
+ ]
+}

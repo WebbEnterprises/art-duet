@@ -1,0 +1,1630 @@
+{
+ "title": "MMLU 35: International Law",
+ "level": "second grade",
+ "concepts": [
+  {
+   "id": "international_law",
+   "term": "international law",
+   "forms": [
+    "international law",
+    "law of nations",
+    "laws between nations"
+   ],
+   "rivals": [
+    "customary law",
+    "treaty",
+    "human rights",
+    "sovereignty"
+   ],
+   "meaning": "What includes rules between countries?",
+   "statements": [
+    "What includes rules between countries?",
+    "Some of its rules come from treaties. What law is it?",
+    "Which law has rules from customs that countries accept as law?"
+   ],
+   "teach": [
+    [
+     "What includes rules between countries?",
+     "Rules between countries are part of what kind of law?",
+     "Name the law made of rules between nations."
+    ],
+    [
+     "Some of its rules come from treaties. What law is it?",
+     "Which kind of law gets some rules from treaties?",
+     "Name the law that takes some of its rules from treaties."
+    ],
+    [
+     "Which law has rules from customs that countries accept as law?",
+     "Customs that are accepted as law give rules to what kind of law?",
+     "Name the law that gets some rules from customs accepted by nations."
+    ]
+   ],
+   "lessons": [
+    [
+     "What are the rules that countries agree to follow with each other?",
+     "What body of rules governs how nations treat one another?",
+     "What do we call the legal rules between countries?"
+    ],
+    [
+     "Your class has rules for how kids treat each other. Countries have rules for each other too. What are they called?",
+     "A rule says ships of all nations may sail the open ocean. What kind of law is that?",
+     "Two countries argue over a border and take it to a world court. What kind of law does the court use?"
+    ],
+    [
+     "Treaties and customs are the main sources of what?",
+     "The International Court of Justice applies which kind of law?",
+     "What kind of law covers war, the sea and human rights between states?"
+    ],
+    [
+     "A country's own law rules its people. What rules countries with each other?",
+     "A treaty is one agreement. What is the whole set of rules between nations?",
+     "Customary law is one source. What is the whole system it belongs to?"
+    ]
+   ],
+   "practice": [
+    "What kind of law sets rules between countries?",
+    "Treaties give rules to which kind of law?"
+   ],
+   "sealed": [
+    [
+     "Which law covers rules that countries follow with each other?",
+     "Customs accepted as law are one source of what?"
+    ],
+    [
+     "Treaties are one source of rules for which law?",
+     "What law is made of rules among nations?"
+    ],
+    [
+     "Name the law that holds rules between countries.",
+     "What law takes some of its rules from customs?"
+    ],
+    [
+     "Some rules of this law come from treaties. What law is it?",
+     "Which law holds the rules that nations keep with one another?"
+    ],
+    [
+     "What law gets rules from customs as well as treaties?",
+     "Rules that countries follow toward each other belong to what law?"
+    ],
+    [
+     "Which kind of law can come from treaties between nations?",
+     "What law has rules that grew from customs nations accept?"
+    ],
+    [
+     "Rules among countries are called what law?",
+     "Treaties add rules to what kind of law?"
+    ],
+    [
+     "Which law includes customs that nations accept as law?",
+     "What is the name for the rules that hold between nations?"
+    ],
+    [
+     "Which law draws some rules from treaties and some from customs?",
+     "What kind of law do countries follow in dealing with each other?"
+    ]
+   ]
+  },
+  {
+   "id": "treaty",
+   "term": "treaty",
+   "forms": [
+    "treaty",
+    "treaties",
+    "international agreement"
+   ],
+   "rivals": [
+    "ratification",
+    "UN Charter",
+    "sovereignty"
+   ],
+   "meaning": "What is a legal agreement between countries?",
+   "statements": [
+    "What is a legal agreement between countries?",
+    "What kind of agreement can set a border?",
+    "What kind of agreement can end a war?"
+   ],
+   "teach": [
+    [
+     "What is a legal agreement between countries?",
+     "Countries make a legal agreement with each other. What is it called?",
+     "Name a legal agreement between parties such as countries."
+    ],
+    [
+     "What kind of agreement can set a border?",
+     "A border between two countries can be set by what?",
+     "Name the legal agreement that can fix a border."
+    ],
+    [
+     "What kind of agreement can end a war?",
+     "A war can be ended by which legal agreement?",
+     "Name the legal agreement that can bring a war to an end."
+    ]
+   ],
+   "lessons": [
+    [
+     "What is a written agreement between countries?",
+     "What do we call a formal deal signed by two or more nations?",
+     "What is a binding pact between countries called?"
+    ],
+    [
+     "Two countries sign a paper promising to share a river fairly. What is the paper?",
+     "Leaders sign a written deal to stop fishing too much in shared waters. What is it called?",
+     "Your class and another class sign a promise to share the playground. Between countries, that is called what?"
+    ],
+    [
+     "In the US, the Senate must approve what kind of agreement with other countries?",
+     "What written agreement becomes binding after ratification?",
+     "What is the main written source of international law?"
+    ],
+    [
+     "Customary law comes from habits. What written agreement makes law?",
+     "A promise is just words. What signed agreement binds countries?",
+     "Ratification is the approval. What is the agreement being approved?"
+    ]
+   ],
+   "practice": [
+    "What do we call a formal legal agreement between nations?",
+    "Two countries agree in writing where their border is. What did they sign?"
+   ],
+   "sealed": [
+    [
+     "Nations sign a legal agreement. What is it called?",
+     "What can draw the border line between two nations?"
+    ],
+    [
+     "What agreement can stop a war between countries?",
+     "A legal deal between countries is called what?"
+    ],
+    [
+     "Which legal agreement can decide where a border is?",
+     "When countries end a war on paper, what do they sign?"
+    ],
+    [
+     "What is the name for a legal agreement among countries?",
+     "Two nations agree to end their war. What legal agreement might they make?"
+    ],
+    [
+     "A border can be decided by what kind of agreement?",
+     "What legal agreement can close a war?"
+    ],
+    [
+     "Countries bind themselves with a legal agreement. Name it.",
+     "What legal agreement sets where one country ends and another begins?"
+    ],
+    [
+     "Which agreement can put an end to fighting between nations?",
+     "What do countries call a legal agreement between them?"
+    ],
+    [
+     "What agreement between nations can settle their border?",
+     "A war ends with a legal agreement. What is it called?"
+    ],
+    [
+     "Name the legal agreement that parties such as countries make.",
+     "What agreement can set a border and can also end a war?"
+    ]
+   ]
+  },
+  {
+   "id": "ratification",
+   "term": "ratification",
+   "forms": [
+    "ratification",
+    "ratify",
+    "ratified",
+    "ratifying",
+    "ratifies"
+   ],
+   "rivals": [
+    "treaty",
+    "sovereignty",
+    "jurisdiction"
+   ],
+   "meaning": "What is the formal way to agree to be bound by a treaty?",
+   "statements": [
+    "What is the formal way to agree to be bound by a treaty?",
+    "What step often follows signing a treaty?",
+    "Before which step may a country need approval at home?"
+   ],
+   "teach": [
+    [
+     "What is the formal way to agree to be bound by a treaty?",
+     "A country formally agrees to be bound by a treaty. What is this step called?",
+     "Name the formal step of agreeing to be bound by a treaty."
+    ],
+    [
+     "What step often follows signing a treaty?",
+     "After a treaty is signed, what step often comes next?",
+     "Name the step that often comes after signing."
+    ],
+    [
+     "Before which step may a country need approval at home?",
+     "A country may first need approval at home for what step?",
+     "Name the treaty step that may first need approval at home."
+    ]
+   ],
+   "lessons": [
+    [
+     "What is the formal approval that makes a treaty binding on a country?",
+     "What do we call a country's official yes to a signed treaty?",
+     "What step comes after signing a treaty to make it count?"
+    ],
+    [
+     "A leader signs a treaty, and then the Senate votes to approve it. What is that approval called?",
+     "A class plans a deal, but it only counts once the whole class votes yes. In treaty law, that final yes is called what?",
+     "States approved the Constitution one by one in 1787 and 1788. What is that approval called?"
+    ],
+    [
+     "In the US, two-thirds of the Senate is needed for what step on a treaty?",
+     "Which step turns a signed treaty into a promise the country must keep?",
+     "Three-fourths of states must give what for a new amendment?"
+    ],
+    [
+     "Signing shows a country agrees in principle. What step makes the treaty binding?",
+     "A treaty is the agreement. What is the official approval of it?",
+     "A veto says no. What is the official yes to a treaty?"
+    ]
+   ],
+   "practice": [
+    "What is the formal act that binds a country to a treaty?",
+    "What usually comes after a country signs a treaty?"
+   ],
+   "sealed": [
+    [
+     "What step makes a country formally bound by a treaty?",
+     "Approval at home may be needed first for what?"
+    ],
+    [
+     "Signing a treaty is often followed by what step?",
+     "What is the formal agreement to be held to a treaty?"
+    ],
+    [
+     "What may need approval inside a country before it happens?",
+     "Which step formally binds a nation to a treaty?"
+    ],
+    [
+     "Name the formal way a country agrees to keep a treaty.",
+     "After signing comes what step, most of the time?"
+    ],
+    [
+     "What step may need a nation's own leaders to approve it first?",
+     "What do we call formally agreeing to be bound by a treaty?"
+    ],
+    [
+     "A treaty is signed. What step often follows?",
+     "Which formal step ties a country to a treaty?"
+    ],
+    [
+     "What treaty step may first need approval at home?",
+     "Name the step that often comes after signing a treaty."
+    ],
+    [
+     "What is it called when a nation formally agrees to be bound by a treaty?",
+     "Home approval can come before which treaty step?"
+    ],
+    [
+     "Which step usually follows the signing of a treaty?",
+     "Countries may need approval at home before what formal step?"
+    ]
+   ]
+  },
+  {
+   "id": "sovereignty",
+   "term": "sovereignty",
+   "forms": [
+    "sovereignty",
+    "sovereign",
+    "self-rule",
+    "self-government"
+   ],
+   "rivals": [
+    "jurisdiction",
+    "ratification",
+    "international law"
+   ],
+   "meaning": "What means a state has authority over its own affairs?",
+   "statements": [
+    "What means a state has authority over its own affairs?",
+    "When a nation governs its own territory, what does it have?",
+    "Nations make their own choices but still have duties to others. What idea is this?"
+   ],
+   "teach": [
+    [
+     "What means a state has authority over its own affairs?",
+     "A state has authority over its own affairs. What is this called?",
+     "Name the idea that a state runs its own affairs."
+    ],
+    [
+     "When a nation governs its own territory, what does it have?",
+     "Which idea says a country governs its own land?",
+     "Name the idea of a country ruling its own territory."
+    ],
+    [
+     "Nations make their own choices but still have duties to others. What idea is this?",
+     "Which idea lets nations choose for themselves while keeping duties to others?",
+     "Name the idea that nations make choices yet have duties to other nations."
+    ]
+   ],
+   "lessons": [
+    [
+     "What is a country's right to rule itself without outside control?",
+     "What do we call a nation's full power over its own land?",
+     "What is the supreme power of a state inside its borders?"
+    ],
+    [
+     "Your family makes the rules in your own home, not the neighbors. For a country, that right is called what?",
+     "One country cannot pass laws for another country. What principle protects that?",
+     "A country decides its own laws and leaders. What is that right called?"
+    ],
+    [
+     "The UN Charter says all members have equal what?",
+     "Invading another country breaks its what?",
+     "What principle says each state is equal and independent?"
+    ],
+    [
+     "Jurisdiction is a court's power over a case. What is a country's power over itself?",
+     "A colony is ruled from outside. What does a free country have?",
+     "Human rights belong to people. What right belongs to a state to rule itself?"
+    ]
+   ],
+   "practice": [
+    "What do we call a state's authority over its own affairs?",
+    "Which idea means a nation rules its own land?"
+   ],
+   "sealed": [
+    [
+     "What does a state have when it controls its own affairs?",
+     "A nation runs its own territory. What does it have?"
+    ],
+    [
+     "Which idea lets a nation make its own choices, though it has duties to others?",
+     "Authority over its own affairs is what a state has. What is it called?"
+    ],
+    [
+     "What lets a country govern its own territory?",
+     "A state decides its own affairs. Name this authority."
+    ],
+    [
+     "Nations still have duties to others, but they choose for themselves. What is this idea?",
+     "What is a state's power over its own affairs called?"
+    ],
+    [
+     "Which idea means a country governs the land that is its own?",
+     "What gives a nation authority over its own affairs?"
+    ],
+    [
+     "What is the name for a state's authority over its own business?",
+     "A country rules its own territory because it has what?"
+    ],
+    [
+     "Which idea lets a state make choices while keeping duties to others?",
+     "Name the authority a state has over its own affairs."
+    ],
+    [
+     "What does a nation have when it governs its own territory?",
+     "Which idea says a state is in charge of its own affairs?"
+    ],
+    [
+     "Making choices for itself, with duties to others too, is part of what idea?",
+     "What lets a country be the one that governs its land?"
+    ]
+   ]
+  },
+  {
+   "id": "jurisdiction",
+   "term": "jurisdiction",
+   "forms": [
+    "jurisdiction",
+    "jurisdictions",
+    "legal authority"
+   ],
+   "rivals": [
+    "sovereignty",
+    "international law",
+    "ratification"
+   ],
+   "meaning": "What is legal power over a place or a case?",
+   "statements": [
+    "What is legal power over a place or a case?",
+    "Which kind of authority limits the cases a court may hear?",
+    "A border can mark a limit of what?"
+   ],
+   "teach": [
+    [
+     "What is legal power over a place or a case?",
+     "A court has legal power over a case. What is that power called?",
+     "Name the legal power over a place or a case."
+    ],
+    [
+     "Which kind of authority limits the cases a court may hear?",
+     "A court may hear only some cases. What sets those limits?",
+     "Name the authority that has limits on which cases a court may hear."
+    ],
+    [
+     "A border can mark a limit of what?",
+     "Where does a country's legal power stop? A border can mark the limit of what?",
+     "Name the authority whose limit a border can mark."
+    ]
+   ],
+   "lessons": [
+    [
+     "What is a court's power to hear and decide a case?",
+     "What do we call the area or cases a court or country has power over?",
+     "What is the official power to make legal decisions in a place?"
+    ],
+    [
+     "A crime happens in Texas, so a Texas court handles it. What does the Texas court have?",
+     "Your school's rules cover the playground but not your home. That reach is like what in law?",
+     "A city police officer cannot arrest people in another country. What do they lack there?"
+    ],
+    [
+     "The International Criminal Court has what over genocide and war crimes?",
+     "A country has what over crimes on its own ships at sea?",
+     "Which word means the reach of a court's power?"
+    ],
+    [
+     "Sovereignty is a country's power over itself. What is a court's power over a case?",
+     "A treaty is an agreement. What is the power to judge a case called?",
+     "A law is a rule. What is the power to apply it in a certain place called?"
+    ]
+   ],
+   "practice": [
+    "What do we call a court's legal power over a case?",
+    "Which kind of authority ends at a border?"
+   ],
+   "sealed": [
+    [
+     "What is the legal right to rule over a place?",
+     "Courts may only hear some cases. Which word names their limit of authority?"
+    ],
+    [
+     "A border can show where which authority stops?",
+     "What do we call legal power over a case?"
+    ],
+    [
+     "Which word means legal power over an area?",
+     "What limits the cases a court can take?"
+    ],
+    [
+     "Name the legal power a court has over some cases.",
+     "A country's legal power can end at a border. What is that power called?"
+    ],
+    [
+     "What does a court need before it can hear a case?",
+     "Legal power over a place has what name?"
+    ],
+    [
+     "Which legal power ends where a border is drawn?",
+     "What decides which cases a court may hear?"
+    ],
+    [
+     "What word names legal power over a place?",
+     "A court cannot hear every case because of limits on what?"
+    ],
+    [
+     "What is legal power over a certain case called?",
+     "Borders can mark the edge of what kind of authority?"
+    ],
+    [
+     "Which authority sets which cases courts may hear?",
+     "Legal power that covers a place or a case is called what?"
+    ]
+   ]
+  },
+  {
+   "id": "customary_law",
+   "term": "customary law",
+   "forms": [
+    "customary international law",
+    "customary law",
+    "custom",
+    "customs",
+    "international custom"
+   ],
+   "rivals": [
+    "treaty",
+    "international law",
+    "ratification"
+   ],
+   "meaning": "Which law grows from a general practice of states?",
+   "statements": [
+    "Which law grows from a general practice of states?",
+    "States must accept a practice as law for it to become what?",
+    "Which rules can exist without a written treaty?"
+   ],
+   "teach": [
+    [
+     "Which law grows from a general practice of states?",
+     "A general practice of states can grow into what kind of law?",
+     "Name the law that grows out of what states generally do."
+    ],
+    [
+     "States must accept a practice as law for it to become what?",
+     "Which law needs states to accept a practice as law?",
+     "Name the law that exists only when states accept a practice as law."
+    ],
+    [
+     "Which rules can exist without a written treaty?",
+     "Without any written treaty, what kind of law can still have rules?",
+     "Name the law whose rules need no written treaty."
+    ]
+   ],
+   "lessons": [
+    [
+     "What do we call rules that come from what countries have always done and feel bound to do?",
+     "What unwritten international law comes from long-held practice?",
+     "What kind of law grows from habits nations follow as duties?"
+    ],
+    [
+     "No treaty says it, but for centuries countries have kept visiting diplomats safe. What kind of law is that?",
+     "At recess, everyone lines up at the slide without a written rule, and all expect it. Between countries, a rule like that is called what?",
+     "Ships have helped sailors in danger for centuries, even without a treaty. That duty comes from what kind of law?"
+    ],
+    [
+     "Which kind of international law is unwritten?",
+     "What source of law needs state practice plus a sense of legal duty?",
+     "Which law binds even countries that never signed a treaty on the topic?"
+    ],
+    [
+     "A treaty is written down. What law comes from long practice instead?",
+     "Treaty law needs signatures. What law grows from steady habits?",
+     "Statutes are written laws. What law comes from tradition among nations?"
+    ]
+   ],
+   "practice": [
+    "What law comes from the usual practice of states?",
+    "Which law has rules that are not written in a treaty?"
+   ],
+   "sealed": [
+    [
+     "What kind of law grows from how states usually act?",
+     "Which law can have rules with no treaty written down?"
+    ],
+    [
+     "Which law needs states to treat a practice as law?",
+     "What law comes out of a general practice of states?"
+    ],
+    [
+     "Name the law with rules that need no written treaty.",
+     "A practice that states accept as law becomes what kind of law?"
+    ],
+    [
+     "What law grows from things most states do over time?",
+     "Which unwritten law do states accept as binding?"
+    ],
+    [
+     "What law can exist even without a written treaty?",
+     "Which law needs a general practice of states?"
+    ],
+    [
+     "States follow a practice and accept it as law. What law is that?",
+     "No written treaty is needed for rules of which law?"
+    ],
+    [
+     "Which kind of law grows out of practice among states?",
+     "What law has rules without any treaty on paper?"
+    ],
+    [
+     "What law forms when states accept a common practice as law?",
+     "Rules of which law can stand without a written treaty?"
+    ],
+    [
+     "Name the law that grows from the general practice of states.",
+     "What law depends on states accepting a practice as law?"
+    ]
+   ]
+  },
+  {
+   "id": "united_nations",
+   "term": "United Nations",
+   "forms": [
+    "United Nations",
+    "UN",
+    "the UN",
+    "U.N."
+   ],
+   "rivals": [
+    "General Assembly",
+    "Security Council",
+    "UN Charter"
+   ],
+   "meaning": "Which world group began in 1945?",
+   "statements": [
+    "Which world group began in 1945?",
+    "What brings countries together to discuss shared problems?",
+    "Which world group has peace and cooperation among its main goals?"
+   ],
+   "teach": [
+    [
+     "Which world group began in 1945?",
+     "In 1945, which group of nations began?",
+     "Name the world body that started in 1945."
+    ],
+    [
+     "What brings countries together to discuss shared problems?",
+     "Countries meet in which group to talk about shared problems?",
+     "Name the world group where countries discuss problems they share."
+    ],
+    [
+     "Which world group has peace and cooperation among its main goals?",
+     "Peace and cooperation are main goals of which group of nations?",
+     "Name the world body whose main goals include peace and cooperation."
+    ]
+   ],
+   "lessons": [
+    [
+     "What world organization was started in 1945 to keep peace?",
+     "What group of 193 countries works for world peace?",
+     "What organization has its headquarters in New York City and almost every country as a member?"
+    ],
+    [
+     "Blue helmets on peacekeepers show they come from which organization?",
+     "A class pretends to be delegates from 30 countries at the world peace body. What body is it?",
+     "UNICEF helps children as part of which bigger world organization?"
+    ],
+    [
+     "Which organization replaced the League of Nations?",
+     "Which organization has a General Assembly and a Security Council?",
+     "Which organization's flag shows the world map with olive branches?"
+    ],
+    [
+     "NATO is a military alliance. What is the world organization for peace with nearly all countries?",
+     "The League of Nations failed. What organization came after World War II?",
+     "The General Assembly is one part. What is the whole organization?"
+    ]
+   ],
+   "practice": [
+    "What group of countries started in 1945 to work on shared problems?",
+    "Which world body works for peace and cooperation among nations?"
+   ],
+   "sealed": [
+    [
+     "Which group of nations was founded in 1945?",
+     "Where do countries come together to talk over shared problems?"
+    ],
+    [
+     "What world body aims for peace and cooperation?",
+     "Which group began in the year 1945?"
+    ],
+    [
+     "Countries discuss problems they share in which world group?",
+     "Name the world body that began in 1945."
+    ],
+    [
+     "What group of nations works toward peace and cooperation?",
+     "Which body brings the countries of the world together?"
+    ],
+    [
+     "What began in 1945 to bring countries together?",
+     "Peace is one main goal of which world group?"
+    ],
+    [
+     "Which world body helps countries discuss shared problems?",
+     "What group of countries has cooperation as a main goal?"
+    ],
+    [
+     "In 1945 a new world group began. What is it?",
+     "Which group gathers nations to discuss problems they share?"
+    ],
+    [
+     "Which world body seeks peace and cooperation among countries?",
+     "What group of nations dates from 1945?"
+    ],
+    [
+     "Name the world group that brings countries together to discuss problems.",
+     "What group of countries was started in 1945?"
+    ]
+   ]
+  },
+  {
+   "id": "un_charter",
+   "term": "UN Charter",
+   "forms": [
+    "UN Charter",
+    "United Nations Charter",
+    "Charter of the United Nations",
+    "charter"
+   ],
+   "rivals": [
+    "Universal Declaration",
+    "Geneva Conventions",
+    "treaty"
+   ],
+   "meaning": "What is the founding treaty of the United Nations?",
+   "statements": [
+    "What is the founding treaty of the United Nations?",
+    "Which treaty was signed in San Francisco in 1945?",
+    "What explains the duties of United Nations members?"
+   ],
+   "teach": [
+    [
+     "What is the founding treaty of the United Nations?",
+     "The United Nations was founded by which treaty?",
+     "Name the treaty that founded the United Nations."
+    ],
+    [
+     "Which treaty was signed in San Francisco in 1945?",
+     "In San Francisco in 1945, which treaty was signed?",
+     "Name the treaty signed in San Francisco in 1945."
+    ],
+    [
+     "What explains the duties of United Nations members?",
+     "The duties of United Nations members are explained in which treaty?",
+     "Name the treaty that explains what United Nations members must do."
+    ]
+   ],
+   "lessons": [
+    [
+     "What founding document set up the United Nations?",
+     "What is the treaty that every UN member signs and follows?",
+     "What document lists the purposes and rules of the United Nations?"
+    ],
+    [
+     "In San Francisco in 1945, 50 countries signed a founding paper for a new world body. What was it?",
+     "Your club writes its founding rules on day one. For the United Nations, that founding paper is called what?",
+     "Which UN document begins with 'We the peoples of the United Nations'?"
+    ],
+    [
+     "Which document bans countries from using force against each other, except in self-defense?",
+     "Which document created the Security Council and the General Assembly?",
+     "Article 51 on self-defense is part of which document?"
+    ],
+    [
+     "The Universal Declaration lists rights. What document founded the UN?",
+     "The UN is the organization. What is its founding treaty?",
+     "The Geneva Conventions cover war. Which document set up the United Nations?"
+    ]
+   ],
+   "practice": [
+    "Which treaty set up the United Nations?",
+    "What treaty lists the duties of members of the United Nations?"
+   ],
+   "sealed": [
+    [
+     "What treaty started the United Nations?",
+     "Which treaty was signed in San Francisco?"
+    ],
+    [
+     "Members of the United Nations learn their duties from which treaty?",
+     "What founding treaty was signed in 1945 in San Francisco?"
+    ],
+    [
+     "Name the founding treaty of the United Nations.",
+     "Which treaty spells out the duties of United Nations members?"
+    ],
+    [
+     "San Francisco is where which treaty was signed?",
+     "What treaty gave the United Nations its start?"
+    ],
+    [
+     "Which treaty explains what members of the United Nations must do?",
+     "What treaty did nations sign in San Francisco in 1945?"
+    ],
+    [
+     "What treaty is the founding paper of the United Nations?",
+     "Which treaty sets out the duties of United Nations members?"
+    ],
+    [
+     "Which 1945 treaty was signed in San Francisco?",
+     "What treaty founded the United Nations?"
+    ],
+    [
+     "What United Nations treaty lays out the duties of its members?",
+     "Signed in San Francisco, which treaty founded the United Nations?"
+    ],
+    [
+     "What treaty created the United Nations?",
+     "Which treaty from San Francisco explains members' duties?"
+    ]
+   ]
+  },
+  {
+   "id": "general_assembly",
+   "term": "General Assembly",
+   "forms": [
+    "General Assembly",
+    "UN General Assembly",
+    "United Nations General Assembly",
+    "assembly"
+   ],
+   "rivals": [
+    "Security Council",
+    "International Court of Justice",
+    "United Nations"
+   ],
+   "meaning": "Which body brings together all UN members?",
+   "statements": [
+    "Which body brings together all UN members?",
+    "In which UN body does each member country have one vote?",
+    "Which UN body debates world issues and makes recommendations?"
+   ],
+   "teach": [
+    [
+     "Which body brings together all UN members?",
+     "All UN members meet together in which body?",
+     "Name the UN body that brings all members together."
+    ],
+    [
+     "In which UN body does each member country have one vote?",
+     "Each member country gets one vote in what UN body?",
+     "Name the UN body where every member country has one vote."
+    ],
+    [
+     "Which UN body debates world issues and makes recommendations?",
+     "World issues are debated in which UN body?",
+     "Name the UN body that makes recommendations after debating world issues."
+    ]
+   ],
+   "lessons": [
+    [
+     "Which part of the UN has every member country with one vote?",
+     "What is the main meeting of all 193 UN members?",
+     "Which UN body is like a world town meeting?"
+    ],
+    [
+     "Every September, leaders from all UN countries give speeches in one big hall in New York. Which body is it?",
+     "A tiny island nation and a giant country each get one vote here. Which UN body is it?",
+     "A class acts out a meeting where every country votes on a world issue. Which UN body is it?"
+    ],
+    [
+     "At the United Nations, every member country gets one seat and one vote in one big meeting room. What is that body called?",
+     "Which UN body votes on the UN budget?",
+     "Which UN body's decisions are usually advice, not orders?"
+    ],
+    [
+     "The Security Council has 15 members. Which UN body has all members?",
+     "The Security Council has vetoes. Which UN body gives every nation one equal vote?",
+     "The Secretary-General runs the staff. Which UN body is the meeting of all countries?"
+    ]
+   ],
+   "practice": [
+    "What UN body includes every member country?",
+    "In which UN body does every member nation get exactly one vote?"
+   ],
+   "sealed": [
+    [
+     "Which UN body has all the members in it?",
+     "Where does each member country of the UN get one vote?"
+    ],
+    [
+     "Which UN body makes recommendations on world issues?",
+     "What body gathers every UN member?"
+    ],
+    [
+     "Each member nation has a single vote in which body?",
+     "Which UN body debates issues facing the world?"
+    ],
+    [
+     "Name the UN body made up of all members.",
+     "What UN body gives one vote to each member country?"
+    ],
+    [
+     "World issues are talked over in which UN body?",
+     "Which body brings every member of the UN together?"
+    ],
+    [
+     "In what UN body does every country get one vote?",
+     "Which UN body gives recommendations after debates?"
+    ],
+    [
+     "Where do all UN members come together?",
+     "Which UN body debates and then recommends?"
+    ],
+    [
+     "One country, one vote: which UN body works this way?",
+     "What UN body debates world problems?"
+    ],
+    [
+     "Which body of the UN includes all member countries?",
+     "Recommendations on world issues come from which UN body?"
+    ]
+   ]
+  },
+  {
+   "id": "security_council",
+   "term": "Security Council",
+   "forms": [
+    "Security Council",
+    "UN Security Council",
+    "United Nations Security Council"
+   ],
+   "rivals": [
+    "General Assembly",
+    "International Court of Justice",
+    "United Nations"
+   ],
+   "meaning": "Which UN body has a main duty to maintain world peace?",
+   "statements": [
+    "Which UN body has a main duty to maintain world peace?",
+    "In which UN body do five members keep permanent seats?",
+    "Permanent members of which body have veto power on major decisions?"
+   ],
+   "teach": [
+    [
+     "Which UN body has a main duty to maintain world peace?",
+     "Maintaining world peace is the main duty of which UN body?",
+     "Name the UN body mainly charged with keeping world peace."
+    ],
+    [
+     "In which UN body do five members keep permanent seats?",
+     "Five members have permanent seats on which UN body?",
+     "Name the UN body with five permanent seats."
+    ],
+    [
+     "Permanent members of which body have veto power on major decisions?",
+     "Which UN body gives its permanent members veto power?",
+     "Name the UN body whose permanent members can veto major decisions."
+    ]
+   ],
+   "lessons": [
+    [
+     "Which UN body is in charge of keeping world peace and security?",
+     "Which UN body has 15 members, 5 of them permanent?",
+     "Which UN body can order sanctions or send peacekeepers?"
+    ],
+    [
+     "The US, China, Russia, Britain and France each hold a permanent seat in which UN body?",
+     "A war breaks out, and a small UN group meets fast to decide what to do. Which body is it?",
+     "One of five permanent members votes no and a plan is blocked. Which UN body is this?"
+    ],
+    [
+     "Which UN body's decisions all members must follow?",
+     "Which UN body has five members with veto power?",
+     "Which UN body can approve the use of force?"
+    ],
+    [
+     "The General Assembly has all members. Which smaller UN body handles peace and war?",
+     "The International Court of Justice settles disputes. Which UN body can send peacekeepers?",
+     "Every country votes in the General Assembly. Which body has only 15 votes?"
+    ]
+   ],
+   "practice": [
+    "What UN body is mainly in charge of keeping world peace?",
+    "Which UN body lets five permanent members veto big decisions?"
+   ],
+   "sealed": [
+    [
+     "Which UN body works mainly to keep the world at peace?",
+     "Five countries hold permanent seats on what body?"
+    ],
+    [
+     "Veto power on major decisions belongs to permanent members of which body?",
+     "What body's main duty is world peace?"
+    ],
+    [
+     "Which UN body has five permanent members?",
+     "What UN body is in charge of maintaining peace in the world?"
+    ],
+    [
+     "Permanent members can block major decisions with a veto in which body?",
+     "Name the UN body with a main duty of world peace."
+    ],
+    [
+     "Which body has permanent seats for five members?",
+     "What UN body has members with veto power?"
+    ],
+    [
+     "World peace is the main job of which UN body?",
+     "On which body do five members keep their seats for good?"
+    ],
+    [
+     "Which UN body can have a major decision vetoed by a permanent member?",
+     "What UN body mainly works to maintain world peace?"
+    ],
+    [
+     "Name the body where five members have seats that are permanent.",
+     "Which body's permanent members can veto big decisions?"
+    ],
+    [
+     "What UN body is tasked mainly with keeping world peace?",
+     "In what body do permanent members have the veto?"
+    ]
+   ]
+  },
+  {
+   "id": "icj",
+   "term": "International Court of Justice",
+   "forms": [
+    "International Court of Justice",
+    "ICJ",
+    "World Court"
+   ],
+   "rivals": [
+    "International Criminal Court",
+    "Security Council",
+    "General Assembly"
+   ],
+   "meaning": "What is the UN's main court?",
+   "statements": [
+    "What is the UN's main court?",
+    "Which court hears legal disputes between states?",
+    "Which court has its home in the Peace Palace?"
+   ],
+   "teach": [
+    [
+     "What is the UN's main court?",
+     "The UN's main court is called what?",
+     "Name the main court of the United Nations."
+    ],
+    [
+     "Which court hears legal disputes between states?",
+     "Legal disputes between states are heard by which UN court?",
+     "Name the UN court that hears legal disputes between states."
+    ],
+    [
+     "Which court has its home in the Peace Palace?",
+     "The Peace Palace in The Hague is home to which court?",
+     "Name the court whose home is the Peace Palace in The Hague."
+    ]
+   ],
+   "lessons": [
+    [
+     "What is the main court of the United Nations?",
+     "What court settles legal disputes between countries?",
+     "What UN court sits in The Hague and hears cases between states?"
+    ],
+    [
+     "Two countries argue over a sea border and ask judges at the UN court to decide. Which court is it?",
+     "A class learns about 15 judges in the Peace Palace who settle quarrels between nations. Which court is it?",
+     "Countries, not people, are the parties in which UN court?"
+    ],
+    [
+     "Which court gives advice to UN bodies on legal questions?",
+     "Which court was set up by the UN Charter in 1945?",
+     "Which court has 15 judges from different nations and judges states, not persons?"
+    ],
+    [
+     "The International Criminal Court tries people. Which court settles disputes between countries?",
+     "The Supreme Court is America's top court. What is the UN's top court?",
+     "The Security Council keeps peace. Which UN court judges arguments between states?"
+    ]
+   ],
+   "practice": [
+    "Which court is the chief court of the UN?",
+    "What court meets in the Peace Palace?"
+   ],
+   "sealed": [
+    [
+     "What is the top court of the United Nations?",
+     "Two states have a legal dispute. Which UN court can hear it?"
+    ],
+    [
+     "Which court sits in the Peace Palace in The Hague?",
+     "What is the main court of the UN called?"
+    ],
+    [
+     "States take legal disputes to which UN court?",
+     "The Peace Palace is home to what court?"
+    ],
+    [
+     "Name the UN's chief court.",
+     "Which court settles legal disputes between countries for the UN?"
+    ],
+    [
+     "Which court is housed in the Peace Palace?",
+     "What UN court hears cases between states?"
+    ],
+    [
+     "What court is the main one of the UN?",
+     "Which court in the Peace Palace hears disputes between states?"
+    ],
+    [
+     "Legal disputes between nations go to which main UN court?",
+     "Name the court found in the Peace Palace in The Hague."
+    ],
+    [
+     "Which court is the UN's highest court?",
+     "What court has the Peace Palace as its home?"
+    ],
+    [
+     "Which UN court hears disputes between states, not cases against people?",
+     "The United Nations' main court has what name?"
+    ]
+   ]
+  },
+  {
+   "id": "icc",
+   "term": "International Criminal Court",
+   "forms": [
+    "International Criminal Court",
+    "ICC"
+   ],
+   "rivals": [
+    "International Court of Justice",
+    "Security Council",
+    "Geneva Conventions"
+   ],
+   "meaning": "Which court tries people accused of certain grave crimes?",
+   "statements": [
+    "Which court tries people accused of certain grave crimes?",
+    "The Rome Statute created which court?",
+    "Which court that tries people has its seat in The Hague?"
+   ],
+   "teach": [
+    [
+     "Which court tries people accused of certain grave crimes?",
+     "People accused of certain grave crimes are tried by which court?",
+     "Name the court that tries people for certain grave crimes."
+    ],
+    [
+     "The Rome Statute created which court?",
+     "Which court was created by the Rome Statute?",
+     "Name the court made by the Rome Statute."
+    ],
+    [
+     "Which court that tries people has its seat in The Hague?",
+     "In The Hague is the seat of which court for grave crimes?",
+     "Name the court for grave crimes whose seat is in The Hague."
+    ]
+   ],
+   "lessons": [
+    [
+     "What court puts people on trial for genocide and war crimes?",
+     "What court in The Hague tries individuals for the worst crimes against humanity?",
+     "What international court judges persons, not countries, for war crimes?"
+    ],
+    [
+     "A leader is accused of attacking civilians in a war. Which international court can try that leader?",
+     "A class reads about a court started in 2002 to punish the worst crimes. What court is it?",
+     "Which court can try a person for genocide when their own country will not?"
+    ],
+    [
+     "More than 120 countries have joined a court that can try leaders for war crimes. Which court is it?",
+     "Which court handles crimes against humanity by individuals?",
+     "Which permanent court started work in 2002?"
+    ],
+    [
+     "The International Court of Justice settles disputes between countries. Which court tries people for war crimes?",
+     "The ICJ hears states. Which court hears cases against persons?",
+     "The Geneva Conventions set war rules. Which court punishes people who break them badly?"
+    ]
+   ],
+   "practice": [
+    "What court puts people on trial for certain grave crimes?",
+    "Which court came from the Rome Statute?"
+   ],
+   "sealed": [
+    [
+     "Which court tries persons accused of grave crimes?",
+     "What court did the Rome Statute set up?"
+    ],
+    [
+     "Which court for grave crimes sits in The Hague?",
+     "A person is accused of a grave crime. Which court may try them?"
+    ],
+    [
+     "Name the court created by the Rome Statute.",
+     "What court tries people, not states, for grave crimes?"
+    ],
+    [
+     "Which court is seated in The Hague and tries people?",
+     "The Rome Statute brought which court into being?"
+    ],
+    [
+     "What court handles trials of people accused of very serious crimes?",
+     "Which court was set up through the Rome Statute?"
+    ],
+    [
+     "What court that tries people for grave crimes has its seat in The Hague?",
+     "Which court is based on the Rome Statute?"
+    ],
+    [
+     "Which court tries individuals for certain grave crimes?",
+     "Name the court that grew out of the Rome Statute."
+    ],
+    [
+     "Where are people accused of grave crimes tried? Name the court.",
+     "Which court in The Hague came from the Rome Statute?"
+    ],
+    [
+     "What court did nations create with the Rome Statute?",
+     "Grave crimes by people are tried in which court?"
+    ]
+   ]
+  },
+  {
+   "id": "human_rights",
+   "term": "human rights",
+   "forms": [
+    "human rights",
+    "human right",
+    "basic human rights"
+   ],
+   "rivals": [
+    "Universal Declaration",
+    "sovereignty",
+    "Geneva Conventions"
+   ],
+   "meaning": "What rights belong to all people?",
+   "statements": [
+    "What rights belong to all people?",
+    "The right to life is one of what rights?",
+    "Freedom from slavery is one of what rights?"
+   ],
+   "teach": [
+    [
+     "What rights belong to all people?",
+     "All people have which rights?",
+     "Name the rights that belong to every person."
+    ],
+    [
+     "The right to life is one of what rights?",
+     "Which rights include the right to life?",
+     "Name the rights that include the right to life."
+    ],
+    [
+     "Freedom from slavery is one of what rights?",
+     "Which rights include freedom from slavery?",
+     "Name the rights that include being free from slavery."
+    ]
+   ],
+   "lessons": [
+    [
+     "What are the basic rights every person has just for being human?",
+     "What do we call freedoms that belong to all people everywhere?",
+     "What rights, like life and freedom, belong to every person?"
+    ],
+    [
+     "Every child should be safe, fed and able to go to school. These are examples of what?",
+     "Freedom of speech and freedom from slavery belong to all people. What are they called?",
+     "A class makes a poster: 'Everyone deserves fair treatment.' What kind of rights is it about?"
+    ],
+    [
+     "The Universal Declaration of 1948 lists what?",
+     "Torture is banned because it breaks which basic rights?",
+     "Which rights cannot be taken away because of race, religion or birthplace?"
+    ],
+    [
+     "Sovereignty belongs to states. What rights belong to every person?",
+     "Civil rights come from a country's laws. What rights belong to all humans?",
+     "The UN is an organization. What rights does it protect for everyone?"
+    ]
+   ],
+   "practice": [
+    "What do we call the rights every person has?",
+    "Which rights say no one should be made a slave?"
+   ],
+   "sealed": [
+    [
+     "Every person on Earth has which rights?",
+     "The right to life is part of which rights?"
+    ],
+    [
+     "Which rights include never being held as a slave?",
+     "What rights does every person have just by being a person?"
+    ],
+    [
+     "Which rights protect a person's life?",
+     "Which rights belong to everyone?"
+    ],
+    [
+     "Freedom from slavery is part of what rights?",
+     "What rights do all people share?"
+    ],
+    [
+     "What rights include the right to stay alive?",
+     "Which rights mean no one may be enslaved?"
+    ],
+    [
+     "What rights belong to people everywhere?",
+     "The right to live is one of which rights?"
+    ],
+    [
+     "Being free from slavery is one of what rights?",
+     "Name the rights that all people have."
+    ],
+    [
+     "Which rights cover the right to life?",
+     "What rights does each person hold?"
+    ],
+    [
+     "Which rights include freedom for every person from slavery?",
+     "Rights that belong to all people are called what?"
+    ]
+   ]
+  },
+  {
+   "id": "udhr",
+   "term": "Universal Declaration",
+   "forms": [
+    "Universal Declaration",
+    "Universal Declaration of Human Rights",
+    "UDHR"
+   ],
+   "rivals": [
+    "UN Charter",
+    "Geneva Conventions",
+    "human rights"
+   ],
+   "meaning": "Which declaration was adopted in 1948?",
+   "statements": [
+    "Which declaration was adopted in 1948?",
+    "Which declaration lists basic rights for everyone?",
+    "The UN General Assembly adopted which declaration in Paris?"
+   ],
+   "teach": [
+    [
+     "Which declaration was adopted in 1948?",
+     "In 1948, which declaration of rights was adopted?",
+     "Name the declaration of rights adopted in 1948."
+    ],
+    [
+     "Which declaration lists basic rights for everyone?",
+     "Basic rights for everyone are listed in which declaration?",
+     "Name the declaration that lists everyone's basic rights."
+    ],
+    [
+     "The UN General Assembly adopted which declaration in Paris?",
+     "In Paris, the UN General Assembly adopted which declaration?",
+     "Name the declaration the UN General Assembly adopted in Paris."
+    ]
+   ],
+   "lessons": [
+    [
+     "What 1948 UN document lists the basic rights of all people?",
+     "What famous paper says all humans are born free and equal in dignity and rights?",
+     "What document did the UN General Assembly adopt on December 10, 1948?"
+    ],
+    [
+     "Eleanor Roosevelt led the group that wrote which UN rights document?",
+     "A class reads 30 articles about rights for every person in the world. What document is it?",
+     "Human Rights Day, December 10, marks the adoption of which document?"
+    ],
+    [
+     "Which document has 30 articles of rights for all humans?",
+     "Which UN document is translated into more languages than almost any other?",
+     "Which 1948 paper is the starting point of modern human rights?"
+    ],
+    [
+     "The UN Charter set up the UN. Which 1948 document lists everyone's rights?",
+     "Human rights are the ideas. What 1948 document writes them down?",
+     "The Geneva Conventions protect people in war. Which document lists rights for everyone at all times?"
+    ]
+   ],
+   "practice": [
+    "What 1948 declaration lists the basic rights of every person?",
+    "Which declaration did the UN adopt in Paris?"
+   ],
+   "sealed": [
+    [
+     "Which declaration of rights dates from 1948?",
+     "What declaration lists the basic rights of all people?"
+    ],
+    [
+     "Which declaration was adopted in Paris?",
+     "What declaration was adopted by the UN in 1948?"
+    ],
+    [
+     "Name the declaration that sets out basic rights for everyone.",
+     "Which declaration did the General Assembly adopt in 1948?"
+    ],
+    [
+     "In Paris in 1948, which declaration was adopted?",
+     "What declaration names the basic rights every person has?"
+    ],
+    [
+     "Which declaration lists rights for all people everywhere?",
+     "What declaration was adopted by the UN General Assembly?"
+    ],
+    [
+     "What declaration came out in 1948?",
+     "Which declaration lists the basic rights of everyone in the world?"
+    ],
+    [
+     "Which declaration was adopted by the General Assembly in Paris?",
+     "Basic rights for every person are listed in what declaration?"
+    ],
+    [
+     "Name the declaration adopted in 1948.",
+     "What declaration did the UN adopt in the city of Paris?"
+    ],
+    [
+     "Which declaration from Paris lists basic rights for all?",
+     "What declaration of rights did the UN adopt in 1948?"
+    ]
+   ]
+  },
+  {
+   "id": "geneva_conventions",
+   "term": "Geneva Conventions",
+   "forms": [
+    "Geneva Conventions",
+    "Geneva Convention"
+   ],
+   "rivals": [
+    "UN Charter",
+    "Universal Declaration",
+    "human rights"
+   ],
+   "meaning": "Which treaties are about care in wartime?",
+   "statements": [
+    "Which treaties are about care in wartime?",
+    "Which four main treaties were agreed to in 1949?",
+    "Which treaties protect wounded fighters and prisoners of war?"
+   ],
+   "teach": [
+    [
+     "Which treaties are about care in wartime?",
+     "Care in wartime is the subject of which treaties?",
+     "Name the treaties about care during war."
+    ],
+    [
+     "Which four main treaties were agreed to in 1949?",
+     "In 1949, four major treaties were agreed. What are they called?",
+     "Name the set of four treaties agreed in 1949."
+    ],
+    [
+     "Which treaties protect wounded fighters and prisoners of war?",
+     "Prisoners of war and wounded fighters are protected by which treaties?",
+     "Name the treaties that protect people such as prisoners of war."
+    ]
+   ],
+   "lessons": [
+    [
+     "What treaties set rules for treating wounded soldiers, prisoners and civilians in war?",
+     "What international rules protect people who are not fighting in a war?",
+     "What famous treaties are the core rules of war?"
+    ],
+    [
+     "A captured soldier must get food and be treated fairly. Which treaties require that?",
+     "Ambulances marked with a red cross must not be attacked. Which treaties say so?",
+     "A class learns that even in war, hospitals must be kept safe. Which treaties protect them?"
+    ],
+    [
+     "Which treaties are linked to the Red Cross and named after a city in Switzerland?",
+     "Which four treaties of 1949 protect war victims?",
+     "Which rules of war has every country in the world joined?"
+    ],
+    [
+     "The Universal Declaration covers rights at all times. Which treaties cover people in war?",
+     "The UN Charter limits starting wars. Which treaties limit how wars are fought?",
+     "A ceasefire stops fighting. Which treaties protect people while fighting goes on?"
+    ]
+   ],
+   "practice": [
+    "What treaties set rules for caring for people during war?",
+    "Which treaties protect prisoners of war?"
+   ],
+   "sealed": [
+    [
+     "Which treaties cover care for people in time of war?",
+     "What set of four treaties was agreed in 1949?"
+    ],
+    [
+     "Wounded fighters are protected by which treaties?",
+     "What treaties deal with care during wartime?"
+    ],
+    [
+     "Name the four treaties agreed in 1949.",
+     "Which treaties look after prisoners of war?"
+    ],
+    [
+     "What treaties are about care in war?",
+     "Which treaties protect fighters who are wounded?"
+    ],
+    [
+     "In 1949, which four treaties were agreed?",
+     "What treaties protect people like prisoners of war?"
+    ],
+    [
+     "Which treaties guide care for people in wartime?",
+     "What treaties from 1949 protect wounded fighters?"
+    ],
+    [
+     "Name the treaties that protect wounded fighters.",
+     "Which treaties about wartime care were agreed in 1949?"
+    ],
+    [
+     "What treaties keep prisoners of war protected?",
+     "Which four treaties came in 1949?"
+    ],
+    [
+     "Care during war is covered by which treaties?",
+     "Name the treaties that keep wounded fighters and prisoners of war safe."
+    ]
+   ]
+  },
+  {
+   "id": "high_seas",
+   "term": "high seas",
+   "forms": [
+    "high seas",
+    "open sea",
+    "open seas",
+    "international waters"
+   ],
+   "rivals": [
+    "jurisdiction",
+    "sovereignty",
+    "treaty"
+   ],
+   "meaning": "What are the open ocean waters beyond national waters?",
+   "statements": [
+    "What are the open ocean waters beyond national waters?",
+    "In which ocean waters can ships from many countries sail freely?",
+    "Which waters may no state claim as its own territory?"
+   ],
+   "teach": [
+    [
+     "What are the open ocean waters beyond national waters?",
+     "Open ocean waters beyond any nation's waters are called what?",
+     "Name the open ocean waters past national waters and economic zones."
+    ],
+    [
+     "In which ocean waters can ships from many countries sail freely?",
+     "Ships from many nations may sail in which waters?",
+     "Name the ocean waters where ships from many countries can sail."
+    ],
+    [
+     "Which waters may no state claim as its own territory?",
+     "No country may claim which ocean waters as its own?",
+     "Name the waters that no state can claim as its territory."
+    ]
+   ],
+   "lessons": [
+    [
+     "What do we call the ocean areas that belong to no country?",
+     "What is the part of the ocean beyond every nation's waters?",
+     "What ocean waters are free for all nations to use?"
+    ],
+    [
+     "A ship sails far from any coast, where no country owns the water. Where is it?",
+     "Fishing boats from many nations fish far out where no country rules. What is that area called?",
+     "A sailor is hundreds of miles from land, outside any country's sea zone. What waters is the sailor in?"
+    ],
+    [
+     "Which ocean area is open to all ships under the freedom of navigation?",
+     "Which waters lie past the 200-mile zones of countries?",
+     "Pirates caught far out at sea, in waters no nation owns, are caught where?"
+    ],
+    [
+     "Territorial waters belong to a country. What waters belong to no one?",
+     "A harbor is inside a country. What ocean area is outside all countries?",
+     "Jurisdiction usually stops at a nation's sea border. What lies beyond?"
+    ]
+   ],
+   "practice": [
+    "What do we call ocean waters that belong to no country?",
+    "Which waters lie beyond every nation's economic zone?"
+   ],
+   "sealed": [
+    [
+     "What waters lie past national waters in the open ocean?",
+     "Ships of many nations may travel which waters?"
+    ],
+    [
+     "Which waters can no country claim as its own?",
+     "What are the ocean waters beyond national waters called?"
+    ],
+    [
+     "Name the ocean waters open to ships from many countries.",
+     "No state owns which waters?"
+    ],
+    [
+     "What waters lie beyond exclusive economic zones?",
+     "Which ocean waters can no state take as its territory?"
+    ],
+    [
+     "Ships from all over the world can sail in which waters?",
+     "What ocean waters are past every nation's waters?"
+    ],
+    [
+     "Which waters does no nation own?",
+     "Name the waters beyond national waters and economic zones."
+    ],
+    [
+     "What ocean waters are free for ships from many lands?",
+     "Which waters may no state call its territory?"
+    ],
+    [
+     "Out past a nation's waters, what are the open ocean waters called?",
+     "In which waters can ships of many nations sail?"
+    ],
+    [
+     "What waters can no country claim?",
+     "Which waters are the ocean beyond any nation's control?"
+    ]
+   ]
+  }
+ ]
+}

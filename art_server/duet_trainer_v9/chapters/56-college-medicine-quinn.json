@@ -1,0 +1,1616 @@
+{
+ "title": "MMLU 56: College Medicine",
+ "level": "second grade",
+ "concepts": [
+  {
+   "id": "heart",
+   "term": "heart",
+   "forms": [
+    "heart"
+   ],
+   "rivals": [
+    "lungs",
+    "brain",
+    "artery"
+   ],
+   "meaning": "Which muscle pumps blood?",
+   "statements": [
+    "Which muscle pumps blood?",
+    "Which blood-pumping organ sits in the chest?",
+    "Whose beats move blood around the body?"
+   ],
+   "teach": [
+    [
+     "Which muscle pumps blood?",
+     "A muscle in your body pumps blood. What is it?",
+     "Name the muscle that pumps blood."
+    ],
+    [
+     "Which blood-pumping organ sits in the chest?",
+     "An organ that pumps blood is in your chest. What is it?",
+     "Name the pumping organ found in the chest."
+    ],
+    [
+     "Whose beats move blood around the body?",
+     "Blood moves around the body because this organ beats. What is it?",
+     "Name the organ whose beats move blood around the body."
+    ]
+   ],
+   "lessons": [
+    [
+     "Put your hand on the left side of your chest and feel a thump, thump. Which organ is pumping blood?",
+     "The organ in your chest that thumps as it pumps blood is called what?",
+     "What organ pumps blood all through the body?"
+    ],
+    [
+     "After running, Sam feels a fast pounding in his chest. Which organ is working harder?",
+     "A fast pounding in your chest after running comes from which organ?",
+     "What is the fist-sized muscle in the chest that pumps blood called?"
+    ],
+    [
+     "The doctor listens with a stethoscope to the lub-dub sound in Mia's chest. Which organ makes that sound?",
+     "The lub-dub sound a doctor hears in your chest comes from which organ?",
+     "What organ has four chambers and pumps blood?"
+    ],
+    [
+     "The lungs bring in air. The organ that pumps blood around the body is called what?",
+     "Not the organ for breathing, but the organ for pumping blood. What is it called?",
+     "Arteries carry blood away from it. Which organ pumps the blood into them?"
+    ]
+   ],
+   "practice": [
+    "What organ beats in your chest all day and night?",
+    "What pump sends blood all through your body?"
+   ],
+   "sealed": [
+    [
+     "Which organ pumps blood to every part of you?",
+     "What beats faster when you run?"
+    ],
+    [
+     "Name the organ that beats in your chest.",
+     "What muscle keeps blood moving?"
+    ],
+    [
+     "What beating organ does a doctor listen to?",
+     "Which pump in the chest pushes blood?"
+    ],
+    [
+     "Which organ is a pump made of muscle?",
+     "What sends blood around the body with each beat?"
+    ],
+    [
+     "What organ thumps inside your chest?",
+     "Blood is pumped by which organ?"
+    ],
+    [
+     "Name the pump for your blood.",
+     "Which chest organ beats about seventy times a minute?"
+    ],
+    [
+     "What muscle in the chest moves your blood?",
+     "Which organ do you feel beating under your ribs?"
+    ],
+    [
+     "What keeps beating to push blood through the body?",
+     "Name the muscle in your chest that pumps."
+    ],
+    [
+     "Which organ's beats move blood everywhere?",
+     "What organ sits in your chest and pumps?"
+    ]
+   ]
+  },
+  {
+   "id": "lungs",
+   "term": "lungs",
+   "forms": [
+    "lungs",
+    "lung"
+   ],
+   "rivals": [
+    "heart",
+    "kidneys",
+    "stomach"
+   ],
+   "meaning": "Which organs take in oxygen from air?",
+   "statements": [
+    "Which organs take in oxygen from air?",
+    "Which organs help remove carbon dioxide?",
+    "Most people have two of which breathing organs in the chest?"
+   ],
+   "teach": [
+    [
+     "Which organs take in oxygen from air?",
+     "Oxygen from the air enters your body through which organs?",
+     "Name the organs that take oxygen from air."
+    ],
+    [
+     "Which organs help remove carbon dioxide?",
+     "Carbon dioxide leaves your body with help from which organs?",
+     "Name the organs that help get rid of carbon dioxide."
+    ],
+    [
+     "Most people have two of which breathing organs in the chest?",
+     "You have a pair of breathing organs in your chest. What are they?",
+     "Name the pair of breathing organs in the chest."
+    ]
+   ],
+   "lessons": [
+    [
+     "Take a deep breath and your chest gets bigger. Which organs fill with air?",
+     "The two organs in your chest that fill with air when you breathe in are called what?",
+     "What are the organs you breathe with called?"
+    ],
+    [
+     "When you breathe in, air goes down your windpipe into two spongy organs. What are they called?",
+     "Air goes down the windpipe into which two spongy organs?",
+     "What organs take oxygen from the air into the blood?"
+    ],
+    [
+     "Smoking harms the organs that take in air, and that makes breathing hard. Which organs are hurt?",
+     "Smoke damages which breathing organs in the chest?",
+     "What do we call the organs that let out carbon dioxide when you breathe out?"
+    ],
+    [
+     "The heart pumps blood. The two organs that take in air are called what?",
+     "Not the pumping organ, but the breathing organs. What are they called?",
+     "The stomach holds food. The organs that hold air in your chest are called what?"
+    ]
+   ],
+   "practice": [
+    "What organs fill with air when you breathe in?",
+    "What do you use to breathe?"
+   ],
+   "sealed": [
+    [
+     "What fills up with air when you take a deep breath?",
+     "Which organs get oxygen from the air?"
+    ],
+    [
+     "Name the two breathing organs in your chest.",
+     "What organs push out carbon dioxide when you breathe out?"
+    ],
+    [
+     "Which organs do you breathe with?",
+     "Where does air go after it goes down your windpipe?"
+    ],
+    [
+     "What two organs take in oxygen?",
+     "Which organs help your body get rid of carbon dioxide?"
+    ],
+    [
+     "What spongy organs are in your chest?",
+     "Breathing out removes carbon dioxide through which organs?"
+    ],
+    [
+     "Name the organs that bring oxygen into your body.",
+     "Smoke can hurt which breathing organs?"
+    ],
+    [
+     "Which pair of organs is used for breathing?",
+     "What organs swap carbon dioxide for oxygen?"
+    ],
+    [
+     "What gets bigger in your chest when you breathe in?",
+     "Oxygen from air goes into which organs?"
+    ],
+    [
+     "What organs help you blow out candles?",
+     "Name the organs that take air in and let it out."
+    ]
+   ]
+  },
+  {
+   "id": "brain",
+   "term": "brain",
+   "forms": [
+    "brain"
+   ],
+   "rivals": [
+    "spinal cord",
+    "heart",
+    "nerve"
+   ],
+   "meaning": "Which organ is inside the skull?",
+   "statements": [
+    "Which organ is inside the skull?",
+    "Which organ helps you think and remember?",
+    "Which organ sends messages that control movement?"
+   ],
+   "teach": [
+    [
+     "Which organ is inside the skull?",
+     "Your skull protects an organ. What is it?",
+     "Name the organ found inside the skull."
+    ],
+    [
+     "Which organ helps you think and remember?",
+     "You use this organ to think and to remember. What is it?",
+     "Name the organ for thinking and remembering."
+    ],
+    [
+     "Which organ sends messages that control movement?",
+     "Messages that move your body come from which organ?",
+     "Name the organ that sends messages to control movement."
+    ]
+   ],
+   "lessons": [
+    [
+     "When you solve a math problem, which organ inside your head is doing the thinking?",
+     "The organ inside your skull that thinks and remembers is called what?",
+     "What organ controls thinking, memory and the whole body?"
+    ],
+    [
+     "Kids wear helmets when they ride bikes to protect which organ inside the head?",
+     "A bike helmet protects which organ inside your skull?",
+     "What organ is protected by the skull?"
+    ],
+    [
+     "When you touch something hot, a message races to this organ in your head, and it tells your hand to pull away. What organ is it?",
+     "Which organ in your head gets messages from the body and sends back orders?",
+     "What is the body's control center called?"
+    ],
+    [
+     "The spinal cord carries messages up and down your back. The organ in your head that runs the whole body is called what?",
+     "Not the nerve bundle in your back, but the organ in your skull. What is it called?",
+     "The heart pumps blood. The organ that thinks and controls the body is called what?"
+    ]
+   ],
+   "practice": [
+    "What organ do you think with?",
+    "What does a helmet protect when you ride a bike?"
+   ],
+   "sealed": [
+    [
+     "Which organ helps you learn and remember?",
+     "What is kept safe inside your skull?"
+    ],
+    [
+     "What organ tells your legs to move?",
+     "Name the organ you use to solve a puzzle."
+    ],
+    [
+     "Which organ holds your memories?",
+     "The skull is a hard case for which organ?"
+    ],
+    [
+     "What organ controls how you move?",
+     "What do you use to think about a math problem?"
+    ],
+    [
+     "Name the organ inside your head.",
+     "Which organ sends signals to make your hand wave?"
+    ],
+    [
+     "What organ helps you remember your birthday?",
+     "Which organ is the body's control center?"
+    ],
+    [
+     "What sits inside your skull and thinks?",
+     "Which organ sends movement messages to muscles?"
+    ],
+    [
+     "Name the thinking organ.",
+     "Which organ helps you recall what you learned?"
+    ],
+    [
+     "What organ in the head controls your body?",
+     "Thinking happens in which organ?"
+    ]
+   ]
+  },
+  {
+   "id": "spinal_cord",
+   "term": "spinal cord",
+   "forms": [
+    "spinal cord",
+    "cord",
+    "nerve cord"
+   ],
+   "rivals": [
+    "brain",
+    "backbone",
+    "nerve",
+    "tendon"
+   ],
+   "meaning": "What is a bundle of nerve tissue in your back?",
+   "statements": [
+    "What is a bundle of nerve tissue in your back?",
+    "What runs inside the backbone?",
+    "What carries messages between the brain and body?"
+   ],
+   "teach": [
+    [
+     "What is a bundle of nerve tissue in your back?",
+     "Nerve tissue is bundled together into which body part?",
+     "Name the bundle of nerve tissue in the back."
+    ],
+    [
+     "What runs inside the backbone?",
+     "Inside your backbone there is a bundle of nerves. What is it?",
+     "Name the nerve bundle that runs inside the backbone."
+    ],
+    [
+     "What carries messages between the brain and body?",
+     "Messages travel between the brain and body along what?",
+     "Name the nerve bundle that carries messages between the brain and body."
+    ]
+   ],
+   "lessons": [
+    [
+     "A thick bundle of nerves runs down the middle of your back, inside your backbone. What is it called?",
+     "The bundle of nerves protected by your backbone is called the what?",
+     "What is the bundle of nerves that runs from the brain down the back called?"
+    ],
+    [
+     "When you wiggle your toes, messages travel from your brain down your back through a long nerve bundle. What is it called?",
+     "Messages from the brain to your toes travel down your back through what?",
+     "What carries nerve messages between the brain and the body?"
+    ],
+    [
+     "Doctors say a bad back injury can hurt the long nerve bundle inside the backbone, and that can stop the legs from moving. What part is hurt?",
+     "An injury to the nerve bundle inside the backbone can affect walking. What is that bundle called?",
+     "What do we call the nerve pathway inside the spine?"
+    ],
+    [
+     "The brain is in your skull. The long bundle of nerves inside your backbone is called the what?",
+     "Not the backbone itself, but the nerves inside it. What are they called?",
+     "A tendon joins muscle to bone. The nerve bundle running down your back is called the what?"
+    ]
+   ],
+   "practice": [
+    "What is the long bundle of nerves inside your spine?",
+    "What nerve path is protected by your backbone?"
+   ],
+   "sealed": [
+    [
+     "What nerve bundle goes down the middle of your back?",
+     "Which part links the brain to the rest of the body?"
+    ],
+    [
+     "Name the bundle of nerves inside the backbone.",
+     "What carries signals from the brain down to your toes?"
+    ],
+    [
+     "The backbone protects which nerve bundle?",
+     "What sends messages up and down between body and brain?"
+    ],
+    [
+     "What long nerve bundle is in your back?",
+     "Which body part is made of a bundle of nerve tissue?"
+    ],
+    [
+     "What is kept safe inside the bones of your back?",
+     "Name the message path between your brain and your body."
+    ],
+    [
+     "Which nerve bundle runs down from the brain?",
+     "What carries brain messages to your legs?"
+    ],
+    [
+     "What bundle of nerve tissue does the backbone hold?",
+     "Messages from your body reach the brain through what?"
+    ],
+    [
+     "What thick bundle of nerves fills the backbone?",
+     "Which nerve tissue carries signals between brain and body?"
+    ],
+    [
+     "Name the nerve bundle protected by the spine.",
+     "What links your brain to your arms and legs?"
+    ]
+   ]
+  },
+  {
+   "id": "kidneys",
+   "term": "kidneys",
+   "forms": [
+    "kidneys",
+    "kidney"
+   ],
+   "rivals": [
+    "bladder",
+    "lungs",
+    "pancreas"
+   ],
+   "meaning": "Which organs filter waste from blood?",
+   "statements": [
+    "Which organs filter waste from blood?",
+    "Which organs make urine?",
+    "Most people have two of which blood-filtering organs?"
+   ],
+   "teach": [
+    [
+     "Which organs filter waste from blood?",
+     "Waste is cleaned out of the blood by which organs?",
+     "Name the organs that filter waste from the blood."
+    ],
+    [
+     "Which organs make urine?",
+     "Urine is made by which organs?",
+     "Name the organs that make urine."
+    ],
+    [
+     "Most people have two of which blood-filtering organs?",
+     "You have a pair of organs that clean your blood. What are they?",
+     "Name the pair of organs that filter the blood."
+    ]
+   ],
+   "lessons": [
+    [
+     "Two bean-shaped organs in your lower back clean your blood and make pee. What are they called?",
+     "The two bean-shaped organs that filter your blood are called what?",
+     "What organs clean the blood and make urine?"
+    ],
+    [
+     "Drinking water helps two organs in your back wash waste out of your blood. Which organs are these?",
+     "Which two organs filter waste from the blood with help from the water you drink?",
+     "What do we call the body's blood filters?"
+    ],
+    [
+     "Some people go to a machine for dialysis because two blood-cleaning organs in their back stopped working. Which organs stopped?",
+     "Dialysis does the job of which organs that clean the blood?",
+     "What bean-shaped organs make urine from waste in the blood?"
+    ],
+    [
+     "The bladder holds pee. The two organs that make pee by cleaning the blood are called what?",
+     "Not the organ that stores urine, but the ones that make it. What are they called?",
+     "The lungs clean out carbon dioxide. The organs that filter waste from the blood are called what?"
+    ]
+   ],
+   "practice": [
+    "What bean-shaped organs clean your blood?",
+    "What organs make pee?"
+   ],
+   "sealed": [
+    [
+     "What organs clean waste out of your blood?",
+     "Which organs make the urine your body gets rid of?"
+    ],
+    [
+     "Name the two bean-shaped organs.",
+     "What organs filter the blood to make urine?"
+    ],
+    [
+     "Which organs make pee from waste in blood?",
+     "Most people have a pair of what filtering organs?"
+    ],
+    [
+     "What filters your blood like a strainer?",
+     "Which organs send urine to the bladder?"
+    ],
+    [
+     "Name the organs that remove waste from blood.",
+     "Where is urine made?"
+    ],
+    [
+     "Which pair of organs filters blood?",
+     "What organs turn waste into urine?"
+    ],
+    [
+     "What organs sit in your back and clean your blood?",
+     "Which organs make urine for the bladder to hold?"
+    ],
+    [
+     "What two organs clean the blood?",
+     "Urine starts in which organs?"
+    ],
+    [
+     "Which organs take waste out of the blood?",
+     "What organs, shaped like beans, make urine?"
+    ]
+   ]
+  },
+  {
+   "id": "bladder",
+   "term": "bladder",
+   "forms": [
+    "bladder",
+    "urinary bladder"
+   ],
+   "rivals": [
+    "kidneys",
+    "stomach",
+    "lungs"
+   ],
+   "meaning": "Which organ holds urine?",
+   "statements": [
+    "Which organ holds urine?",
+    "Which organ stretches as it fills with urine?",
+    "Which organ releases urine when a person urinates?"
+   ],
+   "teach": [
+    [
+     "Which organ holds urine?",
+     "Urine is stored in which organ?",
+     "Name the organ that holds urine."
+    ],
+    [
+     "Which organ stretches as it fills with urine?",
+     "An organ gets bigger as urine fills it. What is it?",
+     "Name the organ that stretches when it fills."
+    ],
+    [
+     "Which organ releases urine when a person urinates?",
+     "When you go pee, urine comes out of which organ?",
+     "Name the organ that lets urine out when a person urinates."
+    ]
+   ],
+   "lessons": [
+    [
+     "After drinking a lot of juice, Leo feels he needs to pee. Which stretchy organ is getting full?",
+     "The stretchy organ that holds pee until you go to the bathroom is called what?",
+     "What organ stores urine until it leaves the body?"
+    ],
+    [
+     "Before a long car ride, Mom says, Use the bathroom first. Which organ is she asking you to empty?",
+     "Using the bathroom before a trip empties which organ?",
+     "What do we call the stretchy bag in the lower belly that holds urine?"
+    ],
+    [
+     "Pee made by the kidneys flows down tubes into a balloon-like organ. What is the organ called?",
+     "Urine flows from the kidneys into which balloon-like organ?",
+     "What is the hollow organ that collects urine from the kidneys called?"
+    ],
+    [
+     "The kidneys make pee. The organ that holds it until you go is called what?",
+     "Not the organs that filter blood, but the one that stores urine. What is it called?",
+     "The stomach holds food. The organ that holds urine is called what?"
+    ]
+   ],
+   "practice": [
+    "What organ stores pee until you go to the bathroom?",
+    "What stretchy bag holds urine?"
+   ],
+   "sealed": [
+    [
+     "What organ stores urine?",
+     "Which organ grows bigger as urine fills it?"
+    ],
+    [
+     "Name the bag that holds pee.",
+     "What empties when you use the toilet?"
+    ],
+    [
+     "Which organ is like a stretchy bag for urine?",
+     "Urine waits in which organ?"
+    ],
+    [
+     "What organ feels full when you need to pee?",
+     "Name the organ that lets urine out."
+    ],
+    [
+     "Which organ stretches to hold more urine?",
+     "Where does urine go after the kidneys make it?"
+    ],
+    [
+     "What organ holds urine until you are ready?",
+     "Which organ squeezes urine out when you pee?"
+    ],
+    [
+     "Name the stretchy organ for urine.",
+     "What organ gets full of urine?"
+    ],
+    [
+     "Which organ holds the urine from the kidneys?",
+     "What organ empties urine from the body?"
+    ],
+    [
+     "What organ stretches as urine fills it up?",
+     "Name where your body keeps urine."
+    ]
+   ]
+  },
+  {
+   "id": "stomach",
+   "term": "stomach",
+   "forms": [
+    "stomach",
+    "tummy"
+   ],
+   "rivals": [
+    "small intestine",
+    "esophagus",
+    "bladder"
+   ],
+   "meaning": "Which organ is a muscular bag for food?",
+   "statements": [
+    "Which organ is a muscular bag for food?",
+    "Which organ mixes food with acid?",
+    "Which organ sends partly digested food to the small intestine?"
+   ],
+   "teach": [
+    [
+     "Which organ is a muscular bag for food?",
+     "Food goes into a muscular bag in your body. What is it?",
+     "Name the muscular bag that holds food."
+    ],
+    [
+     "Which organ mixes food with acid?",
+     "Food gets mixed with acid in which organ?",
+     "Name the organ that mixes food with acid."
+    ],
+    [
+     "Which organ sends partly digested food to the small intestine?",
+     "Partly digested food moves from which organ to the small intestine?",
+     "Name the organ that passes partly digested food to the small intestine."
+    ]
+   ],
+   "lessons": [
+    [
+     "After a big dinner, Mia feels full in her belly. Which organ is holding her food and mixing it?",
+     "The bag-like organ that holds food and churns it with acid is called what?",
+     "What organ holds and mixes food after you swallow it?"
+    ],
+    [
+     "Your belly growls when you are hungry. Which organ is making that noise?",
+     "Which organ growls when it is empty?",
+     "What do we call the organ where food goes right after the esophagus?"
+    ],
+    [
+     "Strong acid inside a J-shaped organ breaks food into a soupy mix. What is that organ called?",
+     "A J-shaped organ uses acid to turn food into a soupy mix. What is it called?",
+     "What organ uses acid to start breaking down food?"
+    ],
+    [
+     "The esophagus is the tube food goes down. The bag-like organ at the bottom that churns food is called what?",
+     "Not the long tube where food soaks into the blood, but the bag that churns food with acid. What is it called?",
+     "The bladder holds urine. The organ that holds food is called what?"
+    ]
+   ],
+   "practice": [
+    "Which organ in your belly holds a meal for a few hours?",
+    "What organ growls when you are hungry?"
+   ],
+   "sealed": [
+    [
+     "What organ churns your food with acid?",
+     "Which bag of muscle holds the food you eat?"
+    ],
+    [
+     "Name the organ that fills up after a big meal.",
+     "What organ sends mashed food on to the small intestine?"
+    ],
+    [
+     "Which organ uses acid on food?",
+     "Where does food land after the food pipe?"
+    ],
+    [
+     "What muscular organ mixes your lunch?",
+     "Name the organ just before the small intestine."
+    ],
+    [
+     "What organ holds acid to break down food?",
+     "Which organ feels full after you eat?"
+    ],
+    [
+     "Name the organ that mixes food and acid.",
+     "What sends food to the small intestine after mixing it?"
+    ],
+    [
+     "What stretchy food bag is in your belly?",
+     "Which organ squeezes food into mush?"
+    ],
+    [
+     "What organ does food enter after you swallow?",
+     "Acid in which organ helps break down food?"
+    ],
+    [
+     "Which organ is a bag of muscle for food?",
+     "Partly digested food leaves which organ?"
+    ]
+   ]
+  },
+  {
+   "id": "esophagus",
+   "term": "esophagus",
+   "forms": [
+    "esophagus",
+    "oesophagus",
+    "food pipe",
+    "gullet",
+    "food tube"
+   ],
+   "rivals": [
+    "stomach",
+    "small intestine",
+    "lungs"
+   ],
+   "meaning": "What is the pipe that food goes down?",
+   "statements": [
+    "What is the pipe that food goes down?",
+    "What carries swallowed food to the stomach?",
+    "In which tube do muscles in the walls push food along?"
+   ],
+   "teach": [
+    [
+     "What is the pipe that food goes down?",
+     "Which body tube is the pipe for food?",
+     "Name the pipe that food travels down."
+    ],
+    [
+     "What carries swallowed food to the stomach?",
+     "Swallowed food reaches the stomach through which tube?",
+     "Name the tube that carries swallowed food to the stomach."
+    ],
+    [
+     "In which tube do muscles in the walls push food along?",
+     "Muscles in its walls push food down. What is this tube?",
+     "Name the tube whose wall muscles push food along."
+    ]
+   ],
+   "lessons": [
+    [
+     "When you swallow a bite of apple, it slides down a tube from your throat to your belly. What is this tube called?",
+     "The tube that carries swallowed food from the throat to the stomach is called what?",
+     "What is the tube that connects the throat to the stomach?"
+    ],
+    [
+     "Muscles squeeze food down a tube in your chest, even if you are upside down. What tube is it?",
+     "Which tube uses squeezing muscles to push food down to the stomach?",
+     "What do we call the swallowing tube?"
+    ],
+    [
+     "A burning feeling in the chest, called heartburn, happens when stomach acid comes back up into this tube. What tube is it?",
+     "Heartburn happens when acid comes up into which tube?",
+     "What tube lies behind the windpipe and carries food down?"
+    ],
+    [
+     "The windpipe carries air to the lungs. The tube that carries food to the stomach is called what?",
+     "The stomach churns food. The tube that brings food to it is called what?",
+     "Not the air tube, but the swallowing tube from the throat to the belly. What is it called?"
+    ]
+   ],
+   "practice": [
+    "What tube goes from your throat to your stomach?",
+    "What does food slide down after you swallow?"
+   ],
+   "sealed": [
+    [
+     "Which tube takes food from the mouth to the stomach?",
+     "Muscles squeeze food down which tube?"
+    ],
+    [
+     "Name the tube between throat and stomach.",
+     "Where does a bite of food go right after you swallow?"
+    ],
+    [
+     "What tube links your throat to your stomach?",
+     "Which tube has muscles that push food down?"
+    ],
+    [
+     "What carries a swallowed bite to the stomach?",
+     "Name the pipe for food in your chest."
+    ],
+    [
+     "Which tube moves food down even if you hang upside down?",
+     "What is the long tube for swallowed food?"
+    ],
+    [
+     "What pushes food along with muscles in its walls?",
+     "Name the tube that leads to the stomach."
+    ],
+    [
+     "Swallowed food travels through what tube?",
+     "Which pipe in the body carries food, not air?"
+    ],
+    [
+     "What tube does food pass through before the stomach?",
+     "Wall muscles of which tube move food along?"
+    ],
+    [
+     "What tube is behind your windpipe and carries food?",
+     "Which tube squeezes swallowed food toward the stomach?"
+    ]
+   ]
+  },
+  {
+   "id": "small_intestine",
+   "term": "small intestine",
+   "forms": [
+    "small intestine",
+    "small intestines",
+    "small bowel",
+    "intestine",
+    "intestines"
+   ],
+   "rivals": [
+    "stomach",
+    "esophagus",
+    "pancreas"
+   ],
+   "meaning": "What long narrow tube is part of digestion?",
+   "statements": [
+    "What long narrow tube is part of digestion?",
+    "Through whose walls do most nutrients enter the body?",
+    "Which part comes after the stomach?"
+   ],
+   "teach": [
+    [
+     "What long narrow tube is part of digestion?",
+     "Which part of digestion is a long, narrow tube?",
+     "Name the long, narrow digestive tube."
+    ],
+    [
+     "Through whose walls do most nutrients enter the body?",
+     "Most nutrients pass into the body through the walls of which tube?",
+     "Name the tube where most nutrients enter the body."
+    ],
+    [
+     "Which part comes after the stomach?",
+     "After the stomach, food goes into which part?",
+     "Name the part of digestion that comes after the stomach."
+    ]
+   ],
+   "lessons": [
+    [
+     "After the stomach, food goes into a long, coiled tube where most nutrients soak into the blood. What is it called?",
+     "The long coiled tube where most nutrients from food go into the blood is called what?",
+     "Where does most digestion and absorption of food happen?"
+    ],
+    [
+     "If you stretched it out, this curled-up tube in your belly would be about 20 feet long, longer than a car. What is it?",
+     "Which curled-up tube in the belly is about 20 feet long?",
+     "What is the longest part of the digestive tract called?"
+    ],
+    [
+     "Tiny finger-like bumps called villi line this tube and soak up food nutrients. What is the tube called?",
+     "Villi that soak up nutrients line which tube?",
+     "What part of the gut has villi for taking in nutrients?"
+    ],
+    [
+     "The stomach churns food with acid. The long tube after it, where nutrients soak into the blood, is called what?",
+     "The colon is wide and short. The narrow, long tube that absorbs most nutrients is called what?",
+     "Not the bag that holds food, but the long tube that absorbs it. What is it called?"
+    ]
+   ],
+   "practice": [
+    "Where does most food get soaked up into the body?",
+    "What long, coiled tube follows the stomach?"
+   ],
+   "sealed": [
+    [
+     "What long tube takes nutrients out of food?",
+     "Which part does food enter after the stomach?"
+    ],
+    [
+     "Name the narrow tube where nutrients are absorbed.",
+     "What tube comes next after the stomach?"
+    ],
+    [
+     "Which long tube is coiled up in your belly?",
+     "Most nutrients get into your blood from which tube?"
+    ],
+    [
+     "What follows the stomach in digestion?",
+     "Which narrow tube soaks up nutrients?"
+    ],
+    [
+     "Name the long tube that comes after the stomach.",
+     "Through which tube's walls do nutrients pass?"
+    ],
+    [
+     "Where does partly digested food go when it leaves the stomach?",
+     "What long, thin tube absorbs most nutrients?"
+    ],
+    [
+     "Which tube is long and narrow and follows the stomach?",
+     "Vitamins from food enter the body through which tube?"
+    ],
+    [
+     "What tube takes in most of the good stuff from food?",
+     "Name the part right after the stomach."
+    ],
+    [
+     "Which long, skinny tube digests and absorbs food?",
+     "Nutrients pass through the walls of what tube?"
+    ]
+   ]
+  },
+  {
+   "id": "pancreas",
+   "term": "pancreas",
+   "forms": [
+    "pancreas"
+   ],
+   "rivals": [
+    "stomach",
+    "kidneys",
+    "small intestine"
+   ],
+   "meaning": "Which organ makes insulin?",
+   "statements": [
+    "Which organ makes insulin?",
+    "Which organ sits behind the stomach?",
+    "Which organ also makes juices that help digest food?"
+   ],
+   "teach": [
+    [
+     "Which organ makes insulin?",
+     "Insulin is made by which organ?",
+     "Name the organ that makes insulin."
+    ],
+    [
+     "Which organ sits behind the stomach?",
+     "Behind the stomach there is an organ. What is it?",
+     "Name the organ that sits behind the stomach."
+    ],
+    [
+     "Which organ also makes juices that help digest food?",
+     "Juices that help digest food come from which organ, besides insulin?",
+     "Name the organ that makes digestive juices and insulin."
+    ]
+   ],
+   "lessons": [
+    [
+     "An organ tucked behind the stomach makes insulin, which helps your body use sugar. What organ is it?",
+     "Which organ behind the stomach makes insulin?",
+     "What organ makes insulin?"
+    ],
+    [
+     "Some kids with diabetes need insulin shots because one organ does not make enough insulin. Which organ is it?",
+     "In type 1 diabetes, which organ stops making insulin?",
+     "What organ controls blood sugar by making insulin?"
+    ],
+    [
+     "This organ sends digestive juices into the small intestine to break down fats, proteins and sugars. What is it?",
+     "Which organ makes juices that help break down food in the small intestine?",
+     "What gland makes both insulin and digestive juices?"
+    ],
+    [
+     "The stomach makes acid. The organ behind it that makes insulin is called what?",
+     "The kidneys clean blood. The organ that makes insulin for blood sugar is called what?",
+     "Not the organ that holds food, but the one behind it that makes insulin. What is it called?"
+    ]
+   ],
+   "practice": [
+    "What organ makes insulin to control sugar in the blood?",
+    "What organ tucked behind the stomach helps digest food?"
+   ],
+   "sealed": [
+    [
+     "What organ makes the insulin your body needs?",
+     "Which organ hides behind the stomach?"
+    ],
+    [
+     "Name the organ that makes insulin and digestive juices.",
+     "What organ is found behind your stomach?"
+    ],
+    [
+     "Which organ helps control blood sugar with insulin?",
+     "Digestive juices come from which organ behind the stomach?"
+    ],
+    [
+     "What makes insulin in the body?",
+     "Name the organ behind the stomach."
+    ],
+    [
+     "Which organ is linked to diabetes when it does not make enough insulin?",
+     "What organ sends juices to help break down food?"
+    ],
+    [
+     "Insulin comes from what organ?",
+     "Which organ makes both insulin and food juices?"
+    ],
+    [
+     "What organ lies behind the stomach and makes insulin?",
+     "Which organ squirts juices to help digest a meal?"
+    ],
+    [
+     "Name the insulin-making organ.",
+     "What organ sits just behind the stomach?"
+    ],
+    [
+     "Which organ makes juices for digestion?",
+     "What organ do people with diabetes often learn about?"
+    ]
+   ]
+  },
+  {
+   "id": "artery",
+   "term": "artery",
+   "forms": [
+    "artery",
+    "arteries"
+   ],
+   "rivals": [
+    "vein",
+    "capillary",
+    "heart"
+   ],
+   "meaning": "Which blood vessel carries blood away from the heart?",
+   "statements": [
+    "Which blood vessel carries blood away from the heart?",
+    "Which kind of blood vessel leaves the heart full of blood?",
+    "The aorta is the largest of which blood vessels?"
+   ],
+   "teach": [
+    [
+     "Which blood vessel carries blood away from the heart?",
+     "Blood leaves the heart through which kind of vessel?",
+     "Name the vessel that carries blood away from the heart."
+    ],
+    [
+     "Which kind of blood vessel leaves the heart full of blood?",
+     "A blood vessel that leads away from the heart is what kind?",
+     "Name the kind of blood vessel that heads away from the heart."
+    ],
+    [
+     "The aorta is the largest of which blood vessels?",
+     "Which kind of blood vessel is the aorta?",
+     "Name the kind of vessel whose largest one is the aorta."
+    ]
+   ],
+   "lessons": [
+    [
+     "The heart pushes blood out into thick, strong tubes that carry it away from the heart to the body. What are these tubes called?",
+     "Blood vessels that carry blood away from the heart are called what?",
+     "What blood vessels carry blood away from the heart?"
+    ],
+    [
+     "The pulse you feel at your wrist is blood surging through a vessel coming from the heart. What kind of vessel is it?",
+     "When you feel your pulse, you feel blood moving in what kind of vessel?",
+     "What do we call the thick-walled blood vessels with a pulse?"
+    ],
+    [
+     "The biggest of these vessels, the aorta, carries blood straight out of the heart. What kind of vessel is the aorta?",
+     "The aorta is the largest of which type of blood vessel?",
+     "What type of blood vessel is under high pressure because it comes straight from the heart?"
+    ],
+    [
+     "Veins bring blood back to the heart. The vessels that carry blood away from the heart are called what?",
+     "Capillaries are tiny. The thick vessels that carry blood out from the heart are called what?",
+     "Not the vessels going back to the heart, but the ones going away from it. What are they called?"
+    ]
+   ],
+   "practice": [
+    "What blood vessel takes blood from the heart to the body?",
+    "The aorta is the biggest one of these. What are they?"
+   ],
+   "sealed": [
+    [
+     "What vessel carries blood out of the heart?",
+     "What type of vessel is the giant aorta?"
+    ],
+    [
+     "Name the blood vessel that leads away from the heart.",
+     "The biggest of these vessels is the aorta. What are they?"
+    ],
+    [
+     "Fresh blood leaves the heart in which vessels?",
+     "What kind of vessel is the largest one, the aorta?"
+    ],
+    [
+     "What vessels carry blood away from your heart?",
+     "Name the vessel type that includes the aorta."
+    ],
+    [
+     "Which blood vessels move blood away from the heart?",
+     "The aorta is the largest what?"
+    ],
+    [
+     "What tube carries blood from the heart outward?",
+     "Which vessel's biggest example is the aorta?"
+    ],
+    [
+     "Name a vessel that brings blood away from the heart.",
+     "The aorta belongs to which group of vessels?"
+    ],
+    [
+     "Which vessels carry blood away from the heart to your toes?",
+     "Name the group of vessels led by the aorta."
+    ],
+    [
+     "What vessel do you feel your pulse in?",
+     "Blood pumped from the heart enters which vessels?"
+    ]
+   ]
+  },
+  {
+   "id": "vein",
+   "term": "vein",
+   "forms": [
+    "vein",
+    "veins"
+   ],
+   "rivals": [
+    "artery",
+    "capillary",
+    "heart"
+   ],
+   "meaning": "Which blood vessel carries blood toward the heart?",
+   "statements": [
+    "Which blood vessel carries blood toward the heart?",
+    "Which type of blood vessel brings blood home to the heart?",
+    "Which blood vessels in the legs often have small valves?"
+   ],
+   "teach": [
+    [
+     "Which blood vessel carries blood toward the heart?",
+     "Blood goes back to the heart through which kind of vessel?",
+     "Name the vessel that carries blood toward the heart."
+    ],
+    [
+     "Which type of blood vessel brings blood home to the heart?",
+     "A blood vessel that heads toward the heart is what type?",
+     "Name the type of blood vessel that returns blood to the heart."
+    ],
+    [
+     "Which blood vessels in the legs often have small valves?",
+     "Small valves are found in many of these leg vessels. What are they?",
+     "Name the leg vessels that often have small valves."
+    ]
+   ],
+   "lessons": [
+    [
+     "Look at the inside of your wrist and you may see thin bluish lines. These vessels carry blood back to the heart. What are they?",
+     "The bluish vessels you can see under the skin of your wrist are called what?",
+     "What blood vessels carry blood back to the heart?"
+    ],
+    [
+     "When the nurse takes blood from Dad's arm, she puts the needle into a vessel that leads back to the heart. What kind of vessel is it?",
+     "Blood for a blood test is usually taken from what kind of vessel in the arm?",
+     "What do we call blood vessels that have valves to keep blood flowing toward the heart?"
+    ],
+    [
+     "Little valves inside these vessels stop blood from flowing backward on its way to the heart. What are these vessels?",
+     "Which blood vessels have little valves to help blood return to the heart?",
+     "What are the vessels that return blood from the body to the heart called?"
+    ],
+    [
+     "Arteries carry blood away from the heart. The vessels that bring blood back to the heart are called what?",
+     "Not the vessels with a strong pulse, but the ones returning blood to the heart. What are they called?",
+     "Capillaries are the tiniest vessels. The vessels that carry blood back to the heart are called what?"
+    ]
+   ],
+   "practice": [
+    "What blood vessel brings blood back to the heart?",
+    "What blue-looking lines under your skin carry blood back?"
+   ],
+   "sealed": [
+    [
+     "Which vessels return blood to the heart?",
+     "Many leg vessels with small valves are what?"
+    ],
+    [
+     "Name the vessel that takes blood back to the heart.",
+     "Which vessels have little valves in the legs?"
+    ],
+    [
+     "What vessel carries blood on its way back to the heart?",
+     "Valves in the legs are inside which vessels?"
+    ],
+    [
+     "Which blood vessel heads toward the heart?",
+     "What vessels in your legs have tiny valves?"
+    ],
+    [
+     "What blood vessels lead back to the heart?",
+     "Name the vessels that use valves to keep blood moving up the legs."
+    ],
+    [
+     "Blood returns to the heart through what vessels?",
+     "What kind of vessel do you see as blue lines on your wrist?"
+    ],
+    [
+     "Name the vessel type carrying blood into the heart.",
+     "Small valves help which vessels in the legs?"
+    ],
+    [
+     "What vessel brings used blood back to the heart?",
+     "Which vessels does a nurse take blood from?"
+    ],
+    [
+     "What type of vessel moves blood toward the heart?",
+     "In the legs, which vessels have valves?"
+    ]
+   ]
+  },
+  {
+   "id": "capillary",
+   "term": "capillary",
+   "forms": [
+    "capillary",
+    "capillaries"
+   ],
+   "rivals": [
+    "artery",
+    "vein",
+    "platelet"
+   ],
+   "meaning": "What is a very tiny blood vessel called?",
+   "statements": [
+    "What is a very tiny blood vessel called?",
+    "Which vessels have thin walls that let oxygen pass into tissue?",
+    "Which tiny vessels link small arteries and veins?"
+   ],
+   "teach": [
+    [
+     "What is a very tiny blood vessel called?",
+     "The tiniest blood vessels are called what?",
+     "Name the very tiny blood vessels."
+    ],
+    [
+     "Which vessels have thin walls that let oxygen pass into tissue?",
+     "Oxygen passes through thin walls of which tiny vessels?",
+     "Name the tiny vessels whose thin walls let oxygen into tissue."
+    ],
+    [
+     "Which tiny vessels link small arteries and veins?",
+     "Small arteries and veins are joined by which vessels?",
+     "Name the vessels that connect small arteries to veins."
+    ]
+   ],
+   "lessons": [
+    [
+     "The tiniest blood vessels, thinner than a hair, let oxygen pass from the blood into your cells. What are they called?",
+     "Blood vessels thinner than a hair, where oxygen passes into cells, are called what?",
+     "What are the smallest blood vessels called?"
+    ],
+    [
+     "When Ana blushes, tiny blood vessels near the skin of her cheeks fill with more blood. What are they called?",
+     "Tiny vessels near the skin that make cheeks look red when you blush are called what?",
+     "What do we call the tiny vessels that connect arteries and veins?"
+    ],
+    [
+     "Red blood cells squeeze through these vessels one at a time because they are so narrow. What are the vessels called?",
+     "Vessels so narrow that red blood cells go through one at a time are called what?",
+     "What blood vessels have walls only one cell thick?"
+    ],
+    [
+     "Arteries are big and carry blood away from the heart. The tiniest vessels, where oxygen goes into cells, are called what?",
+     "Veins carry blood back to the heart. The tiny vessels that link arteries and veins are called what?",
+     "Not the big vessels, but the very tiniest ones. What are they called?"
+    ]
+   ],
+   "practice": [
+    "What are the smallest blood vessels in the body?",
+    "What tiny tubes pass oxygen from blood into the body?"
+   ],
+   "sealed": [
+    [
+     "What tiny vessels connect arteries and veins?",
+     "Which vessels are so small they are hard to see?"
+    ],
+    [
+     "Name the smallest kind of blood vessel.",
+     "Oxygen leaves the blood through which thin vessels?"
+    ],
+    [
+     "Which tiny vessels join small arteries to veins?",
+     "What blood vessels have very thin walls?"
+    ],
+    [
+     "What are the tiniest tubes that carry blood?",
+     "Which vessels pass oxygen to nearby tissue?"
+    ],
+    [
+     "Between small arteries and veins are which tiny vessels?",
+     "Name the very small vessels with thin walls."
+    ],
+    [
+     "What tiny blood vessels feed oxygen to tissue?",
+     "Which blood vessels are thinner than a hair?"
+    ],
+    [
+     "Name the vessels that link arteries and veins.",
+     "What tiny vessels let oxygen out through their walls?"
+    ],
+    [
+     "Which super tiny vessels sit between arteries and veins?",
+     "Thin walls on which vessels let oxygen through?"
+    ],
+    [
+     "What tiny vessels bring oxygen right to the tissue?",
+     "Name the tiny vessels that join arteries with veins."
+    ]
+   ]
+  },
+  {
+   "id": "red_blood_cell",
+   "term": "red blood cell",
+   "forms": [
+    "red blood cell",
+    "red blood cells",
+    "red cell",
+    "red cells",
+    "erythrocyte",
+    "RBC"
+   ],
+   "rivals": [
+    "platelet",
+    "white blood cell",
+    "capillary"
+   ],
+   "meaning": "Which blood cell carries oxygen?",
+   "statements": [
+    "Which blood cell carries oxygen?",
+    "Which blood cell contains hemoglobin?",
+    "Which blood cell is shaped like a disk with a thin middle?"
+   ],
+   "teach": [
+    [
+     "Which blood cell carries oxygen?",
+     "Oxygen is carried by which kind of blood cell?",
+     "Name the blood cell that carries oxygen."
+    ],
+    [
+     "Which blood cell contains hemoglobin?",
+     "Hemoglobin is a protein found in which blood cell?",
+     "Name the blood cell that holds the protein hemoglobin."
+    ],
+    [
+     "Which blood cell is shaped like a disk with a thin middle?",
+     "A blood cell looks like a disk, thin in the middle. What is it?",
+     "Name the disk-shaped blood cell with a thin middle."
+    ]
+   ],
+   "lessons": [
+    [
+     "Blood looks red because it is full of tiny disk-shaped cells that carry oxygen. What are these cells called?",
+     "Disk-shaped blood cells that carry oxygen and make blood look red are called what?",
+     "What blood cells carry oxygen around the body?"
+    ],
+    [
+     "These cells pick up oxygen in the lungs and drop it off at your toes and fingers. What are they called?",
+     "Which blood cells pick up oxygen in the lungs and carry it to the body?",
+     "What do we call the blood cells that contain hemoglobin?"
+    ],
+    [
+     "The doctor says Grandma is tired because her blood is low on the oxygen-carrying cells, a problem called anemia. Which cells are low?",
+     "In anemia, which oxygen-carrying blood cells are low?",
+     "What are the most common cells in the blood?"
+    ],
+    [
+     "Platelets help blood clot. The disk-shaped cells that carry oxygen are called what?",
+     "White blood cells fight germs. The cells that carry oxygen are called what?",
+     "Not the germ fighters and not the clotting pieces, but the oxygen carriers. What are they called?"
+    ]
+   ],
+   "practice": [
+    "What blood cell takes oxygen from the lungs to the body?",
+    "What cell gives blood its red color?"
+   ],
+   "sealed": [
+    [
+     "What cell in blood carries oxygen around?",
+     "Which cell holds hemoglobin?"
+    ],
+    [
+     "Name the blood cell shaped like a dented disk.",
+     "What blood cell brings oxygen to your muscles?"
+    ],
+    [
+     "Hemoglobin is inside which cells?",
+     "Which blood cell is thin in the middle?"
+    ],
+    [
+     "What cells pick up oxygen in the lungs?",
+     "Name the cell that is filled with hemoglobin."
+    ],
+    [
+     "Which cells make blood look red?",
+     "What blood cell looks like a disk?"
+    ],
+    [
+     "What cell uses hemoglobin to hold oxygen?",
+     "Name the blood cell that delivers oxygen."
+    ],
+    [
+     "Which disk-shaped cell is in blood?",
+     "Oxygen rides on which blood cells?"
+    ],
+    [
+     "What blood cell has a protein called hemoglobin?",
+     "Which cell is flat with a thin center?"
+    ],
+    [
+     "Name the oxygen-carrying cell in blood.",
+     "Most cells in blood are which kind?"
+    ]
+   ]
+  },
+  {
+   "id": "platelet",
+   "term": "platelet",
+   "forms": [
+    "platelet",
+    "platelets",
+    "thrombocyte"
+   ],
+   "rivals": [
+    "red blood cell",
+    "capillary",
+    "white blood cell"
+   ],
+   "meaning": "What tiny cell fragment is found in blood?",
+   "statements": [
+    "What tiny cell fragment is found in blood?",
+    "What helps blood form clots?",
+    "Which tiny pieces can gather at a cut?"
+   ],
+   "teach": [
+    [
+     "What tiny cell fragment is found in blood?",
+     "Blood has tiny pieces of cells. What are they called?",
+     "Name the tiny cell fragment in blood."
+    ],
+    [
+     "What helps blood form clots?",
+     "Blood clots form with help from which tiny pieces?",
+     "Name the blood pieces that help make clots."
+    ],
+    [
+     "Which tiny pieces can gather at a cut?",
+     "At a cut, many tiny blood pieces gather. What are they?",
+     "Name the tiny blood pieces that collect at a cut."
+    ]
+   ],
+   "lessons": [
+    [
+     "Leo cuts his finger. Tiny pieces in his blood stick together to plug the cut and stop the bleeding. What are they called?",
+     "Tiny blood pieces that clump together to stop bleeding are called what?",
+     "What part of the blood helps it clot?"
+    ],
+    [
+     "A scab forms on Mia's scraped knee. Tiny blood pieces helped start the clot. What are those pieces called?",
+     "Which tiny pieces in the blood help form a scab?",
+     "What do we call the tiny cell pieces that help form clots?"
+    ],
+    [
+     "These are not whole cells but tiny pieces of cells, and they rush to any cut to seal it. What are they?",
+     "Tiny pieces of cells in the blood that seal cuts are called what?",
+     "What are the small cell fragments in blood that stop bleeding?"
+    ],
+    [
+     "Red blood cells carry oxygen. The tiny blood pieces that help stop bleeding are called what?",
+     "Not the oxygen carriers, but the clotting pieces. What are they called?",
+     "White blood cells fight germs. The blood pieces that plug a cut are called what?"
+    ]
+   ],
+   "practice": [
+    "What tiny pieces in blood help stop bleeding?",
+    "What helps make a scab when you scrape your knee?"
+   ],
+   "sealed": [
+    [
+     "What bits in blood help a cut stop bleeding?",
+     "Which cell fragments help form clots?"
+    ],
+    [
+     "Name the tiny pieces that rush to a cut.",
+     "What part of blood helps clotting?"
+    ],
+    [
+     "Which tiny bits of cells float in blood?",
+     "What gathers at a cut to plug it?"
+    ],
+    [
+     "What blood fragments make blood clot?",
+     "Name the bits that pile up at a wound."
+    ],
+    [
+     "Which tiny pieces in blood stick together at a cut?",
+     "What helps blood thicken into a clot?"
+    ],
+    [
+     "What are the small cell pieces in blood?",
+     "Which blood pieces stop a nosebleed?"
+    ],
+    [
+     "Name the clot-making pieces in blood.",
+     "What tiny fragments come to a scrape?"
+    ],
+    [
+     "What helps seal a cut by forming a clot?",
+     "Which bits of cells are found in blood?"
+    ],
+    [
+     "Which tiny blood parts help scabs form?",
+     "Many of what pieces gather where skin is cut?"
+    ]
+   ]
+  },
+  {
+   "id": "tendon",
+   "term": "tendon",
+   "forms": [
+    "tendon",
+    "tendons"
+   ],
+   "rivals": [
+    "ligament",
+    "muscle",
+    "cartilage"
+   ],
+   "meaning": "What joins a muscle to a bone?",
+   "statements": [
+    "What joins a muscle to a bone?",
+    "Which tough tissue links muscle and bone?",
+    "What pulls a bone when a muscle tightens?"
+   ],
+   "teach": [
+    [
+     "What joins a muscle to a bone?",
+     "A muscle is attached to a bone by what?",
+     "Name the part that joins a muscle to a bone."
+    ],
+    [
+     "Which tough tissue links muscle and bone?",
+     "This part is made of tough tissue and holds muscle to bone. What is it?",
+     "Name the tough tissue band between muscle and bone."
+    ],
+    [
+     "What pulls a bone when a muscle tightens?",
+     "When a muscle tightens, a bone is pulled by what?",
+     "Name the part that pulls a bone as a muscle tightens."
+    ]
+   ],
+   "lessons": [
+    [
+     "A strong band at the back of your heel connects your calf muscle to your heel bone. What is this kind of tissue called?",
+     "Tough tissue that connects a muscle to a bone is called a what?",
+     "Which strong cord joins a muscle onto a bone?"
+    ],
+    [
+     "When you wiggle your fingers, you can see cords moving on the back of your hand that link muscles to finger bones. What are they called?",
+     "Cords on the back of your hand that link muscles to finger bones are called what?",
+     "What do we call the tough bands that let muscles pull on bones?"
+    ],
+    [
+     "A runner hurt the Achilles, the band that joins the calf muscle to the heel bone. What kind of tissue is it?",
+     "The Achilles joins the calf muscle to the heel bone. What kind of body part is it?",
+     "What tough band of tissue attaches a muscle to a bone?"
+    ],
+    [
+     "A ligament joins bone to bone. A tough band that joins muscle to bone is called a what?",
+     "Not the tissue between two bones, but the one between muscle and bone. What is it called?",
+     "The spinal cord carries nerve messages. The tough band joining a muscle to a bone is called a what?"
+    ]
+   ],
+   "practice": [
+    "What tough cord connects your calf muscle to your heel bone?",
+    "What ties muscles to bones?"
+   ],
+   "sealed": [
+    [
+     "What connects muscles to bones?",
+     "Which tough band pulls a bone when a muscle squeezes?"
+    ],
+    [
+     "Name the tough cord between a muscle and a bone.",
+     "What part tugs your bone when your muscle tightens?"
+    ],
+    [
+     "Muscles hook onto bones with what?",
+     "Which tough tissue attaches a muscle?"
+    ],
+    [
+     "What strong band links a muscle to a bone?",
+     "When your arm muscle tightens, what pulls the bone?"
+    ],
+    [
+     "Name the tough tissue that joins muscle and bone.",
+     "What makes a bone move when a muscle pulls?"
+    ],
+    [
+     "The Achilles is the biggest one in the body. What is it?",
+     "What tough strap holds muscle onto bone?"
+    ],
+    [
+     "Which tissue ties a muscle to a bone?",
+     "What carries a muscle's pull to a bone?"
+    ],
+    [
+     "What tough tissue is found where a muscle meets a bone?",
+     "A muscle tightens and a bone moves. What passes on the pull?"
+    ],
+    [
+     "Name the strong cord that pulls a bone.",
+     "What tough tissue connects a muscle with a bone?"
+    ]
+   ]
+  }
+ ]
+}

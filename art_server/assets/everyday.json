@@ -1,0 +1,640 @@
+[
+{
+"q": "What color is the sky on a clear day?",
+"a": [
+"blue"
+]
+},
+{
+"q": "What do bees make?",
+"a": [
+"honey"
+]
+},
+{
+"q": "What animal says moo?",
+"a": [
+"cow"
+]
+},
+{
+"q": "What do you call a baby cat?",
+"a": [
+"kitten"
+]
+},
+{
+"q": "What is frozen water called?",
+"a": [
+"ice"
+]
+},
+{
+"q": "Which star gives Earth light in the day?",
+"a": [
+"sun"
+]
+},
+{
+"q": "What do we breathe in to live?",
+"a": [
+"air",
+"oxygen"
+]
+},
+{
+"q": "What color is grass?",
+"a": [
+"green"
+]
+},
+{
+"q": "How many legs does a spider have?",
+"a": [
+"8",
+"eight"
+]
+},
+{
+"q": "What do cows give us to drink?",
+"a": [
+"milk"
+]
+},
+{
+"q": "What is the opposite of hot?",
+"a": [
+"cold"
+]
+},
+{
+"q": "What do you use to cut paper?",
+"a": [
+"scissors"
+]
+},
+{
+"q": "What season comes after winter?",
+"a": [
+"spring"
+]
+},
+{
+"q": "Which animal has a long trunk?",
+"a": [
+"elephant"
+]
+},
+{
+"q": "What do fish live in?",
+"a": [
+"water"
+]
+},
+{
+"q": "What shape has three sides?",
+"a": [
+"triangle"
+]
+},
+{
+"q": "What do you call a baby dog?",
+"a": [
+"puppy"
+]
+},
+{
+"q": "What fruit is yellow and curved?",
+"a": [
+"banana"
+]
+},
+{
+"q": "What do plants need from the sun?",
+"a": [
+"light",
+"sunlight"
+]
+},
+{
+"q": "What do you wear on your feet?",
+"a": [
+"shoes",
+"socks",
+"sneakers"
+]
+},
+{
+"q": "Which bird cannot fly and lives in the cold south?",
+"a": [
+"penguin"
+]
+},
+{
+"q": "What day comes after Monday?",
+"a": [
+"tuesday"
+]
+},
+{
+"q": "What do you call the meal in the morning?",
+"a": [
+"breakfast"
+]
+},
+{
+"q": "What falls from clouds when it rains?",
+"a": [
+"rain",
+"raindrops",
+"water"
+]
+},
+{
+"q": "What is the color of a ripe tomato?",
+"a": [
+"red"
+]
+},
+{
+"q": "What animal is known for hopping and has a pouch?",
+"a": [
+"kangaroo"
+]
+},
+{
+"q": "What do you use to brush your teeth?",
+"a": [
+"toothbrush"
+]
+},
+{
+"q": "What is the biggest ocean?",
+"a": [
+"pacific"
+]
+},
+{
+"q": "What do we call a house for a dog?",
+"a": [
+"doghouse",
+"kennel"
+]
+},
+{
+"q": "What gas do plants take in?",
+"a": [
+"carbon dioxide"
+]
+},
+{
+"q": "What is the opposite of up?",
+"a": [
+"down"
+]
+},
+{
+"q": "Which planet do we live on?",
+"a": [
+"earth"
+]
+},
+{
+"q": "What sound does a dog make?",
+"a": [
+"woof",
+"bark"
+]
+},
+{
+"q": "What do you call a young sheep?",
+"a": [
+"lamb"
+]
+},
+{
+"q": "What tool do you use to write on paper?",
+"a": [
+"pen",
+"pencil"
+]
+},
+{
+"q": "What do bakers make from flour?",
+"a": [
+"bread"
+]
+},
+{
+"q": "What is the color of snow?",
+"a": [
+"white"
+]
+},
+{
+"q": "What do you call the person who teaches a class?",
+"a": [
+"teacher"
+]
+},
+{
+"q": "What do we use to see?",
+"a": [
+"eyes"
+]
+},
+{
+"q": "What do we use to hear?",
+"a": [
+"ears"
+]
+},
+{
+"q": "What do you call a baby cow?",
+"a": [
+"calf"
+]
+},
+{
+"q": "Which animal is called the king of the jungle?",
+"a": [
+"lion"
+]
+},
+{
+"q": "What is the main color of a stop sign?",
+"a": [
+"red"
+]
+},
+{
+"q": "What do caterpillars turn into?",
+"a": [
+"butterfly",
+"butterflies",
+"moth"
+]
+},
+{
+"q": "What month comes after June?",
+"a": [
+"july"
+]
+},
+{
+"q": "What do you sleep on at night?",
+"a": [
+"bed"
+]
+},
+{
+"q": "What is the opposite of big?",
+"a": [
+"small",
+"little"
+]
+},
+{
+"q": "What do you call a place with many books to borrow?",
+"a": [
+"library"
+]
+},
+{
+"q": "What animal has black and white stripes and looks like a horse?",
+"a": [
+"zebra"
+]
+},
+{
+"q": "Where do penguins mostly live, hot or cold places?",
+"a": [
+"cold"
+]
+},
+{
+"q": "What do you call water that falls as white flakes?",
+"a": [
+"snow"
+]
+},
+{
+"q": "What vegetable is orange and long?",
+"a": [
+"carrot"
+]
+},
+{
+"q": "What do you call the hard covering on a turtle?",
+"a": [
+"shell"
+]
+},
+{
+"q": "What is the number after nine?",
+"a": [
+"10",
+"ten"
+]
+},
+{
+"q": "What do birds lay?",
+"a": [
+"eggs",
+"egg"
+]
+},
+{
+"q": "What does a thermometer measure?",
+"a": [
+"temperature",
+"heat",
+"how hot"
+]
+},
+{
+"q": "What do you use an umbrella for?",
+"a": [
+"rain",
+"staying dry"
+]
+},
+{
+"q": "What is the opposite of day?",
+"a": [
+"night"
+]
+},
+{
+"q": "What animal gives us wool?",
+"a": [
+"sheep"
+]
+},
+{
+"q": "What do you call a doctor for teeth?",
+"a": [
+"dentist"
+]
+},
+{
+"q": "What do we call the season with falling leaves?",
+"a": [
+"fall",
+"autumn"
+]
+},
+{
+"q": "What insect makes a web?",
+"a": [
+"spider"
+]
+},
+{
+"q": "What do you drink when you are thirsty?",
+"a": [
+"water"
+]
+},
+{
+"q": "What is the largest animal in the sea?",
+"a": [
+"blue whale",
+"whale"
+]
+},
+{
+"q": "What do you call a group of stars that form a picture?",
+"a": [
+"constellation"
+]
+},
+{
+"q": "What color do you get by mixing blue and yellow?",
+"a": [
+"green"
+]
+},
+{
+"q": "What do you put on a letter before mailing it?",
+"a": [
+"stamp"
+]
+},
+{
+"q": "What metal is a gold ring made of?",
+"a": [
+"gold"
+]
+},
+{
+"q": "What do you call the top of a mountain?",
+"a": [
+"peak",
+"summit",
+"top"
+]
+},
+{
+"q": "What fruit is red and grows on trees, keeping the doctor away?",
+"a": [
+"apple"
+]
+},
+{
+"q": "What do we call the coldest season?",
+"a": [
+"winter"
+]
+},
+{
+"q": "What animal is known for being slow and carrying its house?",
+"a": [
+"snail",
+"turtle"
+]
+},
+{
+"q": "What is the name for a young frog?",
+"a": [
+"tadpole"
+]
+},
+{
+"q": "What do firefighters put out?",
+"a": [
+"fire",
+"fires"
+]
+},
+{
+"q": "What do you call frozen rain balls?",
+"a": [
+"hail"
+]
+},
+{
+"q": "What do chickens lay?",
+"a": [
+"eggs",
+"egg"
+]
+},
+{
+"q": "What organ pumps blood?",
+"a": [
+"heart"
+]
+},
+{
+"q": "What do you use to unlock a door?",
+"a": [
+"key"
+]
+},
+{
+"q": "What color is a ripe banana?",
+"a": [
+"yellow"
+]
+},
+{
+"q": "What is the opposite of open?",
+"a": [
+"closed",
+"shut"
+]
+},
+{
+"q": "What do you call a person who flies a plane?",
+"a": [
+"pilot"
+]
+},
+{
+"q": "What do you call a baby horse?",
+"a": [
+"foal"
+]
+},
+{
+"q": "What do you wear on your head in the sun?",
+"a": [
+"hat",
+"cap"
+]
+},
+{
+"q": "What animal barks?",
+"a": [
+"dog"
+]
+},
+{
+"q": "What do you call a book of words and their meanings?",
+"a": [
+"dictionary"
+]
+},
+{
+"q": "What tells you the time?",
+"a": [
+"clock",
+"watch"
+]
+},
+{
+"q": "What do you call a very large group of trees?",
+"a": [
+"forest"
+]
+},
+{
+"q": "What do you call the place where planes land?",
+"a": [
+"airport"
+]
+},
+{
+"q": "What do we call the white parts of a cloud made of?",
+"a": [
+"water",
+"droplets",
+"ice"
+]
+},
+{
+"q": "What does a farmer grow wheat in?",
+"a": [
+"field",
+"fields",
+"farm"
+]
+},
+{
+"q": "What do you call a baby duck?",
+"a": [
+"duckling"
+]
+},
+{
+"q": "What do squirrels like to eat?",
+"a": [
+"nuts",
+"acorns",
+"seeds"
+]
+},
+{
+"q": "Which body part helps you smell?",
+"a": [
+"nose"
+]
+},
+{
+"q": "What do you call the yellow part of an egg?",
+"a": [
+"yolk"
+]
+},
+{
+"q": "What do you call the place where you buy medicine?",
+"a": [
+"pharmacy",
+"drugstore",
+"chemist"
+]
+},
+{
+"q": "What sport uses a bat and a ball and bases?",
+"a": [
+"baseball"
+]
+},
+{
+"q": "What do you call a two-wheeled ride you pedal?",
+"a": [
+"bicycle",
+"bike"
+]
+},
+{
+"q": "What is the opposite of wet?",
+"a": [
+"dry"
+]
+},
+{
+"q": "What do you call a sleeping bear's winter rest?",
+"a": [
+"hibernation",
+"hibernate"
+]
+},
+{
+"q": "What do you use to eat soup?",
+"a": [
+"spoon"
+]
+}
+]
