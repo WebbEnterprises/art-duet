@@ -1,0 +1,1631 @@
+{
+ "title": "MMLU 32: Prehistory",
+ "level": "second grade",
+ "concepts": [
+  {
+   "id": "prehistory",
+   "term": "prehistory",
+   "forms": [
+    "prehistory",
+    "prehistoric times",
+    "prehistoric",
+    "prehistoric period"
+   ],
+   "rivals": [
+    "Stone Age",
+    "Paleolithic",
+    "history"
+   ],
+   "meaning": "What is the time before written records called?",
+   "statements": [
+    "What is the time before written records called?",
+    "Which time ended at different times in different places?",
+    "Tools help us learn about which early years?"
+   ],
+   "teach": [
+    [
+     "What is the time before written records called?",
+     "Which time came before written records?",
+     "Name the time before written records."
+    ],
+    [
+     "Which time ended at different times in different places?",
+     "What time had its end at different times in different places?",
+     "Name the time whose end came at different times in different places."
+    ],
+    [
+     "Tools help us learn about which early years?",
+     "What early time do tools help us learn about?",
+     "Name the early years that tools help us learn about."
+    ]
+   ],
+   "lessons": [
+    [
+     "What do we call the time before people wrote things down?",
+     "What is the long time before writing was invented?",
+     "What period of the human past came before written records?"
+    ],
+    [
+     "Cave people lived long before anyone wrote. What is that time called?",
+     "We learn about the time before writing by digging up old tools. What is that time called?",
+     "A class studies life before books or letters existed. What is that time called?"
+    ],
+    [
+     "History begins with writing. What comes before it?",
+     "The Stone Age is part of which long time before writing?",
+     "Which word means 'before history'?"
+    ],
+    [
+     "History uses written records. What is the time with no written records?",
+     "Ancient Egypt had writing. What do we call the time before any writing?",
+     "An archaeologist studies it. What is the time before writing called?"
+    ]
+   ],
+   "practice": [
+    "What do we call the time before written records?",
+    "Which long stretch of time ended at different times in different places?"
+   ],
+   "sealed": [
+    [
+     "Before people wrote records, what time was it?",
+     "Tools help us learn about which early time?"
+    ],
+    [
+     "What time period ended at different times in different places?",
+     "Name the time before there were written records."
+    ],
+    [
+     "Which early years do old tools help us learn about?",
+     "The time before writing is called what?"
+    ],
+    [
+     "What is the name for the years before written records?",
+     "In different places, this time ended at different times. What time is it?"
+    ],
+    [
+     "Old tools teach us about which time before writing?",
+     "Which period came before any written records?"
+    ],
+    [
+     "Name the time that ended at a different time in each place.",
+     "What do tools help scientists learn about? Name the early time."
+    ],
+    [
+     "What time came before people kept written records?",
+     "Which time did not end everywhere at once?"
+    ],
+    [
+     "Tools from long ago help us learn about what time?",
+     "No written records exist from which early time?"
+    ],
+    [
+     "The end of this time came at different times in different places. Name it.",
+     "What early time do we study with tools because there was no writing?"
+    ]
+   ]
+  },
+  {
+   "id": "archaeologist",
+   "term": "archaeologist",
+   "forms": [
+    "archaeologist",
+    "archaeologists",
+    "archeologist",
+    "archeologists"
+   ],
+   "rivals": [
+    "fossil",
+    "artifact",
+    "historian"
+   ],
+   "meaning": "What scientist studies past people through objects?",
+   "statements": [
+    "What scientist studies past people through objects?",
+    "Which scientists map old homes and camps?",
+    "Who records where each object is found?"
+   ],
+   "teach": [
+    [
+     "What scientist studies past people through objects?",
+     "Who studies people of the past through objects?",
+     "Name the scientist who studies past people through objects."
+    ],
+    [
+     "Which scientists map old homes and camps?",
+     "Who maps old homes and camps?",
+     "Name the scientists who map old homes and camps."
+    ],
+    [
+     "Who records where each object is found?",
+     "Which scientist records where they find each object?",
+     "Name the scientist who records where each object is found."
+    ]
+   ],
+   "lessons": [
+    [
+     "What do we call a scientist who digs up things people left long ago?",
+     "Who studies the past by digging up old tools and bones of people?",
+     "What is a person who studies old ruins and buried objects?"
+    ],
+    [
+     "A scientist brushes dirt off an old clay jar at a dig. What is the scientist called?",
+     "A class visitor shows arrowheads found in the ground and studies how old peoples lived. What is the visitor's job?",
+     "Who uses small brushes and trowels to dig carefully at old sites?"
+    ],
+    [
+     "Howard Carter found King Tut's tomb. What kind of scientist was he?",
+     "What scientist studies artifacts to learn how people lived?",
+     "What scientist maps an old village site layer by layer?"
+    ],
+    [
+     "A paleontologist digs up dinosaur bones. Who digs up things left by people?",
+     "An artifact is the object found. What is the person who finds it called?",
+     "A historian reads old writing. Who studies the past by digging?"
+    ]
+   ],
+   "practice": [
+    "Who studies past people by looking at objects?",
+    "Which scientist maps old homes and camps?"
+   ],
+   "sealed": [
+    [
+     "Which scientist writes down where each object is found?",
+     "Who learns about people of the past from things they left?"
+    ],
+    [
+     "Old homes and camps are mapped by what kind of scientist?",
+     "What scientist uses objects to study people of the past?"
+    ],
+    [
+     "Who records the spot where each object was found?",
+     "What do we call a scientist who maps old camps?"
+    ],
+    [
+     "A scientist studies people from long ago using objects. What is this scientist called?",
+     "Which scientist makes maps of old homes?"
+    ],
+    [
+     "Who keeps a record of where every object is found?",
+     "What kind of scientist learns about the past from objects?"
+    ],
+    [
+     "What scientist maps the camps and homes of long ago?",
+     "Who notes the place each object is dug up?"
+    ],
+    [
+     "Name the scientist who studies objects to learn about past people.",
+     "Which scientist records where each find was made?"
+    ],
+    [
+     "Who draws maps of old homes and camps?",
+     "Name the scientist who writes down where each object turned up."
+    ],
+    [
+     "What scientist learns about the past through objects people left?",
+     "Which scientist maps old homes and camps to study the past?"
+    ]
+   ]
+  },
+  {
+   "id": "artifact",
+   "term": "artifact",
+   "forms": [
+    "artifact",
+    "artifacts",
+    "artefact",
+    "artefacts"
+   ],
+   "rivals": [
+    "fossil",
+    "pottery",
+    "archaeologist"
+   ],
+   "meaning": "What is an object people made or changed?",
+   "statements": [
+    "What is an object people made or changed?",
+    "One example is a carved bead. One example of what?",
+    "Old tools that tell us how people worked are what?"
+   ],
+   "teach": [
+    [
+     "What is an object people made or changed?",
+     "What do we call an object that people made or changed?",
+     "Name an object that people made or changed."
+    ],
+    [
+     "One example is a carved bead. One example of what?",
+     "What is a carved bead one example of?",
+     "Name what a carved bead is an example of."
+    ],
+    [
+     "Old tools that tell us how people worked are what?",
+     "What kind of object are old tools that show how people worked?",
+     "Name the objects, such as old tools, that tell us how people worked."
+    ]
+   ],
+   "lessons": [
+    [
+     "What is an object made by people long ago, like a tool or a jar?",
+     "What do we call a thing made by humans that is found at an old site?",
+     "What is a human-made object from the past called?"
+    ],
+    [
+     "An archaeologist finds a stone arrowhead in the dirt. What is the arrowhead called?",
+     "A museum shows an old clay bead someone made 5,000 years ago. What is it called?",
+     "A kid finds an old coin while digging in the garden. In archaeology it is called what?"
+    ],
+    [
+     "A carved bone needle made by early people is an example of what?",
+     "What do archaeologists dig up that people made, not nature?",
+     "Spearheads, beads and jars found at a dig are all what?"
+    ],
+    [
+     "A fossil is from a living thing. What is an old thing made by people?",
+     "A dinosaur bone is a fossil. A stone ax made by a person is a what?",
+     "An archaeologist is the person. What is the old object they find?"
+    ]
+   ],
+   "practice": [
+    "What is an object that people made or changed called?",
+    "A carved bead is an example of what?"
+   ],
+   "sealed": [
+    [
+     "Old tools are objects that show how people worked. What are such objects called?",
+     "What do we call any object people made?"
+    ],
+    [
+     "A bead someone carved is one kind of what?",
+     "Which word means an object changed by people?"
+    ],
+    [
+     "What kind of object can tell us how people worked long ago?",
+     "An object made by people is called what?"
+    ],
+    [
+     "A carved bead from long ago is what kind of object?",
+     "What name is given to something people made or changed?"
+    ],
+    [
+     "Old tools are one kind of what?",
+     "What do we call an object that people have shaped or changed?"
+    ],
+    [
+     "What is a carved bead an example of?",
+     "Which made object tells us how people did their work?"
+    ],
+    [
+     "Name the word for an object made by people.",
+     "A carved bead and an old tool are both what?"
+    ],
+    [
+     "Old tools that tell how people worked are called what?",
+     "What is any object that people made or changed?"
+    ],
+    [
+     "What word fits a carved bead someone made long ago?",
+     "Things people made, like old tools, are called what?"
+    ]
+   ]
+  },
+  {
+   "id": "fossil",
+   "term": "fossil",
+   "forms": [
+    "fossil",
+    "fossils",
+    "fossilized"
+   ],
+   "rivals": [
+    "artifact",
+    "pottery",
+    "cave painting"
+   ],
+   "meaning": "What is a preserved sign of ancient life?",
+   "statements": [
+    "What is a preserved sign of ancient life?",
+    "What may be a bone or a track from long ago?",
+    "What signs of plants and animals can rock hold?"
+   ],
+   "teach": [
+    [
+     "What is a preserved sign of ancient life?",
+     "A preserved sign of ancient life is called what?",
+     "Name a preserved sign of ancient life."
+    ],
+    [
+     "What may be a bone or a track from long ago?",
+     "A bone or a track from ancient life may be what?",
+     "Name what can be an ancient bone or track."
+    ],
+    [
+     "What signs of plants and animals can rock hold?",
+     "Signs of plants and animals that rock can hold are called what?",
+     "Name the signs of plants and animals that rock can hold."
+    ]
+   ],
+   "lessons": [
+    [
+     "What do we call the remains or prints of an ancient living thing in rock?",
+     "What is a shell or bone that turned to stone over a long time?",
+     "What is a trace of a plant or animal from long ago kept in rock?"
+    ],
+    [
+     "A kid finds a rock with the print of a fern in it. What is it?",
+     "A museum shows a dinosaur skeleton turned to stone. What is it?",
+     "On a beach walk you find a stone shaped like an old sea shell. What is it?"
+    ],
+    [
+     "A dinosaur footprint kept in stone is a kind of what?",
+     "Paleontologists dig up what in rock layers?",
+     "What forms when mud covers a dead animal and slowly turns to rock?"
+    ],
+    [
+     "An artifact is made by people. What is the stone remains of an ancient animal?",
+     "Pottery is made from clay. What is a bone turned to stone?",
+     "A clay jar is made by human hands. What is a fish from long ago turned to stone?"
+    ]
+   ],
+   "practice": [
+    "What is a preserved sign of ancient life called?",
+    "An old bone or track kept in rock is what?"
+   ],
+   "sealed": [
+    [
+     "What can be an ancient bone kept for ages?",
+     "Signs of ancient plants held in rock are called what?"
+    ],
+    [
+     "A track from ancient life that was preserved is a what?",
+     "What is a sign of ancient life that was kept?"
+    ],
+    [
+     "Rock that holds a sign of an old animal holds a what?",
+     "What may be a preserved bone?"
+    ],
+    [
+     "Name the preserved sign of life from long ago.",
+     "An animal's track saved from ancient times is called what?"
+    ],
+    [
+     "What do we call signs of plants and animals held in rock?",
+     "A bone kept from ancient life is a kind of what?"
+    ],
+    [
+     "Which word means a preserved sign of ancient life?",
+     "What could be a bone, a track, or another sign of old life?"
+    ],
+    [
+     "Ancient life left a sign that was preserved. What is it?",
+     "What kind of sign in rock shows a plant from long ago?"
+    ],
+    [
+     "An old track in rock is one kind of what?",
+     "What do we call a sign of ancient life that lasted?"
+    ],
+    [
+     "Plants and animals can leave these signs in rock. What are they?",
+     "What is an ancient bone or track called?"
+    ]
+   ]
+  },
+  {
+   "id": "stone_age",
+   "term": "Stone Age",
+   "forms": [
+    "Stone Age",
+    "the Stone Age"
+   ],
+   "rivals": [
+    "Bronze Age",
+    "Iron Age",
+    "Paleolithic",
+    "Neolithic"
+   ],
+   "meaning": "What age is named for stone tools?",
+   "statements": [
+    "What age is named for stone tools?",
+    "Which age lasted much longer than the Bronze Age?",
+    "Which age includes both early hunting camps and later farming villages?"
+   ],
+   "teach": [
+    [
+     "What age is named for stone tools?",
+     "Stone tools give their name to which age?",
+     "Name the age that is named for stone tools."
+    ],
+    [
+     "Which age lasted much longer than the Bronze Age?",
+     "The Bronze Age was shorter than what long age?",
+     "Name the age that lasted far longer than the Bronze Age."
+    ],
+    [
+     "Which age includes both early hunting camps and later farming villages?",
+     "Early hunting camps and later farming villages are both in what age?",
+     "Name the age that includes early hunting camps and later farming villages."
+    ]
+   ],
+   "lessons": [
+    [
+     "What was the very long time when people made tools mostly from stone?",
+     "What age came before people used metal?",
+     "What is the earliest age of human tools?"
+    ],
+    [
+     "Early people chipped flint into sharp knives. What age was that?",
+     "A class makes pretend tools from rocks, like the earliest people. What age are they acting out?",
+     "In which age did people use stone axes and spears?"
+    ],
+    [
+     "The Paleolithic and Neolithic are two parts of which age?",
+     "Which age ended when people learned to make bronze?",
+     "Which age lasted over two million years?"
+    ],
+    [
+     "The Bronze Age had metal tools. What age came before, with rock tools?",
+     "The Iron Age used iron. What age used flint?",
+     "The Neolithic is one part of it. What is the whole age of stone tools called?"
+    ]
+   ],
+   "practice": [
+    "Which age is named for stone tools?",
+    "What age lasted much longer than the Bronze Age?"
+   ],
+   "sealed": [
+    [
+     "What age includes early hunting camps and later farming villages?",
+     "Stone tools gave which age its name?"
+    ],
+    [
+     "Which age went on far longer than the Bronze Age?",
+     "Name the age named after tools made of stone."
+    ],
+    [
+     "Both hunting camps and farming villages belong to which age?",
+     "What age got its name from stone tools?"
+    ],
+    [
+     "The Bronze Age was much shorter than which age?",
+     "Which age covers early hunting camps and later farming villages?"
+    ],
+    [
+     "Name the age called after stone tools.",
+     "What age lasted a great deal longer than the Bronze Age?"
+    ],
+    [
+     "Which age had early hunting camps and, later, farming villages?",
+     "Tools of stone name which age?"
+    ],
+    [
+     "Which long age came with stone tools?",
+     "Name the age that lasted much longer than the Bronze Age."
+    ],
+    [
+     "Early hunting camps are part of which age?",
+     "Which age is named for the stone tools people used?"
+    ],
+    [
+     "Which age was longer than the Bronze Age by far?",
+     "Later farming villages are part of which age?"
+    ]
+   ]
+  },
+  {
+   "id": "paleolithic",
+   "term": "Paleolithic",
+   "forms": [
+    "Paleolithic",
+    "Palaeolithic",
+    "Old Stone Age",
+    "the Paleolithic"
+   ],
+   "rivals": [
+    "Neolithic",
+    "Stone Age",
+    "Bronze Age"
+   ],
+   "meaning": "Which time was the earliest part of the Stone Age?",
+   "statements": [
+    "Which time was the earliest part of the Stone Age?",
+    "In which time did most people hunt and gather food?",
+    "In which time did early people shape tools by chipping stone?"
+   ],
+   "teach": [
+    [
+     "Which time was the earliest part of the Stone Age?",
+     "The earliest part of the Stone Age is called what?",
+     "Name the time that was the earliest part of the Stone Age."
+    ],
+    [
+     "In which time did most people hunt and gather food?",
+     "Most people were hunters and gatherers in what time?",
+     "Name the time when most people got food by hunting and gathering wild things."
+    ],
+    [
+     "In which time did early people shape tools by chipping stone?",
+     "Chipping stone to shape tools was done in what early time?",
+     "Name the time when people chipped stone to shape their tools."
+    ]
+   ],
+   "lessons": [
+    [
+     "A timeline splits the Stone Age into three parts: the first, the middle and the newest. What is the first part called?",
+     "What period was the first and longest part of the Stone Age?",
+     "Which Stone Age time had only hunting and gathering, no farming?"
+    ],
+    [
+     "People hunted mammoths and painted caves in which early part of the Stone Age?",
+     "A class reads about people who moved with the herds before farming began. Which part of the Stone Age is that?",
+     "Ice Age hunters lived in which part of the Stone Age?"
+    ],
+    [
+     "Which word means 'old stone'?",
+     "Which period came before the Neolithic?",
+     "In which period did people first use fire and chipped stone tools?"
+    ],
+    [
+     "The Neolithic was the new part with farming. What was the old part with hunting?",
+     "The New Stone Age had villages. What came before, with wandering hunters?",
+     "The Bronze Age had metal. What first Stone Age time had chipped rocks only?"
+    ]
+   ],
+   "practice": [
+    "What was the earliest part of the Stone Age?",
+    "In which time did people shape tools by chipping stone?"
+   ],
+   "sealed": [
+    [
+     "Most people got food by hunting and gathering in which early time?",
+     "What is the first part of the Stone Age called?"
+    ],
+    [
+     "People chipped stone to make tools in what time?",
+     "What time began the Stone Age?"
+    ],
+    [
+     "Name the earliest part of the Stone Age.",
+     "In what time did most people hunt and gather their food?"
+    ],
+    [
+     "Which part of the Stone Age came first?",
+     "Tools were shaped by chipping stone in which part of the Stone Age?"
+    ],
+    [
+     "During which time did most people get food by hunting and gathering?",
+     "Name the first part of the Stone Age."
+    ],
+    [
+     "Which early time had people chipping stone into tools?",
+     "What do we call the very first part of the Stone Age?"
+    ],
+    [
+     "Hunting and gathering was how most people ate in which time?",
+     "What part of the Stone Age was the earliest?"
+    ],
+    [
+     "Name the time when early people chipped stone to shape tools.",
+     "In which part of the Stone Age did most people hunt and gather?"
+    ],
+    [
+     "What is the oldest part of the Stone Age?",
+     "When did early people make tools by chipping pieces off stone?"
+    ]
+   ]
+  },
+  {
+   "id": "neolithic",
+   "term": "Neolithic",
+   "forms": [
+    "Neolithic",
+    "New Stone Age",
+    "the Neolithic"
+   ],
+   "rivals": [
+    "Paleolithic",
+    "Stone Age",
+    "Bronze Age"
+   ],
+   "meaning": "Which time is the last part of the Stone Age?",
+   "statements": [
+    "Which time is the last part of the Stone Age?",
+    "In which time did many groups grow crops and keep animals?",
+    "In which time did some people make tools by grinding stone smooth?"
+   ],
+   "teach": [
+    [
+     "Which time is the last part of the Stone Age?",
+     "The last part of the Stone Age is called what?",
+     "Name the time that is the last part of the Stone Age."
+    ],
+    [
+     "In which time did many groups grow crops and keep animals?",
+     "Many groups grew crops in which part of the Stone Age?",
+     "Name the time when many groups raised crops and kept animals."
+    ],
+    [
+     "In which time did some people make tools by grinding stone smooth?",
+     "Some groups made tools by grinding stone smooth in what time?",
+     "Name the time when some groups ground stone smooth to make tools."
+    ]
+   ],
+   "lessons": [
+    [
+     "What is the later part of the Stone Age, when farming began?",
+     "In which period did people first farm and build villages?",
+     "What was the last part of the Stone Age called?"
+    ],
+    [
+     "People first planted wheat and kept goats in which part of the Stone Age?",
+     "A class reads about the first farm villages with polished stone tools. What period is that?",
+     "Stonehenge was first built in which part of the Stone Age?"
+    ],
+    [
+     "Which word means 'new stone'?",
+     "Which period came after the Paleolithic?",
+     "Which period saw the first pottery and farming in many lands?"
+    ],
+    [
+     "The Paleolithic was the old part with hunting. What was the new part with farming?",
+     "Hunter-gatherers filled the Old Stone Age. Which period brought farmers?",
+     "The Bronze Age came next with metal. Which Stone Age period came just before it?"
+    ]
+   ],
+   "practice": [
+    "What is the last part of the Stone Age called?",
+    "In which time did people make tools by grinding stone smooth?"
+   ],
+   "sealed": [
+    [
+     "In which time did many groups start growing crops and keeping animals?",
+     "Which part of the Stone Age came last?"
+    ],
+    [
+     "Stone was ground smooth to make tools in which time?",
+     "Name the final part of the Stone Age."
+    ],
+    [
+     "What part of the Stone Age was the last one?",
+     "In what time did many groups farm crops and keep animals?"
+    ],
+    [
+     "During which time did some people grind stone smooth for tools?",
+     "What do we call the end part of the Stone Age?"
+    ],
+    [
+     "Crops and animals were raised by many groups in which time?",
+     "Which time ended the Stone Age?"
+    ],
+    [
+     "Name the time when people made smooth stone tools by grinding.",
+     "Which part of the Stone Age had many groups growing crops?"
+    ],
+    [
+     "What is the latest part of the Stone Age?",
+     "In which part of the Stone Age did people grind tools smooth?"
+    ],
+    [
+     "Many groups kept animals and grew crops during what time?",
+     "Name the last part of the Stone Age."
+    ],
+    [
+     "Smooth, ground stone tools come from which time?",
+     "Which time closed out the Stone Age?"
+    ]
+   ]
+  },
+  {
+   "id": "bronze_age",
+   "term": "Bronze Age",
+   "forms": [
+    "Bronze Age",
+    "the Bronze Age"
+   ],
+   "rivals": [
+    "Iron Age",
+    "Stone Age",
+    "Neolithic"
+   ],
+   "meaning": "What age is named for a metal blend?",
+   "statements": [
+    "What age is named for a metal blend?",
+    "In which age did people often mix copper and tin to make tools?",
+    "In many places, which age came before the Iron Age?"
+   ],
+   "teach": [
+    [
+     "What age is named for a metal blend?",
+     "A metal blend gives its name to which age?",
+     "Name the age that is named for a metal blend."
+    ],
+    [
+     "In which age did people often mix copper and tin to make tools?",
+     "People often mixed copper and tin for tools in what age?",
+     "Name the age when people often blended copper and tin into tools."
+    ],
+    [
+     "In many places, which age came before the Iron Age?",
+     "What age came before the Iron Age in many places?",
+     "Name the age that came before the Iron Age in many places."
+    ]
+   ],
+   "lessons": [
+    [
+     "What age came when people made tools from copper and tin mixed together?",
+     "What age followed the Stone Age?",
+     "What age is named after a metal made of copper and tin?"
+    ],
+    [
+     "People first made shiny metal swords and mirrors in which age?",
+     "A class sees an old metal mirror made of copper mixed with tin. What age is it from?",
+     "Which age came right before iron tools?"
+    ],
+    [
+     "Ancient Egypt's pyramids were built in which metal age?",
+     "Which age saw the first writing in Mesopotamia?",
+     "Which age's metal is the color of a third-place medal?"
+    ],
+    [
+     "The Stone Age used rocks. What age came next with copper and tin?",
+     "The Iron Age used iron. What age came before it?",
+     "The Neolithic ended. What metal age began?"
+    ]
+   ],
+   "practice": [
+    "Which age is named for a blend of metals?",
+    "In many places, what age came before the Iron Age?"
+   ],
+   "sealed": [
+    [
+     "In which age did people mix copper and tin to make tools?",
+     "What age is named after a metal blend?"
+    ],
+    [
+     "Which age came just before the Iron Age in many places?",
+     "Copper and tin were mixed for tools in which age?"
+    ],
+    [
+     "Name the age called after a blend of two metals.",
+     "What age was followed by the Iron Age in many places?"
+    ],
+    [
+     "People blended copper with tin during which age?",
+     "Which age gets its name from a mixed metal?"
+    ],
+    [
+     "The Iron Age came after which age in many places?",
+     "Name the age when tools were made from copper mixed with tin."
+    ],
+    [
+     "What age is named for a metal made by mixing?",
+     "Which age was before the Iron Age in many lands?"
+    ],
+    [
+     "Tools made from copper and tin belong to which age?",
+     "Name the age that came before the Iron Age."
+    ],
+    [
+     "Which age takes its name from a metal blend?",
+     "In what age did people often mix copper and tin?"
+    ],
+    [
+     "Before the Iron Age, in many places, came what age?",
+     "A blend of copper and tin names which age?"
+    ]
+   ]
+  },
+  {
+   "id": "iron_age",
+   "term": "Iron Age",
+   "forms": [
+    "Iron Age",
+    "the Iron Age"
+   ],
+   "rivals": [
+    "Bronze Age",
+    "Stone Age",
+    "Neolithic"
+   ],
+   "meaning": "What age came after the Bronze Age in many places?",
+   "statements": [
+    "What age came after the Bronze Age in many places?",
+    "In which age did smiths shape hot iron with hammers?",
+    "In which age did people use iron for farm tools?"
+   ],
+   "teach": [
+    [
+     "What age came after the Bronze Age in many places?",
+     "In many places, the Bronze Age was followed by what age?",
+     "Name the age that came after the Bronze Age in many places."
+    ],
+    [
+     "In which age did smiths shape hot iron with hammers?",
+     "Smiths used hammers on hot iron in what age?",
+     "Name the age when smiths beat hot iron into shape with hammers."
+    ],
+    [
+     "In which age did people use iron for farm tools?",
+     "People used iron for farm tools in what age?",
+     "Name the age when people made farm tools of iron."
+    ]
+   ],
+   "lessons": [
+    [
+     "What age came when people made tools and weapons from iron?",
+     "Copper and tin for bronze were hard to find. When people learned to make tools from a much more common metal, which age began?",
+     "What age is named for a strong gray metal?"
+    ],
+    [
+     "Blacksmiths heated iron in hot fires to make plows in which age?",
+     "A class sees an old rusty sword from 500 BC. What age is it from?",
+     "Celtic hill forts in Britain were built in which age?"
+    ],
+    [
+     "Which age began around 1200 BC in many lands?",
+     "Which age brought cheaper, tougher tools for farmers?",
+     "Which metal age came last of the three ages?"
+    ],
+    [
+     "The Bronze Age used copper and tin. What age used iron?",
+     "The Stone Age came first. Which age came third?",
+     "Bronze came first. Which age had blacksmiths making tools from rusting metal?"
+    ]
+   ],
+   "practice": [
+    "Which age came after the Bronze Age in many places?",
+    "In which age did smiths hammer hot iron into shape?"
+   ],
+   "sealed": [
+    [
+     "In what age did smiths use hammers to shape hot iron?",
+     "What age followed the Bronze Age in many places?"
+    ],
+    [
+     "In which age did people make farm tools from iron?",
+     "Name the age that came after the Bronze Age."
+    ],
+    [
+     "What age came next after the Bronze Age?",
+     "Hot iron was shaped with hammers by smiths in which age?"
+    ],
+    [
+     "Farm tools were made of iron in which age?",
+     "Which age began after the Bronze Age in many lands?"
+    ],
+    [
+     "Name the age when smiths hammered hot iron.",
+     "In which age did farmers use tools of iron?"
+    ],
+    [
+     "The Bronze Age was followed by which age?",
+     "What age had smiths pounding hot iron with hammers?"
+    ],
+    [
+     "Which age is known for iron farm tools?",
+     "In many places, what age came after the Bronze Age?"
+    ],
+    [
+     "During which age did smiths work hot iron with hammers?",
+     "Name the age when people used iron for farm tools."
+    ],
+    [
+     "Which age came later than the Bronze Age in many places?",
+     "People used iron to make farm tools in what age?"
+    ]
+   ]
+  },
+  {
+   "id": "hunter_gatherer",
+   "term": "hunter-gatherer",
+   "forms": [
+    "hunter-gatherer",
+    "hunter-gatherers",
+    "hunter gatherer",
+    "hunter gatherers",
+    "forager",
+    "foragers"
+   ],
+   "rivals": [
+    "nomad",
+    "farmer",
+    "archaeologist"
+   ],
+   "meaning": "Who gets food from wild plants and animals?",
+   "statements": [
+    "Who gets food from wild plants and animals?",
+    "Which people often followed food across the seasons?",
+    "Who collected nuts and berries as well as meat?"
+   ],
+   "teach": [
+    [
+     "Who gets food from wild plants and animals?",
+     "What kind of person gets food from wild plants and animals?",
+     "Name a person who gets food from wild plants and animals."
+    ],
+    [
+     "Which people often followed food across the seasons?",
+     "Many groups of what people followed food across seasons?",
+     "Name the people who often followed food across the seasons."
+    ],
+    [
+     "Who collected nuts and berries as well as meat?",
+     "Nuts and berries as well as meat were collected by whom?",
+     "Name the people who collected nuts and berries as well as meat."
+    ]
+   ],
+   "lessons": [
+    [
+     "What do we call people who get food by hunting animals and picking wild plants?",
+     "What were early people called who hunted and gathered and did not farm?",
+     "What is a person who lives by hunting and collecting wild food?"
+    ],
+    [
+     "A family long ago picked berries and hunted deer for dinner. What were they?",
+     "A class pretends to find nuts and chase rabbits for food, like early people. What are they playing?",
+     "People who fished, hunted and dug roots instead of planting were what?"
+    ],
+    [
+     "Before farming, almost all people lived as what?",
+     "The San people of Africa long lived by hunting and gathering. What is that kind of person called?",
+     "What do we call someone whose food is wild, not grown as crops?"
+    ],
+    [
+     "A farmer grows food. What is a person who hunts and gathers it?",
+     "A nomad moves around. A person who hunts and collects wild food is called what?",
+     "Neolithic people farmed. What were Paleolithic people who hunted and gathered?"
+    ]
+   ],
+   "practice": [
+    "What do we call a person who gets food from wild plants and animals?",
+    "Which kind of people collected nuts and berries as well as meat?"
+   ],
+   "sealed": [
+    [
+     "What kind of person follows food from season to season?",
+     "Who gathers nuts and berries and also hunts for meat?"
+    ],
+    [
+     "A person who eats from wild plants and wild animals is called what?",
+     "Which people moved with their food as the seasons changed?"
+    ],
+    [
+     "Who collected nuts, berries and meat from the wild?",
+     "What do we call someone who lives on wild plants and animals?"
+    ],
+    [
+     "Name the person who gets food from the wild instead of a farm.",
+     "Many groups of these people followed food across the seasons. What were they?"
+    ],
+    [
+     "What kind of person gathers berries and hunts animals for food?",
+     "Which people traveled after their food through the seasons?"
+    ],
+    [
+     "What are people who get all their food from the wild called?",
+     "Nuts, berries and meat were all collected by which people?"
+    ],
+    [
+     "Who followed wild food from one season to the next?",
+     "Name the person who hunts wild animals and gathers wild plants."
+    ],
+    [
+     "Which word names a person who lives by hunting and gathering?",
+     "What kind of people collected berries as well as meat?"
+    ],
+    [
+     "Name the people who followed their food across seasons.",
+     "Wild plants and animals give food to what kind of person?"
+    ]
+   ]
+  },
+  {
+   "id": "nomad",
+   "term": "nomad",
+   "forms": [
+    "nomad",
+    "nomads",
+    "nomadic",
+    "wanderer"
+   ],
+   "rivals": [
+    "hunter-gatherer",
+    "farmer",
+    "archaeologist"
+   ],
+   "meaning": "Who moves from place to place as a way of life?",
+   "statements": [
+    "Who moves from place to place as a way of life?",
+    "Who sometimes moves with their herds?",
+    "Who often travels with the seasons?"
+   ],
+   "teach": [
+    [
+     "Who moves from place to place as a way of life?",
+     "A person who moves from place to place as a way of life is called what?",
+     "Name a person who moves from place to place as a way of life."
+    ],
+    [
+     "Who sometimes moves with their herds?",
+     "Some groups of what people move with their herds?",
+     "Name the people who may move with their herds."
+    ],
+    [
+     "Who often travels with the seasons?",
+     "Many of what people travel with the seasons?",
+     "Name the people who often travel with the seasons."
+    ]
+   ],
+   "lessons": [
+    [
+     "What is a person who moves from place to place and has no fixed home?",
+     "What do we call people who keep moving with their animals?",
+     "What is someone who travels all year instead of living in one town?"
+    ],
+    [
+     "A family packs up their tent and moves their sheep to new grass each season. What are they?",
+     "Herders in Mongolia move their round tents many times a year. What are they?",
+     "Desert camel herders who move from one water hole to the next are what?"
+    ],
+    [
+     "Early people who followed herds of animals were often what?",
+     "What is a person who never settles in one village?",
+     "Bedouin people in the desert were long known as what?"
+    ],
+    [
+     "Farmers stay in one place. What are people who keep moving?",
+     "A settler builds a house. What is someone who moves with the seasons?",
+     "A hunter-gatherer gets wild food. A person who moves from place to place is called what?"
+    ]
+   ],
+   "practice": [
+    "What do we call a person who moves from place to place as a way of life?",
+    "Who moves along with a herd of animals instead of staying put?"
+   ],
+   "sealed": [
+    [
+     "Which person travels with the seasons and has no fixed home?",
+     "What is someone who keeps moving from place to place called?"
+    ],
+    [
+     "Some of these people move with their herds. Who are they?",
+     "Name a person whose way of life is to keep moving."
+    ],
+    [
+     "Who travels as the seasons change, from place to place?",
+     "Which word names a person who moves with a herd?"
+    ],
+    [
+     "What do we call a person who lives by moving around?",
+     "Many of these people travel with the seasons. What are they called?"
+    ],
+    [
+     "Who follows a herd of animals from place to place?",
+     "Name the person who has a moving way of life."
+    ],
+    [
+     "A person never stays in one place for long. What is that person?",
+     "Which people move along with the seasons?"
+    ],
+    [
+     "What kind of person moves their home with their herd?",
+     "Who makes moving from place to place a way of life?"
+    ],
+    [
+     "Name the person who travels with the changing seasons.",
+     "Who keeps on the move as a way of living?"
+    ],
+    [
+     "What do we call a herder who moves with the animals?",
+     "Which person goes from place to place as their way of life?"
+    ]
+   ]
+  },
+  {
+   "id": "domestication",
+   "term": "domestication",
+   "forms": [
+    "domestication",
+    "domesticate",
+    "domesticated",
+    "domesticating",
+    "domesticates",
+    "taming"
+   ],
+   "rivals": [
+    "agriculture",
+    "pottery",
+    "hunter-gatherer"
+   ],
+   "meaning": "What process changes plants and animals over generations?",
+   "statements": [
+    "What process changes plants and animals over generations?",
+    "In what process do people breed plants and animals for helpful traits?",
+    "Through what process did early dogs come from wolf ancestors?"
+   ],
+   "teach": [
+    [
+     "What process changes plants and animals over generations?",
+     "Plants and animals change over generations through what process?",
+     "Name the process that changes plants and animals over generations."
+    ],
+    [
+     "In what process do people breed plants and animals for helpful traits?",
+     "Breeding for helpful traits is part of which process?",
+     "Name the process where people breed for helpful traits."
+    ],
+    [
+     "Through what process did early dogs come from wolf ancestors?",
+     "Early dogs came from wolf ancestors through what process?",
+     "Name the process by which early dogs came from wolf ancestors."
+    ]
+   ],
+   "lessons": [
+    [
+     "What is it called when people tame wild plants or animals to live with them?",
+     "What is the slow change of wild animals into farm animals and pets?",
+     "What do we call making wild plants into crops over many years?"
+    ],
+    [
+     "Long ago, wolves slowly became friendly dogs living with people. What is that called?",
+     "Wild grass was grown again and again until it became wheat. What was that process?",
+     "People kept wild goats and bred calm ones until they became farm goats. What is that called?"
+    ],
+    [
+     "Which change gave us cows, sheep and chickens from wild animals?",
+     "What process made dogs the first tame animal?",
+     "Corn came from a wild grass through what process?"
+    ],
+    [
+     "Hunting catches wild animals. What makes wild animals tame over time?",
+     "Agriculture is growing crops. What made wild plants into crops in the first place?",
+     "A wild wolf hunts on its own. What turned some wolves into pet dogs?"
+    ]
+   ],
+   "practice": [
+    "What process changes plants and animals over many generations?",
+    "Early dogs came from wolves through which process?"
+   ],
+   "sealed": [
+    [
+     "People breed plants and animals for helpful traits in which process?",
+     "What changes wild plants and animals over generations?"
+    ],
+    [
+     "Through what process did wolves become early dogs?",
+     "Breeding animals for helpful traits is part of what process?"
+    ],
+    [
+     "Name the process that changes animals over many generations.",
+     "Which process turned wolf ancestors into early dogs?"
+    ],
+    [
+     "What process has people breeding animals for useful traits?",
+     "Plants change over generations because of which process?"
+    ],
+    [
+     "Dogs came from wolf ancestors by what process?",
+     "Name the process of breeding plants for helpful traits."
+    ],
+    [
+     "Which process slowly changes plants and animals across generations?",
+     "What process gave us early dogs from wolves?"
+    ],
+    [
+     "When people breed animals to have helpful traits, what is the process?",
+     "Name the process that made dogs out of wolf ancestors."
+    ],
+    [
+     "What long process changes living things over generations to help people?",
+     "Which process uses breeding to get helpful traits?"
+    ],
+    [
+     "How did wolf ancestors become early dogs? Name the process.",
+     "Over generations, plants and animals change through what process?"
+    ]
+   ]
+  },
+  {
+   "id": "agriculture",
+   "term": "agriculture",
+   "forms": [
+    "agriculture",
+    "farming",
+    "farm"
+   ],
+   "rivals": [
+    "domestication",
+    "hunter-gatherer",
+    "pottery"
+   ],
+   "meaning": "What includes growing crops and raising animals?",
+   "statements": [
+    "What includes growing crops and raising animals?",
+    "When early people planted grains, what practice were they doing?",
+    "What helped many people settle in villages?"
+   ],
+   "teach": [
+    [
+     "What includes growing crops and raising animals?",
+     "Growing crops and raising animals are part of what?",
+     "Name the work that includes growing crops and raising animals."
+    ],
+    [
+     "When early people planted grains, what practice were they doing?",
+     "Planting grains was an early part of what?",
+     "Name the practice in which early people planted grains."
+    ],
+    [
+     "What helped many people settle in villages?",
+     "Many people settled in villages because of what?",
+     "Name the practice that helped many people settle in villages."
+    ]
+   ],
+   "lessons": [
+    [
+     "What do we call growing crops and raising animals for food?",
+     "What is the work of planting fields and keeping livestock?",
+     "What began when people started planting seeds on purpose?"
+    ],
+    [
+     "A family plants corn, waters it and picks it in the fall. What is that work called?",
+     "People in the Neolithic grew wheat and kept sheep. What new way of getting food was that?",
+     "A town grows fruit trees and raises cows for its food. What is that called?"
+    ],
+    [
+     "Which change let people stay in one place and build villages?",
+     "What made more food so towns and cities could grow?",
+     "What word means the science of growing crops and raising animals?"
+    ],
+    [
+     "Hunting and gathering finds food in the wild. What is growing your own food called?",
+     "Domestication tamed wild plants. What is the planting and harvesting of crops called?",
+     "A nomad moves around. What way of life lets people grow food in one place?"
+    ]
+   ],
+   "practice": [
+    "Raising animals and growing crops make up what?",
+    "Which way of getting food helped many people settle in villages?"
+   ],
+   "sealed": [
+    [
+     "Planting grains was part of what early way of life?",
+     "Growing crops and raising animals together are called what?"
+    ],
+    [
+     "Which way of making food helped people settle in villages?",
+     "The first farmers planting grains were doing what?"
+    ],
+    [
+     "Name the work of growing crops and raising animals.",
+     "People could settle in villages thanks to what way of growing food?"
+    ],
+    [
+     "What is it called when people raise animals and grow crops?",
+     "Grains were planted by early people doing what work?"
+    ],
+    [
+     "Because of what did many people settle down in villages?",
+     "Which word covers both crops and raising animals?"
+    ],
+    [
+     "What work did people do when they planted grain fields?",
+     "Name what helped many people settle in villages."
+    ],
+    [
+     "Growing food, not hunting it, is called what?",
+     "Which practice helped people stay in villages?"
+    ],
+    [
+     "Name the practice that includes raising animals.",
+     "What did people practice when they planted the first grains?"
+    ],
+    [
+     "Which practice let many people settle in villages by growing food?",
+     "What is the name for growing crops and raising animals for food?"
+    ]
+   ]
+  },
+  {
+   "id": "cave_painting",
+   "term": "cave painting",
+   "forms": [
+    "cave painting",
+    "cave paintings",
+    "cave art"
+   ],
+   "rivals": [
+    "pottery",
+    "artifact",
+    "fossil"
+   ],
+   "meaning": "What is a picture made with color inside a cave?",
+   "statements": [
+    "What is a picture made with color inside a cave?",
+    "What kind of picture may show animals such as bison?",
+    "What did artists make with natural colors from earth and charcoal?"
+   ],
+   "teach": [
+    [
+     "What is a picture made with color inside a cave?",
+     "A picture made with color inside a cave is called what?",
+     "Name a picture made with color inside a cave."
+    ],
+    [
+     "What kind of picture may show animals such as bison?",
+     "Some of what pictures show animals like bison?",
+     "Name the pictures that may show animals such as bison."
+    ],
+    [
+     "What did artists make with natural colors from earth and charcoal?",
+     "Natural colors from earth and charcoal were used to make what?",
+     "Name the art made with natural colors from earth and charcoal."
+    ]
+   ],
+   "lessons": [
+    [
+     "What do we call pictures painted on cave walls by early people?",
+     "What are old drawings of animals on the rock walls of caves?",
+     "What art did Stone Age people make on cave walls?"
+    ],
+    [
+     "In France, a cave called Lascaux has painted horses and bulls on its walls. What are they?",
+     "Kids exploring a cave find red handprints on the rock from long ago. What are they?",
+     "Early people used charcoal and red dirt to draw animals deep in caves. What did they make?"
+    ],
+    [
+     "Which old art shows mammoths and bison on rock walls?",
+     "Which pictures in caves are some of the oldest art in the world?",
+     "What do we call the pictures on the walls of Altamira cave in Spain?"
+    ],
+    [
+     "Pottery is art from clay. What is art on cave walls?",
+     "Hieroglyphs are writing. What are the old animal pictures inside caves?",
+     "A fossil is formed by nature. What did early people paint in caves?"
+    ]
+   ],
+   "practice": [
+    "What is a picture made with color inside a cave called?",
+    "What kind of old art may show bison?"
+   ],
+   "sealed": [
+    [
+     "Artists used earth and charcoal colors to make what?",
+     "What is a colored picture on the wall of a cave called?"
+    ],
+    [
+     "Some of these pictures show bison. What are they?",
+     "Name the picture made with color inside a cave."
+    ],
+    [
+     "What did early artists make with charcoal and earth colors?",
+     "A picture of animals painted in a cave is called what?"
+    ],
+    [
+     "Bison and other animals appear in what kind of picture?",
+     "What picture is made with colors on a cave wall?"
+    ],
+    [
+     "Name the art made inside a cave with natural colors.",
+     "Which old pictures show animals like bison?"
+    ],
+    [
+     "Charcoal and colored earth were used to make what?",
+     "Inside a cave, a picture made with color is called what?"
+    ],
+    [
+     "What kind of picture might show a bison on a cave wall?",
+     "Name the picture that artists made with earth and charcoal colors."
+    ],
+    [
+     "What do we call art painted inside a cave?",
+     "Which pictures did artists make using natural colors?"
+    ],
+    [
+     "A bison painted on stone deep in a cave is part of what?",
+     "What did artists make on cave walls with natural colors?"
+    ]
+   ]
+  },
+  {
+   "id": "pottery",
+   "term": "pottery",
+   "forms": [
+    "pottery",
+    "pot",
+    "pots",
+    "ceramics",
+    "ceramic"
+   ],
+   "rivals": [
+    "artifact",
+    "cave painting",
+    "fossil"
+   ],
+   "meaning": "What includes bowls and jars made of clay?",
+   "statements": [
+    "What includes bowls and jars made of clay?",
+    "What do people make hard by heating its clay?",
+    "Broken pieces of what help us study ancient kitchens?"
+   ],
+   "teach": [
+    [
+     "What includes bowls and jars made of clay?",
+     "Bowls and jars made of clay are called what?",
+     "Name the bowls and jars made of clay."
+    ],
+    [
+     "What do people make hard by heating its clay?",
+     "In what craft does heat harden the clay?",
+     "Name the clay things that are hardened by heat."
+    ],
+    [
+     "Broken pieces of what help us study ancient kitchens?",
+     "What has broken pieces that help us study ancient kitchens?",
+     "Name what has broken pieces that help us study ancient kitchens."
+    ]
+   ],
+   "lessons": [
+    [
+     "What do we call bowls and jars made from clay and baked hard?",
+     "What is clay shaped and fired to make dishes?",
+     "What craft makes cups and jars from wet clay?"
+    ],
+    [
+     "In art class, you shape clay into a bowl and bake it in a kiln. What are you making?",
+     "Archaeologists find broken bits of old baked clay jars. What are the jars?",
+     "A potter spins a wheel to shape clay. What does the potter make?"
+    ],
+    [
+     "Neolithic farmers stored grain in what baked clay containers?",
+     "What is made in a hot oven called a kiln?",
+     "Which clay craft helped early farmers store and cook food?"
+    ],
+    [
+     "Cave painting is art on rock. What is the craft of baked clay dishes?",
+     "A basket is woven from grass. What is a jar made of baked clay?",
+     "Bronze is metal. What are baked clay dishes called?"
+    ]
+   ],
+   "practice": [
+    "What do we call bowls and jars made of clay?",
+    "Bits of what broken things help us learn about ancient kitchens?"
+   ],
+   "sealed": [
+    [
+     "Clay is hardened by heat to make what?",
+     "What are clay bowls and jars called?"
+    ],
+    [
+     "Pieces of what broken clay things tell us about ancient kitchens?",
+     "Name the clay bowls and jars people made."
+    ],
+    [
+     "What gets hard when its clay is heated?",
+     "Which broken pieces help us learn about old kitchens?"
+    ],
+    [
+     "Bowls and jars of clay are called what?",
+     "Heat makes the clay hard in what kind of craft?"
+    ],
+    [
+     "What do broken pieces in old kitchens come from?",
+     "Name the craft of making bowls and jars from clay."
+    ],
+    [
+     "Which clay items are hardened by heat?",
+     "Ancient kitchens are studied using broken bits of what?"
+    ],
+    [
+     "What is the word for jars and bowls made from clay?",
+     "Clay becomes hard with heat in what?"
+    ],
+    [
+     "Broken pieces of what help scientists study old kitchens?",
+     "What includes clay bowls and clay jars?"
+    ],
+    [
+     "Name the clay things that heat makes hard.",
+     "Old kitchens can be studied from broken pieces of what?"
+    ]
+   ]
+  },
+  {
+   "id": "stonehenge",
+   "term": "Stonehenge",
+   "forms": [
+    "Stonehenge"
+   ],
+   "rivals": [
+    "cave painting",
+    "Parthenon",
+    "pottery"
+   ],
+   "meaning": "What is a prehistoric monument in England?",
+   "statements": [
+    "What is a prehistoric monument in England?",
+    "Giant stones were raised by builders on Salisbury Plain for what monument?",
+    "Part of which monument lines up with the midsummer sunrise?"
+   ],
+   "teach": [
+    [
+     "What is a prehistoric monument in England?",
+     "Which prehistoric monument is found in England?",
+     "Name a prehistoric monument in England."
+    ],
+    [
+     "Giant stones were raised by builders on Salisbury Plain for what monument?",
+     "Which monument did builders make by raising giant stones on Salisbury Plain?",
+     "Name the monument whose giant stones builders raised on Salisbury Plain."
+    ],
+    [
+     "Part of which monument lines up with the midsummer sunrise?",
+     "Which monument has a part that lines up with the midsummer sunrise?",
+     "Name the monument that lines up with the midsummer sunrise."
+    ]
+   ],
+   "lessons": [
+    [
+     "What is the huge ring of standing stones in England?",
+     "What ancient stone circle stands on Salisbury Plain?",
+     "What famous circle of giant stones did prehistoric people build in England?"
+    ],
+    [
+     "On the longest day of summer, the sun rises over a giant stone circle in England. What is it?",
+     "Tourists visit a ring of huge stones with stone beams across the tops. What is it?",
+     "A class sees a picture of giant gray stones standing in a circle in a field in England. What is it?"
+    ],
+    [
+     "Which stone monument has some stones that came from Wales?",
+     "Which prehistoric stone circle is over 4,500 years old?",
+     "Which famous monument lines up with the sunrise on the summer solstice?"
+    ],
+    [
+     "The pyramids are in Egypt. What famous stone circle is in England?",
+     "A cave painting is on a wall. What is the giant stone ring in England?",
+     "The Great Wall is in China. Which prehistoric stone ring is in England?"
+    ]
+   ],
+   "practice": [
+    "What prehistoric monument is in England?",
+    "Which monument lines up with the midsummer sunrise?"
+   ],
+   "sealed": [
+    [
+     "On Salisbury Plain, builders raised giant stones for what monument?",
+     "Name the prehistoric monument found in England."
+    ],
+    [
+     "Part of which monument lines up with the sunrise at midsummer?",
+     "Which ancient monument stands in England?"
+    ],
+    [
+     "What monument has giant stones on Salisbury Plain?",
+     "Name the monument that points to the midsummer sunrise."
+    ],
+    [
+     "Which prehistoric monument stands on Salisbury Plain?",
+     "At midsummer, the sunrise lines up with part of what monument?"
+    ],
+    [
+     "Name the giant stone monument in England.",
+     "Builders raised huge stones on Salisbury Plain to make what?"
+    ],
+    [
+     "What monument in England lines up with the summer sunrise?",
+     "Which monument is made of giant stones in England?"
+    ],
+    [
+     "What is the famous prehistoric monument in England called?",
+     "Giant stones were raised on Salisbury Plain for which monument?"
+    ],
+    [
+     "Part of what monument matches the midsummer sunrise?",
+     "Name the monument built from giant stones on Salisbury Plain."
+    ],
+    [
+     "Which English monument is from prehistoric times?",
+     "Which monument's stones line up with the midsummer sunrise?"
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1620 @@
+{
+ "title": "MMLU 30: High School World History",
+ "level": "second grade",
+ "concepts": [
+  {
+   "id": "nile",
+   "term": "Nile",
+   "forms": [
+    "Nile",
+    "Nile River",
+    "River Nile"
+   ],
+   "rivals": [
+    "Tigris",
+    "Euphrates",
+    "Mesopotamia"
+   ],
+   "meaning": "Which river flows through Egypt?",
+   "statements": [
+    "Which river flows through Egypt?",
+    "Which river runs north and empties into the Mediterranean Sea?",
+    "Which river's floods fed farms in ancient times?"
+   ],
+   "teach": [
+    [
+     "Which river flows through Egypt?",
+     "What river runs through the land of Egypt?",
+     "Name the river that flows through Egypt."
+    ],
+    [
+     "Which river runs north and empties into the Mediterranean Sea?",
+     "What river ends in the Mediterranean Sea after going north?",
+     "Name the river that heads north to the Mediterranean Sea."
+    ],
+    [
+     "Which river's floods fed farms in ancient times?",
+     "Floods from what river helped ancient farms grow food?",
+     "Name the river whose flooding watered old farms in Egypt."
+    ]
+   ],
+   "lessons": [
+    [
+     "What long river flows north through Egypt?",
+     "Which river did ancient Egypt grow up along?",
+     "What is the longest river in Africa?"
+    ],
+    [
+     "Each year a river flooded and left rich mud for Egypt's farmers. Which river?",
+     "Crocodiles swim in which great river of Egypt?",
+     "Egyptian boats sailed past the pyramids on which river?"
+    ],
+    [
+     "Which river ends at the Mediterranean Sea in a big delta in Egypt?",
+     "Which river is often called the longest in the world?",
+     "Which river runs through Sudan and Egypt?"
+    ],
+    [
+     "The Tigris is in Mesopotamia. Which river is in Egypt?",
+     "The Amazon is in South America. Which great river is in Egypt?",
+     "The Sahara is dry sand. What river brings water through it in Egypt?"
+    ]
+   ],
+   "practice": [
+    "What is the great river of Egypt?",
+    "Which river flooded and helped ancient farmers in Egypt?"
+   ],
+   "sealed": [
+    [
+     "What long river goes through Egypt?",
+     "Which river's yearly floods helped ancient farmers?"
+    ],
+    [
+     "Name the river that runs into the Mediterranean Sea from Egypt.",
+     "What river did ancient Egyptian farms depend on?"
+    ],
+    [
+     "Which river flows northward through Egypt?",
+     "Floods from which river fed farms long ago?"
+    ],
+    [
+     "Name Egypt's most famous river.",
+     "What river empties into the Mediterranean Sea?"
+    ],
+    [
+     "Which river did ancient Egyptians farm beside?",
+     "What river flows toward the north and reaches the sea?"
+    ],
+    [
+     "Name the river whose floods made farm land rich in ancient Egypt.",
+     "Which river runs north through Egypt to the sea?"
+    ],
+    [
+     "What river passes through Egypt?",
+     "Ancient farms were fed by the floods of which river?"
+    ],
+    [
+     "Name the river that ends at the Mediterranean Sea.",
+     "Which river gave water to ancient Egyptian crops?"
+    ],
+    [
+     "What river would you see if you traveled through Egypt?",
+     "Which river in Egypt flows north to the sea?"
+    ]
+   ]
+  },
+  {
+   "id": "pharaoh",
+   "term": "pharaoh",
+   "forms": [
+    "pharaoh",
+    "pharaohs",
+    "pharoah",
+    "king of Egypt",
+    "king of ancient Egypt"
+   ],
+   "rivals": [
+    "Hammurabi",
+    "Mansa Musa",
+    "Genghis Khan"
+   ],
+   "meaning": "What was the ruler of ancient Egypt called?",
+   "statements": [
+    "What was the ruler of ancient Egypt called?",
+    "Which rulers built great pyramids as their tombs?",
+    "Tutankhamun had what title?"
+   ],
+   "teach": [
+    [
+     "What was the ruler of ancient Egypt called?",
+     "Who ruled ancient Egypt?",
+     "Name the title of the ruler of ancient Egypt."
+    ],
+    [
+     "Which rulers built great pyramids as their tombs?",
+     "Great pyramids were built as tombs for what kind of ruler?",
+     "Name the rulers who built pyramids for tombs."
+    ],
+    [
+     "Tutankhamun had what title?",
+     "What was Tutankhamun's title?",
+     "Name the title that Tutankhamun held."
+    ]
+   ],
+   "lessons": [
+    [
+     "What was a ruler of ancient Egypt called?",
+     "What title did the god-kings of old Egypt have?",
+     "Who ruled ancient Egypt and was seen as a god?"
+    ],
+    [
+     "Tutankhamun was a young what of Egypt?",
+     "The pyramids were built as tombs for whom?",
+     "A class sees a gold mask from Egypt's boy ruler. What title did he have?"
+    ],
+    [
+     "Ramses II and Cleopatra each had what title in Egypt?",
+     "Which Egyptian ruler wore a double crown and held a crook and flail?",
+     "What title did the Egyptian rulers who were buried as mummies have?"
+    ],
+    [
+     "A Roman ruler was an emperor. What was an Egyptian ruler called?",
+     "Hieroglyphs were writing. What were Egypt's rulers called?",
+     "Hammurabi was a king of Babylon. What were the rulers of Egypt called?"
+    ]
+   ],
+   "practice": [
+    "What do we call a ruler of ancient Egypt?",
+    "What kind of ruler was Tutankhamun?"
+   ],
+   "sealed": [
+    [
+     "Who was in charge of ancient Egypt?",
+     "Tutankhamun was a famous what?"
+    ],
+    [
+     "What ruler of Egypt might be buried in a pyramid?",
+     "Name the title of Egypt's ancient rulers."
+    ],
+    [
+     "Which kind of ruler had pyramids built as tombs?",
+     "What title did the boy ruler Tutankhamun have?"
+    ],
+    [
+     "Name the ruler of ancient Egypt.",
+     "Great pyramids were tombs for some of which rulers?"
+    ],
+    [
+     "What was Tutankhamun?",
+     "Which ancient ruler governed Egypt?"
+    ],
+    [
+     "Name the kind of ruler buried in Egypt's great pyramids.",
+     "What title did ancient Egyptian rulers hold?"
+    ],
+    [
+     "Which ruler ran the land of ancient Egypt?",
+     "Tutankhamun held which title?"
+    ],
+    [
+     "What ruler built a great pyramid to be a tomb?",
+     "Name the title of a ruler like Tutankhamun."
+    ],
+    [
+     "What do we call the person who ruled ancient Egypt?",
+     "Which Egyptian rulers built pyramids for burial?"
+    ]
+   ]
+  },
+  {
+   "id": "hieroglyphs",
+   "term": "hieroglyphs",
+   "forms": [
+    "hieroglyphs",
+    "hieroglyph",
+    "hieroglyphics",
+    "hieroglyphic",
+    "Egyptian hieroglyphs"
+   ],
+   "rivals": [
+    "cuneiform",
+    "glyphs",
+    "pharaoh"
+   ],
+   "meaning": "What were the signs of ancient Egyptian writing called?",
+   "statements": [
+    "What were the signs of ancient Egyptian writing called?",
+    "Which Egyptian writing signs can look like birds or tools?",
+    "Which Egyptian signs could stand for sounds?"
+   ],
+   "teach": [
+    [
+     "What were the signs of ancient Egyptian writing called?",
+     "Ancient Egyptians wrote with which signs?",
+     "Name the signs used in ancient Egyptian writing."
+    ],
+    [
+     "Which Egyptian writing signs can look like birds or tools?",
+     "Some signs looked like birds and tools. What were these signs?",
+     "Name the Egyptian signs shaped like birds or tools."
+    ],
+    [
+     "Which Egyptian signs could stand for sounds?",
+     "Some ancient Egyptian signs stood for sounds. What were they?",
+     "Name the Egyptian writing signs that can stand for sounds."
+    ]
+   ],
+   "lessons": [
+    [
+     "What was the picture writing of ancient Egypt?",
+     "What do we call the little picture signs Egyptians wrote?",
+     "What writing used birds, eyes and snakes as signs in Egypt?"
+    ],
+    [
+     "Tomb walls in Egypt are covered with little drawings that are words. What are they?",
+     "A kid in a museum sees an owl and a feather carved as writing on an Egyptian stone. What is that writing?",
+     "What did Egyptian scribes write on papyrus with pictures?"
+    ],
+    [
+     "The Rosetta Stone helped people read which Egyptian writing?",
+     "Which writing system had over 700 picture signs in Egypt?",
+     "What writing did Egyptians carve on temple walls?"
+    ],
+    [
+     "Cuneiform was wedge writing from Mesopotamia. What was Egypt's picture writing?",
+     "Our alphabet uses letters. What did Egypt use, with pictures?",
+     "A pharaoh was a ruler. What were Egypt's picture words?"
+    ]
+   ],
+   "practice": [
+    "What is ancient Egyptian picture writing called?",
+    "What Egyptian signs might show a bird to write a sound?"
+   ],
+   "sealed": [
+    [
+     "What picture signs did ancient Egyptians write with?",
+     "Which writing signs from Egypt sometimes show tools?"
+    ],
+    [
+     "Name the signs carved on Egyptian walls for writing.",
+     "Egyptian signs that stand for sounds are called what?"
+    ],
+    [
+     "What do we call the writing signs of ancient Egypt?",
+     "Some of these Egyptian signs look like birds. What are they?"
+    ],
+    [
+     "Which signs did Egyptian scribes use to write?",
+     "Name the Egyptian signs that can mean a sound."
+    ],
+    [
+     "What Egyptian writing used pictures of birds and tools?",
+     "Name the signs of old Egyptian writing."
+    ],
+    [
+     "Which ancient Egyptian signs could show a sound?",
+     "What are the bird and tool pictures in Egyptian writing called?"
+    ],
+    [
+     "Name the picture signs of ancient Egypt.",
+     "Which Egyptian signs were used both as pictures and as sounds?"
+    ],
+    [
+     "What signs did ancient Egyptians use instead of letters?",
+     "Some signs in this Egyptian writing are tools. What is the writing called?"
+    ],
+    [
+     "Name the signs in which a bird might stand for a sound.",
+     "What writing signs come from ancient Egypt?"
+    ]
+   ]
+  },
+  {
+   "id": "mesopotamia",
+   "term": "Mesopotamia",
+   "forms": [
+    "Mesopotamia",
+    "Mesopotamian"
+   ],
+   "rivals": [
+    "Egypt",
+    "Sumer",
+    "Babylon"
+   ],
+   "meaning": "What land lay between the Tigris and Euphrates rivers?",
+   "statements": [
+    "What land lay between the Tigris and Euphrates rivers?",
+    "Sumer was part of which ancient region?",
+    "Babylon was a city in which ancient land?"
+   ],
+   "teach": [
+    [
+     "What land lay between the Tigris and Euphrates rivers?",
+     "Which region sat between two rivers, the Tigris and Euphrates?",
+     "Name the land between the Tigris and Euphrates."
+    ],
+    [
+     "Sumer was part of which ancient region?",
+     "Which ancient land had Sumer inside it?",
+     "Name the region that Sumer belonged to."
+    ],
+    [
+     "Babylon was a city in which ancient land?",
+     "Which ancient region had Babylon as one of its cities?",
+     "Name the region where the city of Babylon stood."
+    ]
+   ],
+   "lessons": [
+    [
+     "What was the land between the Tigris and Euphrates rivers?",
+     "Which old land's name means 'between the rivers'?",
+     "Where did one of the first civilizations begin, in what is now Iraq?"
+    ],
+    [
+     "The first cities like Ur and Babylon grew in which land?",
+     "Farmers dug canals from two rivers in which ancient land?",
+     "A class map shows the Fertile Crescent between two rivers in Iraq. What was that land called?"
+    ],
+    [
+     "Cuneiform writing was invented in which land?",
+     "The wheel was first used in which ancient land?",
+     "Hammurabi ruled in which ancient land?"
+    ],
+    [
+     "Egypt grew along the Nile. Which land grew between the Tigris and Euphrates?",
+     "Hieroglyphs came from Egypt. Which land had wedge writing on clay?",
+     "The Inca lived in the Andes. Which ancient land was in Iraq?"
+    ]
+   ],
+   "practice": [
+    "What ancient land was between two rivers?",
+    "Which region was home to Sumer and Babylon?"
+   ],
+   "sealed": [
+    [
+     "Which ancient land had the Tigris and Euphrates rivers?",
+     "Babylon was a city of what region?"
+    ],
+    [
+     "Name the land between two rivers in the Middle East.",
+     "Which region was Sumer a part of?"
+    ],
+    [
+     "What region did the Tigris and Euphrates surround?",
+     "The city of Babylon was in which land?"
+    ],
+    [
+     "Name the ancient region that held Sumer.",
+     "Which land was found between the Tigris and the Euphrates?"
+    ],
+    [
+     "Where was Babylon? Name the ancient region.",
+     "What land had rivers called the Tigris and Euphrates on each side?"
+    ],
+    [
+     "Which ancient region included Sumer and its cities?",
+     "Name the land whose cities included Babylon."
+    ],
+    [
+     "What do we call the old land between the Tigris and Euphrates?",
+     "Sumer was found in which region?"
+    ],
+    [
+     "Name the region where Babylon was built.",
+     "Which land lay between two famous rivers?"
+    ],
+    [
+     "What ancient region had both Sumer and Babylon?",
+     "Name the land of the Tigris and Euphrates rivers."
+    ]
+   ]
+  },
+  {
+   "id": "cuneiform",
+   "term": "cuneiform",
+   "forms": [
+    "cuneiform"
+   ],
+   "rivals": [
+    "hieroglyphs",
+    "glyphs",
+    "Mesopotamia"
+   ],
+   "meaning": "Which writing was made of wedge marks?",
+   "statements": [
+    "Which writing was made of wedge marks?",
+    "What writing did Sumerian scribes press into clay?",
+    "Which writing system did several ancient peoples use?"
+   ],
+   "teach": [
+    [
+     "Which writing was made of wedge marks?",
+     "What writing used marks shaped like wedges?",
+     "Name the writing of wedge marks."
+    ],
+    [
+     "What writing did Sumerian scribes press into clay?",
+     "Scribes in Sumer pushed signs into clay. Which writing was this?",
+     "Name the writing Sumerian scribes pressed into clay."
+    ],
+    [
+     "Which writing system did several ancient peoples use?",
+     "Several ancient peoples shared what writing system?",
+     "Name the writing system used by many ancient peoples."
+    ]
+   ],
+   "lessons": [
+    [
+     "What was the wedge-shaped writing of Mesopotamia?",
+     "What writing was pressed into wet clay with a reed?",
+     "What is one of the oldest kinds of writing, made by the Sumerians?"
+    ],
+    [
+     "A scribe pokes a stick into a clay tablet to make little wedge marks. What writing is that?",
+     "A museum shows a clay tablet full of tiny triangle marks from Iraq. What writing is it?",
+     "Merchants in Sumer kept counts of sheep with wedge marks on clay. What writing was it?"
+    ],
+    [
+     "Hammurabi's laws were carved in which writing?",
+     "Which writing got its name from the Latin word for wedge?",
+     "Which writing was used on clay tablets in Babylon?"
+    ],
+    [
+     "Hieroglyphs were Egypt's picture writing. What was Mesopotamia's wedge writing?",
+     "Paper and ink came later. What writing was pressed into clay?",
+     "Mesopotamia is the land. What is its wedge writing called?"
+    ]
+   ],
+   "practice": [
+    "What writing was made by pressing wedge marks into clay?",
+    "Which writing did scribes in Sumer use?"
+   ],
+   "sealed": [
+    [
+     "What writing has marks shaped like wedges?",
+     "Which writing did Sumerians press into wet clay?"
+    ],
+    [
+     "Name the writing system shared by several ancient peoples.",
+     "Wedge marks make up which writing?"
+    ],
+    [
+     "What writing did scribes in Sumer press into clay tablets?",
+     "Which writing system was used by more than one ancient people?"
+    ],
+    [
+     "Name the wedge-mark writing of Sumer.",
+     "What writing was pressed into clay by scribes?"
+    ],
+    [
+     "Which writing used wedges pressed into clay?",
+     "What writing system did many ancient peoples borrow?"
+    ],
+    [
+     "Name the writing Sumerian scribes made on clay.",
+     "Which old writing is made of wedge marks?"
+    ],
+    [
+     "What writing would you find pressed into a clay tablet from Sumer?",
+     "Several ancient peoples wrote with which system?"
+    ],
+    [
+     "Name the writing system of wedge-shaped signs.",
+     "Which writing did Sumerian scribes use?"
+    ],
+    [
+     "What writing system was shared by several peoples long ago?",
+     "Clay tablets with wedge marks show which writing?"
+    ]
+   ]
+  },
+  {
+   "id": "hammurabi",
+   "term": "Hammurabi",
+   "forms": [
+    "Hammurabi",
+    "King Hammurabi",
+    "Hammurapi"
+   ],
+   "rivals": [
+    "pharaoh",
+    "Genghis Khan",
+    "Mansa Musa"
+   ],
+   "meaning": "Which king ruled Babylon?",
+   "statements": [
+    "Which king ruled Babylon?",
+    "Which king is known for a set of laws?",
+    "Whose laws were carved on a tall stone?"
+   ],
+   "teach": [
+    [
+     "Which king ruled Babylon?",
+     "Who was a king of Babylon?",
+     "Name a famous king of Babylon."
+    ],
+    [
+     "Which king is known for a set of laws?",
+     "A famous collection of laws comes from which king?",
+     "Name the king remembered for laws."
+    ],
+    [
+     "Whose laws were carved on a tall stone?",
+     "Which king's laws were written on a tall stone?",
+     "Name the king whose laws are on a tall stone."
+    ]
+   ],
+   "lessons": [
+    [
+     "Which king of Babylon wrote a famous set of laws?",
+     "Who made one of the first written law codes, carved on stone?",
+     "Which ruler is known for 'an eye for an eye' laws?"
+    ],
+    [
+     "A tall black stone with 282 laws carved on it was made for which king?",
+     "A class reads old laws from Babylon about fair trades. Which king made them?",
+     "Which Babylonian king had his laws put up for everyone to see?"
+    ],
+    [
+     "Which king ruled Babylon around 1750 BC?",
+     "Whose code of laws was dug up in Persia in 1901?",
+     "Which ruler said his laws were to protect the weak?"
+    ],
+    [
+     "A pharaoh ruled Egypt. Which king ruled Babylon and wrote laws?",
+     "Genghis Khan built an empire with horses. Which Babylonian king built a law code?",
+     "Cuneiform is writing. Which king's laws were written in it?"
+    ]
+   ],
+   "practice": [
+    "Who was the Babylonian king famous for laws?",
+    "Whose laws can be read on a tall stone?"
+   ],
+   "sealed": [
+    [
+     "What king of Babylon wrote down a famous set of laws?",
+     "A tall stone shows the laws of which king?"
+    ],
+    [
+     "Name the king of Babylon known for laws.",
+     "Whose collection of laws is famous?"
+    ],
+    [
+     "Which ruler of Babylon gave the people a list of laws?",
+     "Name the king whose laws were cut into stone."
+    ],
+    [
+     "Who was the famous lawmaking king of Babylon?",
+     "Which king's laws stand on a tall stone?"
+    ],
+    [
+     "Name the Babylonian king with a famous law code.",
+     "The laws on a tall stone came from whom?"
+    ],
+    [
+     "Which Babylonian king is remembered for a collection of laws?",
+     "Whose laws were put on a tall stone for all to see?"
+    ],
+    [
+     "Name the ruler of Babylon who made famous laws.",
+     "Which king's laws can still be seen on a tall stone?"
+    ],
+    [
+     "Who ruled Babylon and is known for a set of laws?",
+     "Name the king behind laws written on a tall stone."
+    ],
+    [
+     "Which king of Babylon do we remember for laws?",
+     "A tall stone holds whose laws?"
+    ]
+   ]
+  },
+  {
+   "id": "silk_road",
+   "term": "Silk Road",
+   "forms": [
+    "Silk Road",
+    "Silk Route"
+   ],
+   "rivals": [
+    "Great Wall of China",
+    "Columbian Exchange",
+    "Mongol Empire"
+   ],
+   "meaning": "What trade route linked traders across Asia?",
+   "statements": [
+    "What trade route linked traders across Asia?",
+    "Which trade network was made of many paths?",
+    "Which route carried Chinese silk west?"
+   ],
+   "teach": [
+    [
+     "What trade route linked traders across Asia?",
+     "Which network connected traders all across Asia?",
+     "Name the trade route that linked traders in Asia."
+    ],
+    [
+     "Which trade network was made of many paths?",
+     "Many paths together formed what trade network?",
+     "Name the trade network built from many paths."
+    ],
+    [
+     "Which route carried Chinese silk west?",
+     "Chinese silk and other goods went west along what route?",
+     "Name the route traders used to carry Chinese silk west."
+    ]
+   ],
+   "lessons": [
+    [
+     "What were the trade routes that linked China to Europe?",
+     "What long path did traders use to carry silk west from China?",
+     "What trade network crossed Asia by camel?"
+    ],
+    [
+     "Merchants on camels carried silk, spices and paper across deserts. What was the route?",
+     "Marco Polo traveled to China along which trade route?",
+     "A class map shows paths from China to the Mediterranean for trade. What is it called?"
+    ],
+    [
+     "Which trade route also spread ideas, like Buddhism, across Asia?",
+     "Which trade route got its name from a smooth cloth made in China?",
+     "Which old route connected cities like Xi'an and Samarkand?"
+    ],
+    [
+     "The Great Wall kept raiders out. What route let traders in and out?",
+     "The Columbian Exchange crossed the Atlantic. Which trade route crossed Asia?",
+     "The Nile was a river path. What land path brought silk west?"
+    ]
+   ],
+   "practice": [
+    "What famous route carried silk from China?",
+    "Which trade network linked traders from China to lands in the west?"
+   ],
+   "sealed": [
+    [
+     "What network of paths did traders use across Asia?",
+     "Chinese silk traveled west on which route?"
+    ],
+    [
+     "Name the trade network that crossed Asia.",
+     "Which route took silk and other goods from China westward?"
+    ],
+    [
+     "What trade network was a web of many paths?",
+     "Traders across Asia were linked by what?"
+    ],
+    [
+     "Name the route that carried China's silk to the west.",
+     "Which network of many paths was used for trade?"
+    ],
+    [
+     "What route connected traders from one end of Asia to the other?",
+     "Silk from China moved west on what network?"
+    ],
+    [
+     "Name the network of paths used by traders in Asia.",
+     "Which trade route is named for a cloth from China?"
+    ],
+    [
+     "What route moved goods like silk out of China?",
+     "Many trading paths across Asia were called what?"
+    ],
+    [
+     "Name the famous trade network of many paths.",
+     "Which route linked Asian traders for buying and selling?"
+    ],
+    [
+     "What route did traders follow to bring Chinese goods west?",
+     "Which network tied traders together across Asia?"
+    ]
+   ]
+  },
+  {
+   "id": "great_wall",
+   "term": "Great Wall of China",
+   "forms": [
+    "Great Wall of China",
+    "Great Wall"
+   ],
+   "rivals": [
+    "Silk Road",
+    "pyramids",
+    "Mongol Empire"
+   ],
+   "meaning": "What long wall stretches across northern China?",
+   "statements": [
+    "What long wall stretches across northern China?",
+    "Different rulers added sections to what over centuries?",
+    "Which wall had watchtowers to help guards spot danger?"
+   ],
+   "teach": [
+    [
+     "What long wall stretches across northern China?",
+     "Which wall runs across the north of China?",
+     "Name the wall across northern China."
+    ],
+    [
+     "Different rulers added sections to what over centuries?",
+     "Which wall grew as rulers added sections over many centuries?",
+     "Name the wall that rulers kept adding to for centuries."
+    ],
+    [
+     "Which wall had watchtowers to help guards spot danger?",
+     "Guards spotted danger from watchtowers on what wall?",
+     "Name the wall with watchtowers for guards."
+    ]
+   ],
+   "lessons": [
+    [
+     "What long wall was built across northern China?",
+     "What wall did China build to keep out raiders from the north?",
+     "What is the longest wall ever built?"
+    ],
+    [
+     "Tourists walk on a stone wall that winds over mountains in China. What is it?",
+     "Guards lit fires in towers on which Chinese wall to warn of attack?",
+     "A kid sees a photo of a wall like a dragon on hills in China. What is it?"
+    ],
+    [
+     "Which wall was built and rebuilt by many Chinese rulers over 2,000 years?",
+     "Which wall did the Ming rulers make stronger with bricks?",
+     "Which wall stretches thousands of miles in China?"
+    ],
+    [
+     "The Silk Road was for trade. What wall was for defense in China?",
+     "The Berlin Wall split a city. What ancient wall guarded China?",
+     "The pyramids are in Egypt. What famous wall is in China?"
+    ]
+   ],
+   "practice": [
+    "What famous wall is in northern China?",
+    "Which wall had towers where guards watched for danger?"
+   ],
+   "sealed": [
+    [
+     "What is the long wall in northern China called?",
+     "Which wall got new sections from different rulers?"
+    ],
+    [
+     "Name the wall where guards used watchtowers.",
+     "What wall crosses northern China?"
+    ],
+    [
+     "Which wall was built bit by bit over centuries?",
+     "Guards in watchtowers kept watch on which wall?"
+    ],
+    [
+     "Name China's long wall in the north.",
+     "What wall did many rulers add to over the years?"
+    ],
+    [
+     "Which wall has towers to spot danger coming?",
+     "What famous wall stretches across China's north?"
+    ],
+    [
+     "Name the wall that took centuries of new sections.",
+     "Which wall had guards in towers looking for danger?"
+    ],
+    [
+     "What wall runs a long way across northern China?",
+     "Different rulers built parts of which wall?"
+    ],
+    [
+     "Name the wall with towers that helped guards see danger.",
+     "Which wall in China grew over centuries?"
+    ],
+    [
+     "What huge wall can you find in northern China?",
+     "From the watchtowers of what wall did guards look out?"
+    ]
+   ]
+  },
+  {
+   "id": "genghis_khan",
+   "term": "Genghis Khan",
+   "forms": [
+    "Genghis Khan",
+    "Genghis",
+    "Chinggis Khan",
+    "Chinggis"
+   ],
+   "rivals": [
+    "Mansa Musa",
+    "Hammurabi",
+    "Mahatma Gandhi"
+   ],
+   "meaning": "Who united the Mongol groups?",
+   "statements": [
+    "Who united the Mongol groups?",
+    "Who started the Mongol Empire in 1206?",
+    "Which leader was born with the name Temujin?"
+   ],
+   "teach": [
+    [
+     "Who united the Mongol groups?",
+     "Which leader brought the Mongol groups together?",
+     "Name the leader who united the Mongols."
+    ],
+    [
+     "Who started the Mongol Empire in 1206?",
+     "The Mongol Empire was founded in 1206 by whom?",
+     "Name the founder of the Mongol Empire."
+    ],
+    [
+     "Which leader was born with the name Temujin?",
+     "Temujin was the birth name of which leader?",
+     "Name the leader first called Temujin."
+    ]
+   ],
+   "lessons": [
+    [
+     "Who founded the Mongol Empire?",
+     "Which Mongol leader united the tribes in 1206?",
+     "Who led horse riders to build the biggest land empire of his time?"
+    ],
+    [
+     "A class reads about a leader whose riders swept across Asia on horses. Who was it?",
+     "Which ruler started as a boy named Temujin?",
+     "Which leader's Mongol army used fast horses and bows?"
+    ],
+    [
+     "Whose empire later stretched from China to Europe under his sons and grandsons?",
+     "Which Mongol leader made trade on the Silk Road safer?",
+     "What title meaning 'universal ruler' did the Mongol founder take?"
+    ],
+    [
+     "Hammurabi wrote laws. Who built the Mongol Empire?",
+     "Mansa Musa ruled Mali. Who ruled the Mongols?",
+     "The Great Wall was built against northern raiders. Which Mongol leader later broke into China?"
+    ]
+   ],
+   "practice": [
+    "Who was the founder of the Mongol Empire?",
+    "Which Mongol leader was named Temujin at birth?"
+   ],
+   "sealed": [
+    [
+     "Which leader united the Mongols into one people?",
+     "Who began the Mongol Empire?"
+    ],
+    [
+     "Name the leader whose birth name was Temujin.",
+     "Who created the Mongol Empire in 1206?"
+    ],
+    [
+     "What Mongol leader brought the groups together?",
+     "In 1206, who founded an empire for the Mongols?"
+    ],
+    [
+     "Name the Mongol leader born as Temujin.",
+     "Who joined the Mongol groups into one?"
+    ],
+    [
+     "Which leader started an empire in 1206?",
+     "Temujin grew up to be which famous leader?"
+    ],
+    [
+     "Name the man who united the Mongol groups.",
+     "Who was the first ruler of the Mongol Empire?"
+    ],
+    [
+     "Who was known as Temujin as a baby?",
+     "Which leader founded the Mongol Empire?"
+    ],
+    [
+     "Name the founder of the Mongol Empire in 1206.",
+     "Who united the Mongol people?"
+    ],
+    [
+     "Which great leader of the Mongols was born Temujin?",
+     "Name the leader who made the Mongol groups one empire."
+    ]
+   ]
+  },
+  {
+   "id": "mansa_musa",
+   "term": "Mansa Musa",
+   "forms": [
+    "Mansa Musa",
+    "Musa"
+   ],
+   "rivals": [
+    "Genghis Khan",
+    "Hammurabi",
+    "pharaoh"
+   ],
+   "meaning": "Who ruled Mali in West Africa?",
+   "statements": [
+    "Who ruled Mali in West Africa?",
+    "Which ruler traveled to Mecca in 1324?",
+    "Which ruler handed out gold on a long trip?"
+   ],
+   "teach": [
+    [
+     "Who ruled Mali in West Africa?",
+     "Which king ruled the land of Mali in West Africa?",
+     "Name the ruler of Mali in West Africa."
+    ],
+    [
+     "Which ruler traveled to Mecca in 1324?",
+     "In 1324, which king of Mali journeyed to Mecca?",
+     "Name the ruler famous for a 1324 trip to Mecca."
+    ],
+    [
+     "Which ruler handed out gold on a long trip?",
+     "Who gave gold to people on the way to Mecca?",
+     "Name the king who gave away gold while traveling."
+    ]
+   ],
+   "lessons": [
+    [
+     "Which king of Mali was one of the richest people ever?",
+     "Who ruled the Mali Empire and had huge amounts of gold?",
+     "Which African king made a famous trip to Mecca in 1324?"
+    ],
+    [
+     "A king gave away so much gold on a trip through Cairo that gold lost value. Who was he?",
+     "A class reads about a West African ruler who built mosques in Timbuktu. Who was it?",
+     "Which ruler's caravan carried tons of gold across the desert?"
+    ],
+    [
+     "Which ruler made Timbuktu a city of learning?",
+     "Which king of Mali is often called the richest man in history?",
+     "Whose picture holding a gold nugget is on an old map from Majorca?"
+    ],
+    [
+     "Genghis Khan ruled the Mongols. Who ruled Mali?",
+     "A pharaoh ruled Egypt. Which rich king ruled Mali?",
+     "Hammurabi wrote laws in Babylon. Which king took gold to Mecca?"
+    ]
+   ],
+   "practice": [
+    "Which ruler of Mali is famous for gold?",
+    "Who went from Mali to Mecca in 1324?"
+   ],
+   "sealed": [
+    [
+     "Who was the rich king of Mali?",
+     "Which ruler gave out gold on the road to Mecca?"
+    ],
+    [
+     "Name the king of Mali who visited Mecca.",
+     "Who ruled Mali long ago in West Africa?"
+    ],
+    [
+     "Which West African ruler went to Mecca in 1324?",
+     "Who handed out gold along the journey to Mecca?"
+    ],
+    [
+     "Name the ruler of Mali famous for giving away gold.",
+     "Who made the trip to Mecca in the year 1324?"
+    ],
+    [
+     "Which king ruled Mali?",
+     "Who shared gold with people while traveling to Mecca?"
+    ],
+    [
+     "Name the West African king who traveled to Mecca.",
+     "Who ruled the empire of Mali?"
+    ],
+    [
+     "Which ruler from Mali gave away lots of gold?",
+     "In 1324 who made a famous journey to Mecca?"
+    ],
+    [
+     "Name the king of Mali in West Africa.",
+     "Who passed out gold on the way to Mecca?"
+    ],
+    [
+     "Which ruler from West Africa is known for a trip to Mecca?",
+     "Name the ruler who gave gold away along the route."
+    ]
+   ]
+  },
+  {
+   "id": "inca",
+   "term": "Inca",
+   "forms": [
+    "Inca",
+    "Incas",
+    "Inca Empire",
+    "Incan"
+   ],
+   "rivals": [
+    "Aztec",
+    "Maya",
+    "Mongol Empire"
+   ],
+   "meaning": "Which people built an empire in the Andes?",
+   "statements": [
+    "Which people built an empire in the Andes?",
+    "Which people had Cusco as their capital?",
+    "Which people made roads high up in the mountains?"
+   ],
+   "teach": [
+    [
+     "Which people built an empire in the Andes?",
+     "What people had an empire in the Andes Mountains?",
+     "Name the people who built an empire in the Andes."
+    ],
+    [
+     "Which people had Cusco as their capital?",
+     "Cusco was the capital of which people?",
+     "Name the people whose capital was Cusco."
+    ],
+    [
+     "Which people made roads high up in the mountains?",
+     "Roads high in the mountains were built by what people?",
+     "Name the people who made mountain roads in the Andes."
+    ]
+   ],
+   "lessons": [
+    [
+     "Which empire ruled the Andes mountains of South America?",
+     "Which people built Machu Picchu in Peru?",
+     "People of which Andes empire honored a sun god named Inti?"
+    ],
+    [
+     "Runners carried messages on long mountain roads in which empire of Peru?",
+     "People kept records with knotted strings called quipu in which empire?",
+     "A class sees stone walls in Peru that fit so tightly no paper slides in. Which people built them?"
+    ],
+    [
+     "Which empire raised llamas and grew potatoes on mountain steps?",
+     "Pizarro of Spain conquered which South American empire?",
+     "Which empire was the biggest in the Americas before Spain came?"
+    ],
+    [
+     "The Aztec were in Mexico. Which empire was in Peru?",
+     "The Maya lived in jungles of Mexico. Who lived high in the Andes?",
+     "Cortés beat the Aztec. Who did Pizarro beat?"
+    ]
+   ],
+   "practice": [
+    "What people ruled an empire from Cusco?",
+    "Which people built an empire high in the Andes?"
+   ],
+   "sealed": [
+    [
+     "Which empire had its capital at Cusco?",
+     "What people built mountain roads in South America?"
+    ],
+    [
+     "Name the people of the Andes empire.",
+     "Cusco was the capital city of whom?"
+    ],
+    [
+     "Which people built high roads through the mountains?",
+     "What empire grew in the Andes?"
+    ],
+    [
+     "Name the people whose empire was in the Andes Mountains.",
+     "Which people ruled from the city of Cusco?"
+    ],
+    [
+     "What people made roads way up in the mountains?",
+     "Which empire was built in the Andes?"
+    ],
+    [
+     "Name the empire with Cusco as its capital.",
+     "Which people's roads went high in the Andes?"
+    ],
+    [
+     "Which mountain empire was ruled from Cusco?",
+     "Name the people who built roads high in the Andes."
+    ],
+    [
+     "What people built a great empire in the Andes?",
+     "Name the people whose capital city was Cusco."
+    ],
+    [
+     "Which people's empire spread across the Andes?",
+     "What people are famous for roads high in the mountains?"
+    ]
+   ]
+  },
+  {
+   "id": "aztec",
+   "term": "Aztec",
+   "forms": [
+    "Aztec",
+    "Aztecs",
+    "Aztec Empire",
+    "Mexica"
+   ],
+   "rivals": [
+    "Inca",
+    "Maya",
+    "Mongol Empire"
+   ],
+   "meaning": "Which people built Tenochtitlan on an island?",
+   "statements": [
+    "Which people built Tenochtitlan on an island?",
+    "Which people had a big empire in central Mexico?",
+    "Which empire did Moctezuma II rule when Cortés arrived?"
+   ],
+   "teach": [
+    [
+     "Which people built Tenochtitlan on an island?",
+     "Tenochtitlan was built on an island by what people?",
+     "Name the people who built Tenochtitlan."
+    ],
+    [
+     "Which people had a big empire in central Mexico?",
+     "Central Mexico was home to whose growing empire?",
+     "Name the people whose empire was in central Mexico."
+    ],
+    [
+     "Which empire did Moctezuma II rule when Cortés arrived?",
+     "Moctezuma II was ruling which people when Cortés came?",
+     "Name the people Moctezuma II ruled."
+    ]
+   ],
+   "lessons": [
+    [
+     "Which empire built Tenochtitlan on a lake in Mexico?",
+     "Which people ruled central Mexico before the Spanish came?",
+     "Which empire had its capital where Mexico City is today?"
+    ],
+    [
+     "People grew food on floating gardens called chinampas in which empire?",
+     "A class sees a giant round sun stone from Mexico City. Which people carved it?",
+     "Which people's legend says they built their city where an eagle sat on a cactus?"
+    ],
+    [
+     "Hernán Cortés conquered which empire in 1521?",
+     "Which empire's ruler was Montezuma?",
+     "Which empire spoke the Nahuatl language?"
+    ],
+    [
+     "The Inca were in Peru. Which empire was in Mexico?",
+     "The Maya built cities in jungles. Who built a city on a lake?",
+     "Pizarro defeated the Inca. Which empire fell to Cortés?"
+    ]
+   ],
+   "practice": [
+    "What people built a city on an island in a lake?",
+    "Which empire in central Mexico did Moctezuma II rule?"
+   ],
+   "sealed": [
+    [
+     "Who built the island city of Tenochtitlan?",
+     "What people did Cortés meet in central Mexico?"
+    ],
+    [
+     "Name the empire that grew in central Mexico.",
+     "Which people were ruled by Moctezuma II?"
+    ],
+    [
+     "Tenochtitlan was the city of which people?",
+     "When Cortés arrived, which empire did Moctezuma II lead?"
+    ],
+    [
+     "Name the people who built a city on an island.",
+     "Which empire was in central Mexico?"
+    ],
+    [
+     "What people had Moctezuma II as a ruler?",
+     "Which people built their great city on an island?"
+    ],
+    [
+     "Name the people of Tenochtitlan.",
+     "What empire spread across central Mexico?"
+    ],
+    [
+     "Cortés arrived while Moctezuma II ruled which empire?",
+     "Which people built Tenochtitlan?"
+    ],
+    [
+     "Name the empire Moctezuma II ruled.",
+     "What people's empire grew in the middle of Mexico?"
+    ],
+    [
+     "Which people made an island city called Tenochtitlan?",
+     "Name the Mexican empire that Cortés reached."
+    ]
+   ]
+  },
+  {
+   "id": "maya",
+   "term": "Maya",
+   "forms": [
+    "Maya",
+    "Mayans",
+    "Mayan"
+   ],
+   "rivals": [
+    "Aztec",
+    "Inca",
+    "hieroglyphs"
+   ],
+   "meaning": "Which people built cities like Tikal?",
+   "statements": [
+    "Which people built cities like Tikal?",
+    "Which people made very detailed calendars?",
+    "Which people wrote using glyphs?"
+   ],
+   "teach": [
+    [
+     "Which people built cities like Tikal?",
+     "Tikal was a city built by what people?",
+     "Name the people who built Tikal."
+    ],
+    [
+     "Which people made very detailed calendars?",
+     "Detailed calendars were created by what people?",
+     "Name the people known for their careful calendars."
+    ],
+    [
+     "Which people wrote using glyphs?",
+     "Glyphs were the writing signs of what people?",
+     "Name the people whose writing signs were called glyphs."
+    ]
+   ],
+   "lessons": [
+    [
+     "Which people built stone pyramid cities in the jungles of Mexico and Central America?",
+     "Which ancient people of Central America made a famous calendar?",
+     "Which people built Chichén Itzá and Tikal?"
+    ],
+    [
+     "A class reads about people in Guatemala long ago who used a shell sign for zero. Who were they?",
+     "Which ancient people of the Yucatán wrote in picture glyphs in bark books?",
+     "A tourist climbs an old stone pyramid in the jungle of Guatemala. Which people built it?"
+    ],
+    [
+     "Which people were among the first to use zero, long ago in America?",
+     "Which people's jungle cities were at their best about 250 to 900 AD?",
+     "Which people still live in Mexico and Guatemala and speak their old languages today?"
+    ],
+    [
+     "The Aztec built on a lake. Which older people built cities in the jungle?",
+     "The Inca lived in Peru. Which people lived in the Yucatán?",
+     "Egypt had hieroglyphs. Which American people also had glyph writing and a calendar?"
+    ]
+   ],
+   "practice": [
+    "What people built the city of Tikal?",
+    "Which people kept careful calendars and wrote in glyphs?"
+   ],
+   "sealed": [
+    [
+     "Who built Tikal?",
+     "Which people are famous for detailed calendars?"
+    ],
+    [
+     "Name the people who wrote in glyphs.",
+     "Tikal is a city of what people?"
+    ],
+    [
+     "What people made calendars with lots of detail?",
+     "Which people used glyphs to write?"
+    ],
+    [
+     "Name the people who built cities like Tikal.",
+     "Whose writing used signs called glyphs?"
+    ],
+    [
+     "Which people created Tikal and other cities?",
+     "Name the people who made detailed calendars."
+    ],
+    [
+     "What people wrote with glyphs and built Tikal?",
+     "Detailed calendars came from which people?"
+    ],
+    [
+     "Name the builders of Tikal.",
+     "Which people's writing was made of glyphs?"
+    ],
+    [
+     "What people had careful, detailed calendars?",
+     "Which people built the city called Tikal?"
+    ],
+    [
+     "Name the people known for glyph writing.",
+     "Which people made calendars full of detail?"
+    ]
+   ]
+  },
+  {
+   "id": "columbian_exchange",
+   "term": "Columbian Exchange",
+   "forms": [
+    "Columbian Exchange"
+   ],
+   "rivals": [
+    "Silk Road",
+    "Great Wall of China",
+    "Aztec"
+   ],
+   "meaning": "What exchange linked the Americas with other continents after 1492?",
+   "statements": [
+    "What exchange linked the Americas with other continents after 1492?",
+    "In which exchange did potatoes go from the Americas to Europe?",
+    "In which exchange did horses come to the Americas from Europe?"
+   ],
+   "teach": [
+    [
+     "What exchange linked the Americas with other continents after 1492?",
+     "After 1492, the Americas and other continents were connected by what?",
+     "Name the exchange that linked the Americas to other lands after 1492."
+    ],
+    [
+     "In which exchange did potatoes go from the Americas to Europe?",
+     "Potatoes traveled to Europe in what exchange?",
+     "Name the exchange that brought potatoes to Europe."
+    ],
+    [
+     "In which exchange did horses come to the Americas from Europe?",
+     "Horses went from Europe to the Americas in what exchange?",
+     "Name the exchange that brought horses to the Americas."
+    ]
+   ],
+   "lessons": [
+    [
+     "What do we call the swap of plants, animals and diseases between the Americas and Europe after 1492?",
+     "What was the trade of crops and animals across the Atlantic after Columbus?",
+     "What exchange brought horses to the Americas and potatoes to Europe?"
+    ],
+    [
+     "Tomatoes went to Italy and horses came to America. What was this swap called?",
+     "French fries use potatoes from the Americas. Their trip to Europe was part of what?",
+     "Chocolate went to Europe, and cows came to America. What exchange was it?"
+    ],
+    [
+     "Which exchange also sadly spread smallpox to people in the Americas?",
+     "Which swap began when Columbus sailed in 1492?",
+     "Corn going to Africa and wheat coming to America was part of what?"
+    ],
+    [
+     "The Silk Road linked China and Europe. What exchange linked Europe and the Americas?",
+     "Columbus was a person. What was the big swap after his trip called?",
+     "The Louisiana Purchase was a land deal. What was the swap of foods across the ocean?"
+    ]
+   ],
+   "practice": [
+    "What exchange started after Columbus sailed in 1492?",
+    "Which exchange carried plants and animals between the Americas and Europe?"
+   ],
+   "sealed": [
+    [
+     "What exchange brought potatoes from the Americas to Europe?",
+     "Which exchange began after 1492?"
+    ],
+    [
+     "Name the exchange that carried horses across the ocean to the Americas.",
+     "What linked the Americas with other continents starting in 1492?"
+    ],
+    [
+     "Potatoes reached Europe through which exchange?",
+     "What exchange connected the Americas to the rest of the world?"
+    ],
+    [
+     "Name the exchange of plants and animals after 1492.",
+     "Which exchange brought horses to the Americas?"
+    ],
+    [
+     "Horses arrived in the Americas through what exchange?",
+     "Which exchange linked continents after 1492?"
+    ],
+    [
+     "Name the exchange that sent potatoes from the Americas.",
+     "What exchange began when the Americas met other continents after 1492?"
+    ],
+    [
+     "Which exchange moved potatoes one way and horses the other?",
+     "What exchange followed the year 1492?"
+    ],
+    [
+     "Name the exchange that took horses from Europe.",
+     "Which exchange carried potatoes to Europe?"
+    ],
+    [
+     "What exchange tied the Americas to other continents?",
+     "Through which exchange did Europe get potatoes?"
+    ]
+   ]
+  },
+  {
+   "id": "gandhi",
+   "term": "Gandhi",
+   "forms": [
+    "Gandhi",
+    "Mahatma Gandhi",
+    "Mohandas Gandhi"
+   ],
+   "rivals": [
+    "Nelson Mandela",
+    "Genghis Khan",
+    "Mansa Musa"
+   ],
+   "meaning": "Who worked to free India from British rule?",
+   "statements": [
+    "Who worked to free India from British rule?",
+    "Which leader asked people to resist peacefully?",
+    "Which leader headed the Salt March in 1930?"
+   ],
+   "teach": [
+    [
+     "Who worked to free India from British rule?",
+     "Which leader worked for India's freedom from Britain?",
+     "Name the leader who worked for India's freedom."
+    ],
+    [
+     "Which leader asked people to resist peacefully?",
+     "Who told people to resist without violence?",
+     "Name the leader who called for peaceful resistance."
+    ],
+    [
+     "Which leader headed the Salt March in 1930?",
+     "The Salt March of 1930 was led by whom?",
+     "Name the leader of the 1930 Salt March."
+    ]
+   ],
+   "lessons": [
+    [
+     "Who led India to freedom from Britain with peaceful protest?",
+     "Who is called Mahatma, meaning 'great soul', in India?",
+     "Who taught nonviolence to win India's independence?"
+    ],
+    [
+     "A man walked about 240 miles to the sea to make salt as a protest. Who was he?",
+     "A class reads about a leader in India who spun his own cloth. Who was he?",
+     "Whose birthday, October 2, is a national holiday in India?"
+    ],
+    [
+     "Instead of fighting with weapons, a thin man in round glasses and a simple white cloth led millions in India to protest peacefully. Who was he?",
+     "Martin Luther King Jr. learned peaceful protest from which leader of India?",
+     "Which lawyer fought unfair laws in South Africa before leading India?"
+    ],
+    [
+     "Nelson Mandela led South Africa. Who led India's peaceful freedom fight?",
+     "Mansa Musa was a rich king. Who was the simple, peaceful leader of India?",
+     "Martin Luther King Jr. marched in America. Who marched to the sea in India?"
+    ]
+   ],
+   "practice": [
+    "Who led India's peaceful fight for freedom?",
+    "Which leader marched for salt in 1930?"
+   ],
+   "sealed": [
+    [
+     "Which leader wanted India free from British rule?",
+     "Who led a famous march about salt?"
+    ],
+    [
+     "Name the leader of the Salt March.",
+     "Who asked Indians to resist British rule peacefully?"
+    ],
+    [
+     "Which leader of India believed in peaceful resistance?",
+     "Who led a march in 1930 in India?"
+    ],
+    [
+     "Name the man who worked for India's freedom.",
+     "Who led the Salt March?"
+    ],
+    [
+     "Which leader used peaceful ways to resist British rule?",
+     "In 1930, who led a long march for salt?"
+    ],
+    [
+     "Name the leader who urged people to resist without fighting.",
+     "Who worked to end British rule in India?"
+    ],
+    [
+     "Which leader is famous for the Salt March of 1930?",
+     "Who led India's peaceful resistance?"
+    ],
+    [
+     "Name the leader who helped free India from Britain.",
+     "Who marched to the sea for salt in 1930?"
+    ],
+    [
+     "Which Indian leader called for peaceful resistance?",
+     "Who led the 1930 Salt March in India?"
+    ]
+   ]
+  },
+  {
+   "id": "nelson_mandela",
+   "term": "Nelson Mandela",
+   "forms": [
+    "Nelson Mandela",
+    "Mandela"
+   ],
+   "rivals": [
+    "Gandhi",
+    "Mansa Musa",
+    "Genghis Khan"
+   ],
+   "meaning": "Who fought against apartheid in South Africa?",
+   "statements": [
+    "Who fought against apartheid in South Africa?",
+    "Which leader was in prison for 27 years?",
+    "Who was the first Black president of South Africa?"
+   ],
+   "teach": [
+    [
+     "Who fought against apartheid in South Africa?",
+     "Which leader fought apartheid in South Africa?",
+     "Name the leader who fought apartheid."
+    ],
+    [
+     "Which leader was in prison for 27 years?",
+     "Who was locked up for 27 years and later led South Africa?",
+     "Name the leader who was kept in prison for 27 years."
+    ],
+    [
+     "Who was the first Black president of South Africa?",
+     "In 1994, who became the first Black president of South Africa?",
+     "Name South Africa's first Black president."
+    ]
+   ],
+   "lessons": [
+    [
+     "Who became South Africa's first Black president?",
+     "Who spent 27 years in prison for fighting apartheid?",
+     "Who led South Africa to equal rights for all races in 1994?"
+    ],
+    [
+     "A man left prison in 1990 and forgave his jailers. Who was he?",
+     "A class reads about a leader of South Africa who won the Nobel Peace Prize in 1993. Who was it?",
+     "Whose birthday, July 18, is a world day of helping others?"
+    ],
+    [
+     "Which South African leader was held on Robben Island?",
+     "Who was known as Madiba in South Africa?",
+     "Which jailed leader became the face of the fight against apartheid?"
+    ],
+    [
+     "Gandhi led India. Who led South Africa after apartheid?",
+     "Martin Luther King Jr. fought for rights in America. Who fought apartheid in South Africa?",
+     "Gandhi went to prison in India. Who was in prison 27 years in South Africa?"
+    ]
+   ],
+   "practice": [
+    "Which South African leader fought apartheid?",
+    "Who left prison after 27 years and became president?"
+   ],
+   "sealed": [
+    [
+     "Who fought to end apartheid?",
+     "Which leader became president of South Africa in 1994?"
+    ],
+    [
+     "Name the leader held in prison for 27 years.",
+     "Who was South Africa's first Black president?"
+    ],
+    [
+     "Which South African spent 27 years locked up?",
+     "Who led the fight against apartheid in South Africa?"
+    ],
+    [
+     "Name the first Black president of South Africa.",
+     "Who fought apartheid and later became president?"
+    ],
+    [
+     "Which leader was jailed for 27 years in South Africa?",
+     "Who became president of South Africa in 1994?"
+    ],
+    [
+     "Name the man who fought apartheid in South Africa.",
+     "Who was in prison for 27 years for fighting apartheid?"
+    ],
+    [
+     "Which leader stood against apartheid?",
+     "South Africa elected which leader as its first Black president?"
+    ],
+    [
+     "Name the leader who was president of South Africa starting in 1994.",
+     "Who was a prisoner for 27 long years?"
+    ],
+    [
+     "Who is South Africa's most famous fighter against apartheid?",
+     "Which leader came out of prison and became president in 1994?"
+    ]
+   ]
+  }
+ ]
+}

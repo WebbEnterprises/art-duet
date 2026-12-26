@@ -1,0 +1,826 @@
+{
+ "title": "MMLU 6: Economics",
+ "level": "second grade",
+ "concepts": [
+  {
+   "id": "supply",
+   "term": "supply",
+   "forms": [
+    "supply"
+   ],
+   "rivals": [
+    "demand"
+   ],
+   "meaning": "How much sellers are willing and able to sell at different prices is called what?",
+   "statements": [
+    "How much sellers are willing and able to sell at different prices is called what?",
+    "The quantities producers offer for sale at each price make up market what?",
+    "What can a bumper crop increase for apples?"
+   ],
+   "teach": [
+    [
+     "How much sellers are willing and able to sell at different prices is called what?",
+     "Which word describes the amounts sellers are willing and able to sell at different prices?",
+     "If you tell how much sellers are willing and able to sell at different prices, what are you describing?"
+    ],
+    [
+     "The quantities producers offer for sale at each price make up market what?",
+     "Producers offer quantities for sale at each price. Together, what do these make up in the market?",
+     "If you put together the quantities producers offer for sale at each price, which market word do you get?"
+    ],
+    [
+     "What can a bumper crop increase for apples?",
+     "A bumper crop can make which market word go up for apples?",
+     "There can be more of this for apples after a bumper crop. Which market word is it?"
+    ]
+   ],
+   "lessons": [
+    [
+     "The bakery's big oven broke, so it can bake fewer loaves to sell. Which market word goes down?",
+     "A bakery can only make half as many cakes because its oven is broken. What do we call the amount of cakes the bakery is ready to sell, which is now lower?",
+     "The baker can't make as much bread this week because the oven broke. The change is on the sellers' side. Name the market word that went down."
+    ],
+    [
+     "The farm had lots of rain and grew twice as many apples to sell. Which market word goes up?",
+     "A farmer grew a huge crop of corn this year and has much more to sell. What is the word for how much the farmer is ready to sell?",
+     "Sunny weather helped the farm grow more strawberries for selling. Sellers can now offer more. Which market word went up?"
+    ],
+    [
+     "The toy store has two market words: one for what the store is ready to sell and one for what kids want to buy. A truck brought many more toys to sell. Which word went up?",
+     "At the toy store, kids want the same number of toys as last week, but the store got many more toys to sell. Which market word went up, the sellers' one or the buyers' one? Name it.",
+     "Kids at the toy store did not change what they want. Only the store's pile of toys to sell grew bigger. What is the market word that grew?"
+    ],
+    [
+     "The bike shop gets fewer new bikes to sell because the maker is closed. Buyers still want the same number. Which market word went down?",
+     "Buyers did not change. The bike shop can sell fewer bikes because its delivery is late. Name the market word for the sellers' side that went down.",
+     "Think of the bike shop's sellers and buyers. The buyers stay the same, but the shop has fewer bikes ready to sell. Which word went down?"
+    ],
+    [
+     "Five more farmers come to the fruit market with peaches to sell. Which market word goes up?",
+     "The fruit market now has many more sellers bringing peaches. What is the word for how much sellers are ready to sell, which went up?",
+     "At the fruit market, sellers bring extra baskets of peaches today. Which market word went up?"
+    ]
+   ],
+   "practice": [
+    "What describes how much sellers are willing and able to sell at different prices?",
+    "A bumper crop can increase the what of apples?"
+   ],
+   "sealed": [
+    [
+     "Name the word for how much sellers are willing and able to sell at different prices.",
+     "Name what the quantities producers offer for sale at each price make up."
+    ],
+    [
+     "A bumper crop can raise what for apples?",
+     "Sellers are willing and able to sell certain amounts at different prices. What describes this?"
+    ],
+    [
+     "Producers offer certain quantities for sale at each price. What do these make up?",
+     "After a bumper crop, what can increase for apples?"
+    ],
+    [
+     "Which market word is about how much sellers will sell at different prices?",
+     "Which market word is made up of the quantities producers offer for sale at each price?"
+    ],
+    [
+     "Which market word can go up for apples when there is a bumper crop?",
+     "What is the word for the amounts sellers are willing and able to sell at different prices?"
+    ],
+    [
+     "What is the market word for the quantities producers offer for sale at each price?",
+     "A bumper crop can make the what of apples increase?"
+    ],
+    [
+     "At different prices, sellers are willing and able to sell different amounts. What is this called?",
+     "At each price, producers offer a quantity for sale. All together this is market what?"
+    ],
+    [
+     "There is a bumper crop. The what of apples can increase?",
+     "How much are sellers willing and able to sell at different prices? Name what describes this."
+    ],
+    [
+     "Think of the quantities producers offer for sale at each price. They make up the market's what?",
+     "Name the thing a bumper crop can increase for apples."
+    ]
+   ]
+  },
+  {
+   "id": "demand",
+   "term": "demand",
+   "forms": [
+    "demand"
+   ],
+   "rivals": [
+    "supply"
+   ],
+   "meaning": "How much buyers are willing and able to buy at different prices is called what?",
+   "statements": [
+    "How much buyers are willing and able to buy at different prices is called what?",
+    "The quantities customers would purchase at each price make up market what?",
+    "What can hot weather increase for fans?"
+   ],
+   "teach": [
+    [
+     "How much buyers are willing and able to buy at different prices is called what?",
+     "Which word describes the amounts buyers are willing and able to buy at different prices?",
+     "If you tell how much buyers are willing and able to buy at different prices, what are you describing?"
+    ],
+    [
+     "The quantities customers would purchase at each price make up market what?",
+     "Customers would purchase quantities at each price. Together, what do these make up in the market?",
+     "If you put together the quantities customers would purchase at each price, which market word do you get?"
+    ],
+    [
+     "What can hot weather increase for fans?",
+     "Hot weather can make which market word go up for fans?",
+     "There can be more of this for fans in hot weather. Which market word is it?"
+    ]
+   ],
+   "lessons": [
+    [
+     "It is a very hot day, and many more people want to buy lemonade at the stand. Which market word goes up?",
+     "On a hot day, lots of thirsty kids want to buy lemonade. What is the word for how much buyers want, which went up?",
+     "Buyers line up at the lemonade stand because it is so hot. Which market word went up?"
+    ],
+    [
+     "At the start of the school year, many kids want to buy new pencils at the school store. Which market word goes up?",
+     "School starts, and every child wants to buy crayons from the school store. The change is on the buyers' side. Which market word went up?",
+     "Lots of students want to buy notebooks in the first week of school. What is the word for how much buyers want to buy?"
+    ],
+    [
+     "People at the grocery store no longer like one cereal, so fewer want to buy it. Which market word goes down?",
+     "Shoppers got tired of one cereal and want to buy less of it. The change is on the buyers' side. Which market word went down?",
+     "Fewer families want to buy that cereal at the grocery store now. Which market word went down?"
+    ],
+    [
+     "The bakery bakes the same number of cupcakes, but a party in town means many more people want to buy them. Which market word went up?",
+     "At the bakery, the baker makes just as many cupcakes as always. Only the buyers changed: many more want cupcakes today. Which word went up?",
+     "Think of the bakery's sellers and buyers. The sellers stay the same, but buyers want many more cupcakes. Which market word went up?"
+    ],
+    [
+     "The toy store has the same number of yo-yos to sell, but a new show makes every kid want a yo-yo. Which market word went up, the sellers' one or the buyers' one? Name it.",
+     "There are two market words: one for what the toy store is ready to sell, one for what kids want to buy. A show made kids want yo-yos. Which word went up?",
+     "The toy store did not get any new yo-yos. Kids just want to buy many more of them now. What is the market word that grew?"
+    ]
+   ],
+   "practice": [
+    "What describes how much buyers are willing and able to buy at different prices?",
+    "Hot weather can increase the what for fans?"
+   ],
+   "sealed": [
+    [
+     "Name the word for how much buyers are willing and able to buy at different prices.",
+     "Name what the quantities customers would purchase at each price make up."
+    ],
+    [
+     "Hot weather can raise what for fans?",
+     "Buyers are willing and able to buy certain amounts at different prices. What describes this?"
+    ],
+    [
+     "Customers would purchase certain quantities at each price. What do these make up?",
+     "In hot weather, what can increase for fans?"
+    ],
+    [
+     "Which market word is about how much buyers will buy at different prices?",
+     "Which market word is made up of the quantities customers would purchase at each price?"
+    ],
+    [
+     "Which market word can go up for fans when the weather is hot?",
+     "What is the word for the amounts buyers are willing and able to buy at different prices?"
+    ],
+    [
+     "What is the market word for the quantities customers would purchase at each price?",
+     "Hot weather can make the what for fans increase?"
+    ],
+    [
+     "At different prices, buyers are willing and able to buy different amounts. What is this called?",
+     "At each price, customers would purchase a quantity. All together this is market what?"
+    ],
+    [
+     "The weather turns hot. The what for fans can increase?",
+     "How much are buyers willing and able to buy at different prices? Name what describes this."
+    ],
+    [
+     "Think of the quantities customers would purchase at each price. They make up the market's what?",
+     "Name the thing hot weather can increase for fans."
+    ]
+   ]
+  },
+  {
+   "id": "surplus",
+   "term": "surplus",
+   "forms": [
+    "surplus"
+   ],
+   "rivals": [
+    "shortage"
+   ],
+   "meaning": "Sellers offer more than buyers want at the current price. What is that called?",
+   "statements": [
+    "Sellers offer more than buyers want at the current price. What is that called?",
+    "An excess of goods offered for sale over purchases desired at that price is a what?",
+    "There are 30 tickets and 20 willing buyers at the posted price. Ten tickets are a what?"
+   ],
+   "teach": [
+    [
+     "Sellers offer more than buyers want at the current price. What is that called?",
+     "Which word names sellers offering more than buyers want at the current price?",
+     "A market where sellers offer more than buyers want at the current price has a what?"
+    ],
+    [
+     "An excess of goods offered for sale over purchases desired at that price is a what?",
+     "Goods offered for sale exceed the purchases desired at that price. What is the excess called?",
+     "When goods for sale are in excess of the purchases desired at that price, what do sellers have?"
+    ],
+    [
+     "There are 30 tickets and 20 willing buyers at the posted price. Ten tickets are a what?",
+     "At the posted price, 30 tickets meet only 20 willing buyers. What do we call the ten left?",
+     "If the posted price brings 20 willing buyers for 30 tickets, what are the ten extra tickets called?"
+    ]
+   ],
+   "lessons": [
+    [
+     "Sam made 50 cups of lemonade, but on a rainy day only 10 people want to buy one. Lots of cups are left over. What is this called?",
+     "The lemonade stand has many more cups than buyers want today, so extra cups are left. What is the word for this?",
+     "Sellers offer more lemonade than buyers want at that price. Extra is left over. What is it called?"
+    ],
+    [
+     "At closing time, the bakery still has 30 loaves nobody wanted to buy. Sellers offered more than buyers wanted. What is this called?",
+     "The bakery made too much bread, and extra loaves are left at the end of the day. What is the extra called?",
+     "More bread was for sale than people wanted at that price, so lots is left over. What word names this?"
+    ],
+    [
+     "The farm grew so many pumpkins that there are piles left after everyone bought what they wanted. What is this called?",
+     "Farmers have far more pumpkins to sell than people want to buy. What is the word for the extra?",
+     "The pumpkin farm has lots of pumpkins left over because buyers want fewer than sellers offer. What is that called?"
+    ],
+    [
+     "The toy store has teddy bears piled up that nobody wants, but robots are all sold out with kids still waiting. What do we call it for the teddy bears?",
+     "Robots: not enough for all the kids who want one. Teddy bears: far more than kids want, extra left over. What is the word for the teddy bears?",
+     "At the toy store, kids want more robots than the store has, but the store has more teddy bears than kids want. Which word fits the teddy bears?"
+    ],
+    [
+     "At the fruit market, all the cherries sold out fast, but boxes of plums are left over at the end of the day. What is it called for the plums?",
+     "Cherries ran out with buyers still wanting more. Plums: sellers had more than buyers wanted, so many were left. Which word names the plum problem?",
+     "The fruit market had too few cherries and too many plums. What is the word for the plums that were left over?"
+    ]
+   ],
+   "practice": [
+    "What occurs when sellers offer more than buyers want at the current price?",
+    "At the posted price, 30 tickets for 20 willing buyers leave a what of ten?"
+   ],
+   "sealed": [
+    [
+     "Sellers offer more than buyers want at the current price. Name what occurs.",
+     "Name an excess of goods offered for sale over purchases desired at that price."
+    ],
+    [
+     "At the posted price there are 30 tickets for 20 willing buyers. This leaves a what of ten?",
+     "At the current price, sellers offer more than buyers want. What occurs?"
+    ],
+    [
+     "More goods are offered for sale than the purchases desired at that price. What is this excess?",
+     "30 tickets for 20 willing buyers at the posted price leave ten extra. What is that called?"
+    ],
+    [
+     "Which market word means sellers offer more than buyers want at the current price?",
+     "Which market word means an excess of goods offered over purchases desired at that price?"
+    ],
+    [
+     "Twenty buyers are willing at the posted price, and there are 30 tickets. Ten is the what?",
+     "What is it called when buyers want less than sellers offer at the current price?"
+    ],
+    [
+     "What do we call an excess of goods for sale beyond the purchases desired at that price?",
+     "Name the market word for the ten tickets left when 30 tickets meet 20 willing buyers at the posted price."
+    ],
+    [
+     "Sellers put out more than buyers want at the current price. What do we call this?",
+     "Goods offered for sale are in excess of purchases desired at that price. This is a what?"
+    ],
+    [
+     "Only 20 buyers are willing at the posted price, but there are 30 tickets. The ten tickets are a what?",
+     "More is offered by sellers than buyers want at the current price. What has occurred?"
+    ],
+    [
+     "The goods offered for sale are more than the purchases desired at that price. Name this excess.",
+     "With 30 tickets and 20 willing buyers at the posted price, there is a what of ten?"
+    ]
+   ]
+  },
+  {
+   "id": "shortage",
+   "term": "shortage",
+   "forms": [
+    "shortage"
+   ],
+   "rivals": [
+    "surplus"
+   ],
+   "meaning": "Buyers want more than sellers offer at the current price. What is that called?",
+   "statements": [
+    "Buyers want more than sellers offer at the current price. What is that called?",
+    "When too few goods are available to meet orders at a given price, there is a what?",
+    "Buyers want 40 loaves but only 30 are offered at that price. Ten loaves is the what?"
+   ],
+   "teach": [
+    [
+     "Buyers want more than sellers offer at the current price. What is that called?",
+     "Which word names buyers wanting more than sellers offer at the current price?",
+     "A market where buyers want more than sellers offer at the current price has a what?"
+    ],
+    [
+     "When too few goods are available to meet orders at a given price, there is a what?",
+     "At a given price, there are too few goods to meet the orders. What is this called?",
+     "Buyers face this when too few goods are available to meet orders at a given price. What is it called?"
+    ],
+    [
+     "Buyers want 40 loaves but only 30 are offered at that price. Ten loaves is the what?",
+     "At that price, 30 loaves are offered and buyers want 40. What do we call the gap of ten loaves?",
+     "Ten loaves are missing when buyers want 40 and only 30 are offered at that price. What is this called?"
+    ]
+   ],
+   "lessons": [
+    [
+     "On a hot day, 40 kids want lemonade, but the stand made only 10 cups. Many kids go without. What is this called?",
+     "The lemonade stand runs out of cups while a long line of buyers still wants some. What is the word for this?",
+     "Buyers want more lemonade than the stand has to sell at that price. There is not enough. What is it called?"
+    ],
+    [
+     "The grocery store's milk shelf is empty, and many families still want to buy milk. What is this called?",
+     "Families want more milk than the grocery store has to sell. There is not enough milk. What is the word for this?",
+     "All the milk at the grocery store is gone, but shoppers still want it. What do we call not having enough?"
+    ],
+    [
+     "Everyone wants a new bike in spring, but the bike shop has only 3 bikes left. Many buyers go home without one. What is this called?",
+     "The bike shop has fewer bikes than buyers want at that price. What is the word for not enough?",
+     "Buyers line up at the bike shop, but there are not enough bikes for all of them. What is it called?"
+    ],
+    [
+     "At the bakery, the muffins all sold out with buyers still waiting, but lots of bagels were left over. What is it called for the muffins?",
+     "Bagels: more than buyers wanted, extra left over. Muffins: not enough for everyone who wanted one. What is the word for the muffins?",
+     "At the bakery, buyers wanted more muffins than the baker had, and the baker had more bagels than buyers wanted. Which word fits the muffins?"
+    ],
+    [
+     "In the school lunch line, there is extra milk left over, but not enough pizza for all the kids who want it. What is the pizza problem called?",
+     "Kids at school want more pizza slices than the lunch line has, while milk cartons are left over. Which word fits the pizza?",
+     "Lunch at school: milk, more than kids want; pizza, fewer slices than kids want. What is the word for the pizza?"
+    ]
+   ],
+   "practice": [
+    "What occurs when buyers want more than sellers offer at the current price?",
+    "Too few goods are available to meet orders at a given price. What is there?"
+   ],
+   "sealed": [
+    [
+     "Buyers want more than sellers offer at the current price. Name what occurs.",
+     "Name what there is when too few goods are available to meet orders at a given price."
+    ],
+    [
+     "Buyers want 40 loaves, and only 30 are offered at that price. The what is ten loaves?",
+     "At the current price, buyers want more than sellers offer. What occurs?"
+    ],
+    [
+     "Too few goods are on hand to meet the orders at a given price. What is this?",
+     "Only 30 loaves are offered at that price, but buyers want 40. What is the ten loaves called?"
+    ],
+    [
+     "Which market word means buyers want more than sellers offer at the current price?",
+     "Which market word means too few goods are available to meet orders at a given price?"
+    ],
+    [
+     "Forty loaves are wanted by buyers and 30 are offered at that price. Ten loaves is the what?",
+     "What is it called when sellers offer less than buyers want at the current price?"
+    ],
+    [
+     "What do we call it when goods available at a given price are too few to meet orders?",
+     "Name the market word for the ten loaves missing when buyers want 40 and only 30 are offered."
+    ],
+    [
+     "Buyers ask for more than sellers offer at the current price. What do we call this?",
+     "Orders at a given price cannot all be met because too few goods are available. This is a what?"
+    ],
+    [
+     "If only 30 loaves are offered at that price and buyers want 40, there is a what of ten loaves?",
+     "More is wanted by buyers than sellers offer at the current price. What has occurred?"
+    ],
+    [
+     "There are too few goods available to fill the orders at a given price. Name this problem.",
+     "With buyers wanting 40 loaves and only 30 offered at that price, ten loaves is the size of the what?"
+    ]
+   ]
+  },
+  {
+   "id": "inflation",
+   "term": "inflation",
+   "forms": [
+    "inflation"
+   ],
+   "rivals": [
+    "deflation"
+   ],
+   "meaning": "The general level of prices rises over time. What is that called?",
+   "statements": [
+    "The general level of prices rises over time. What is that called?",
+    "Money buys less of a typical basket of goods and services during what?",
+    "A broad price index rises from 100 to 105 in a year. What does that show?"
+   ],
+   "teach": [
+    [
+     "The general level of prices rises over time. What is that called?",
+     "Which word means a rise over time in the general level of prices?",
+     "If the general level of prices rises over time, what is the economy going through?"
+    ],
+    [
+     "Money buys less of a typical basket of goods and services during what?",
+     "During what does money buy less of a typical basket of goods and services?",
+     "If money buys less of a typical basket of goods and services, which money word tells what is going on?"
+    ],
+    [
+     "A broad price index rises from 100 to 105 in a year. What does that show?",
+     "In a year, a broad price index goes from 100 up to 105. This shows five percent what?",
+     "If a broad price index is 100 and rises to 105 in a year, the year had five percent what?"
+    ]
+   ],
+   "lessons": [
+    [
+     "Last year a loaf of bread cost 2 dollars. This year most things at the grocery store cost more, and bread costs 3 dollars. What is this called?",
+     "Over time, most prices at the grocery store go up, and the same money buys less food. What is the word for this?",
+     "Mom's 10 dollars buys fewer groceries this year than last year because most prices went up. What is it called?"
+    ],
+    [
+     "Lily saved 20 dollars in her piggy bank. A year later, most toys cost more, so her money buys less. What is this called?",
+     "The money in a family's piggy bank stays the same, but most prices rise over time, so it buys less. What is the word for this?",
+     "Prices of most things go up while Ben's piggy bank money stays the same. Now it buys less. What do we call rising prices over time?"
+    ],
+    [
+     "Every year, most things at the fruit market cost a little more than the year before. What is the word for prices going up over time?",
+     "At the fruit market, apples, pears and grapes all cost more now than when Grandma was young, and so do most other things. What is this called?",
+     "Most prices at the fruit market and other stores keep rising year after year. What is the word for this?"
+    ],
+    [
+     "Two years at the grocery store: one year most prices went down, the next year most prices went up. What is the word for the year prices went up?",
+     "When most prices fall, money buys more. When most prices rise, money buys less. What is it called when most prices rise over time?",
+     "At the grocery store, one year your 5 dollars bought more, and the next year it bought less because most prices rose. What is the word for the rising prices?"
+    ],
+    [
+     "Ana's piggy bank money buys less candy every year because most prices go up. Her cousin's money buys more because prices go down there. What is it called for Ana?",
+     "For Ana, most prices go up and her coins buy less. For her cousin, most prices go down and coins buy more. Which word fits Ana?",
+     "Two piggy banks, same money. In Ana's town most prices rise, so her money buys less. In her cousin's town most prices fall. What is the word for what happens in Ana's town?"
+    ]
+   ],
+   "practice": [
+    "What is a rise in the general level of prices over time called?",
+    "A broad price index rising from 100 to 105 in a year shows five percent what?"
+   ],
+   "sealed": [
+    [
+     "Name a rise in the general level of prices over time.",
+     "Your money buys less of a typical basket of goods and services. Name what is taking place."
+    ],
+    [
+     "A broad price index goes from 100 to 105 in a year. That is five percent what?",
+     "Over time, the general level of prices goes up. What do we call this?"
+    ],
+    [
+     "Money buys less of a typical basket of goods and services. What is happening?",
+     "What does a broad price index rising from 100 to 105 in a year show?"
+    ],
+    [
+     "Which money word means the general level of prices rises over time?",
+     "Which money word goes with money buying less of a typical basket of goods and services?"
+    ],
+    [
+     "In one year a broad price index rises from 100 to 105. Name what this shows.",
+     "What is the word for prices in general rising over time?"
+    ],
+    [
+     "What do we call the time when money buys less of a typical basket of goods and services?",
+     "A rise in a broad price index from 100 to 105 in a year shows five percent of what?"
+    ],
+    [
+     "The general price level climbs as time passes. What is this called?",
+     "The same money buys less of a typical basket of goods and services during a time of what?"
+    ],
+    [
+     "A broad price index was 100 and is 105 a year later. What does this rise show?",
+     "A rise over time in the general level of prices has a name. What is it?"
+    ],
+    [
+     "When does money buy less of a typical basket of goods and services? Name it.",
+     "Which money word is shown by a broad price index rising from 100 to 105 in a year?"
+    ]
+   ]
+  },
+  {
+   "id": "deflation",
+   "term": "deflation",
+   "forms": [
+    "deflation"
+   ],
+   "rivals": [
+    "inflation"
+   ],
+   "meaning": "The general level of prices falls over time. What is that called?",
+   "statements": [
+    "The general level of prices falls over time. What is that called?",
+    "When prices fall across the economy, what is the result?",
+    "A broad price index drops from 100 to 98 in a year. What does that show?"
+   ],
+   "teach": [
+    [
+     "The general level of prices falls over time. What is that called?",
+     "Which word means a fall over time in the general level of prices?",
+     "If the general level of prices falls over time, what is the economy going through?"
+    ],
+    [
+     "When prices fall across the economy, what is the result?",
+     "Prices fall across the economy. What is the result called?",
+     "The result of prices falling across the economy has a name. Tell what it is."
+    ],
+    [
+     "A broad price index drops from 100 to 98 in a year. What does that show?",
+     "In a year, a broad price index goes from 100 down to 98. This shows two percent what?",
+     "If a broad price index is 100 and drops to 98 in a year, the year had two percent what?"
+    ]
+   ],
+   "lessons": [
+    [
+     "Last year milk cost 4 dollars. This year most things at the grocery store cost less, and milk costs 3 dollars. What is this called?",
+     "Over a few years, most prices at the grocery store go down, and the same money buys more food. What is the word for this?",
+     "Dad's 10 dollars buys more groceries this year than last year because most prices went down. What is it called?"
+    ],
+    [
+     "Leo has 20 dollars in his piggy bank. Over time most toys get cheaper, so his money buys more. What is this called?",
+     "A family's piggy bank money stays the same, but most prices fall over time, so it buys more. What is the word for this?",
+     "Most prices go down while Zoe's piggy bank money stays the same. Now it buys more. What do we call falling prices over time?"
+    ],
+    [
+     "Year after year, most things at the bike shop and other stores cost less than before. What is the word for prices going down over time?",
+     "Bikes, helmets and bells at the bike shop all cost less now than a few years ago, and so do most other things in town. What is this called?",
+     "Most prices at the bike shop and other stores keep falling year after year. What is the word for this?"
+    ],
+    [
+     "Two years at the grocery store: one year most prices went up, the next year most prices went down. What is the word for the year prices went down?",
+     "When most prices rise, money buys less. When most prices fall, money buys more. What is it called when most prices fall over time?",
+     "At the grocery store, one year your 5 dollars bought less, and the next year it bought more because most prices fell. What is the word for the falling prices?"
+    ],
+    [
+     "Ana's piggy bank money buys less candy every year because most prices go up. Her cousin's money buys more because prices go down there. What is it called for the cousin?",
+     "For Ana, most prices go up and her coins buy less. For her cousin, most prices go down and coins buy more. Which word fits the cousin?",
+     "Two piggy banks, same money. In Ana's town most prices rise. In her cousin's town most prices fall, so the money buys more. What is the word for what happens in the cousin's town?"
+    ]
+   ],
+   "practice": [
+    "What is a fall in the general level of prices over time called?",
+    "A broad price index dropping from 100 to 98 in a year shows two percent what?"
+   ],
+   "sealed": [
+    [
+     "Name a fall in the general level of prices over time.",
+     "Name the result when prices fall across the economy."
+    ],
+    [
+     "A broad price index goes from 100 to 98 in a year. That is two percent what?",
+     "Over time, the general level of prices goes down. What do we call this?"
+    ],
+    [
+     "Across the economy, prices fall. What is this result?",
+     "What does a broad price index dropping from 100 to 98 in a year show?"
+    ],
+    [
+     "Which money word means the general level of prices falls over time?",
+     "Which money word is the result of prices falling across the economy?"
+    ],
+    [
+     "In one year a broad price index drops from 100 to 98. Name what this shows.",
+     "What is the word for prices in general falling over time?"
+    ],
+    [
+     "What do we call the result of prices falling all across the economy?",
+     "A drop in a broad price index from 100 to 98 in a year shows two percent of what?"
+    ],
+    [
+     "The general price level drops as time passes. What is this called?",
+     "Prices are falling across the whole economy. The result is what?"
+    ],
+    [
+     "A broad price index was 100 and is 98 a year later. What does this drop show?",
+     "A fall over time in the general level of prices has a name. What is it?"
+    ],
+    [
+     "What results when prices across the economy fall?",
+     "Which money word is shown by a broad price index dropping from 100 to 98 in a year?"
+    ]
+   ]
+  },
+  {
+   "id": "imports",
+   "term": "imports",
+   "forms": [
+    "imports",
+    "import"
+   ],
+   "rivals": [
+    "exports",
+    "export"
+   ],
+   "meaning": "A country buys goods or services from abroad. What are they called?",
+   "statements": [
+    "A country buys goods or services from abroad. What are they called?",
+    "Products bought from foreign sellers and brought into a country count as what?",
+    "Cars are made in Japan and sold to buyers in Canada. For Canada, what are these cars?"
+   ],
+   "teach": [
+    [
+     "A country buys goods or services from abroad. What are they called?",
+     "Which word names the goods or services that a country buys from abroad?",
+     "If a country buys goods or services from abroad, which trade word names what it buys?"
+    ],
+    [
+     "Products bought from foreign sellers and brought into a country count as what?",
+     "A country brings in products bought from foreign sellers. What do these products count as?",
+     "To count as this trade word, products must be bought from foreign sellers and brought into a country. Which word?"
+    ],
+    [
+     "Cars are made in Japan and sold to buyers in Canada. For Canada, what are these cars?",
+     "Buyers in Canada get cars made in Japan. What do we call these cars for Canada?",
+     "Which trade word should Canada use for cars made in Japan and sold to buyers in Canada?"
+    ]
+   ],
+   "lessons": [
+    [
+     "Our country buys cars made in Japan, and ships bring them here. For us, what are these cars?",
+     "Cars are made in Japan and sold to our country. They come in on ships. What are they for our country?",
+     "We buy cars from Japan, and they come into our country. For us, what do we call them?"
+    ],
+    [
+     "Kenya buys tractors from Canada, and they arrive at Kenya's shipping port. For Kenya, what are the tractors?",
+     "Tractors made in Canada come into Kenya by ship. For Kenya, what are they?",
+     "Farmers in Kenya buy tractors from Canada. For Kenya, what are these tractors called?"
+    ],
+    [
+     "The grocery store sells bananas that our country bought from Brazil. For our country, what are the bananas?",
+     "Bananas grow in Brazil and come into our country to the grocery store. What are they for us?",
+     "Our country buys bananas from Brazil. They arrive at our shipping port. For us, what are they?"
+    ],
+    [
+     "At the shipping port, ships bring toys from Japan into our country, and ships carry our wheat out to Kenya. What are the toys for us?",
+     "Toys come in from Japan. Wheat goes out to Kenya. For our country, what are the toys?",
+     "Our country buys toys from Japan and sells wheat to Kenya. For us, what are the toys?"
+    ],
+    [
+     "Brazil sells coffee to Canada, and Canada sells maple syrup to Brazil. For Canada, what is the coffee?",
+     "Coffee goes from Brazil into Canada. Maple syrup goes from Canada to Brazil. For Canada, what is the coffee?",
+     "Canada buys coffee from Brazil and sells syrup to Brazil. For Canada, what is the coffee called?"
+    ]
+   ],
+   "practice": [
+    "What are goods or services a country buys from abroad called?",
+    "Cars made in Japan and sold to buyers in Canada are Canadian what?"
+   ],
+   "sealed": [
+    [
+     "Name the goods or services a country buys from abroad.",
+     "Name what products count as when they are bought from foreign sellers and brought into a country."
+    ],
+    [
+     "Cars made in Japan are sold to buyers in Canada. These cars are Canadian what?",
+     "Goods or services are bought by a country from abroad. What do we call them?"
+    ],
+    [
+     "Products are bought from foreign sellers and brought into a country. What are they counted as?",
+     "What are cars made in Japan and sold to buyers in Canada, from Canada's side?"
+    ],
+    [
+     "Which trade word means goods or services a country buys from abroad?",
+     "Which trade word fits products bought from foreign sellers and brought into a country?"
+    ],
+    [
+     "Japan makes cars that are sold to buyers in Canada. Which trade word names them for Canada?",
+     "What is the word for things a country buys from abroad, goods or services?"
+    ],
+    [
+     "What do we call products that come into a country after being bought from foreign sellers?",
+     "Buyers in Canada buy cars that were made in Japan. The cars are Canadian what?"
+    ],
+    [
+     "From abroad, a country buys goods or services. These are the country's what?",
+     "Foreign sellers sell products that are brought into a country. These products count as what?"
+    ],
+    [
+     "Name what cars made in Japan and sold to buyers in Canada are for Canada.",
+     "When a country buys goods or services from abroad, what are those goods or services called?"
+    ],
+    [
+     "Bought from foreign sellers, products are brought into a country. For that country they count as what?",
+     "A car is made in Japan and sold to a buyer in Canada. It is one of Canada's what?"
+    ]
+   ]
+  },
+  {
+   "id": "exports",
+   "term": "exports",
+   "forms": [
+    "exports",
+    "export"
+   ],
+   "rivals": [
+    "imports",
+    "import"
+   ],
+   "meaning": "A country sells goods or services abroad. What are they called?",
+   "statements": [
+    "A country sells goods or services abroad. What are they called?",
+    "Products shipped out of a country for sale to foreign buyers count as what?",
+    "Coffee is grown in Brazil and sold to buyers in Italy. For Brazil, what is this coffee?"
+   ],
+   "teach": [
+    [
+     "A country sells goods or services abroad. What are they called?",
+     "Which word names the goods or services that a country sells abroad?",
+     "If a country sells goods or services abroad, which trade word names what it sells?"
+    ],
+    [
+     "Products shipped out of a country for sale to foreign buyers count as what?",
+     "A country ships out products for sale to foreign buyers. What do these products count as?",
+     "To count as this trade word, products must be shipped out of a country for sale to foreign buyers. Which word?"
+    ],
+    [
+     "Coffee is grown in Brazil and sold to buyers in Italy. For Brazil, what is this coffee?",
+     "Buyers in Italy get coffee grown in Brazil. What do we call this coffee for Brazil?",
+     "Which trade word should Brazil use for coffee grown in Brazil and sold to buyers in Italy?"
+    ]
+   ],
+   "lessons": [
+    [
+     "Our country makes bikes and sells them to Brazil. Ships carry them out. For our country, what are the bikes?",
+     "Bikes made in our country leave on ships to be sold in Brazil. What are they for us?",
+     "Our country makes bikes and sells them to Brazil. For us, what do we call them?"
+    ],
+    [
+     "Japan makes cars and sells them to other countries. For Japan, what are the cars?",
+     "Cars built in Japan go out on ships to be sold in our country. For Japan, what are they?",
+     "Japan sells its cars to people in other countries. For Japan, what are these cars called?"
+    ],
+    [
+     "Kenya grows tea and sells it to Canada. For Kenya, what is the tea?",
+     "Tea grown on Kenya's farms leaves Kenya's shipping port on ships to Canada. For Kenya, what is it?",
+     "Kenya sells its tea to other countries. For Kenya, what is the tea called?"
+    ],
+    [
+     "At the shipping port, ships bring toys from Japan into our country, and ships carry our wheat out to Kenya. What is the wheat for us?",
+     "Toys come in from Japan. Wheat goes out to Kenya. For our country, what is the wheat?",
+     "Our country buys toys from Japan and sells wheat to Kenya. For us, what is the wheat?"
+    ],
+    [
+     "Brazil sells coffee to Canada, and Canada sells maple syrup to Brazil. For Brazil, what is the coffee?",
+     "Coffee goes from Brazil into Canada. Maple syrup goes from Canada to Brazil. For Brazil, what is the coffee?",
+     "Brazil sells coffee to Canada and buys syrup from Canada. For Brazil, what is the coffee called?"
+    ]
+   ],
+   "practice": [
+    "What are goods or services a country sells abroad called?",
+    "Coffee grown in Brazil and sold to buyers in Italy counts as Brazilian what?"
+   ],
+   "sealed": [
+    [
+     "Name the goods or services a country sells abroad.",
+     "Name what products count as when they are shipped out of a country for sale to foreign buyers."
+    ],
+    [
+     "Coffee grown in Brazil is sold to buyers in Italy. This coffee counts as Brazilian what?",
+     "Goods or services are sold abroad by a country. What do we call them?"
+    ],
+    [
+     "Products are shipped out of a country for sale to foreign buyers. What are they counted as?",
+     "What is coffee grown in Brazil and sold to buyers in Italy, from Brazil's side?"
+    ],
+    [
+     "Which trade word means goods or services a country sells abroad?",
+     "Which trade word fits products shipped out of a country for sale to foreign buyers?"
+    ],
+    [
+     "Brazil grows coffee that is sold to buyers in Italy. Which trade word names it for Brazil?",
+     "What is the word for things a country sells abroad, goods or services?"
+    ],
+    [
+     "What do we call products that leave a country to be sold to foreign buyers?",
+     "Buyers in Italy buy coffee that was grown in Brazil. The coffee counts as Brazilian what?"
+    ],
+    [
+     "Abroad, a country sells goods or services. These are the country's what?",
+     "Foreign buyers are sold products that are shipped out of a country. These products count as what?"
+    ],
+    [
+     "Name what coffee grown in Brazil and sold to buyers in Italy counts as for Brazil.",
+     "When a country sells goods or services abroad, what are those goods or services called?"
+    ],
+    [
+     "Shipped out of a country, products go on sale to foreign buyers. For that country they count as what?",
+     "Some coffee is grown in Brazil and sold to a buyer in Italy. It is part of Brazil's what?"
+    ]
+   ]
+  }
+ ]
+}

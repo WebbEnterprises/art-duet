@@ -1,0 +1,1649 @@
+{
+ "title": "MMLU 50: Moral Scenarios",
+ "level": "second grade",
+ "concepts": [
+  {
+   "id": "honesty",
+   "term": "honesty",
+   "forms": [
+    "honesty",
+    "honest",
+    "being honest",
+    "truthfulness",
+    "truthful"
+   ],
+   "rivals": [
+    "trust",
+    "loyalty",
+    "apology"
+   ],
+   "meaning": "What means telling the truth?",
+   "statements": [
+    "What means telling the truth?",
+    "Someone admits a mistake even when it is hard. What value is this?",
+    "When you give the real facts, people can rely on you. Which value is that?"
+   ],
+   "teach": [
+    [
+     "What means telling the truth?",
+     "Which value is about always telling the truth?",
+     "Name the value of telling the truth."
+    ],
+    [
+     "Someone admits a mistake even when it is hard. What value is this?",
+     "Which value helps you own up to a mistake, even when it is tough?",
+     "Name the value shown by admitting a hard mistake."
+    ],
+    [
+     "When you give the real facts, people can rely on you. Which value is that?",
+     "Which value makes others able to count on your facts?",
+     "Name the value of giving real facts so people can rely on you."
+    ]
+   ],
+   "lessons": [
+    [
+     "Sam broke a cup. When Mom asks, he says, \"I did it.\" What good trait is telling the truth called?",
+     "Telling the truth even when it is hard is called what?",
+     "What is the trait of telling the truth and not lying?"
+    ],
+    [
+     "A cashier gives Mia too much change. She gives the extra money back. What good trait is she showing?",
+     "Giving back extra change instead of keeping it shows what trait?",
+     "What do we call not lying and not cheating?"
+    ],
+    [
+     "During a test, a boy keeps his eyes on his own paper and does not copy. What trait is he showing?",
+     "Not copying on a test shows what good trait?",
+     "What is the value of not lying, cheating, or stealing?"
+    ],
+    [
+     "Loyalty is sticking by a friend. Telling the truth even when it is hard is called what?",
+     "A promise is saying you will do something. Telling the truth about what you did is called what?",
+     "Not loyalty, but always telling the truth, is called what?"
+    ]
+   ],
+   "practice": [
+    "What do we call telling the truth?",
+    "Jake broke a cup and told his mom right away. What value did he show?"
+   ],
+   "sealed": [
+    [
+     "Saying what really happened shows which value?",
+     "Which value means you do not lie?"
+    ],
+    [
+     "A girl tells the teacher she copied an answer. What value is that?",
+     "What value helps friends believe what you say?"
+    ],
+    [
+     "Telling the store clerk they gave too much change shows what?",
+     "Which value is the opposite of lying?"
+    ],
+    [
+     "Owning up to spilling the paint shows what value?",
+     "Which value means sharing the real facts?"
+    ],
+    [
+     "What value is it to say 'I did it' when you did?",
+     "People can rely on someone who gives real facts. What value does that person have?"
+    ],
+    [
+     "A boy admits he forgot his homework instead of making up a story. What value is that?",
+     "What value keeps your words true?"
+    ],
+    [
+     "Which value makes you admit a mistake even when it is scary?",
+     "What value is it when your words match the facts?"
+    ],
+    [
+     "Which value helps others count on what you tell them?",
+     "Not hiding the truth about a broken lamp shows what?"
+    ],
+    [
+     "What value is shown by a person who never fibs?",
+     "Which value lets people rely on what you report?"
+    ]
+   ]
+  },
+  {
+   "id": "fairness",
+   "term": "fairness",
+   "forms": [
+    "fairness",
+    "fair",
+    "fairly",
+    "being fair",
+    "justice"
+   ],
+   "rivals": [
+    "respect",
+    "sharing",
+    "inclusion"
+   ],
+   "meaning": "What means treating people justly?",
+   "statements": [
+    "What means treating people justly?",
+    "Rules apply even to close friends. What value is this?",
+    "A game gives everyone a real chance. What value does it show?"
+   ],
+   "teach": [
+    [
+     "What means treating people justly?",
+     "Which value is about treating everyone justly?",
+     "Name the value of just treatment for people."
+    ],
+    [
+     "Rules apply even to close friends. What value is this?",
+     "Which value keeps the rules the same for your best friend?",
+     "Name the value that makes rules count for friends too."
+    ],
+    [
+     "A game gives everyone a real chance. What value does it show?",
+     "Which value makes sure every player has a real chance?",
+     "Name the value of giving all players a real chance in a game."
+    ]
+   ],
+   "lessons": [
+    [
+     "Two kids split a cookie right down the middle so each gets the same. What good value is this?",
+     "Following the rules and treating everyone the right way is called what?",
+     "What is the value of treating people equally and playing by the rules?"
+    ],
+    [
+     "In a game, the coach gives every player a turn to bat. What value is the coach showing?",
+     "Giving every player a turn to bat shows what value?",
+     "What do we call not cheating and giving everyone the same chance?"
+    ],
+    [
+     "A boy takes only his turn on the slide and does not cut in line. What value is he showing?",
+     "Not cutting in line and waiting your turn shows what value?",
+     "What is it called when rules apply the same way to everyone?"
+    ],
+    [
+     "Generosity is giving more than you have to. Making sure everyone gets the same chance is called what?",
+     "Kindness is being nice. Following the rules so everyone has the same chance is called what?",
+     "Not generosity, but giving everyone an equal chance, is called what?"
+    ]
+   ],
+   "practice": [
+    "What do we call treating people justly?",
+    "A teacher lets every child have one turn at the drum. What value is this?"
+   ],
+   "sealed": [
+    [
+     "Following the same game rules for everyone shows what?",
+     "Which value means no cheating in a game?"
+    ],
+    [
+     "A coach does not give a friend extra turns. What value is this?",
+     "What value makes sure each kid gets a real chance to win?"
+    ],
+    [
+     "Treating each person justly is called what?",
+     "A ref calls a foul on their friend's team too. What value is this?"
+    ],
+    [
+     "Which value says rules count for everyone?",
+     "Splitting the work evenly in a group shows which value?"
+    ],
+    [
+     "What value means everyone in the race starts at the same time?",
+     "Which value is broken when someone cuts in line?"
+    ],
+    [
+     "What do we call treating people the right and just way?",
+     "Your best friend breaks a rule and still loses a turn. Which value is this?"
+    ],
+    [
+     "Which value gives every player a true chance?",
+     "What value means playing by the rules?"
+    ],
+    [
+     "Which value treats people justly, friend and stranger alike?",
+     "What value is it when a judge uses the same rules for all?"
+    ],
+    [
+     "Which value makes a game good for everyone who plays?",
+     "What value means nobody gets special treatment?"
+    ]
+   ]
+  },
+  {
+   "id": "responsibility",
+   "term": "responsibility",
+   "forms": [
+    "responsibility",
+    "responsible",
+    "being responsible",
+    "responsibilities"
+   ],
+   "rivals": [
+    "promise",
+    "honesty",
+    "patience"
+   ],
+   "meaning": "What means taking care of your duties?",
+   "statements": [
+    "What means taking care of your duties?",
+    "Owning the results of your choices is part of what?",
+    "A child takes charge of a daily job. What value is this?"
+   ],
+   "teach": [
+    [
+     "What means taking care of your duties?",
+     "Which value is about doing your duties?",
+     "Name the value of taking care of duties."
+    ],
+    [
+     "Owning the results of your choices is part of what?",
+     "Which value means accepting what happens because of your choices?",
+     "Name the value of owning the results of what you choose."
+    ],
+    [
+     "A child takes charge of a daily job. What value is this?",
+     "Which value does a kid show by handling a job every day?",
+     "Name the value of taking charge of a daily chore."
+    ]
+   ],
+   "lessons": [
+    [
+     "Mia feeds her fish every day without being told. What good trait is doing your duties called?",
+     "Doing your jobs and taking care of what you are in charge of is called what?",
+     "What is the trait of doing what you are supposed to do?"
+    ],
+    [
+     "A boy forgets his homework and says, \"That was my fault. I will do it tonight.\" What is he taking?",
+     "Owning up to your own mistake and fixing it shows what trait?",
+     "What do we call being in charge of your own actions and their results?"
+    ],
+    [
+     "A girl is the class line leader and makes sure everyone is in line before they go. What trait is she showing?",
+     "Doing your job as line leader well shows what trait?",
+     "What is the trait of being dependable with your duties?"
+    ],
+    [
+     "A promise is words about what you will do. Actually doing your jobs, like feeding the dog, is called what?",
+     "Patience is waiting calmly. Doing your chores and owning your mistakes is called what?",
+     "Not patience, but doing your duties, is called what?"
+    ]
+   ],
+   "practice": [
+    "What do we call taking care of your duties?",
+    "Ella feeds the fish every morning without being told. What value does she show?"
+   ],
+   "sealed": [
+    [
+     "Doing your homework on time shows which value?",
+     "Which value means you own up to the results of your choice?"
+    ],
+    [
+     "A boy makes his bed every day. What value is that?",
+     "What value is shown when you clean up a mess you made?"
+    ],
+    [
+     "Which value means taking care of your jobs?",
+     "Walking the dog each day is a sign of what?"
+    ],
+    [
+     "What value means accepting what your choices cause?",
+     "A girl waters the plants every day. What value does she have?"
+    ],
+    [
+     "Which value makes you finish your chores?",
+     "Taking care of a class pet shows what value?"
+    ],
+    [
+     "What value is it to say 'that was my choice, I will fix it'?",
+     "Which value means you can be counted on to do a job?"
+    ],
+    [
+     "What value is shown by setting the table each night?",
+     "Which value is about handling your duties well?"
+    ],
+    [
+     "Paying for a window you broke shows which value?",
+     "What value means taking charge of your daily tasks?"
+    ],
+    [
+     "Which value helps you keep up with your jobs at home?",
+     "Accepting the results of what you decided is part of what?"
+    ]
+   ]
+  },
+  {
+   "id": "generosity",
+   "term": "generosity",
+   "forms": [
+    "generosity",
+    "generous",
+    "being generous"
+   ],
+   "rivals": [
+    "sharing",
+    "kindness",
+    "gratitude"
+   ],
+   "meaning": "What means freely giving to others?",
+   "statements": [
+    "What means freely giving to others?",
+    "A gift of time, not just money, shows what value?",
+    "A person gives and asks for nothing back. What value is this?"
+   ],
+   "teach": [
+    [
+     "What means freely giving to others?",
+     "Which value is about giving to others freely?",
+     "Name the value of giving freely to others."
+    ],
+    [
+     "A gift of time, not just money, shows what value?",
+     "Which value can mean giving your time as well as money?",
+     "Name the value shown by gifts of time and money."
+    ],
+    [
+     "A person gives and asks for nothing back. What value is this?",
+     "Which value means giving without wanting a reward?",
+     "Name the value of giving without asking for anything in return."
+    ]
+   ],
+   "lessons": [
+    [
+     "A boy has five stickers and gives three to a friend who has none. What good trait is giving freely called?",
+     "Giving your own things or time freely to others is called what?",
+     "What is the trait of giving freely without expecting anything back?"
+    ],
+    [
+     "Grandma bakes extra bread and gives it to all the neighbors. What trait is she showing?",
+     "Baking extra bread to give to the neighbors shows what trait?",
+     "What do we call a willingness to give more than you have to?"
+    ],
+    [
+     "A girl gives part of her birthday money to help a food bank. What trait is this?",
+     "Giving birthday money to a food bank shows what trait?",
+     "What is the quality of giving gifts, money, or help freely?"
+    ],
+    [
+     "Sharing is letting others use your things too. Giving more than expected, even big gifts, is called what?",
+     "Kindness is being nice. Giving away your own things freely is called what?",
+     "Not just being nice, but freely giving away what you have, is called what?"
+    ]
+   ],
+   "practice": [
+    "What do we call freely giving to others?",
+    "Lily spends her Saturday helping at a food bank. What value is that?"
+   ],
+   "sealed": [
+    [
+     "Giving your allowance to help a sick friend shows what?",
+     "Which value means giving without expecting a reward?"
+    ],
+    [
+     "Helping a neighbor rake leaves for an hour shows what value?",
+     "What value does a person show by giving freely?"
+    ],
+    [
+     "Which value can be shown with time as well as money?",
+     "Donating old coats to kids who need them shows which value?"
+    ],
+    [
+     "What value means you give and do not ask for payback?",
+     "A man gives toys to a hospital. What value is this?"
+    ],
+    [
+     "Which value is about giving to others with an open heart?",
+     "Reading to a younger child for free shows what value?"
+    ],
+    [
+     "What value means giving more than you have to?",
+     "Which value gives gifts of money, time, and help?"
+    ],
+    [
+     "A girl buys lunch for a friend and wants nothing back. What value is that?",
+     "What value means freely handing out what you have?"
+    ],
+    [
+     "Which value leads someone to give their time to others?",
+     "Giving without asking for a thank-you shows which value?"
+    ],
+    [
+     "What value is it to give help away freely?",
+     "Which value is the opposite of being stingy?"
+    ]
+   ]
+  },
+  {
+   "id": "kindness",
+   "term": "kindness",
+   "forms": [
+    "kindness",
+    "kind",
+    "kindly",
+    "being kind"
+   ],
+   "rivals": [
+    "generosity",
+    "respect",
+    "courage"
+   ],
+   "meaning": "What means being caring and helpful?",
+   "statements": [
+    "What means being caring and helpful?",
+    "A gentle word comforts a sad friend. What value is this?",
+    "Small caring acts make someone's day easier. Which value is that?"
+   ],
+   "teach": [
+    [
+     "What means being caring and helpful?",
+     "Which value is about being caring and helping others?",
+     "Name the value of being caring and helpful."
+    ],
+    [
+     "A gentle word comforts a sad friend. What value is this?",
+     "Which value uses soft words to comfort someone who is sad?",
+     "Name the value shown by comforting a sad friend gently."
+    ],
+    [
+     "Small caring acts make someone's day easier. Which value is that?",
+     "Which value makes a person's day easier with little caring acts?",
+     "Name the value of doing small caring things for others."
+    ]
+   ],
+   "lessons": [
+    [
+     "A new kid drops her books. Sam stops and helps her pick them up with a smile. What good trait is this?",
+     "Being nice, gentle, and caring to others is called what?",
+     "What is the trait of being friendly and caring toward others?"
+    ],
+    [
+     "A girl makes a get-well card for a sick classmate. What trait is she showing?",
+     "Making a card for a sick classmate shows what trait?",
+     "What do we call being warm and gentle to people?"
+    ],
+    [
+     "A boy sees a kid sitting alone and says, \"Hi, how are you?\" What trait is he showing?",
+     "Saying a warm hello to a kid sitting alone shows what trait?",
+     "What is the quality of being caring and nice to others?"
+    ],
+    [
+     "Generosity is giving things away. Being gentle and caring to others is called what?",
+     "Courage is facing fear. Being gentle and nice to others is called what?",
+     "Not courage, but being caring and gentle, is called what?"
+    ]
+   ],
+   "practice": [
+    "What do we call being caring and helpful?",
+    "Max helps a classmate pick up dropped books. What value is this?"
+   ],
+   "sealed": [
+    [
+     "Holding the door for someone carrying bags shows what?",
+     "Which value means being gentle and helpful to others?"
+    ],
+    [
+     "Saying 'It will be okay' to a crying friend shows which value?",
+     "What value is shown by a smile and a helping hand?"
+    ],
+    [
+     "Which value makes someone's hard day a little easier?",
+     "Giving a nice note to a lonely kid shows what value?"
+    ],
+    [
+     "What value means caring about how others feel?",
+     "A girl helps an old man cross the street. Which value is this?"
+    ],
+    [
+     "Which value uses gentle words to cheer someone up?",
+     "What value is it to help without being asked?"
+    ],
+    [
+     "Bringing soup to a sick neighbor is an act of what?",
+     "Which value is the opposite of being mean?"
+    ],
+    [
+     "What value do small caring acts show?",
+     "Comforting a friend who lost a game shows what?"
+    ],
+    [
+     "Which value means treating others with care?",
+     "What value is shown by a gentle word to a sad person?"
+    ],
+    [
+     "Which value helps people feel cared for?",
+     "Little acts that make life easier for others show what value?"
+    ]
+   ]
+  },
+  {
+   "id": "courage",
+   "term": "courage",
+   "forms": [
+    "courage",
+    "courageous",
+    "bravery",
+    "brave"
+   ],
+   "rivals": [
+    "loyalty",
+    "patience",
+    "honesty"
+   ],
+   "meaning": "What means doing what matters even when afraid?",
+   "statements": [
+    "What means doing what matters even when afraid?",
+    "A person feels scared and still acts. What value is this?",
+    "Standing up for another child may take what?"
+   ],
+   "teach": [
+    [
+     "What means doing what matters even when afraid?",
+     "Which value lets you do the right thing while you are afraid?",
+     "Name the value of doing what matters despite fear."
+    ],
+    [
+     "A person feels scared and still acts. What value is this?",
+     "Which value means acting even when you feel scared?",
+     "Name the value shown by acting while scared."
+    ],
+    [
+     "Standing up for another child may take what?",
+     "Which value can it take to defend another kid out loud?",
+     "Name the value needed to stand up for another child."
+    ]
+   ],
+   "lessons": [
+    [
+     "A girl is scared to speak in front of the class, but she does it anyway. What good trait is this?",
+     "Doing the right thing even when you feel afraid is called what?",
+     "What is the trait of facing fear to do what is right?"
+    ],
+    [
+     "A boy sees a bully picking on a small kid and tells the bully to stop, even though he is scared. What is he showing?",
+     "Telling a bully to stop, even though you are scared, shows what trait?",
+     "What do we call standing up for what is right when it is hard?"
+    ],
+    [
+     "A firefighter goes into a smoky house to save a cat. What trait does the firefighter show?",
+     "Going into a smoky house to save a cat shows what trait?",
+     "What is the quality of acting even when you feel fear?"
+    ],
+    [
+     "Patience is waiting calmly. Facing your fear to do what is right is called what?",
+     "Honesty is telling the truth. Being strong when you feel scared is called what?",
+     "Not patience, but acting in spite of fear, is called what?"
+    ]
+   ],
+   "practice": [
+    "What do we call doing what matters even when you are afraid?",
+    "Ana is scared of the dark but goes to get help for her brother. What value is this?"
+   ],
+   "sealed": [
+    [
+     "Telling a bully to stop, even though you are scared, takes what?",
+     "Which value helps you act when you are afraid?"
+    ],
+    [
+     "A nervous boy jumps in for his first swim lesson. What value does he show?",
+     "What value do firefighters show when they run into danger?"
+    ],
+    [
+     "Which value means fear does not stop you from doing right?",
+     "Sticking up for a new kid who is teased takes what?"
+    ],
+    [
+     "What value is shown by someone who is scared but keeps going?",
+     "Which value helps a child speak up for a friend?"
+    ],
+    [
+     "Going on stage even with shaky knees shows what?",
+     "What value means facing something scary?"
+    ],
+    [
+     "Which value lets you tell the truth when you are afraid?",
+     "A girl reports a danger even though she feels afraid. Which value is that?"
+    ],
+    [
+     "What value do heroes show?",
+     "Which value is about acting through fear?"
+    ],
+    [
+     "Defending someone being picked on needs which value?",
+     "What value means doing the hard right thing while scared?"
+    ],
+    [
+     "Feeling afraid yet still helping shows what?",
+     "Which value gives a child strength to speak up for others?"
+    ]
+   ]
+  },
+  {
+   "id": "loyalty",
+   "term": "loyalty",
+   "forms": [
+    "loyalty",
+    "loyal",
+    "faithfulness",
+    "faithful"
+   ],
+   "rivals": [
+    "trust",
+    "honesty",
+    "respect"
+   ],
+   "meaning": "What means staying true to a person or group?",
+   "statements": [
+    "What means staying true to a person or group?",
+    "A friend stands by someone during hard times. What value is this?",
+    "Being true to a friend can mean telling a hard truth. Which value is this?"
+   ],
+   "teach": [
+    [
+     "What means staying true to a person or group?",
+     "Which value keeps you true to your friends and team?",
+     "Name the value of sticking with a person or group."
+    ],
+    [
+     "A friend stands by someone during hard times. What value is this?",
+     "Which value keeps a friend close when times are hard?",
+     "Name the value shown by staying with a friend through trouble."
+    ],
+    [
+     "Being true to a friend can mean telling a hard truth. Which value is this?",
+     "Which value may mean telling a friend something hard to hear?",
+     "Name the value that can include a hard truth for a friend."
+    ]
+   ],
+   "lessons": [
+    [
+     "Other kids tease Mia's best friend, but Mia stays by her friend's side. What good trait is this?",
+     "Sticking by your friends, family, or team even when it is hard is called what?",
+     "What is the trait of staying true to people you care about?"
+    ],
+    [
+     "A dog waits by the door every day for its owner to come home. What trait does the dog show?",
+     "A dog that always waits for its owner shows what trait?",
+     "What do we call staying devoted to someone over time?"
+    ],
+    [
+     "A boy keeps cheering for his team even when they lose every game. What trait is he showing?",
+     "Cheering for your team even when they lose shows what trait?",
+     "What is the quality of sticking with a person or group through good and bad times?"
+    ],
+    [
+     "Trust is believing someone will do right. Sticking by a friend no matter what is called what?",
+     "Honesty is telling the truth. Standing by your friend when others tease them is called what?",
+     "Not trust, but staying true to your friends, is called what?"
+    ]
+   ],
+   "practice": [
+    "What do we call staying true to a friend or group?",
+    "Sam sticks with his team even after they lose every game. What value does he show?"
+   ],
+   "sealed": [
+    [
+     "Cheering for your team when it keeps losing shows what?",
+     "Which value means you do not leave a friend in hard times?"
+    ],
+    [
+     "A dog that stays by its owner's side shows what value?",
+     "What value is shown by sticking up for your group?"
+    ],
+    [
+     "Telling a friend a hard truth because you care can be part of what?",
+     "Which value means staying true over time?"
+    ],
+    [
+     "A friend visits you every day when you are sick. What value is that?",
+     "What value keeps someone from turning on their friends?"
+    ],
+    [
+     "Which value is about standing by people you care about?",
+     "Not gossiping about a friend behind their back shows what?"
+    ],
+    [
+     "What value means being true to a group you belong to?",
+     "Which value can include an honest but hard talk with a friend?"
+    ],
+    [
+     "What value keeps a friend at your side during trouble?",
+     "Which value is the opposite of betraying someone?"
+    ],
+    [
+     "A girl stays in her club when others quit. What value is this?",
+     "What value means you stick with your friends?"
+    ],
+    [
+     "Which value makes a person stand by a friend who made a mistake?",
+     "Being true to your family shows which value?"
+    ]
+   ]
+  },
+  {
+   "id": "respect",
+   "term": "respect",
+   "forms": [
+    "respect",
+    "respects",
+    "respectful",
+    "respecting",
+    "respected"
+   ],
+   "rivals": [
+    "kindness",
+    "fairness",
+    "inclusion"
+   ],
+   "meaning": "What means treating people as if they matter?",
+   "statements": [
+    "What means treating people as if they matter?",
+    "Taking other people's wishes seriously is part of what?",
+    "People disagree but still talk politely. What value is this?"
+   ],
+   "teach": [
+    [
+     "What means treating people as if they matter?",
+     "Which value treats every person as someone who counts?",
+     "Name the value of treating people like they matter."
+    ],
+    [
+     "Taking other people's wishes seriously is part of what?",
+     "Which value listens to what others want and takes it seriously?",
+     "Name the value of caring about other people's wishes."
+    ],
+    [
+     "People disagree but still talk politely. What value is this?",
+     "Which value keeps people polite even when they disagree?",
+     "Name the value of speaking nicely while disagreeing."
+    ]
+   ],
+   "lessons": [
+    [
+     "A boy listens quietly while his teacher is talking and does not interrupt. What good value is he showing?",
+     "Treating others well and caring about their feelings and rights is called what?",
+     "What is the value of treating people as important and worthy?"
+    ],
+    [
+     "A girl asks before she borrows her brother's ball and takes good care of it. What value is she showing?",
+     "Asking first and caring for someone else's things shows what value?",
+     "What do we call treating people and their things with care?"
+    ],
+    [
+     "Kids say \"please\" and \"thank you\" to the lunch staff and use polite words. What value is this?",
+     "Using polite words with the lunch staff shows what value?",
+     "What is it called when you honor other people's feelings and wishes?"
+    ],
+    [
+     "Kindness is being nice. Treating others as important and listening to them is called what?",
+     "Loyalty is sticking by a friend. Treating everyone with care and good manners is called what?",
+     "Not loyalty, but treating people as worthy and important, is called what?"
+    ]
+   ],
+   "practice": [
+    "What do we call treating people as though they matter?",
+    "Tom listens quietly while his grandma talks. What value is this?"
+   ],
+   "sealed": [
+    [
+     "Saying please and thank you shows what?",
+     "Which value means listening when others speak?"
+    ],
+    [
+     "Two kids disagree but stay polite. What value are they showing?",
+     "What value is it to knock before entering a room?"
+    ],
+    [
+     "Which value treats others' wishes as important?",
+     "Not calling people names, even in a fight, shows what?"
+    ],
+    [
+     "What value means everyone matters?",
+     "A boy asks before borrowing and accepts a no. What value is that?"
+    ],
+    [
+     "Which value keeps arguments calm and polite?",
+     "Treating teachers and classmates well shows which value?"
+    ],
+    [
+     "What value means honoring what others want?",
+     "Which value treats every person with care, no matter who they are?"
+    ],
+    [
+     "Calling an elder by a polite name shows what value?",
+     "What value lets you disagree without being rude?"
+    ],
+    [
+     "Which value takes people's feelings seriously?",
+     "Waiting your turn to talk shows what value?"
+    ],
+    [
+     "What value treats others the way they deserve?",
+     "Which value means valuing other people?"
+    ]
+   ]
+  },
+  {
+   "id": "forgiveness",
+   "term": "forgiveness",
+   "forms": [
+    "forgiveness",
+    "forgive",
+    "forgives",
+    "forgiving",
+    "forgave",
+    "forgiven"
+   ],
+   "rivals": [
+    "apology",
+    "patience",
+    "kindness"
+   ],
+   "meaning": "What can mean letting go of a grudge after a wrong?",
+   "statements": [
+    "What can mean letting go of a grudge after a wrong?",
+    "A person gives up the wish to get even. What value is this?",
+    "Letting go of anger does not make a wrong right. Which value is this about?"
+   ],
+   "teach": [
+    [
+     "What can mean letting go of a grudge after a wrong?",
+     "Which value lets go of a grudge once someone has done wrong?",
+     "Name the value of dropping a grudge after being wronged."
+    ],
+    [
+     "A person gives up the wish to get even. What value is this?",
+     "Which value means not trying to pay someone back for a wrong?",
+     "Name the value of giving up revenge."
+    ],
+    [
+     "Letting go of anger does not make a wrong right. Which value is this about?",
+     "Which value drops anger but still knows the wrong was wrong?",
+     "Name the value where anger is let go but the wrong stays wrong."
+    ]
+   ],
+   "lessons": [
+    [
+     "Sam stepped on Mia's drawing. He says sorry, and Mia lets go of being mad. What is Mia showing?",
+     "Letting go of being angry at someone who hurt you is called what?",
+     "What is it called when you stop being angry and let someone start fresh?"
+    ],
+    [
+     "A girl's friend forgot her birthday. Later the girl decides not to hold it against her. What is she showing?",
+     "Deciding not to hold a mistake against a friend is called what?",
+     "What do we call pardoning someone for a wrong they did?"
+    ],
+    [
+     "A brother breaks his sister's toy by accident. She says, \"It's okay, I'm not mad anymore.\" What is she giving?",
+     "Saying \"It's okay, I'm not mad anymore\" after someone hurt you is giving what?",
+     "What is the act of letting go of a grudge called?"
+    ],
+    [
+     "An apology is saying sorry. Letting go of anger after someone says sorry is called what?",
+     "After a friend says sorry, you choose to stop being mad at them. What is that choice called?",
+     "Not the apology, but the letting go of anger, is called what?"
+    ]
+   ],
+   "practice": [
+    "What do we call letting go of a grudge after someone wrongs you?",
+    "Kim's brother broke her toy, but she stopped being mad at him. What did she show?"
+   ],
+   "sealed": [
+    [
+     "A friend says sorry and you stop holding a grudge. What is this?",
+     "Which value means not wanting to get even?"
+    ],
+    [
+     "What value lets you move past anger at someone?",
+     "Letting go of hurt feelings after a fight shows what?"
+    ],
+    [
+     "Which value does not pretend the wrong was okay but lets anger go?",
+     "What value means dropping a grudge?"
+    ],
+    [
+     "Choosing not to hit back after being pushed shows what value?",
+     "Which value helps two friends make up after a fight?"
+    ],
+    [
+     "What do you give someone when you stop being angry at them for a wrong?",
+     "Which value means giving up revenge?"
+    ],
+    [
+     "What value lets you let go even though the wrong still was wrong?",
+     "A sister stops being angry about a lost necklace. What does she show?"
+    ],
+    [
+     "Which value frees you from a grudge?",
+     "What value is the opposite of holding a grudge?"
+    ],
+    [
+     "Not trying to get back at someone shows what value?",
+     "Which value lets go of anger after someone hurts you?"
+    ],
+    [
+     "What value means pardoning a person who did wrong?",
+     "Letting go of anger is part of which value?"
+    ]
+   ]
+  },
+  {
+   "id": "apology",
+   "term": "apology",
+   "forms": [
+    "apology",
+    "apologies",
+    "apologize",
+    "apologizing",
+    "apologized",
+    "apologise"
+   ],
+   "rivals": [
+    "forgiveness",
+    "promise",
+    "honesty"
+   ],
+   "meaning": "What tells someone we are sorry for a wrong?",
+   "statements": [
+    "What tells someone we are sorry for a wrong?",
+    "Naming the harm we caused can be part of what?",
+    "Saying sorry and then fixing the harm is part of what?"
+   ],
+   "teach": [
+    [
+     "What tells someone we are sorry for a wrong?",
+     "Which words tell a person we feel sorry for a wrong we did?",
+     "Name what we give when we tell someone we are sorry."
+    ],
+    [
+     "Naming the harm we caused can be part of what?",
+     "Which act can say out loud the harm we did?",
+     "Name the act of saying sorry that can name the harm caused."
+    ],
+    [
+     "Saying sorry and then fixing the harm is part of what?",
+     "Which act may come before an effort to repair harm?",
+     "Name the act of saying sorry that can lead to fixing the harm."
+    ]
+   ],
+   "lessons": [
+    [
+     "Sam bumps into Mia and says, \"I'm sorry, I didn't mean to.\" What is saying sorry called?",
+     "Telling someone you are sorry for what you did is called what?",
+     "What is a statement that says you are sorry for a mistake?"
+    ],
+    [
+     "A girl writes a note to her friend: \"I'm sorry I said something mean.\" What is the note?",
+     "A note that says \"I'm sorry I said something mean\" is called what?",
+     "What do we call words that say you regret hurting someone?"
+    ],
+    [
+     "A boy tells his teacher, \"I'm sorry I talked during the lesson.\" What did he give?",
+     "Telling the teacher \"I'm sorry I talked\" is giving what?",
+     "What is it called when you admit a wrong and say sorry?"
+    ],
+    [
+     "Forgiveness is letting go of anger. Saying \"I'm sorry\" for what you did is called what?",
+     "One person says, \"I'm sorry.\" The other says, \"It's okay.\" What is the first part called?",
+     "Not forgiveness, but saying sorry for a wrong, is called what?"
+    ]
+   ],
+   "practice": [
+    "What do we call telling someone we are sorry?",
+    "Leo says, 'I'm sorry I pushed you. I was wrong.' What did he give?"
+   ],
+   "sealed": [
+    [
+     "Saying 'I am sorry I took your pencil' is called what?",
+     "Which act tells someone you feel bad for a wrong?"
+    ],
+    [
+     "A boy says sorry and then glues the broken toy. What did he start with?",
+     "What do we offer when we name the harm we caused?"
+    ],
+    [
+     "Which act begins with the words 'I am sorry'?",
+     "A girl writes a note saying sorry for being mean. What is the note?"
+    ],
+    [
+     "What do you give after you hurt someone's feelings?",
+     "Which act can be followed by fixing what you broke?"
+    ],
+    [
+     "Saying 'I am sorry I yelled at you' names the harm. What is it?",
+     "What act shows you are sorry for something you did?"
+    ],
+    [
+     "What act admits a wrong and says sorry for it?",
+     "Which act can name the hurt and say how you will fix it?"
+    ],
+    [
+     "A sorry note to a neighbor about a broken window is a what?",
+     "What do we call the words that say we regret a wrong?"
+    ],
+    [
+     "Which act may lead to repairing the harm done?",
+     "What act says sorry and explains what went wrong?"
+    ],
+    [
+     "After a wrong, which act tells the person we regret it?",
+     "Telling a friend you are sorry for missing their party is what?"
+    ]
+   ]
+  },
+  {
+   "id": "promise",
+   "term": "promise",
+   "forms": [
+    "promise",
+    "promises",
+    "promised",
+    "promising",
+    "vow",
+    "pledge"
+   ],
+   "rivals": [
+    "trust",
+    "apology",
+    "responsibility"
+   ],
+   "meaning": "What is a commitment to do something?",
+   "statements": [
+    "What is a commitment to do something?",
+    "You gave your word, so others now expect something. What did you make?",
+    "Keeping your word builds trust. What are you keeping?"
+   ],
+   "teach": [
+    [
+     "What is a commitment to do something?",
+     "Which word names a commitment to do a thing or stay away from it?",
+     "Name a commitment to do or not do something."
+    ],
+    [
+     "You gave your word, so others now expect something. What did you make?",
+     "Which thing makes others expect you to do it, once you give your word?",
+     "Name what you make when you give your word."
+    ],
+    [
+     "Keeping your word builds trust. What are you keeping?",
+     "Which thing, when kept, can build trust?",
+     "Name what builds trust when you keep it."
+    ]
+   ],
+   "lessons": [
+    [
+     "Mia tells her mom, \"I will clean my room by dinner. You can count on it.\" What did she make?",
+     "Telling someone you will surely do something is called making a what?",
+     "What is it called when you give your word that you will do something?"
+    ],
+    [
+     "A boy tells his friend, \"I will come to your party, I give you my word.\" What did he make?",
+     "\"I give you my word I will come\" is making what?",
+     "What do we call words that say you will surely do a thing?"
+    ],
+    [
+     "Dad says, \"I will take you to the park on Saturday, for sure.\" What is this?",
+     "Dad saying he will surely take you to the park on Saturday is making a what?",
+     "What do we call telling someone you will surely do something later?"
+    ],
+    [
+     "Responsibility is doing your jobs. Giving your word that you will do something is called what?",
+     "Trust is believing in someone. Telling them, \"I will surely do it,\" is making a what?",
+     "Not trust, but giving your word, is called what?"
+    ]
+   ],
+   "practice": [
+    "What do we call a commitment to do something?",
+    "Ben says, 'I will feed your cat while you are gone.' What did he make?"
+   ],
+   "sealed": [
+    [
+     "Saying 'I will be there at noon' makes what?",
+     "What do you make when you give your word?"
+    ],
+    [
+     "Keeping this builds trust. What is it?",
+     "A girl says she will never tell your secret. What has she made?"
+    ],
+    [
+     "Which commitment makes others expect you to do it?",
+     "Breaking this can hurt a friendship. What is it?"
+    ],
+    [
+     "What is it called when you say you will do something for sure?",
+     "Which word means giving your word?"
+    ],
+    [
+     "Pinky swears are a kind of what?",
+     "A dad says he will come to the game. What did he make?"
+    ],
+    [
+     "What makes people count on you to do what you said?",
+     "Which commitment can be to stay away from something?"
+    ],
+    [
+     "Keeping what you said you would do is keeping a what?",
+     "What do you break when you do not do what you said?"
+    ],
+    [
+     "Which commitment helps build trust when kept?",
+     "Saying 'I will not eat your snack' is a what?"
+    ],
+    [
+     "What creates an expectation that you will act?",
+     "Which commitment should you only make if you can keep it?"
+    ]
+   ]
+  },
+  {
+   "id": "trust",
+   "term": "trust",
+   "forms": [
+    "trust",
+    "trusts",
+    "trusted",
+    "trusting",
+    "trustworthy"
+   ],
+   "rivals": [
+    "promise",
+    "loyalty",
+    "honesty"
+   ],
+   "meaning": "What means believing someone can be counted on?",
+   "statements": [
+    "What means believing someone can be counted on?",
+    "Keeping commitments builds this over time. What is it?",
+    "Repeated lies weaken this belief. What is it?"
+   ],
+   "teach": [
+    [
+     "What means believing someone can be counted on?",
+     "Which belief says a person can be relied on?",
+     "Name the belief that someone can be counted on."
+    ],
+    [
+     "Keeping commitments builds this over time. What is it?",
+     "Which belief grows as someone keeps their word again and again?",
+     "Name the belief that grows over time when commitments are kept."
+    ],
+    [
+     "Repeated lies weaken this belief. What is it?",
+     "Which belief gets weaker when someone lies again and again?",
+     "Name the belief that repeated lies can break down."
+    ]
+   ],
+   "lessons": [
+    [
+     "Mia lends her friend a book because she believes her friend will bring it back. What does Mia have in her friend?",
+     "Believing that someone will be honest and do what they say is called what?",
+     "What is the feeling that you can count on someone?"
+    ],
+    [
+     "A girl tells her best friend a secret because she knows the friend will keep it. What does she have?",
+     "Telling a secret because you know a friend will keep it shows what?",
+     "What do we call believing that a person is reliable?"
+    ],
+    [
+     "Mom lets her son walk to school alone because he always follows the rules. What has he earned?",
+     "A boy who always follows the rules earns what from his mom?",
+     "What is it called when you feel sure someone will do the right thing?"
+    ],
+    [
+     "A promise is giving your word. Believing someone will keep their word is called what?",
+     "Loyalty is sticking by someone. Believing you can count on them is called what?",
+     "Not a promise, but believing in someone, is called what?"
+    ]
+   ],
+   "practice": [
+    "What do we call believing someone can be counted on?",
+    "Ava lends her book because she knows Mia always gives things back. What does Ava have in Mia?"
+   ],
+   "sealed": [
+    [
+     "You know your friend will keep your secret. What do you have?",
+     "What grows when someone keeps their word again and again?"
+    ],
+    [
+     "A boy who lies a lot loses what from his friends?",
+     "Which belief lets you rely on another person?"
+    ],
+    [
+     "What is broken by many lies?",
+     "Believing your coach will be there for you is what?"
+    ],
+    [
+     "Which belief builds up over time with kept promises?",
+     "What do people lose in a liar?"
+    ],
+    [
+     "Feeling sure someone will do what they say is called what?",
+     "Which belief takes time to build and is easy to lose?"
+    ],
+    [
+     "What lets you count on a friend?",
+     "Keeping commitments helps earn what?"
+    ],
+    [
+     "Which belief gets weaker each time someone lies?",
+     "What do you place in a person you can rely on?"
+    ],
+    [
+     "A girl always keeps her word, so others believe in her. What has she earned?",
+     "Which belief is about someone being dependable?"
+    ],
+    [
+     "What do lies chip away at?",
+     "Being able to count on a neighbor to water your plants shows what?"
+    ]
+   ]
+  },
+  {
+   "id": "gratitude",
+   "term": "gratitude",
+   "forms": [
+    "gratitude",
+    "grateful",
+    "gratefulness",
+    "thankfulness",
+    "thankful"
+   ],
+   "rivals": [
+    "generosity",
+    "kindness",
+    "respect"
+   ],
+   "meaning": "What is the feeling of thanks inside you?",
+   "statements": [
+    "What is the feeling of thanks inside you?",
+    "We show it by thanking a helper. What feeling is it?",
+    "Noticing small good things in life is part of what?"
+   ],
+   "teach": [
+    [
+     "What is the feeling of thanks inside you?",
+     "Which feeling is about being full of thanks?",
+     "Name the feeling of giving thanks in your heart."
+    ],
+    [
+     "We show it by thanking a helper. What feeling is it?",
+     "Which feeling do we show when we thank someone who helped?",
+     "Name the feeling shown by thanking a helper."
+    ],
+    [
+     "Noticing small good things in life is part of what?",
+     "Which feeling can include seeing the little good things around you?",
+     "Name the feeling that notices small good things in life."
+    ]
+   ],
+   "lessons": [
+    [
+     "Grandma knits a scarf for Sam, and he says, \"Thank you, I love it!\" What feeling is he showing?",
+     "The feeling of being glad and saying thanks for what others do is called what?",
+     "What is the feeling of thanks for something good you received?"
+    ],
+    [
+     "A girl writes a thank-you note to her teacher for helping her read. What is she showing?",
+     "Writing a thank-you note to a teacher shows what feeling?",
+     "What do we call being glad for help or gifts and showing it?"
+    ],
+    [
+     "At dinner, a family takes turns saying one thing they are glad they have. What are they practicing?",
+     "Taking turns saying what you are glad to have is practicing what?",
+     "What is the quality of appreciating what you have?"
+    ],
+    [
+     "Generosity is giving. The feeling of thanks when someone gives to you is called what?",
+     "Kindness is being nice to others. Feeling thanks when others are nice to you is called what?",
+     "Not generosity, but the feeling of thanks, is called what?"
+    ]
+   ],
+   "practice": [
+    "What do we call the feeling of thanks?",
+    "Zoe writes a thank-you note to her bus driver. What feeling is she showing?"
+   ],
+   "sealed": [
+    [
+     "Saying thanks to a lunch helper shows what feeling?",
+     "Which feeling makes you happy for the good things you have?"
+    ],
+    [
+     "Noticing a pretty sunset and feeling glad shows what?",
+     "What feeling do we show with a thank-you card?"
+    ],
+    [
+     "Which feeling is about giving thanks?",
+     "A boy thanks his mom for dinner. What feeling is he showing?"
+    ],
+    [
+     "What feeling helps you see the small good things each day?",
+     "Which feeling is the opposite of taking things for granted?"
+    ],
+    [
+     "Thanking a nurse who helped you shows what?",
+     "What feeling do you have when someone helps you and you feel thanks?"
+    ],
+    [
+     "Which feeling makes you count your blessings?",
+     "Writing down three good things each night builds what?"
+    ],
+    [
+     "What feeling is shown by saying 'thank you so much'?",
+     "Which feeling notices simple good things like a warm bed?"
+    ],
+    [
+     "A girl hugs her coach for teaching her. What feeling does she show?",
+     "What do we call thanks felt in the heart?"
+    ],
+    [
+     "Which feeling grows when you notice little joys?",
+     "Giving thanks to someone who helped shows which feeling?"
+    ]
+   ]
+  },
+  {
+   "id": "patience",
+   "term": "patience",
+   "forms": [
+    "patience",
+    "patient",
+    "patiently"
+   ],
+   "rivals": [
+    "courage",
+    "responsibility",
+    "forgiveness"
+   ],
+   "meaning": "What means staying calm while waiting?",
+   "statements": [
+    "What means staying calm while waiting?",
+    "A slow job can need many tries. Which value helps with that?",
+    "Giving others time to learn shows what value?"
+   ],
+   "teach": [
+    [
+     "What means staying calm while waiting?",
+     "Which value keeps you calm while you wait?",
+     "Name the value of waiting calmly."
+    ],
+    [
+     "A slow job can need many tries. Which value helps with that?",
+     "Which value keeps you trying through a slow job?",
+     "Name the value that helps when a job takes many tries."
+    ],
+    [
+     "Giving others time to learn shows what value?",
+     "Which value lets people learn at their own speed?",
+     "Name the value of giving someone time to learn."
+    ]
+   ],
+   "lessons": [
+    [
+     "A boy waits calmly in a long line for the slide without pushing or whining. What good trait is this?",
+     "Waiting calmly without getting upset is called what?",
+     "What is the trait of staying calm while you wait?"
+    ],
+    [
+     "A girl helps her little brother tie his shoes and calmly lets him try again and again. What trait is she showing?",
+     "Calmly letting a little brother try again and again shows what trait?",
+     "What do we call staying calm when things take a long time?"
+    ],
+    [
+     "A kid plants a seed and waits weeks for it to sprout without digging it up. What trait does she have?",
+     "Waiting weeks for a seed to grow without digging it up shows what trait?",
+     "What is the quality of waiting without getting upset?"
+    ],
+    [
+     "Courage is facing fear. Waiting calmly without getting upset is called what?",
+     "Responsibility is doing your jobs. Waiting your turn calmly is called what?",
+     "Not courage, but calm waiting, is called what?"
+    ]
+   ],
+   "practice": [
+    "What do we call staying calm while waiting?",
+    "Jay waits quietly in a long line without fussing. What value is this?"
+   ],
+   "sealed": [
+    [
+     "Waiting for cookies to bake without whining shows what?",
+     "Which value helps you keep trying a hard puzzle?"
+    ],
+    [
+     "A big sister lets her brother tie his own shoes slowly. What value is that?",
+     "What value means staying calm in a long line?"
+    ],
+    [
+     "Which value helps when a task takes many tries?",
+     "Teaching a friend to ride a bike, slowly, shows what value?"
+    ],
+    [
+     "What value keeps you from getting upset while waiting?",
+     "Which value lets others learn at their own pace?"
+    ],
+    [
+     "Trying again and again to build a tower shows which value?",
+     "What value is the opposite of rushing others?"
+    ],
+    [
+     "Which value means waiting your turn calmly?",
+     "Planting seeds and waiting for them to grow takes what?"
+    ],
+    [
+     "What value helps a teacher with a slow learner?",
+     "Which value keeps a person calm during a delay?"
+    ],
+    [
+     "Not yelling when a little kid is slow shows what?",
+     "What value helps you finish a slow job?"
+    ],
+    [
+     "Which value means giving people time?",
+     "Sitting calmly at the doctor's office shows what value?"
+    ]
+   ]
+  },
+  {
+   "id": "sharing",
+   "term": "sharing",
+   "forms": [
+    "sharing",
+    "share",
+    "shares",
+    "shared"
+   ],
+   "rivals": [
+    "generosity",
+    "fairness",
+    "inclusion"
+   ],
+   "meaning": "What means letting others use something too?",
+   "statements": [
+    "What means letting others use something too?",
+    "Friends take turns with one toy. What are they doing?",
+    "A snack is divided among several people. What is this?"
+   ],
+   "teach": [
+    [
+     "What means letting others use something too?",
+     "Which act lets other people enjoy what you have?",
+     "Name the act of letting others use your things too."
+    ],
+    [
+     "Friends take turns with one toy. What are they doing?",
+     "Which act has friends trade off with a single toy?",
+     "Name the act of taking turns with one toy."
+    ],
+    [
+     "A snack is divided among several people. What is this?",
+     "Which act splits a snack among a few people?",
+     "Name the act of dividing a snack so several people get some."
+    ]
+   ],
+   "lessons": [
+    [
+     "Mia has a big box of crayons and lets her friend use some too. What is this called?",
+     "Letting others use or have some of what you have is called what?",
+     "What is it called when you let others use your things too?"
+    ],
+    [
+     "Two kids have one ball, so they take turns playing with it together. What are they doing?",
+     "Two kids taking turns with one ball are doing what?",
+     "What do we call letting others have a part of something?"
+    ],
+    [
+     "A boy breaks his sandwich in half and gives one half to his friend who forgot lunch. What is he doing?",
+     "Giving half your sandwich to a friend is an example of what?",
+     "What is the act of giving part of what you have to others?"
+    ],
+    [
+     "Generosity is a trait of giving freely. Letting your friend use your toys too is called what?",
+     "Fairness means equal chances. Letting a friend use half your crayons is called what?",
+     "Not the trait itself, but the act of letting others use your things, is called what?"
+    ]
+   ],
+   "practice": [
+    "What do we call letting others use something too?",
+    "Nina gives half her crayons to the boy next to her. What is she doing?"
+   ],
+   "sealed": [
+    [
+     "Letting a friend play with your ball shows what?",
+     "Which act means splitting your lunch with a friend?"
+    ],
+    [
+     "Two kids take turns on one bike. What are they doing?",
+     "What is it when you let others enjoy your book too?"
+    ],
+    [
+     "Cutting a pie so everyone gets a piece is what?",
+     "Which act lets other people use your things?"
+    ],
+    [
+     "Passing the markers around the table shows what?",
+     "What act do friends do with one toy and turns?"
+    ],
+    [
+     "Breaking a cookie in half for your brother is what?",
+     "Which act lets others have some of what you have?"
+    ],
+    [
+     "What act means everyone gets a turn with the game?",
+     "Giving part of your popcorn to friends is called what?"
+    ],
+    [
+     "Which act is the opposite of keeping it all to yourself?",
+     "Letting a classmate look on your book is what?"
+    ],
+    [
+     "What act divides a treat among several kids?",
+     "Which act lets more than one person enjoy something?"
+    ],
+    [
+     "Lending your scooter for a while shows which act?",
+     "What do we call taking turns with something?"
+    ]
+   ]
+  },
+  {
+   "id": "inclusion",
+   "term": "inclusion",
+   "forms": [
+    "inclusion",
+    "include",
+    "includes",
+    "including",
+    "included",
+    "inclusive"
+   ],
+   "rivals": [
+    "sharing",
+    "fairness",
+    "kindness"
+   ],
+   "meaning": "What means helping everyone take part and belong?",
+   "statements": [
+    "What means helping everyone take part and belong?",
+    "A group changes a game so more kids can play. What idea is this?",
+    "Inviting someone who was left out helps them feel welcome. What idea is this?"
+   ],
+   "teach": [
+    [
+     "What means helping everyone take part and belong?",
+     "Which idea helps every person join in and belong?",
+     "Name the idea of making sure everyone takes part and belongs."
+    ],
+    [
+     "A group changes a game so more kids can play. What idea is this?",
+     "Which idea leads a group to change a game so more children join?",
+     "Name the idea of changing a game so more children can play."
+    ],
+    [
+     "Inviting someone who was left out helps them feel welcome. What idea is this?",
+     "Which idea asks a left-out kid to join in?",
+     "Name the idea of inviting a left-out child so they feel welcome."
+    ]
+   ],
+   "lessons": [
+    [
+     "A new kid stands alone at recess. Sam says, \"Come play with us!\" What is making sure everyone can join called?",
+     "Making sure no one is left out is called what?",
+     "What is the value of making everyone feel welcome to join?"
+    ],
+    [
+     "A class changes a game so a kid in a wheelchair can play too. What value is this?",
+     "Changing a game so a kid in a wheelchair can play too shows what value?",
+     "What do we call making sure all people can take part?"
+    ],
+    [
+     "At lunch, a girl moves over so a kid with no seat can sit with her group. What value is she showing?",
+     "Moving over so a kid with no seat can join the group shows what value?",
+     "What is the act of welcoming others into a group?"
+    ],
+    [
+     "Kindness is being nice. Making sure no one is left out of the group is called what?",
+     "Sharing is letting others use your things. Letting everyone join the game is called what?",
+     "Not sharing, but making sure everyone gets to join, is called what?"
+    ]
+   ],
+   "practice": [
+    "What do we call helping everyone take part and belong?",
+    "The class picks a game that the girl in a wheelchair can also play. What idea is this?"
+   ],
+   "sealed": [
+    [
+     "Asking the new kid to sit with you at lunch shows what?",
+     "Which idea makes sure no one is left out?"
+    ],
+    [
+     "Changing the rules so a younger child can play too is what?",
+     "What idea helps every person feel they belong?"
+    ],
+    [
+     "Inviting a lonely classmate to your game shows which idea?",
+     "Which idea lets everyone join in?"
+    ],
+    [
+     "A team makes room for one more player. What idea is that?",
+     "What idea makes a left-out kid feel welcome?"
+    ],
+    [
+     "Which idea means everyone gets to take part?",
+     "Picking a game all the kids can play shows what?"
+    ],
+    [
+     "What idea is the opposite of leaving people out?",
+     "Which idea helps a shy child join the group?"
+    ],
+    [
+     "Making a club open to all kids shows what idea?",
+     "What idea helps people feel welcome in a group?"
+    ],
+    [
+     "Which idea changes plans so more people can join?",
+     "Saving a seat for someone who is alone shows what?"
+    ],
+    [
+     "What idea says everyone belongs?",
+     "Which idea asks the kid on the side to come play?"
+    ]
+   ]
+  }
+ ]
+}

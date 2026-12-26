@@ -1,0 +1,1594 @@
+{
+ "title": "MMLU 21: College Biology",
+ "level": "second grade",
+ "concepts": [
+  {
+   "id": "cell",
+   "term": "cell",
+   "forms": [
+    "cell",
+    "cells"
+   ],
+   "rivals": [
+    "tissue",
+    "organ"
+   ],
+   "meaning": "What is the smallest living unit of an organism?",
+   "statements": [
+    "What is the smallest living unit of an organism?",
+    "What forms the basic living part of a leaf?",
+    "It can live alone in a pond, and it can be part of your body. What is it?"
+   ],
+   "teach": [
+    [
+     "What is the smallest living unit of an organism?",
+     "The smallest living unit of a living thing is called what?",
+     "Name the smallest living unit that makes up an organism."
+    ],
+    [
+     "What forms the basic living part of a leaf?",
+     "A leaf's basic living part is made of what?",
+     "Name the basic living part of a leaf."
+    ],
+    [
+     "It can live alone in a pond, and it can be part of your body. What is it?",
+     "What tiny living unit can live by itself in a pond?",
+     "Name the living unit that can be part of your body or live alone in a pond."
+    ]
+   ],
+   "lessons": [
+    [
+     "A kid looks at onion skin under a microscope and sees tiny boxes. Each tiny living box is called what?",
+     "Every living thing is built from tiny living units, like a house is built from bricks. What is each unit called?",
+     "What is the smallest unit of life called?"
+    ],
+    [
+     "Your skin, bones, and blood are all made of tiny living parts you can only see with a microscope. What are those parts called?",
+     "A tiny living building block of your body is called what?",
+     "What do we call the basic building block of all living things?"
+    ],
+    [
+     "A drop of pond water holds a tiny living thing made of just one living unit. What is that one unit called?",
+     "Some living things are just one of these tiny units. What is it called?",
+     "What is the tiny unit that all plants and animals are made of called?"
+    ],
+    [
+     "A tissue is a group of many alike units working together. What is one single unit called?",
+     "An organ is made of tissues. Tissues are made of what tiny living units?",
+     "The nucleus is inside it. What is the whole tiny living unit called?"
+    ]
+   ],
+   "practice": [
+    "What is the tiniest unit of life in a living thing?",
+    "Your body is made of many of these tiny living units. What are they?"
+   ],
+   "sealed": [
+    [
+     "Nothing smaller than this is alive in an organism. What is it?",
+     "Look at a leaf under a microscope. What basic living parts do you see?"
+    ],
+    [
+     "Some live all alone in pond water. What are they?",
+     "What is the most basic unit of life?"
+    ],
+    [
+     "A leaf is built from what basic living units?",
+     "Your skin is made of these tiny living units. What are they?"
+    ],
+    [
+     "Name the smallest unit of an organism that is alive.",
+     "What tiny living unit makes up the living part of a leaf?"
+    ],
+    [
+     "One of these can live by itself in a pond. What is it?",
+     "Which unit is the smallest living part of an organism?"
+    ],
+    [
+     "The basic living part of a leaf is formed by what?",
+     "This tiny living unit can be part of a person's body. What is it?"
+    ],
+    [
+     "What do we call the smallest living unit in a living thing?",
+     "Name the tiny units that form a leaf's living part."
+    ],
+    [
+     "A pond can hold tiny living units that live alone. What are they?",
+     "What is the smallest piece of an organism that is still alive?"
+    ],
+    [
+     "What forms the living part of a leaf at the most basic level?",
+     "Name the living unit that can be found alone in a pond."
+    ]
+   ]
+  },
+  {
+   "id": "tissue",
+   "term": "tissue",
+   "forms": [
+    "tissue",
+    "tissues"
+   ],
+   "rivals": [
+    "cell",
+    "organ"
+   ],
+   "meaning": "What is a group of cells working together?",
+   "statements": [
+    "What is a group of cells working together?",
+    "What can form a layer lining an organ?",
+    "What has a shared job within a body part?"
+   ],
+   "teach": [
+    [
+     "What is a group of cells working together?",
+     "Cells work together in a group. What is the group called?",
+     "Name a group of cells that work together."
+    ],
+    [
+     "What can form a layer lining an organ?",
+     "A layer lining an organ can be made of what?",
+     "Name what can form a lining layer inside an organ."
+    ],
+    [
+     "What has a shared job within a body part?",
+     "A group of cells shares one job in a body part. What is it?",
+     "Name the cell group that has a shared job in a body part."
+    ]
+   ],
+   "lessons": [
+    [
+     "Many muscle units in your arm work together as a group. What is a group of alike units like this called?",
+     "A group of the same kind of cells doing one job is called what?",
+     "What is a group of similar cells that work together called?"
+    ],
+    [
+     "Skin on your hand is made of many skin cells joined together. What is that group called?",
+     "Lots of skin cells working side by side make what?",
+     "What do we call cells of one kind grouped together for one job?"
+    ],
+    [
+     "In a plant leaf, many alike cells form a layer that makes food. What is that layer called?",
+     "A layer of the same type of cells in a plant is called what?",
+     "What is the level between cells and organs called?"
+    ],
+    [
+     "A cell is one unit. A group of alike cells working together is called what?",
+     "An organ is made of several kinds of these groups. What is one group of alike cells called?",
+     "Muscle cells alone are cells. Many muscle cells together form what?"
+    ]
+   ],
+   "practice": [
+    "What do we call cells grouped together to do work?",
+    "What can make a layer that lines the inside of an organ?"
+   ],
+   "sealed": [
+    [
+     "Many cells team up together. What is this team called?",
+     "The inside of the stomach is lined with a layer of what?"
+    ],
+    [
+     "These cells all do the same job in one body part. What are they together?",
+     "What is made of cells working as a group?"
+    ],
+    [
+     "Which layer of cells can line an organ?",
+     "A body part has cells that share a job. What do these cells form?"
+    ],
+    [
+     "Name the group of cells that work as a team.",
+     "An organ is lined by a layer of working cells. What is that layer?"
+    ],
+    [
+     "Muscle cells work together in a group. What is that group?",
+     "What do cells form when they work together?"
+    ],
+    [
+     "Name what can make a layer lining an organ.",
+     "Which cell group shares a job inside a body part?"
+    ],
+    [
+     "Cells working together make up what?",
+     "What lines an organ as a layer of working cells?"
+    ],
+    [
+     "A shared job in a body part is done by what group of cells?",
+     "What is a working group of cells called?"
+    ],
+    [
+     "Name the layer of cells that can line an organ.",
+     "Name the group of cells that shares one job in a body part."
+    ]
+   ]
+  },
+  {
+   "id": "organ",
+   "term": "organ",
+   "forms": [
+    "organ",
+    "organs"
+   ],
+   "rivals": [
+    "tissue",
+    "cell"
+   ],
+   "meaning": "What is a body part made of different tissues working together?",
+   "statements": [
+    "What is a body part made of different tissues working together?",
+    "A heart is one example of what?",
+    "What has a job within a body system?"
+   ],
+   "teach": [
+    [
+     "What is a body part made of different tissues working together?",
+     "Different tissues work together in one body part. What is it?",
+     "Name a body part made of several tissues working together."
+    ],
+    [
+     "A heart is one example of what?",
+     "A lung is one kind of what?",
+     "Name what a heart and a lung each are."
+    ],
+    [
+     "What has a job within a body system?",
+     "A body part does a job in a body system. What is it called?",
+     "Name the body part that has a job in a body system."
+    ]
+   ],
+   "lessons": [
+    [
+     "Your heart pumps blood all day. It is made of different tissues working together. What is the heart called?",
+     "A body part like the heart, made of tissues and doing one big job, is called what?",
+     "What is a body part made of different tissues that does a special job called?"
+    ],
+    [
+     "Your stomach breaks down your lunch. What kind of body part is the stomach?",
+     "The stomach, lungs, and brain are each called what?",
+     "What do we call a structure in the body made of tissues working together?"
+    ],
+    [
+     "A leaf on a plant makes food and is made of several tissues. What is a leaf called?",
+     "In a plant, the leaf, stem, and root are each called what?",
+     "What is a plant part made of different tissues with one main job called?"
+    ],
+    [
+     "A tissue is a group of alike cells. A body part made of several tissues, like the heart, is called what?",
+     "Cells make tissues. What do tissues make?",
+     "The lungs and the heart work in a system. Each one is called what?"
+    ]
+   ],
+   "practice": [
+    "What body part is built from different tissues that work together?",
+    "The heart and the lungs are each one what?"
+   ],
+   "sealed": [
+    [
+     "Several tissues join to make one body part. What is it?",
+     "Your heart is an example of one. What is it?"
+    ],
+    [
+     "It does a job as part of a body system. What is it?",
+     "What is made of different tissues working as a team?"
+    ],
+    [
+     "A lung is one of these body parts. What is it?",
+     "What body part has a job inside a body system?"
+    ],
+    [
+     "Name a body part built from more than one tissue.",
+     "Name what kind of body part the heart is."
+    ],
+    [
+     "Which body part works within a body system?",
+     "Different tissues working together form what?"
+    ],
+    [
+     "Your lungs are body parts called what?",
+     "A body system is made of parts with jobs. What are those parts?"
+    ],
+    [
+     "What do we call a body part made from different tissues?",
+     "Heart, lung: each is one what?"
+    ],
+    [
+     "Name the body part that does its job inside a body system.",
+     "Name what several tissues form when they work together."
+    ],
+    [
+     "What kind of body part is a lung?",
+     "Each of these has a job in a body system. What are they?"
+    ]
+   ]
+  },
+  {
+   "id": "cell_membrane",
+   "term": "cell membrane",
+   "forms": [
+    "cell membrane",
+    "cell membranes",
+    "membrane",
+    "membranes",
+    "plasma membrane"
+   ],
+   "rivals": [
+    "cell wall",
+    "cytoplasm"
+   ],
+   "meaning": "What is the thin barrier around a cell?",
+   "statements": [
+    "What is the thin barrier around a cell?",
+    "What controls what enters and leaves a cell?",
+    "What lies just inside the wall of a plant cell?"
+   ],
+   "teach": [
+    [
+     "What is the thin barrier around a cell?",
+     "A cell is wrapped in a thin barrier. What is it?",
+     "Name the thin barrier that surrounds a cell."
+    ],
+    [
+     "What controls what enters and leaves a cell?",
+     "What goes in and out of a cell is controlled by what?",
+     "Name the cell part that controls what goes in and out."
+    ],
+    [
+     "What lies just inside the wall of a plant cell?",
+     "Just inside a plant cell's wall, what thin layer is there?",
+     "Name the thin layer found right inside a plant cell's wall."
+    ]
+   ],
+   "lessons": [
+    [
+     "Like a bag around a sandwich, a thin layer around every cell lets some things in and keeps others out. What is it called?",
+     "The thin outer layer that controls what goes in and out of a cell is called what?",
+     "What is the thin layer around a cell that controls what enters and leaves called?"
+    ],
+    [
+     "A school gate lets kids in and keeps strangers out. Which cell part does that job for a cell?",
+     "The cell part that acts like a gatekeeper is called what?",
+     "What do we call the thin skin that every cell has around it?"
+    ],
+    [
+     "Food and water pass in, and wastes pass out, through a thin outer layer of an animal cell. What is the layer called?",
+     "In an animal cell, the outermost layer is called what?",
+     "What is the flexible outer layer of a cell called?"
+    ],
+    [
+     "A cell wall is the stiff outer layer of plant cells. The thin, flexible layer that all cells have is called what?",
+     "The cytoplasm is the jelly inside. The thin layer holding it in is called what?",
+     "Plant cells have a stiff wall outside. Just inside it, what thin layer controls what goes in and out?"
+    ]
+   ],
+   "practice": [
+    "What thin barrier wraps around every cell?",
+    "What decides what can go into a cell and what can come out?"
+   ],
+   "sealed": [
+    [
+     "A thin barrier surrounds the cell. What is it called?",
+     "Which part lets some things into the cell and keeps others out?"
+    ],
+    [
+     "In a plant cell, what thin layer sits right inside the wall?",
+     "What wraps around a cell as a thin barrier?"
+    ],
+    [
+     "What part of a cell is like a gate for what enters and leaves?",
+     "Inside the cell wall of a plant is which thin barrier?"
+    ],
+    [
+     "Name the barrier around the outside of an animal cell.",
+     "Food goes in and waste goes out through what part of a cell?"
+    ],
+    [
+     "Which cell part is found just inside a plant cell's wall?",
+     "What do we call the thin covering of a cell?"
+    ],
+    [
+     "Name the part that controls traffic in and out of a cell.",
+     "What thin layer lies beneath the wall in a plant cell?"
+    ],
+    [
+     "What thin barrier keeps a cell's insides in?",
+     "Which part controls what passes into and out of a cell?"
+    ],
+    [
+     "A plant cell has a wall. What lies just inside it?",
+     "Every cell has a thin barrier around it. Name it."
+    ],
+    [
+     "Which cell part is in charge of what goes in and out?",
+     "Name the layer that sits just inside the wall of a plant cell."
+    ]
+   ]
+  },
+  {
+   "id": "cytoplasm",
+   "term": "cytoplasm",
+   "forms": [
+    "cytoplasm"
+   ],
+   "rivals": [
+    "nucleus",
+    "vacuole",
+    "cell membrane"
+   ],
+   "meaning": "What part of a cell is inside the membrane but outside the nucleus?",
+   "statements": [
+    "What part of a cell is inside the membrane but outside the nucleus?",
+    "What includes jellylike liquid and many tiny cell parts?",
+    "What surrounds the nucleus in a plant cell?"
+   ],
+   "teach": [
+    [
+     "What part of a cell is inside the membrane but outside the nucleus?",
+     "Inside the membrane and outside the nucleus is which part of a cell?",
+     "Name the part of a cell between the membrane and the nucleus."
+    ],
+    [
+     "What includes jellylike liquid and many tiny cell parts?",
+     "Jellylike liquid and many tiny cell parts make up what?",
+     "Name the cell part made of jellylike liquid and tiny cell parts."
+    ],
+    [
+     "What surrounds the nucleus in a plant cell?",
+     "In a plant cell, the nucleus is surrounded by what?",
+     "Name what lies all around the nucleus in a plant cell."
+    ]
+   ],
+   "lessons": [
+    [
+     "Inside a cell is a jelly-like goo that the cell parts float in, like fruit in gelatin. What is the jelly called?",
+     "The jelly that fills a cell and holds its parts is called what?",
+     "What is the jelly-like fluid inside a cell called?"
+    ],
+    [
+     "If a cell were a bowl of soup, the broth that the veggies float in would be what?",
+     "The watery stuff between the nucleus and the outer layer of a cell is called what?",
+     "What do we call the gel that fills the inside of a cell?"
+    ],
+    [
+     "Many of a cell's chemical jobs happen in the goo inside it. What is that goo called?",
+     "The material inside the cell membrane, around the cell parts, is called what?",
+     "What is the thick fluid that cell parts sit in called?"
+    ],
+    [
+     "The cell membrane is the outer layer. The jelly inside it is called what?",
+     "The vacuole is a storage sac. The jelly it floats in is called what?",
+     "The nucleus is the control center. The goo around it is called what?"
+    ]
+   ],
+   "practice": [
+    "What fills a cell between its membrane and its nucleus?",
+    "What jellylike part holds many tiny cell parts?"
+   ],
+   "sealed": [
+    [
+     "Between the membrane and the nucleus, what fills the cell?",
+     "Which part of a cell is like jelly with tiny parts floating in it?"
+    ],
+    [
+     "In a plant cell, what is all around the nucleus?",
+     "What is the jellylike part of a cell called?"
+    ],
+    [
+     "The tiny cell parts sit in which jellylike liquid?",
+     "Name the part of a cell outside the nucleus but inside the membrane."
+    ],
+    [
+     "The nucleus of a plant cell sits in the middle of what?",
+     "What is the cell's jellylike filling?"
+    ],
+    [
+     "Which part holds the cell's many tiny parts in a jellylike liquid?",
+     "What do we call everything inside the membrane except the nucleus?"
+    ],
+    [
+     "Name the jellylike liquid with tiny parts inside a cell.",
+     "What lies between the nucleus and the membrane of a cell?"
+    ],
+    [
+     "What part wraps around the nucleus in a plant cell?",
+     "Which part of a cell includes the jellylike liquid?"
+    ],
+    [
+     "Name the part that fills a cell outside its nucleus.",
+     "Name what is found all around a plant cell's nucleus."
+    ],
+    [
+     "Mitochondria and ribosomes float in what part of a cell?",
+     "Which part fills the space from the nucleus out to the membrane?"
+    ]
+   ]
+  },
+  {
+   "id": "mitochondrion",
+   "term": "mitochondrion",
+   "forms": [
+    "mitochondrion",
+    "mitochondria",
+    "mitochondrions",
+    "mitochondrial"
+   ],
+   "rivals": [
+    "chloroplast",
+    "ribosome"
+   ],
+   "meaning": "What cell part makes much of a cell's usable energy?",
+   "statements": [
+    "What cell part makes much of a cell's usable energy?",
+    "What helps cells get energy from food using oxygen?",
+    "Which cell part has a folded inner membrane?"
+   ],
+   "teach": [
+    [
+     "What cell part makes much of a cell's usable energy?",
+     "Much of a cell's usable energy is made by which cell part?",
+     "Name the cell part that makes a lot of a cell's usable energy."
+    ],
+    [
+     "What helps cells get energy from food using oxygen?",
+     "Which cell part uses oxygen to help get energy from food?",
+     "Name the cell part that helps get energy from food with oxygen."
+    ],
+    [
+     "Which cell part has a folded inner membrane?",
+     "A folded inner membrane is found in which cell part?",
+     "Name the cell part with a folded membrane inside."
+    ]
+   ],
+   "lessons": [
+    [
+     "A kid runs a race and needs energy. Tiny cell parts turn food into energy, like little power plants. What is one called?",
+     "The cell part known as the powerhouse of the cell is called what?",
+     "What is the cell part that releases energy from food called?"
+    ],
+    [
+     "Muscle cells have lots of tiny bean-shaped parts that make energy. What is one of these parts called?",
+     "A bean-shaped part where the cell gets energy from sugar is called what?",
+     "What do we call the cell part where respiration happens?"
+    ],
+    [
+     "Like a battery charger, a cell part turns sugar and oxygen into usable energy. What is it called?",
+     "The cell part that makes energy for the cell is called what?",
+     "What is the energy-making part of a cell called?"
+    ],
+    [
+     "A chloroplast makes sugar from sunlight. The part that breaks down sugar to release energy is called what?",
+     "A ribosome makes proteins. The part that makes energy is called what?",
+     "Plants have chloroplasts and these too. What is the part that turns food into energy called?"
+    ]
+   ],
+   "practice": [
+    "What cell part is known for making usable energy for the cell?",
+    "Which cell part has an inner membrane with many folds?"
+   ],
+   "sealed": [
+    [
+     "Which cell part works like a power plant for the cell?",
+     "Oxygen helps this cell part get energy from food. What is it?"
+    ],
+    [
+     "Its inner membrane is folded. What cell part is it?",
+     "What part of the cell makes a lot of its usable energy?"
+    ],
+    [
+     "Which cell part turns food into energy with oxygen?",
+     "Name the cell part with folds in its inner membrane."
+    ],
+    [
+     "What cell part supplies much of the energy a cell can use?",
+     "Food and oxygen give energy with help from which cell part?"
+    ],
+    [
+     "What cell part has a folded membrane on the inside?",
+     "Name the cell part that makes usable energy."
+    ],
+    [
+     "Which cell part uses oxygen to free energy from food?",
+     "Inside this cell part is a membrane full of folds. What is it?"
+    ],
+    [
+     "Name the energy maker of a cell.",
+     "Name the cell part that helps get energy out of food using oxygen."
+    ],
+    [
+     "A folded inner layer is a sign of which cell part?",
+     "What cell part makes energy a cell can use?"
+    ],
+    [
+     "Cells get energy from food, using oxygen, in which part?",
+     "Which cell part's inner membrane is folded up?"
+    ]
+   ]
+  },
+  {
+   "id": "chloroplast",
+   "term": "chloroplast",
+   "forms": [
+    "chloroplast",
+    "chloroplasts"
+   ],
+   "rivals": [
+    "mitochondrion",
+    "chlorophyll"
+   ],
+   "meaning": "What green cell part uses sunlight to make sugars?",
+   "statements": [
+    "What green cell part uses sunlight to make sugars?",
+    "Which cell part contains the green pigment chlorophyll?",
+    "In what cell part does photosynthesis happen?"
+   ],
+   "teach": [
+    [
+     "What green cell part uses sunlight to make sugars?",
+     "Sunlight is used to make sugars by which green cell part?",
+     "Name the green cell part that makes sugars from sunlight."
+    ],
+    [
+     "Which cell part contains the green pigment chlorophyll?",
+     "The green pigment chlorophyll is found in which cell part?",
+     "Name the cell part that holds chlorophyll."
+    ],
+    [
+     "In what cell part does photosynthesis happen?",
+     "Photosynthesis takes place in which cell part?",
+     "Name the cell part where photosynthesis happens."
+    ]
+   ],
+   "lessons": [
+    [
+     "A leaf is green because its cells hold tiny green parts that use sunlight to make food. What is one of those parts called?",
+     "The green part of a plant cell where food is made from sunlight is called what?",
+     "What is the cell part where photosynthesis happens called?"
+    ],
+    [
+     "Grass cells have small green bodies that catch sunlight. What are they called?",
+     "The plant cell part that holds chlorophyll is called what?",
+     "What do we call the tiny green food factories in plant cells?"
+    ],
+    [
+     "Animal cells don't have the green, sunlight-using parts that plant cells have. What are those parts called?",
+     "The cell part that makes sugar from light, water, and air is called what?",
+     "What is the green organelle in plant cells called?"
+    ],
+    [
+     "A mitochondrion releases energy from food. The green part that makes food using sunlight is called what?",
+     "Chlorophyll is the green coloring. The cell part that holds it is called what?",
+     "A vacuole stores water. The part that makes food from sunlight is called what?"
+    ]
+   ],
+   "practice": [
+    "What green part of a plant cell makes sugar from sunlight?",
+    "Which cell part is full of chlorophyll?"
+   ],
+   "sealed": [
+    [
+     "A green cell part catches sunlight to make sugar. What is it?",
+     "Chlorophyll is packed inside which cell part?"
+    ],
+    [
+     "Where in a plant cell does photosynthesis take place?",
+     "What cell part makes sugars using sunlight?"
+    ],
+    [
+     "Which cell part holds the green pigment?",
+     "Name the cell part that is a place for photosynthesis."
+    ],
+    [
+     "Which green cell part turns sunlight into sugar?",
+     "What cell part has chlorophyll inside it?"
+    ],
+    [
+     "Photosynthesis happens inside what cell part?",
+     "Name the green cell part that makes sugars."
+    ],
+    [
+     "The green pigment of plants is kept in which cell part?",
+     "Which cell part is where plants do photosynthesis?"
+    ],
+    [
+     "What makes sugars in a leaf cell using sunlight?",
+     "Which green part of a cell contains the pigment chlorophyll?"
+    ],
+    [
+     "Name a place in a plant cell where photosynthesis happens.",
+     "Which cell part uses light from the Sun to build sugars?"
+    ],
+    [
+     "What cell part is green because of the chlorophyll in it?",
+     "In which cell part do plants make food by photosynthesis?"
+    ]
+   ]
+  },
+  {
+   "id": "ribosome",
+   "term": "ribosome",
+   "forms": [
+    "ribosome",
+    "ribosomes",
+    "ribosomal"
+   ],
+   "rivals": [
+    "mitochondrion",
+    "vacuole"
+   ],
+   "meaning": "What tiny cell structure builds proteins?",
+   "statements": [
+    "What tiny cell structure builds proteins?",
+    "What joins amino acids in order?",
+    "What reads a message from RNA to make a protein?"
+   ],
+   "teach": [
+    [
+     "What tiny cell structure builds proteins?",
+     "Proteins are built by which tiny cell structure?",
+     "Name the tiny cell structure that builds proteins."
+    ],
+    [
+     "What joins amino acids in order?",
+     "Amino acids are joined in order by what?",
+     "Name the cell structure that links amino acids in order."
+    ],
+    [
+     "What reads a message from RNA to make a protein?",
+     "A message from RNA is read by which cell structure?",
+     "Name the structure that reads RNA to make a protein."
+    ]
+   ],
+   "lessons": [
+    [
+     "Your body needs proteins to grow. Tiny cell parts build proteins, like little factories. What is one called?",
+     "The tiny cell part that makes proteins is called what?",
+     "What is the cell part where proteins are made called?"
+    ],
+    [
+     "Like a cook following a recipe, a tiny cell part reads instructions and builds proteins. What is it called?",
+     "The cell part that reads the recipe and builds a protein is called what?",
+     "What do we call the tiny protein builders in a cell?"
+    ],
+    [
+     "Cells have thousands of tiny dots that make the proteins for hair and muscle. What is each dot called?",
+     "The smallest cell part, which builds proteins, is called what?",
+     "What is the protein-making part of a cell called?"
+    ],
+    [
+     "A mitochondrion makes energy. The tiny part that makes proteins is called what?",
+     "The nucleus holds the instructions. The part that follows them to build proteins is called what?",
+     "A chloroplast makes food. The part that makes proteins is called what?"
+    ]
+   ],
+   "practice": [
+    "Which tiny structure in a cell makes proteins?",
+    "What cell structure puts amino acids together in the right order?"
+   ],
+   "sealed": [
+    [
+     "A cell needs proteins. Which tiny structure builds them?",
+     "Amino acids get linked one after another by what?"
+    ],
+    [
+     "It reads an RNA message and makes a protein. What is it?",
+     "What is the protein builder of a cell?"
+    ],
+    [
+     "Which structure strings amino acids together in order?",
+     "Which tiny cell structure follows the RNA message?"
+    ],
+    [
+     "Name the tiny structure that makes proteins.",
+     "What joins amino acids into a chain, in order?"
+    ],
+    [
+     "An RNA message is turned into a protein by what?",
+     "What tiny part of a cell is a protein factory?"
+    ],
+    [
+     "Which structure puts amino acids in the right order?",
+     "Name the structure that reads messages from RNA."
+    ],
+    [
+     "Which tiny structure in the cell builds a protein?",
+     "Name what links amino acids together in a cell."
+    ],
+    [
+     "What reads RNA to build a protein?",
+     "What tiny structure makes the proteins a cell uses?"
+    ],
+    [
+     "Amino acids are put in order by which cell structure?",
+     "RNA brings a message. What reads it to make a protein?"
+    ]
+   ]
+  },
+  {
+   "id": "vacuole",
+   "term": "vacuole",
+   "forms": [
+    "vacuole",
+    "vacuoles"
+   ],
+   "rivals": [
+    "ribosome",
+    "cytoplasm"
+   ],
+   "meaning": "What is a storage sac inside a cell?",
+   "statements": [
+    "What is a storage sac inside a cell?",
+    "What can hold water and dissolved substances in a cell?",
+    "What often takes up most of a mature plant cell?"
+   ],
+   "teach": [
+    [
+     "What is a storage sac inside a cell?",
+     "A cell keeps things in a storage sac. What is it called?",
+     "Name the storage sac inside a cell."
+    ],
+    [
+     "What can hold water and dissolved substances in a cell?",
+     "Water and dissolved substances can be stored in what?",
+     "Name the cell part that can hold water and dissolved substances."
+    ],
+    [
+     "What often takes up most of a mature plant cell?",
+     "Most of a grown plant cell is often filled by what?",
+     "Name the cell part that often fills most of a mature plant cell."
+    ]
+   ],
+   "lessons": [
+    [
+     "A plant cell has a big sac full of water, like a water balloon inside. What is that sac called?",
+     "The storage sac in a cell that holds water and other things is called what?",
+     "What is the storage space in a cell called?"
+    ],
+    [
+     "When a plant gets too little water, its big storage sacs shrink and it wilts. What are those sacs called?",
+     "The water-filled sac that helps a plant stand up straight is called what?",
+     "What do we call the large water-storing part of a plant cell?"
+    ],
+    [
+     "Like a closet in a house, a cell has a part for storing water, food, and waste. What is it called?",
+     "The cell part that works like a storage closet is called what?",
+     "What is the sac in a cell that stores water, food, and wastes called?"
+    ],
+    [
+     "The cytoplasm is the jelly. The big storage sac floating in it is called what?",
+     "A chloroplast makes food. The big sac that stores water is called what?",
+     "The cell wall gives shape. The water-filled sac that also helps keep the plant firm is called what?"
+    ]
+   ],
+   "practice": [
+    "Which sac in a cell stores things?",
+    "In a grown plant cell, what large sac takes up most of the space?"
+   ],
+   "sealed": [
+    [
+     "A cell stores things in a sac. What is the sac?",
+     "Which sac holds water and things dissolved in it?"
+    ],
+    [
+     "What big sac fills most of an old plant cell?",
+     "What is the storage sac of a cell called?"
+    ],
+    [
+     "Water is kept in which sac of a cell?",
+     "Name the part that can take up most of a mature plant cell."
+    ],
+    [
+     "Name the sac a cell uses for storage.",
+     "Dissolved substances can be stored in what cell sac?"
+    ],
+    [
+     "Which part is often the biggest thing in a mature plant cell?",
+     "What cell part works like a storage tank?"
+    ],
+    [
+     "What sac can hold water with dissolved substances?",
+     "In a mature plant cell, which sac takes up most of the room?"
+    ],
+    [
+     "Which part of a cell is a sac for storing things?",
+     "Name what stores water inside a cell."
+    ],
+    [
+     "What fills up most of a full-grown plant cell?",
+     "What do we call a sac that stores materials in a cell?"
+    ],
+    [
+     "Which sac in a cell can hold water and dissolved stuff?",
+     "Name the large sac found in mature plant cells."
+    ]
+   ]
+  },
+  {
+   "id": "cell_wall",
+   "term": "cell wall",
+   "forms": [
+    "cell wall",
+    "cell walls",
+    "wall"
+   ],
+   "rivals": [
+    "cell membrane"
+   ],
+   "meaning": "What stiff outer layer helps support a plant cell?",
+   "statements": [
+    "What stiff outer layer helps support a plant cell?",
+    "What lies outside a plant cell's thin membrane?",
+    "What contains cellulose in plants?"
+   ],
+   "teach": [
+    [
+     "What stiff outer layer helps support a plant cell?",
+     "A plant cell is supported by a stiff outer layer. What is it?",
+     "Name the stiff outer layer that supports a plant cell."
+    ],
+    [
+     "What lies outside a plant cell's thin membrane?",
+     "Outside the thin membrane of a plant cell is what?",
+     "Name the layer found outside a plant cell's membrane."
+    ],
+    [
+     "What contains cellulose in plants?",
+     "In plants, cellulose is found in which cell layer?",
+     "Name the plant cell layer that contains cellulose."
+    ]
+   ],
+   "lessons": [
+    [
+     "Celery is crunchy because each plant cell has a stiff, strong outer layer. What is that layer called?",
+     "The hard layer outside the membrane of a plant cell is called what?",
+     "What is the stiff outer layer of a plant cell called?"
+    ],
+    [
+     "Wood is strong because plant cells have a tough layer around them. What is that layer called?",
+     "The tough outer covering that animal cells don't have, but plant cells do, is called what?",
+     "What do we call the rigid layer that gives plant cells their shape?"
+    ],
+    [
+     "Like a box around a balloon, a plant cell has a stiff layer around its thin membrane. What is the box called?",
+     "The plant cell's strong outer layer made mostly of cellulose is called what?",
+     "What is the rigid outside layer of plant, fungus, and bacteria cells called?"
+    ],
+    [
+     "The cell membrane is thin and flexible. The stiff outer layer in plant cells is called what?",
+     "Animal cells have only a membrane. Plant cells also have what stiff outer layer?",
+     "The vacuole pushes from inside. What stiff layer pushes back from outside in a plant cell?"
+    ]
+   ],
+   "practice": [
+    "Which stiff layer is on the outside of a plant cell?",
+    "What layer made with cellulose surrounds a plant cell?"
+   ],
+   "sealed": [
+    [
+     "A plant cell has a stiff layer on the outside. What is it?",
+     "What sits outside the membrane of a plant cell?"
+    ],
+    [
+     "Which layer of a plant cell has cellulose in it?",
+     "What helps a plant cell keep its shape and stay stiff?"
+    ],
+    [
+     "Name the outer layer of a plant cell.",
+     "Cellulose is part of which plant cell layer?"
+    ],
+    [
+     "What is the stiff outside layer that supports plant cells?",
+     "Beyond the thin membrane of a plant cell lies what?"
+    ],
+    [
+     "Name the layer that contains cellulose.",
+     "Which stiff layer gives support to a plant cell?"
+    ],
+    [
+     "What layer covers the membrane of a plant cell?",
+     "What part of a plant cell is made with cellulose?"
+    ],
+    [
+     "Name the stiff layer that holds up a plant cell.",
+     "Which plant cell layer is outermost, past the membrane?"
+    ],
+    [
+     "In plants, which stiff cell layer has cellulose?",
+     "Name what supports a plant cell from the outside."
+    ],
+    [
+     "Which layer wraps around the membrane of a plant cell?",
+     "Which outer layer in a plant cell is built with cellulose?"
+    ]
+   ]
+  },
+  {
+   "id": "chlorophyll",
+   "term": "chlorophyll",
+   "forms": [
+    "chlorophyll"
+   ],
+   "rivals": [
+    "chloroplast"
+   ],
+   "meaning": "What green pigment captures light for plants?",
+   "statements": [
+    "What green pigment captures light for plants?",
+    "What helps leaves absorb red and blue light?",
+    "What makes many leaves look green?"
+   ],
+   "teach": [
+    [
+     "What green pigment captures light for plants?",
+     "Light is captured for plants by what green pigment?",
+     "Name the green pigment that captures light for plants."
+    ],
+    [
+     "What helps leaves absorb red and blue light?",
+     "Red and blue light are absorbed by leaves with help from what?",
+     "Name the pigment that helps leaves soak up red and blue light."
+    ],
+    [
+     "What makes many leaves look green?",
+     "Many leaves look green because of what?",
+     "Name the pigment that makes many leaves look green."
+    ]
+   ],
+   "lessons": [
+    [
+     "Grass is green because of a green coloring in its leaves that catches sunlight. What is that green stuff called?",
+     "The green pigment in plants that soaks up sunlight is called what?",
+     "What is the green pigment in plants called?"
+    ],
+    [
+     "In fall, leaves lose their green coloring and show yellow and red. What green coloring is lost?",
+     "The green color that fades from leaves in autumn is called what?",
+     "What do we call the pigment that makes leaves green?"
+    ],
+    [
+     "Plants catch light energy with a green chemical inside their chloroplasts. What is it called?",
+     "The chemical in chloroplasts that absorbs light is called what?",
+     "What is the light-catching green substance in plants called?"
+    ],
+    [
+     "A chloroplast is the cell part. The green coloring inside it is called what?",
+     "Photosynthesis is the process. The green pigment that catches the light for it is called what?",
+     "The stoma lets air in. The green pigment that catches sunlight is called what?"
+    ]
+   ],
+   "practice": [
+    "What pigment in plants catches light?",
+    "Why do many leaves look green? Name the pigment."
+   ],
+   "sealed": [
+    [
+     "A green pigment catches light for a plant. What is it?",
+     "Which pigment helps a leaf take in red and blue light?"
+    ],
+    [
+     "Leaves are green because of which pigment?",
+     "What is the light-catching green pigment in plants?"
+    ],
+    [
+     "Red light and blue light are soaked up with help from what pigment?",
+     "Name the pigment that gives many leaves their green color."
+    ],
+    [
+     "Name the green pigment in plants.",
+     "What pigment lets leaves absorb red and blue light?"
+    ],
+    [
+     "What gives leaves their green look?",
+     "Which pigment captures light for plants?"
+    ],
+    [
+     "Leaves take in red and blue light thanks to what?",
+     "What green pigment colors many leaves?"
+    ],
+    [
+     "What do plants use to capture light? Name the pigment.",
+     "Name the pigment that absorbs red and blue light in leaves."
+    ],
+    [
+     "Which pigment is the reason many leaves are green?",
+     "Plants capture light with a green pigment. Name it."
+    ],
+    [
+     "Which pigment soaks up red and blue light for a leaf?",
+     "What pigment makes a leaf look green?"
+    ]
+   ]
+  },
+  {
+   "id": "photosynthesis",
+   "term": "photosynthesis",
+   "forms": [
+    "photosynthesis",
+    "photosynthesize",
+    "photosynthesizing"
+   ],
+   "rivals": [
+    "respiration"
+   ],
+   "meaning": "What process do plants use to make food with light?",
+   "statements": [
+    "What process do plants use to make food with light?",
+    "What process uses water and carbon dioxide to build sugar in leaves?",
+    "What process releases oxygen when green plants make food?"
+   ],
+   "teach": [
+    [
+     "What process do plants use to make food with light?",
+     "Plants make food with light by which process?",
+     "Name the process plants use to make food from light."
+    ],
+    [
+     "What process uses water and carbon dioxide to build sugar in leaves?",
+     "Water and carbon dioxide build sugar in leaves by what process?",
+     "Name the process that builds sugar from water and carbon dioxide."
+    ],
+    [
+     "What process releases oxygen when green plants make food?",
+     "Oxygen is released as green plants make food. What process is this?",
+     "Name the process that gives off oxygen while plants make food."
+    ]
+   ],
+   "lessons": [
+    [
+     "A sunflower uses sunlight, water, and air to make its own sugar food. What is this process called?",
+     "Plants making food from light, water, and carbon dioxide is called what?",
+     "What is the process plants use to make food from sunlight called?"
+    ],
+    [
+     "A houseplant by the window gives off oxygen while it makes food from light. What process is that?",
+     "The process that uses sunlight and gives off oxygen is called what?",
+     "What do we call how green plants turn light energy into food?"
+    ],
+    [
+     "Grass in the sun turns carbon dioxide and water into sugar. What is this called?",
+     "Making sugar in chloroplasts using sunlight is called what?",
+     "What is the food-making process of green plants called?"
+    ],
+    [
+     "Respiration breaks down sugar to get energy. Making sugar from sunlight is called what?",
+     "Chlorophyll catches the light. What process uses that light to make food?",
+     "Animals eat to get food. What process lets plants make their own food from light?"
+    ]
+   ],
+   "practice": [
+    "How do plants make their own food using light? Name the process.",
+    "Which process lets out oxygen as plants make food?"
+   ],
+   "sealed": [
+    [
+     "Plants use light to make their own food. What is this process?",
+     "In leaves, water and carbon dioxide become sugar. What process does this?"
+    ],
+    [
+     "Green plants give off oxygen while they make food. What process is that?",
+     "What is the food-making process of plants?"
+    ],
+    [
+     "Which process turns carbon dioxide and water into sugar?",
+     "The oxygen we breathe comes from which plant process?"
+    ],
+    [
+     "Name the process plants use to make food with sunlight.",
+     "What process builds sugar in leaves?"
+    ],
+    [
+     "Which process releases oxygen from green plants?",
+     "Light helps plants make food in what process?"
+    ],
+    [
+     "Name the process that uses carbon dioxide and water in leaves.",
+     "Plants make food and let out oxygen. Name this process."
+    ],
+    [
+     "What process lets a plant make food from light?",
+     "Sugar is built in leaves from water and carbon dioxide. Name the process."
+    ],
+    [
+     "Which plant process puts oxygen into the air?",
+     "Name the way plants turn light into food."
+    ],
+    [
+     "Which process needs water and carbon dioxide to make sugar?",
+     "What process lets green plants release oxygen?"
+    ]
+   ]
+  },
+  {
+   "id": "respiration",
+   "term": "respiration",
+   "forms": [
+    "respiration",
+    "cellular respiration",
+    "cell respiration",
+    "respire"
+   ],
+   "rivals": [
+    "photosynthesis"
+   ],
+   "meaning": "What process do cells use to release energy from food?",
+   "statements": [
+    "What process do cells use to release energy from food?",
+    "What process can use sugar and oxygen to make ATP?",
+    "What process takes place partly in mitochondria in animal cells?"
+   ],
+   "teach": [
+    [
+     "What process do cells use to release energy from food?",
+     "Cells release energy from food by which process?",
+     "Name the process cells use to free energy from food."
+    ],
+    [
+     "What process can use sugar and oxygen to make ATP?",
+     "Sugar and oxygen can make ATP in which process?",
+     "Name the process that makes ATP from sugar and oxygen."
+    ],
+    [
+     "What process takes place partly in mitochondria in animal cells?",
+     "In animal cells, which process happens partly in mitochondria?",
+     "Name the process that happens partly in the mitochondria of animal cells."
+    ]
+   ],
+   "lessons": [
+    [
+     "A kid eats breakfast, and cells use oxygen to break down the sugar for energy. What is this process called?",
+     "Cells breaking down sugar with oxygen to release energy is called what?",
+     "What is the process cells use to release energy from food called?"
+    ],
+    [
+     "Plants and animals both burn sugar in their cells to get energy, giving off carbon dioxide. What process is that?",
+     "The process that uses oxygen and gives off carbon dioxide and water inside cells is called what?",
+     "What do we call the energy-releasing process in cells?"
+    ],
+    [
+     "When you run, your muscle cells work hard to turn sugar into energy. What process is that?",
+     "The process that happens in mitochondria to make energy is called what?",
+     "What is the release of energy from glucose in cells called?"
+    ],
+    [
+     "Photosynthesis makes sugar from light. Breaking sugar down to release energy is called what?",
+     "Photosynthesis gives off oxygen. Which process uses oxygen to release energy?",
+     "The mitochondrion is the place. What is the energy-releasing process there called?"
+    ]
+   ],
+   "practice": [
+    "Which process lets cells get energy out of food?",
+    "Which process makes ATP using sugar and oxygen?"
+   ],
+   "sealed": [
+    [
+     "Cells break down food to release energy. What is this process?",
+     "Sugar and oxygen go in, and ATP comes out. What process is this?"
+    ],
+    [
+     "Part of this process happens in the mitochondria of animal cells. What is it?",
+     "What process frees the energy stored in food?"
+    ],
+    [
+     "Which process makes ATP?",
+     "Which process is partly carried out in mitochondria?"
+    ],
+    [
+     "Name the process cells use to get energy from food.",
+     "What process uses oxygen and sugar to make energy for cells?"
+    ],
+    [
+     "Animal cells do part of this process in their mitochondria. What is it?",
+     "Food energy is released in cells by what process?"
+    ],
+    [
+     "Name the process that turns sugar into ATP using oxygen.",
+     "Mitochondria in animal cells host part of which process?"
+    ],
+    [
+     "What is the process of releasing energy from food in cells?",
+     "ATP is made from sugar and oxygen by what?"
+    ],
+    [
+     "Name a process that happens partly inside mitochondria.",
+     "Which process lets a cell use the energy in food?"
+    ],
+    [
+     "Which process combines sugar with oxygen to make ATP?",
+     "Where does part of it happen? In mitochondria of animal cells. What process?"
+    ]
+   ]
+  },
+  {
+   "id": "xylem",
+   "term": "xylem",
+   "forms": [
+    "xylem"
+   ],
+   "rivals": [
+    "phloem"
+   ],
+   "meaning": "What plant tissue carries water from the roots?",
+   "statements": [
+    "What plant tissue carries water from the roots?",
+    "What moves minerals upward through a stem?",
+    "What forms most of the wood of a tree?"
+   ],
+   "teach": [
+    [
+     "What plant tissue carries water from the roots?",
+     "Water from the roots is carried by which plant tissue?",
+     "Name the plant tissue that carries water up from the roots."
+    ],
+    [
+     "What moves minerals upward through a stem?",
+     "Minerals move upward through a stem in which tissue?",
+     "Name the tissue that moves minerals up a stem."
+    ],
+    [
+     "What forms most of the wood of a tree?",
+     "Most of a tree's wood is made of which tissue?",
+     "Name the tissue that makes up most of a tree's wood."
+    ]
+   ],
+   "lessons": [
+    [
+     "A kid puts a white flower in blue water, and the petals turn blue. Which tubes carried the water up?",
+     "The tubes in a plant that carry water up from the roots are called what?",
+     "What is the plant tissue that carries water from roots to leaves called?"
+    ],
+    [
+     "Water travels up a tall tree from the roots to the top leaves. What tubes carry it?",
+     "The water pipes of a plant are called what?",
+     "What do we call the tubes that move water and minerals up a plant?"
+    ],
+    [
+     "When you water a plant, the water rises through the stem in special tubes. What are they called?",
+     "The plant tissue that moves water upward only is called what?",
+     "What is the water-carrying tissue of a plant called?"
+    ],
+    [
+     "Phloem carries sugar around the plant. The tubes that carry water up from the roots are called what?",
+     "Phloem moves food. What moves water?",
+     "Stomata let water vapor out of leaves. What tubes bring the water up to the leaves?"
+    ]
+   ],
+   "practice": [
+    "Which plant tissue brings water up from the roots?",
+    "What tissue carries minerals up through a stem?"
+   ],
+   "sealed": [
+    [
+     "Water travels up from the roots in which plant tissue?",
+     "Minerals go up the stem inside which tissue?"
+    ],
+    [
+     "Most of the wood in a tree trunk is which tissue?",
+     "What tissue is a plant's water pipe from the roots?"
+    ],
+    [
+     "Which tissue lifts minerals upward in a stem?",
+     "Tree wood is mostly made of what tissue?"
+    ],
+    [
+     "Name the tissue that carries water from roots to the rest of the plant.",
+     "What carries minerals upward through a plant stem?"
+    ],
+    [
+     "When you cut a tree, most of the wood you see is what tissue?",
+     "Which tissue moves water away from the roots?"
+    ],
+    [
+     "Name the tissue that takes minerals up the stem.",
+     "What tissue forms most of a tree's trunk wood?"
+    ],
+    [
+     "Roots send water up through what tissue?",
+     "Which tissue carries minerals in an upward direction?"
+    ],
+    [
+     "Name the tissue that is most of the wood in a tree.",
+     "A plant drinks through its roots. Which tissue carries that water up?"
+    ],
+    [
+     "Upward through the stem, which tissue moves minerals?",
+     "Name the plant tissue that forms most wood."
+    ]
+   ]
+  },
+  {
+   "id": "phloem",
+   "term": "phloem",
+   "forms": [
+    "phloem"
+   ],
+   "rivals": [
+    "xylem"
+   ],
+   "meaning": "What plant tissue carries sugars to other parts?",
+   "statements": [
+    "What plant tissue carries sugars to other parts?",
+    "What moves food from leaves to growing roots?",
+    "What tissue lies near the inside of the bark in a tree?"
+   ],
+   "teach": [
+    [
+     "What plant tissue carries sugars to other parts?",
+     "Sugars are carried to other plant parts by which tissue?",
+     "Name the plant tissue that carries sugars around the plant."
+    ],
+    [
+     "What moves food from leaves to growing roots?",
+     "Food moves from leaves to growing roots in which tissue?",
+     "Name the tissue that takes food from leaves down to growing roots."
+    ],
+    [
+     "What tissue lies near the inside of the bark in a tree?",
+     "Near the inside of a tree's bark lies which tissue?",
+     "Name the tissue found just inside the bark of a tree."
+    ]
+   ],
+   "lessons": [
+    [
+     "Leaves make sugar, and tubes carry it down to the roots and fruit. What are those tubes called?",
+     "The tubes in a plant that carry food made in the leaves are called what?",
+     "What is the plant tissue that carries sugar around the plant called?"
+    ],
+    [
+     "An apple tree sends sugar from its leaves into its growing apples. What tubes carry the sugar?",
+     "The food pipes of a plant are called what?",
+     "What do we call the tubes that move sugar from leaves to other parts?"
+    ],
+    [
+     "A potato stores sugar sent down from the leaves. Which tubes brought it?",
+     "The plant tissue that moves food both up and down is called what?",
+     "What is the food-carrying tissue of a plant called?"
+    ],
+    [
+     "Xylem carries water up from the roots. The tubes that carry sugar from the leaves are called what?",
+     "Xylem moves water. What moves food?",
+     "Photosynthesis makes sugar in the leaves. What tubes carry that sugar to the rest of the plant?"
+    ]
+   ],
+   "practice": [
+    "Which plant tissue moves sugar to other parts of the plant?",
+    "What tissue sits near the inner side of tree bark?"
+   ],
+   "sealed": [
+    [
+     "Sugar made in the leaves travels to other parts in which tissue?",
+     "Growing roots get food from the leaves through what tissue?"
+    ],
+    [
+     "Just under the bark of a tree is which tissue?",
+     "What tissue delivers sugars around a plant?"
+    ],
+    [
+     "Which tissue carries food from leaves to roots?",
+     "Name the tissue near the inside of the bark."
+    ],
+    [
+     "What plant tissue carries sugar?",
+     "Food from the leaves moves down to the roots in what?"
+    ],
+    [
+     "Which tissue lies close to the inner bark of a tree?",
+     "Name the tissue that moves sugars to other plant parts."
+    ],
+    [
+     "Which tissue feeds growing roots with food from leaves?",
+     "Peel back tree bark. Which tissue lies close by on the inside?"
+    ],
+    [
+     "Which tissue is a plant's food pipe?",
+     "Name the tissue that brings food from the leaves to the roots."
+    ],
+    [
+     "What tissue is found by the inside of a tree's bark?",
+     "Sugars travel through a plant in which tissue?"
+    ],
+    [
+     "What moves food down to growing roots?",
+     "Name the tissue that sits near the inside of tree bark."
+    ]
+   ]
+  },
+  {
+   "id": "stoma",
+   "term": "stoma",
+   "forms": [
+    "stoma",
+    "stomata",
+    "stomate",
+    "stomates",
+    "stomas"
+   ],
+   "rivals": [
+    "guard cell",
+    "vacuole"
+   ],
+   "meaning": "What is a tiny pore in the skin of a leaf?",
+   "statements": [
+    "What is a tiny pore in the skin of a leaf?",
+    "What opens and closes with help from guard cells?",
+    "What lets gases pass between a leaf and the air?"
+   ],
+   "teach": [
+    [
+     "What is a tiny pore in the skin of a leaf?",
+     "A leaf's skin has tiny pores. What is each pore called?",
+     "Name the tiny pore in the skin of a leaf."
+    ],
+    [
+     "What opens and closes with help from guard cells?",
+     "Guard cells help which leaf pore open and close?",
+     "Name the leaf pore that guard cells open and close."
+    ],
+    [
+     "What lets gases pass between a leaf and the air?",
+     "Gases pass between a leaf and the air through what?",
+     "Name the opening that lets gases move between a leaf and the air."
+    ]
+   ],
+   "lessons": [
+    [
+     "A leaf has tiny holes on its underside that let air in and water vapor out. What is one hole called?",
+     "A tiny pore on a leaf for gas exchange is called what?",
+     "What is the small opening on a leaf that lets gases in and out called?"
+    ],
+    [
+     "Carbon dioxide enters a leaf through tiny openings, like little mouths. What is one called?",
+     "The tiny mouth-like pore on a leaf is called what?",
+     "What do we call a leaf pore that can open and close?"
+    ],
+    [
+     "On a hot day, a plant closes the tiny holes in its leaves to save water. What is one hole called?",
+     "A pore on a leaf, guarded by two guard cells, is called what?",
+     "What is the leaf opening that guard cells open and close called?"
+    ],
+    [
+     "Xylem carries water up to the leaf. The tiny hole where water vapor leaves the leaf is called what?",
+     "Chlorophyll catches light. What tiny opening lets carbon dioxide into the leaf?",
+     "The cell wall is a stiff layer. The tiny pore between two guard cells is called what?"
+    ]
+   ],
+   "practice": [
+    "What tiny opening is found in a leaf's skin?",
+    "Which leaf pore do guard cells open and shut?"
+   ],
+   "sealed": [
+    [
+     "The skin of a leaf has tiny holes. What is one hole called?",
+     "Two guard cells open and close it. What is it?"
+    ],
+    [
+     "Gases go in and out of a leaf through what?",
+     "What tiny pore is on the surface of a leaf?"
+    ],
+    [
+     "Which pore is controlled by guard cells?",
+     "Carbon dioxide enters a leaf through which tiny pore?"
+    ],
+    [
+     "Name the tiny hole in a leaf's skin.",
+     "Guard cells help what open and close?"
+    ],
+    [
+     "Which pore lets air gases move in and out of a leaf?",
+     "What do we call a tiny pore on a leaf?"
+    ],
+    [
+     "Name the opening that guard cells control.",
+     "What lets gases move between the air and a leaf?"
+    ],
+    [
+     "Which tiny leaf pore can open and close?",
+     "Guard cells sit on each side of it. What is it?"
+    ],
+    [
+     "Gases pass through a tiny leaf pore. Name it.",
+     "Which tiny opening is in the skin of a leaf?"
+    ],
+    [
+     "With help from guard cells, what opens and closes on a leaf?",
+     "Name the pore that lets gases in and out of a leaf."
+    ]
+   ]
+  }
+ ]
+}

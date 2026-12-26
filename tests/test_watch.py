@@ -81,7 +81,9 @@ def test_page_is_locked_down():
     assert "default-src 'none'" in h["content-security-policy"] and "script-src 'self'" in h["content-security-policy"] and "unsafe" not in h["content-security-policy"]
     assert h["x-content-type-options"] == "nosniff"
     assert not re.search(r"<script(?![^>]*\bsrc=\"(?:map|app)\.js\")", page) and " style=" not in page and "onclick" not in page.lower() and "<form" not in page.lower()
-    assert not re.search(r"https?://", page), "the page loads nothing from another site"
+    out = re.findall(r"https?://[^\s\"'<>]+", page)
+    assert out == ["https://github.com/WebbEnterprises/art-duet"], "the only outside address on the page is the link to the open package"
+    assert '<a class="how" href="https://github.com/WebbEnterprises/art-duet" target="_blank" rel="noopener noreferrer">' in page, "and it is a plain link, so the page still loads nothing from another site"
     for name in ("app.js", "map.js"):
         js = c.get("/watch/" + name).text
         assert "innerHTML" not in js and "eval(" not in js and "document.write" not in js and "method:" not in js and not re.search(r"https?://", js), name
@@ -157,6 +159,11 @@ def test_replay_list():
         assert c.get("/watch/feed", params={"r": bad}).json()["title"] == "Geography", bad       # anything not on the list gets the usual lesson
     sent = (L.text + "".join(c.get("/watch/feed?r=" + i["k"]).text for i in j["items"])).lower()
     for secret in SECRETS + ["r1_long", "r2_short", "r7_v9", "Private kind", "Old trainer", "Not passed"]: assert secret.lower() not in sent, secret
+    # A lesson set to Short, then Long asks long questions too, so the list marks it and, being newer, it is shown first.
+    time.sleep(0.02); lesson("r8_both", engine="duet_trainer_v10"); finish("r8_both", answers="both", title="MMLU 12: Rivers")
+    routes._shelf.update(at=0.0, by={}, order=[], first=None); j = c.get("/watch/list").json(); by = {i["title"]: i for i in j["items"]}
+    assert by["Rivers"]["long"] is True and j["first"] == by["Rivers"]["k"] and by["Water"]["long"] is False, "Short, then Long counts as long questions"
+    assert c.get("/watch/feed?r=" + by["Rivers"]["k"]).json()["long"] is True
     routes._shelf.update(at=0.0, by={}, order=[], first=None)                                      # a restart, or another copy of the site: the keys must be the same
     assert client().get("/watch/list").json() == j, "a replay's key changed between starts"
     lesson("r8_live"); routes._shelf["at"] = 0.0; c = client(); j2 = c.get("/watch/list").json()

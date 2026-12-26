@@ -1,0 +1,8 @@
+[{"q": "Tom is taller than Sam. Sam is taller than Ben. Who is the shortest?", "forms": ["Ben"], "rivals": ["Tom", "Sam"], "term": "Ben"},
+ {"q": "Ann has 3 apples. She eats 1. How many apples are left?", "forms": ["2", "two"], "rivals": ["1", "3", "4"], "term": "2"},
+ {"q": "All birds have wings. A robin is a bird. Does a robin have wings?", "forms": ["yes"], "rivals": ["no"], "term": "yes"},
+ {"q": "The red box is heavier than the blue box. Which box is lighter?", "forms": ["blue", "blue box", "the blue box"], "rivals": ["red"], "term": "the blue box"},
+ {"q": "Today is Monday. What day will it be tomorrow?", "forms": ["Tuesday"], "rivals": ["Monday", "Sunday", "Wednesday"], "term": "Tuesday"},
+ {"q": "It rains, so the ground gets wet. It did not rain and nobody used water. Is the ground wet or dry?", "forms": ["dry"], "rivals": ["wet"], "term": "dry"},
+ {"q": "Mia woke up before Leo. Leo woke up before Zoe. Who woke up first?", "forms": ["Mia"], "rivals": ["Leo", "Zoe"], "term": "Mia"},
+ {"q": "A cup is in a box. The box is in the car. Is the cup in the car?", "forms": ["yes"], "rivals": ["no"], "term": "yes"}]

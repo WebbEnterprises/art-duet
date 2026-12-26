@@ -6,12 +6,13 @@ from safetensors.torch import save_file
 from .. import runs as RU
 from ..engine.learner import clean, grade
 from ..engine.loop import Stop
-from . import method as M, agents as A, cpu
+from . import method as M, agents as A, cpu, settings as SE
 from .board import why
 from .one import One, PER_IDEA
 from .reading import Reading, MOST
 from .fair import Fair, NEVER, awkward
 from .kinds import Kinds, Switch, base, per_kind, of_idea
+from .stories import Stories
 
 class Late(Exception):
     """One step took longer than its limit. Its edit is dropped and the lesson goes on."""
@@ -44,7 +45,7 @@ def groups(ideas):
     return out
 
 
-class Chapter(Kinds, One, Reading, Fair):
+class Chapter(Kinds, One, Reading, Fair, Stories):
     def group(s, ideas): return [g for _, part in s.split([c["id"] for c in ideas]) for g in groups([s.by[c] for c in part])] if s.mixed else groups(ideas)   # a lesson taught together is of one kind
     def gives(s, q, forms, c=None): return not (s.long if c is None else s.kind(c)) and gives_away(q, forms)   # a question that asks for an explanation may name the idea
 
@@ -243,9 +244,9 @@ class Chapter(Kinds, One, Reading, Fair):
             fresh = [q for q in old.get(c) or [] if ok(c, q) and clean(q) not in had]; n = max(0, per - len(got[c])); got[c] += fresh[:n]; bank[c] = fresh[n:]
         return got, bank, per, ok
 
-    def new_exam(s, part, per, under, ok):
+    def new_exam(s, part, per, under, ok, hard={}):
         """Up to eight ideas of one kind for the exam writer. Questions that were taught, asked before or are awkward are left out."""
-        try: out = s.ag["examiner"].call(dict(ideas=[dict(id=c["id"], term=c["term"], accepted=c["forms"], meaning=" ".join(s.true(c["id"])) or c["meaning"] if s.long else c["meaning"], **(dict(short_questions=under[c["id"]]) if under.get(c["id"]) else {})) for c in part], already=(s.sat_known[-60:] + [q for e in s.R["exams"] for q in e["qs"]])[-120:], ask=f"Write {per * 2 + 2 if len(part) * per <= 16 else per + 2} questions for every idea, each about something different." + (" Every question goes one step deeper than one of its short_questions: the same small thing, now asked so that the student has to explain it. Do not give away the answer of the short one." if any(under.values()) else ""), reading_level=s.for_model()), A.EXAM)
+        try: out = s.ag["examiner"].call(dict(ideas=[dict(id=c["id"], term=c["term"], accepted=c["forms"], meaning=" ".join(s.true(c["id"])) or c["meaning"] if s.long else c["meaning"], **(dict(short_questions=under[c["id"]]) if under.get(c["id"]) else {}), **(dict(too_hard=hard[c["id"]]) if hard.get(c["id"]) else {})) for c in part], already=(s.sat_known[-60:] + [q for e in s.R["exams"] for q in e["qs"]])[-120:], ask=f"Write {per * 2 + 2 if len(part) * per <= 16 else per + 2} questions for every idea, each about something different." + (" Every question goes one step deeper than one of its short_questions: the same small thing, now asked so that the student has to explain it. Do not give away the answer of the short one." if any(under.values()) else "") + (" The student could not answer the ones in too_hard even with the facts in front of it. Write simpler ones: say plainly in the question what happened and who knew of it, use one person or one thing, and ask for the one reason that is in the meaning." if hard else ""), reading_level=s.for_model()), A.EXAM)
         except A.R.RoleError as e: s.log(f"no new exam: {e}"); return None
         new = [(x["id"], q) for x in out["ideas"] if x["id"] in {c["id"] for c in part} for q in x["questions"] if isinstance(q, str) and 8 < len(q) < 300 and ok(x["id"], q) and not awkward(q, s.most)]; return new, {} if s.chosen() else s.review(new, exam=True)
 
@@ -267,6 +268,16 @@ class Chapter(Kinds, One, Reading, Fair):
                 for i, (c, q) in enumerate(new):
                     if c in got and ok(c, q) and i not in bad and clean(q) not in {clean(x) for x in got[c] + bank[c]}: (got[c] if len(got[c]) < per else bank[c]).append(q)
         s.sift(got, bank, per)
+        low = {c: [q for q in got[c] if s.beyond(q)] for c in got if s.kind(c)}; low = {c: v for c, v in low.items() if v}
+        if low and s.ag["examiner"].available and s.left() > s.exam_calls() + 2:   # too few within reach of this model: simpler ones are written once, and tried the same way
+            s.say("the exam writer is writing simpler questions")
+            for a in range(0, len(low), 8):
+                part = [s.by[c] for c in list(low)[a:a + 8]]
+                with s.as_kind(True): out = s.new_exam(part, per, {}, ok, {c["id"]: low[c["id"]] for c in part})
+                for c, q in (out or ([], {}))[0]:
+                    if c in low and ok(c, q) and clean(q) not in {clean(x) for x in got[c] + bank[c]}: bank[c].append(q)
+            for c, v in low.items(): got[c] = [q for q in got[c] if q not in v]; bank[c] += v
+            s.sift(got, bank, per)
         if any(not v for v in got.values()) or not got or s.chosen() and s.left() < s.marks(size()): RU.write_json(s.vault, {c: got[c] + bank[c] for c in got}); return None   # kept for when the missing ones can be written, or when a call is left to mark them: a helper that needed a second try can use up the last one
         RU.write_json(s.vault, bank); return [s.item(c, q) for c, v in got.items() for q in v]
 
@@ -275,9 +286,9 @@ class Chapter(Kinds, One, Reading, Fair):
         Of the rest, one whose clue is only what the answer is not comes last."""
         qs = [q for d in (got, bank) for v in d.values() for q in v]
         if s.chosen() and s.left() > s.marks(sum(map(len, got.values()))): s.say("a helper who sees only the questions tries the exam"); [s.blind.update(s.reads_blind([q for d in (got, bank) for c in cs for q in d.get(c, [])], *([k] if s.mixed else []))) for k, cs in s.split(list(got))]
-        out = []
+        s.try_open([(c, q) for d in (got, bank) for c in d for q in d[c]]); out = []
         for c in got:
-            all_ = got[c] + bank.get(c, []); why = {q: s.astray(c, q) or awkward(q, s.most) or (s.blind[q]["why"] or "unclear" if q in s.blind and not s.blind[q]["clear"] else "") for q in all_}
+            all_ = got[c] + bank.get(c, []); why = {q: s.astray(c, q) or awkward(q, s.most) or s.beyond(q) or (s.blind[q]["why"] or "unclear" if q in s.blind and not s.blind[q]["clear"] else "") for q in all_}
             good = sorted((q for q in all_ if not why[q]), key=lambda q: bool(NEVER.search(q))); n = min(len(all_), max(per, len(got[c]))); rest = [q for q in all_ if why[q]]
             if len(good) < n: more = [q for q in rest if not s.astray(c, q)][:n - len(good)] or ([] if good else rest[:1]); good += more; rest = [q for q in rest if q not in more]   # too few are left: the best of the doubtful ones fill the gap, and a miss on one is judged before any repair
             out += rest; got[c], bank[c] = good[:n], good[n:]
@@ -380,10 +391,20 @@ class Chapter(Kinds, One, Reading, Fair):
 
     def recheck(s):
         """Which protected answers are wrong now. The leads are those of the weights on the desk, so only the ones that lost are asked again."""
+        late = s.D.catch_up(ask=False) if getattr(s.D, "recheck", "full") != "full" else []   # with the targeted check some were not read after the last edits were kept: they are read first, so the leads are again those of the weights on the desk
         look = [i for i in s.D.guarded if s.D.now[i] <= 0]; bad = set(s.D._really(look))
         for i in look:   # still right, in other words than before: those words get read too
             if i not in bad and not M.score(s.D.heard[i], s.D.rows[i])["exact"]: s.wait(dict(s.D.rows[i], text=s.D.heard[i]["text"], stop=s.D.heard[i]["stop"], tokens=s.D.heard[i]["tokens"]))
+        if late: s.D.found_late([i for i in late if i in bad])
         return bad
+
+    def caught_up(s):
+        """With the targeted check, before an exam: every protected answer is read on the weights as they are, and one that moved under an edit
+        that was kept without reading it is adjusted like any other. The exam asks every old answer too, but a moved one found there costs a round.
+        The same when the lesson carries on after a stop and an answer the saved list did not name has no lead."""
+        D = s.D
+        if getattr(D, "recheck", "full") == "full": return
+        if D.behind() or any(D.now[i] <= 0 for i in D.guarded if i not in D.out): s.say("repairing old answers"); s.mend(); s.checkpoint()   # saved at once, with whatever was found on the list
 
     def pull(s, i, firm=None):
         """One broken old answer: a quarter, half, then all the way back to its own last right state, at its first wrong word."""
@@ -479,6 +500,7 @@ class Chapter(Kinds, One, Reading, Fair):
         s.say("repairing old answers"); s.mend(); s.checkpoint()
 
     def teach(s, cids):
+        s.story_time(cids)
         if s.way == "one": return s.one_by_one(cids)
         s.B.stage(3); seen = s.look(cids, "fit"); right = collections.Counter(r["cid"] for r in seen if r["hit"]); size = {c: len(s.R["words"][c]["fit"]) for c in cids}
         if s.R["old_score"] is None: s.R["old_score"] = f"{sum(right.values())}/{len(seen)}"; s.R["first"] = [[r["cid"], r["q"]] for r in seen]; s.save()
@@ -506,6 +528,7 @@ class Chapter(Kinds, One, Reading, Fair):
     def reload(s, rows, exam=0):
         """A new process loads the original model, puts the saved blocks in and answers with nothing else helping it."""
         s.say("reloading the saved weights in a clean process"); a, b = os.path.join(s.dir, "reload-in.json"), os.path.join(s.dir, "reload-out.json"); w = os.path.join(s.dir, "reload-words.json"); RU.write_json(a, dict(rows=rows, exam=exam, book=s.open_book(rows[:exam]) if exam else None, probe=PROBE if s.cfg.get("general", True) else [])); V = s.D.voice; off, at = V.n, None
+        s.D.near = None; cpu.give_back()   # the clean process loads the model once more
         p = subprocess.Popen([sys.executable, "-m", "art_server.duet_trainer_v10.cold", s.L.folder, os.path.join(s.run, s.R["state"]) if s.R["state"] else "-", a, b, str(cpu.threads(s.cfg["threads"])), w], stdout=subprocess.DEVNULL, stderr=open(os.path.join(s.dir, "reload.err"), "w"))
         try:
             while p.poll() is None:
@@ -536,6 +559,7 @@ class Chapter(Kinds, One, Reading, Fair):
                 if s.D.out: s.mend()
                 s.teach(R_["todo"]); s.checkpoint()
                 if s.way != "one": s.listed(R_["todo"]); s.again()
+                s.caught_up()
                 R_["stage"] = "exam"; R_["teaching"] = False; s.save()
             sat = lambda: sum("hits" in e for e in R_["exams"]); open_ = s.gate(); open_ += [x for x in s.not_yet() if x["q"] not in {y["q"] for y in open_}]; few = R_.get("open_was"); R_["holding"] = 0 if few is None or len(open_) < few else R_.get("holding", 0); R_["open_was"] = len(open_) or None
             if open_ and R_["round"] < 3 * s.cfg["rounds"] and R_.get("holding", 0) < HOLD_LIMIT:   # a missed exam question must be right before a new exam
@@ -546,6 +570,10 @@ class Chapter(Kinds, One, Reading, Fair):
             if open_ and sat(): R_["status"] = "open"; R_["end"] = "stuck"; s.tally(); R_["note"] = f"{len(open_)} answer{'' if len(open_) == 1 else 's'} would not hold yet, so no new exam was given. They are listed on the page, and what it learned is saved. Resume works on them again."; s.save(); break
             if R_.pop("last_pass", None): R_["status"] = "open"; R_["end"] = "rounds"; e = R_["exams"][-1]; R_["note"] = f"The last exam got {e['score']} of {e['of']}. Every question it missed has been fixed since and is saved, but this lesson's {s.cfg['rounds']} rounds are used, so no new exam has checked them. Resume gives a new exam."; s.save(); break
             if s.unread_gate: R_["status"] = "open"; R_["end"] = "unread"; n = s.unread_gate; R_["note"] = f"{n} repaired exam answer{'' if n == 1 else 's'} could not be graded yet, because no helper answered or the calls are used up. So no new exam was given. What it learned is saved. Resume goes on from here."; s.save(); break
+            if R_.get("closing"):   # the exam reached the mark this lesson finishes at, and what it missed is right again
+                R_["closing"] = False; e = R_["exams"][-1]; n = e["of"] - e["score"]
+                if s.switched(): R_["stage"], R_["teaching"], R_["fresh"], R_["todo"] = "teach", False, False, []; s.save(); s.switch_here(); continue
+                k = len(e.get("aside") or {}); R_["status"], R_["more_to_do"], R_["closed"] = "passed", False, True; R_.pop("end", None); R_["note"] = f"It finished at {e['score']} of {e['of']}, because this lesson's finish mark is {R_['mark']}%. " + (f"{'The question it missed was' if n == 1 else f'The {n} questions it missed were'} fixed after that exam." if not k else f"Of the {n} it missed, {n - k} {'was' if n - k == 1 else 'were'} fixed after that exam and {k} {'was' if k == 1 else 'were'} too hard for this model."); s.save(); break
             if s.too_few_calls(): R_["status"] = "open"; R_["end"] = "calls"; R_["note"] = s.no_exam(); s.save(); break
             s.switch_here(); s.B.stage(6); rows = s.exam()
             if rows is None: R_["status"] = "open"; R_["note"] = s.no_exam(); break
@@ -559,21 +587,23 @@ class Chapter(Kinds, One, Reading, Fair):
             if wait:   # an answer nobody could read is not a miss, so this exam gets no score
                 E["unread"] = [dict(q=r["q"], reply=r["text"].strip()[:300], open=bool(r.get("open"))) for r in ex[:len(rows)]]; R_["status"] = "open"; R_["end"] = "unread"; R_["note"] = f"{wait} of the {len(rows)} exam answers could not be graded, because no helper answered. So this exam has no score, and nothing counts as missed. What it learned is saved. Resume gives a new exam."; s.B.heard(ex[:len(rows)], "exam"); s.B.event("stage", f"{wait} exam answer{'' if wait == 1 else 's'} not graded yet, so there is no score"); s.save(); break
             wrongly = s.readall(10 ** 6); s.unsettled(wrongly); s.book = {r["q"]: r for r in ex[2 * len(rows):2 * len(rows) + len(bk)] if not r.get("open")}; ex, was = ex[:len(rows)], ex[len(rows):2 * len(rows)]; aside = s.set_aside(E, ex); s.B.heard(ex, "exam"); lost = [r for r in back[len(rows):] if not s.kept(r)]; s.unsettled([r for r in ex if r["q"] not in aside])
+            mark = s.cfg.get("finish", 100); R_["mark"] = mark; bar, end = SE.reach(len(ex), min(90, mark)), SE.reach(len(ex), mark)   # what passes, and what finishes the lesson
             good = sum(r["hit"] for r in ex); left = sat() + 1 < s.cfg["rounds"]; blank = sum(bool(r.get("open")) for r in was); E.update(before=sum(r["hit"] for r in was), before_unread=blank, was=[r["text"] for r in was], score=good, of=len(ex), round=R_["round"], replies=[r["text"] for r in ex], hits=[bool(r["hit"]) for r in ex], old_kept=len(old) - len(lost), old_of=len(old)); R_["new_score"] = f"{good}/{len(ex)}" if len(ex) >= EXAM_LEAST or not R_.get("new_score") else R_["new_score"]; R_["holding"] = 0; R_["old_score"] = R_["old_score"] or f"{E['before']}/{len(ex)}"; s.B.event("stage", f"Before the lesson it got {E['before']} of these {len(ex)} exam questions right{f' ({blank} of its answers could not be graded)' if blank else ''}, now {good}." + (f" Everyday puzzles, never taught: {R_['reason'][0]} of {R_['reason'][2]} before, {R_['reason'][1]} now" if R_.get("reason") else ""))
             if s.mixed: K = {k: [r["hit"] for r in ex if bool(r.get("long")) == (k == "long")] for k in ("short", "long")}; E["by_kind"] = {k: [sum(v), len(v)] for k, v in K.items() if v}; len(E["by_kind"]) > 1 and s.B.event("stage", f"By name it got {sum(K['short'])} of {len(K['short'])} right, and explained {sum(K['long'])} of {len(K['long'])}")
             s.log(f"sealed exam {len(R_['exams'])}, saved weights reloaded in a clean process, help off: {good}/{len(ex)}, and the untouched model got {E['before']}/{len(ex)}; protected answers right after the reload: {len(old) - len(lost)}/{len(old)}"); s.hold([r for r in ex if r["hit"]])
             gone = {r["q"] for r in lost}; s.D.out |= {i for i in s.D.guarded if s.D.rows[i]["q"] in gone}; s.tally(); R_["carried"] = sorted(gone); s.checkpoint(); lost = [r for r in lost if r["q"] not in R_["was_out"]]
-            if good >= .9 * len(ex) and not lost and not wrongly and len(ex) >= EXAM_LEAST:
+            if good >= bar and not lost and not wrongly and len(ex) >= EXAM_LEAST:
                 if not R_.get("passed"): R_["passed"] = dict(exam=len(R_["exams"]), score=good, of=len(ex), state=R_["state"]); s.save()   # this score stands, whatever comes after
                 owed = [x["q"] for x in R_.get("review") or [] if x.get("cid") in s.by]
                 if good == len(ex) and owed: R_["status"] = "open"; R_["end"] = "stuck"; R_["note"] = f"Every exam question was right, but {len(owed)} lesson question{' is' if len(owed) == 1 else 's are'} still open: {M.brief('; '.join(owed[:3]))}. Resume goes on with {'it' if len(owed) == 1 else 'them'}."; break   # it isn't finished while one of its own questions is wrong or not graded
                 if good == len(ex) and s.switched(): R_["stage"], R_["teaching"], R_["fresh"], R_["todo"] = "teach", False, False, []; s.save(); s.switch_here()   # it passed, and the switch asks for more: the same lesson goes on with it
                 if good == len(ex): R_["status"] = "passed"; R_["note"] = None; R_.pop("end", None); break
-                s.B.event("stage", f"Passed with {good} of {len(ex)}. " + (f"The {'one it' if len(ex) - good == 1 else f'{len(ex) - good} it'} missed get{'s' if len(ex) - good == 1 else ''} fixed now, and then comes a brand new exam" if left else f"The {'one it' if len(ex) - good == 1 else f'{len(ex) - good} it'} missed get{'s' if len(ex) - good == 1 else ''} fixed now, and then this lesson has used its exams"))
-            if good >= .9 * len(ex) and not lost and not wrongly and len(ex) < EXAM_LEAST: R_["status"] = "open"; R_["note"] = f"The exam after that had only {len(ex)} question{'' if len(ex) == 1 else 's'}, and it got {good} right. That is too few for a full exam, so the lesson ends here and the pass stands." if R_.get("passed") else f"It got {good} of {len(ex)}, but {len(ex)} questions are too few to call it passed: it takes at least {EXAM_LEAST}. Choose an exam writer, or allow more calls."; break
-            if good >= .9 * len(ex) and R_.get("lost_was") is not None and not wrongly and len(lost) >= R_["lost_was"]:   # one more pass didn't bring them back: say so and end, never go round again
+                closing = good >= end; n = len(ex) - good; closing and s.B.event("stage", f"Passed with {good} of {len(ex)}, which reaches the {mark}% this lesson finishes at. The {'one it' if n == 1 else f'{n} it'} missed get{'s' if n == 1 else ''} fixed now, and then it is done"); R_["closing"] = closing or R_.get("closing", False)
+                closing or s.B.event("stage", f"Passed with {good} of {len(ex)}. " + (f"The {'one it' if len(ex) - good == 1 else f'{len(ex) - good} it'} missed get{'s' if len(ex) - good == 1 else ''} fixed now, and then comes a brand new exam" if left else f"The {'one it' if len(ex) - good == 1 else f'{len(ex) - good} it'} missed get{'s' if len(ex) - good == 1 else ''} fixed now, and then this lesson has used its exams"))
+            if good >= bar and not lost and not wrongly and len(ex) < EXAM_LEAST: R_["status"] = "open"; R_["note"] = f"The exam after that had only {len(ex)} question{'' if len(ex) == 1 else 's'}, and it got {good} right. That is too few for a full exam, so the lesson ends here and the pass stands." if R_.get("passed") else f"It got {good} of {len(ex)}, but {len(ex)} questions are too few to call it passed: it takes at least {EXAM_LEAST}. Choose an exam writer, or allow more calls."; break
+            if good >= bar and R_.get("lost_was") is not None and not wrongly and len(lost) >= R_["lost_was"]:   # one more pass didn't bring them back: say so and end, never go round again
                 R_["status"] = "open"; R_["note"] = f"The exam passed, but {M.many(len(lost))} still missing after a second try. The learning so far is saved, and the questions are listed here."; break
-            R_["lost_was"] = len(lost) or None if good >= .9 * len(ex) else None
+            R_["lost_was"] = len(lost) or None if good >= bar else None
             bad = list(dict.fromkeys(r["cid"] for r in ex + wrongly if not r["hit"]))
             for r in ex:   # a sat exam is retired; its misses become lessons
                 if not r["hit"] and s.way != "one" and r["q"] not in aside: W = s.R["words"][r["cid"]]; W["fit"] = [r["q"]] + W["fit"][-(WORDINGS - 1):]
@@ -582,11 +612,11 @@ class Chapter(Kinds, One, Reading, Fair):
                 if s.way == "one": W["old"] = W.get("old", []) + W["fit"] + W["choose"]; W["fit"], W["choose"] = list(dict.fromkeys(r["q"] for r in ex + wrongly if r["cid"] == c and not r["hit"] and r["q"] not in aside)), []   # the missed ones first, then new wordings
                 else: W["fit"] = W["fit"][:WORDINGS - 5]   # room for new wordings of the missed idea
             R_["todo"] = bad; R_["stage"] = "teach"; R_["fresh"] = bool(bad) and s.deep; s.save()   # new wordings of the missed ideas only in deep training
-            if not left: R_["last_pass"] = True; s.save()   # the last exam's misses are still fixed before the lesson ends
+            if not left and not R_.get("closing"): R_["last_pass"] = True; s.save()   # the last exam's misses are still fixed before the lesson ends
             fixing = len(ex) - good - len(aside)
-            if fixing > 0: s.B.event("repair", f"{fixing} missed exam question{'' if fixing == 1 else 's'} sent to repair." + (" A new exam comes after" if left else ""))
+            if fixing > 0: s.B.event("repair", f"{fixing} missed exam question{'' if fixing == 1 else 's'} sent to repair." + (" A new exam comes after" if left and not R_.get("closing") else ""))
         if R_["status"] == "open" and R_.get("passed"):   # a pass is never taken back; what came after it is told as it is
-            p = R_["passed"]; last = next((e for e in reversed(R_["exams"]) if "score" in e), None); low = last and last["score"] < .9 * last["of"]
+            p = R_["passed"]; last = next((e for e in reversed(R_["exams"]) if "score" in e), None); low = last and last["score"] < SE.reach(last["of"], min(90, R_.get("mark", 100)))
             R_["status"], R_["more_to_do"] = "passed", True; R_["note"] = f"It passed exam {p['exam']} with {p['score']} of {p['of']}." + (f" A later exam came out lower, {last['score']} of {last['of']}." if low else "") + " " + (R_["note"] or "")
         R_["left_out"] = [s.D.rows[i]["q"] for i in sorted(s.D.out)]; s.save(); s.log(f"chapter {s.n} {'passed' if R_['status'] == 'passed' else 'is still open'}: exam {R_['new_score']}, {R_.get('changed_weights', 0)} weights differ from the original model"); return R_
 

@@ -1,0 +1,1661 @@
+{
+ "title": "MMLU 42: Computer Security",
+ "level": "second grade",
+ "concepts": [
+  {
+   "id": "password",
+   "term": "password",
+   "forms": [
+    "password",
+    "passwords",
+    "passcode",
+    "passphrase",
+    "pass phrase"
+   ],
+   "rivals": [
+    "username",
+    "authentication",
+    "screen lock"
+   ],
+   "meaning": "What is a secret word or phrase used to sign in?",
+   "statements": [
+    "What is a secret word or phrase used to sign in?",
+    "You type a private string to open your account. What is that string?",
+    "What is a secret set of characters used to log in?"
+   ],
+   "teach": [
+    [
+     "What is a secret word or phrase used to sign in?",
+     "You use a secret word or phrase to sign in. What is it called?",
+     "Name the secret word or phrase used for signing in."
+    ],
+    [
+     "You type a private string to open your account. What is that string?",
+     "What private string do you type to open a personal account?",
+     "A private string of letters opens your personal account. Name it."
+    ],
+    [
+     "What is a secret set of characters used to log in?",
+     "A secret set of characters lets you log in. What is it called?",
+     "Name the secret characters used to log in."
+    ]
+   ],
+   "lessons": [
+    [
+     "To get into the family tablet, Mia types a secret word only Mia knows. What is that secret word called?",
+     "The tablet opens only when the right secret word is typed. What do we call it?",
+     "What is a secret word or set of letters and numbers you type to get into an account?"
+    ],
+    [
+     "A good secret code for an account is long and mixes letters, numbers and symbols. What is that code called?",
+     "Ben's secret code is \"Blue7Tiger!Rain\". What is that kind of secret code for logging in called?",
+     "The secret you type with your name to get into an app is called what?"
+    ],
+    [
+     "Mom says, \"Never tell anyone the secret word for your game account.\" What is that secret word called?",
+     "The game asks for your secret word to let you in. What do we call it?",
+     "What do we call the secret key you type to sign in?"
+    ],
+    [
+     "A username tells the computer who you are. The secret word that proves it is called what?",
+     "Your name on the game is public. The secret word you keep hidden is called what?",
+     "One is the name you show. The other is the secret you type. What is the secret called?"
+    ]
+   ],
+   "practice": [
+    "What secret do you type to get into your account?",
+    "Sam types a secret word before playing a game online. What is the secret word?"
+   ],
+   "sealed": [
+    [
+     "Which word names a secret phrase for signing in?",
+     "You type secret letters to open your email. What are they?"
+    ],
+    [
+     "What secret characters let you log in?",
+     "Name the private word you type to open your account."
+    ],
+    [
+     "To sign in, you enter a secret word. What is it called?",
+     "What is a secret string that opens a personal account?"
+    ],
+    [
+     "What do we call the secret you use to log in?",
+     "A website asks for your secret word to let you in. What does it want?"
+    ],
+    [
+     "Name the secret word that protects your account.",
+     "What do you type that only you should know when signing in?"
+    ],
+    [
+     "What is a private set of letters and numbers for signing in?",
+     "Which secret phrase opens your account?"
+    ],
+    [
+     "You should never share this secret sign-in word. What is it?",
+     "What secret string do you enter to log in?"
+    ],
+    [
+     "What do we call the hidden word that lets you sign in?",
+     "Name the secret characters you type to get into an account."
+    ],
+    [
+     "Which secret opens a personal account when you type it?",
+     "What is the secret word or phrase for logging in?"
+    ]
+   ]
+  },
+  {
+   "id": "username",
+   "term": "username",
+   "forms": [
+    "username",
+    "usernames",
+    "user name",
+    "screen name",
+    "user id",
+    "login name"
+   ],
+   "rivals": [
+    "password",
+    "authentication",
+    "logout"
+   ],
+   "meaning": "What is a name used to identify an account?",
+   "statements": [
+    "What is a name used to identify an account?",
+    "What is the name shown on screen that you use to sign in?",
+    "What name does a service use to tell users apart?"
+   ],
+   "teach": [
+    [
+     "What is a name used to identify an account?",
+     "An account is known by a name. What is that name called?",
+     "What name tells which account is yours?"
+    ],
+    [
+     "What is the name shown on screen that you use to sign in?",
+     "You sign in with a name that others see on screen. What is it called?",
+     "Which name, shown on the screen, do you use to sign in?"
+    ],
+    [
+     "What name does a service use to tell users apart?",
+     "A service tells users apart by a name. What is that name called?",
+     "Which name helps a service know one user from another?"
+    ]
+   ],
+   "lessons": [
+    [
+     "On a reading game, Sam picks the name \"BookBear22\" so the game knows which player Sam is. What is that name called?",
+     "BookBear22 is the name Sam types to say who is signing in. What do we call it?",
+     "What is the name you pick to show who you are on a website or app?"
+    ],
+    [
+     "The school computer asks for your account name first, then your secret word. What is the account name called?",
+     "Lily types \"lily.chen\" in the first box to sign in. What is that box's name called?",
+     "The name that tells a computer which account is yours is called what?"
+    ],
+    [
+     "Two kids cannot both be \"SoccerStar\" on the same game. Each needs a different sign-in name. What is it called?",
+     "The game says, \"That name is taken, pick another.\" What kind of name is the game talking about?",
+     "What do we call your account name for signing in?"
+    ],
+    [
+     "A password is the secret you keep. The name you type to say who you are is called what?",
+     "Your secret word proves it is you. The name that says which account is yours is called what?",
+     "One is hidden. The other can be seen by others. What is the one others can see called?"
+    ]
+   ],
+   "practice": [
+    "What name do you pick so a website knows your account?",
+    "Mia signs in to a game as SkyRunner. What is SkyRunner?"
+   ],
+   "sealed": [
+    [
+     "Which name points to one account?",
+     "A game shows you as CoolCat7. What is CoolCat7?"
+    ],
+    [
+     "What name lets a website tell one user from another?",
+     "What do we call the account name you sign in with?"
+    ],
+    [
+     "You sign in to a chat as BlueBird. What is BlueBird?",
+     "What is the name a service uses to know which user you are?"
+    ],
+    [
+     "Name what identifies your account to a website.",
+     "Which name do you type first when you sign in?"
+    ],
+    [
+     "What do we call a name that marks an account as yours?",
+     "A site gives every user a different name. What are these names?"
+    ],
+    [
+     "What name shows on screen when you are signed in?",
+     "Which word names what a service uses to tell users apart?"
+    ],
+    [
+     "A learning app knows you as Reader22. What is Reader22?",
+     "What is the name that goes with an account?"
+    ],
+    [
+     "What name do you sign in with, along with a secret word?",
+     "Name the label a service uses for each different user."
+    ],
+    [
+     "What is the name that tells which account belongs to you?",
+     "No two users on a site share this name. What is it?"
+    ]
+   ]
+  },
+  {
+   "id": "authentication",
+   "term": "authentication",
+   "forms": [
+    "authentication",
+    "authenticate",
+    "authenticating",
+    "authenticated",
+    "verification",
+    "identity check"
+   ],
+   "rivals": [
+    "authorization",
+    "password",
+    "two-factor authentication"
+   ],
+   "meaning": "What is checking that someone is who they claim to be?",
+   "statements": [
+    "What is checking that someone is who they claim to be?",
+    "A sign-in system checks your identity. What is it doing?",
+    "What is proving your identity to a service?"
+   ],
+   "teach": [
+    [
+     "What is checking that someone is who they claim to be?",
+     "A system checks that you are who you say you are. What is that called?",
+     "Name the check that someone really is who they claim to be."
+    ],
+    [
+     "A sign-in system checks your identity. What is it doing?",
+     "What is it called when a sign-in system checks who you are?",
+     "When you sign in, the system checks your identity. Name this step."
+    ],
+    [
+     "What is proving your identity to a service?",
+     "You prove to a service who you are. What is that called?",
+     "Name the act of proving to a service who you are."
+    ]
+   ],
+   "lessons": [
+    [
+     "Before the bank app opens, it checks that the person really is Mia by asking for Mia's secret word. What is this check called?",
+     "The app makes sure the person signing in is truly Mia. What do we call proving who you are?",
+     "What is the step of proving you are really who you say you are on a computer?"
+    ],
+    [
+     "A school laptop asks for your name and secret word to make sure it is really you. What is this step called?",
+     "The laptop will not open until it is sure who you are. What is that step called?",
+     "Checking that a user is who they claim to be is called what?"
+    ],
+    [
+     "A phone opens only after it checks your face and knows it is you. What is the phone doing called?",
+     "The phone is proving the person is its true owner. What do we call this?",
+     "What do we call confirming a user's identity before letting them in?"
+    ],
+    [
+     "Authorization decides what you may do. Proving who you are first is called what?",
+     "A username is the name you give. The step where the computer makes sure it is really you is called what?",
+     "One step asks \"Who are you?\" The next asks \"What may you do?\" What is the first step called?"
+    ]
+   ],
+   "practice": [
+    "What do we call making sure a user is really that person?",
+    "A website checks that it is truly you before letting you in. What is this?"
+   ],
+   "sealed": [
+    [
+     "Which word names proving you are who you say you are?",
+     "An app checks who you are when you sign in. What is that?"
+    ],
+    [
+     "What is the check that a person is really who they claim?",
+     "Name the step where you prove your identity to a website."
+    ],
+    [
+     "A system makes sure you are really you. What is this called?",
+     "What do we call checking a user's identity at sign-in?"
+    ],
+    [
+     "What step proves to a service that you are you?",
+     "A login page checks that you are the real account owner. Name this."
+    ],
+    [
+     "Name the checking of whether someone is who they claim to be.",
+     "What is it when a service confirms who you are?"
+    ],
+    [
+     "What is it called when you show a website you are really you?",
+     "Which word means confirming a user's identity?"
+    ],
+    [
+     "A bank site makes you prove who you are. What is that step?",
+     "What is the name for checking that a user is genuine?"
+    ],
+    [
+     "What do we call proving identity to sign in?",
+     "A system checks you are who you claim before you enter. What is it?"
+    ],
+    [
+     "What checks that a person signing in is the real person?",
+     "Name the process of proving to a service who you are."
+    ]
+   ]
+  },
+  {
+   "id": "authorization",
+   "term": "authorization",
+   "forms": [
+    "authorization",
+    "authorisation",
+    "authorize",
+    "authorizing",
+    "authorized",
+    "permission",
+    "permissions"
+   ],
+   "rivals": [
+    "authentication",
+    "password",
+    "privacy"
+   ],
+   "meaning": "What is deciding what a user is allowed to do?",
+   "statements": [
+    "What is deciding what a user is allowed to do?",
+    "A system decides if a pupil may edit a file. What is it doing?",
+    "What is checking which actions a user may take?"
+   ],
+   "teach": [
+    [
+     "What is deciding what a user is allowed to do?",
+     "A system decides what a user is allowed to do. What is that called?",
+     "Name the step that decides what a user may do."
+    ],
+    [
+     "A system decides if a pupil may edit a file. What is it doing?",
+     "What is it called when a system decides whether a student can change a file?",
+     "A school computer decides if a pupil can edit a file. Name this."
+    ],
+    [
+     "What is checking which actions a user may take?",
+     "A system checks which actions a user may take. What is that called?",
+     "Name the check of which actions a user is allowed."
+    ]
+   ],
+   "lessons": [
+    [
+     "Mia signs in to the school site. Mia can see Mia's own grades but not the teacher's grade book. What decides what Mia may see?",
+     "The school site lets students see some pages and teachers see more. What is giving each person their allowed access called?",
+     "What is it called when a computer decides what a signed-in user is allowed to do?"
+    ],
+    [
+     "A worker can open the sales files but not the boss's files. What is this rule about who may open what called?",
+     "The company decides which files each worker can open. What do we call that?",
+     "Giving a user the right to use certain files or tools is called what?"
+    ],
+    [
+     "On the family computer, only Dad's account can install new apps. What is this control called?",
+     "The kids' accounts are not allowed to install apps. What decides that?",
+     "What do we call the allowing or blocking of actions for each user?"
+    ],
+    [
+     "Authentication proves who you are. Deciding what you are allowed to do next is called what?",
+     "A password gets you in the door. The rules about which rooms you may enter are called what?",
+     "One step checks your identity. The next sets your access. What is the second step called?"
+    ]
+   ],
+   "practice": [
+    "What decides which things a user can do on a computer?",
+    "A teacher can change grades, but a student cannot. What decides this?"
+   ],
+   "sealed": [
+    [
+     "Which word names deciding what a user can do?",
+     "A system lets a pupil read a file but not change it. What is that?"
+    ],
+    [
+     "What is the check of what actions a user is allowed?",
+     "Name the step that decides if someone may edit a file."
+    ],
+    [
+     "A system decides if you can delete a page. What is this called?",
+     "What do we call checking what a signed-in user may do?"
+    ],
+    [
+     "What decides which actions are allowed for a user?",
+     "A school system decides who may edit the class file. Name this."
+    ],
+    [
+     "Name the choice of what a user is allowed to do.",
+     "What is it when a system checks if a user may take an action?"
+    ],
+    [
+     "What is it called when a computer decides what you can change?",
+     "Which word means checking a user's allowed actions?"
+    ],
+    [
+     "A pupil tries to edit a file, and the system checks if that is allowed. What is this?",
+     "What is the name for deciding a user's allowed actions?"
+    ],
+    [
+     "What do we call deciding what each user may do?",
+     "A game decides if a player can change the rules. What is that?"
+    ],
+    [
+     "What controls which actions a user can take?",
+     "Name the process that decides if a student may edit a file."
+    ]
+   ]
+  },
+  {
+   "id": "two_factor_authentication",
+   "term": "two-factor authentication",
+   "forms": [
+    "two-factor authentication",
+    "two factor authentication",
+    "two-factor",
+    "2FA",
+    "two-step verification"
+   ],
+   "rivals": [
+    "authentication",
+    "password",
+    "biometrics"
+   ],
+   "meaning": "What checks identity using two different kinds of proof?",
+   "statements": [
+    "What checks identity using two different kinds of proof?",
+    "You sign in with a password and a code from your phone. What is this?",
+    "What requires two types of evidence for a login?"
+   ],
+   "teach": [
+    [
+     "What checks identity using two different kinds of proof?",
+     "Identity is checked with two different kinds of proof. What is that called?",
+     "Name the identity check that uses two kinds of proof."
+    ],
+    [
+     "You sign in with a password and a code from your phone. What is this?",
+     "What is signing in with a password plus a phone code called?",
+     "A login needs your password and then a code sent to your phone. Name this."
+    ],
+    [
+     "What requires two types of evidence for a login?",
+     "A login needs two types of evidence. What is that called?",
+     "Name the login check that needs two types of evidence."
+    ]
+   ],
+   "lessons": [
+    [
+     "Mia types the secret word, then the app sends a code to Mom's phone to type in too. What is using two proofs called?",
+     "Mia needs the secret word and a phone code to sign in. What do we call this extra-safe way?",
+     "What is signing in with two different kinds of proof, like a secret word and a phone code, called?"
+    ],
+    [
+     "A bank app asks for your secret word and then for a code from a text message. What is this called?",
+     "You need something you know and something you have to sign in. What is this safety step called?",
+     "Using two separate checks to prove who you are is called what?"
+    ],
+    [
+     "Even if a thief learns Ben's secret word, the thief cannot get in without Ben's phone code. What protects Ben?",
+     "The second code on the phone stops the thief. What is this two-proof safety called?",
+     "What do we call a sign-in that needs both a secret word and a second proof?"
+    ],
+    [
+     "A password is one proof. Needing a password plus a phone code is called what?",
+     "Biometrics uses your face. Using two different proofs together to sign in is called what?",
+     "One uses a single secret. The other needs two proofs. What is the second way called?"
+    ]
+   ],
+   "practice": [
+    "What login check asks for two separate kinds of proof?",
+    "After typing a password, Leo must also enter a code texted to Leo's phone. What is this?"
+   ],
+   "sealed": [
+    [
+     "Which login method needs two kinds of proof?",
+     "A site wants your password and a phone code. What is it using?"
+    ],
+    [
+     "What do we call checking identity with two different proofs?",
+     "Name the login that asks for a password and then a code from your phone."
+    ],
+    [
+     "You enter a password, then a code from an app on your phone. What is this?",
+     "What sign-in check needs two types of evidence?"
+    ],
+    [
+     "What uses two separate kinds of proof to check who you are?",
+     "A bank asks for a password and a text code. Name this."
+    ],
+    [
+     "Name the sign-in method with two kinds of proof.",
+     "What is it when a login needs both a password and a phone code?"
+    ],
+    [
+     "What is it called when you need two proofs to log in?",
+     "Which security step asks for two different types of evidence?"
+    ],
+    [
+     "A game asks for your password and a code sent to your phone. What is that?",
+     "What is the name for checking identity with two kinds of proof?"
+    ],
+    [
+     "What do we call a login that needs two pieces of proof of different kinds?",
+     "Name the check where a password is not enough and a phone code is needed too."
+    ],
+    [
+     "Which sign-in method asks for two types of proof?",
+     "Your password plus a code on your phone gets you in. What is this called?"
+    ]
+   ]
+  },
+  {
+   "id": "backup",
+   "term": "backup",
+   "forms": [
+    "backup",
+    "backups",
+    "back up",
+    "backing up",
+    "backed up"
+   ],
+   "rivals": [
+    "restore",
+    "encryption",
+    "firewall"
+   ],
+   "meaning": "What is a spare copy of data kept for recovery?",
+   "statements": [
+    "What is a spare copy of data kept for recovery?",
+    "A second copy of pictures is kept on another drive. What is it?",
+    "What saved copy is used if the original files are lost?"
+   ],
+   "teach": [
+    [
+     "What is a spare copy of data kept for recovery?",
+     "You keep a spare copy of data in case you need to recover it. What is it?",
+     "Name the spare copy of data used for recovery."
+    ],
+    [
+     "A second copy of pictures is kept on another drive. What is it?",
+     "What is a second copy of your photos stored on another drive?",
+     "You save your pictures again on a different drive. Name that second copy."
+    ],
+    [
+     "What saved copy is used if the original files are lost?",
+     "The original files are lost, so a saved copy is used. What is that copy called?",
+     "Name the saved copy you use when original files are lost."
+    ]
+   ],
+   "lessons": [
+    [
+     "Lily saves an extra copy of a school story on a USB stick in case the computer breaks. What is that extra copy called?",
+     "The story is safe because there is a second copy on the stick. What do we call that copy?",
+     "What is an extra copy of files kept in case the first ones get lost?"
+    ],
+    [
+     "Dad copies all the family photos to a cloud account every week. What are these copies called?",
+     "If the laptop is lost, the photos are still saved in the cloud copy. What is that copy?",
+     "A safety copy of data saved somewhere else is called what?"
+    ],
+    [
+     "A school copies its records to another computer every night. What is the nightly copy called?",
+     "The copy keeps the records safe if the main computer fails. What do we call it?",
+     "What do we call a spare copy of data made for safety?"
+    ],
+    [
+     "Restoring brings files back. The extra copy you saved first is called what?",
+     "Encryption scrambles a file. Making a spare copy of a file is called what?",
+     "One is the saved spare copy. The other is bringing files back from it. What is the spare copy called?"
+    ]
+   ],
+   "practice": [
+    "What extra copy of your files keeps them safe?",
+    "Ana copies all the homework files onto a USB stick, just in case. What is that copy?"
+   ],
+   "sealed": [
+    [
+     "Which word names a spare copy of data?",
+     "Photos are copied onto a second drive in case of trouble. What is the copy?"
+    ],
+    [
+     "What copy helps you recover lost files?",
+     "Name the second copy of pictures kept on another drive."
+    ],
+    [
+     "Your computer breaks, but you saved a copy of your files. What is the copy?",
+     "What is an extra copy of data for getting it back?"
+    ],
+    [
+     "What do we call a copy of files saved for emergencies?",
+     "A family keeps copies of its photos on another disk. What are these copies?"
+    ],
+    [
+     "Name a saved copy that replaces lost files.",
+     "What is the extra copy of data you keep somewhere else?"
+    ],
+    [
+     "What is a spare copy of your files called?",
+     "A school keeps a second copy of its records on a different drive. What is it?"
+    ],
+    [
+     "Which copy do you use when the original files are gone?",
+     "What is the name for data copied so it can be recovered?"
+    ],
+    [
+     "A writer saves a story a second time on another drive. What is the second copy?",
+     "What do we call a copy kept in case files are lost?"
+    ],
+    [
+     "What extra copy lets you get data back after a loss?",
+     "Name the spare copy of pictures stored on a separate drive."
+    ]
+   ]
+  },
+  {
+   "id": "restore",
+   "term": "restore",
+   "forms": [
+    "restore",
+    "restoring",
+    "restored",
+    "restores",
+    "restoration",
+    "recover",
+    "recovery"
+   ],
+   "rivals": [
+    "backup",
+    "decryption",
+    "logout"
+   ],
+   "meaning": "What is bringing saved data back from a copy?",
+   "statements": [
+    "What is bringing saved data back from a copy?",
+    "You put missing photos back from a spare drive. What are you doing?",
+    "What is returning files from a backup?"
+   ],
+   "teach": [
+    [
+     "What is bringing saved data back from a copy?",
+     "Saved data is brought back from a copy. What is that called?",
+     "Name the act of bringing data back from a saved copy."
+    ],
+    [
+     "You put missing photos back from a spare drive. What are you doing?",
+     "What is it called to put lost photos back from a spare drive?",
+     "Missing photos are put back using a spare drive. Name this."
+    ],
+    [
+     "What is returning files from a backup?",
+     "Files are returned from a backup. What is that called?",
+     "Name the act of returning files from a backup."
+    ]
+   ],
+   "lessons": [
+    [
+     "Lily's computer broke, so Lily copies the story back from the USB stick. What is bringing it back called?",
+     "The lost story comes back from the saved copy. What do we call putting files back?",
+     "What is it called when you bring back lost files from a saved copy?"
+    ],
+    [
+     "A phone is reset, then all its photos come back from the cloud copy. What is that step called?",
+     "The photos are put back on the phone from the saved copy. What is this called?",
+     "Bringing data back to how it was, using a spare copy, is called what?"
+    ],
+    [
+     "The school's computer crashed. The next day the workers put all the records back from last night's copy. What is that called?",
+     "The records return from the nightly copy. What do we call this step?",
+     "What do we call returning lost data from a spare copy?"
+    ],
+    [
+     "A backup is the spare copy you make. Bringing files back from it is called what?",
+     "Deleting removes files. Bringing deleted files back from a saved copy is called what?",
+     "One makes the spare copy. The other uses it to bring files back. What is bringing them back called?"
+    ]
+   ],
+   "practice": [
+    "What do we call getting lost files back from a saved copy?",
+    "A computer crashed, so Jo copies the files back from the spare drive. What is Jo doing?"
+   ],
+   "sealed": [
+    [
+     "Which word names bringing data back from a copy?",
+     "Lost pictures come back from a spare drive. What is this called?"
+    ],
+    [
+     "What is it called to get files back from a backup?",
+     "Name the step of putting missing photos back from a copy."
+    ],
+    [
+     "Your files vanished, so you bring them back from a saved copy. What is this?",
+     "What do we call returning data from a backup?"
+    ],
+    [
+     "What is bringing back saved files after a loss?",
+     "A school puts its records back from a spare disk. What is this?"
+    ],
+    [
+     "Name the act of returning saved data from a copy.",
+     "What is it when you use a backup to get your files back?"
+    ],
+    [
+     "What is it called to put data back where it was from a copy?",
+     "Which word means getting files back from a backup?"
+    ],
+    [
+     "Missing songs are copied back from a spare drive. What is that?",
+     "What is the name for bringing saved data back?"
+    ],
+    [
+     "What do we call putting lost files back from a spare copy?",
+     "A phone gets its old photos back from a saved copy. Name this."
+    ],
+    [
+     "What brings data back from a backup copy?",
+     "Name what you do when you return files from a spare drive."
+    ]
+   ]
+  },
+  {
+   "id": "encryption",
+   "term": "encryption",
+   "forms": [
+    "encryption",
+    "encrypt",
+    "encrypting",
+    "encrypted",
+    "encrypts",
+    "encoding"
+   ],
+   "rivals": [
+    "decryption",
+    "firewall",
+    "password"
+   ],
+   "meaning": "What is turning readable information into coded data with a key?",
+   "statements": [
+    "What is turning readable information into coded data with a key?",
+    "A message is locked into code so only someone with a key can read it. What is this?",
+    "What is changing plain text into a protected form?"
+   ],
+   "teach": [
+    [
+     "What is turning readable information into coded data with a key?",
+     "A key turns readable information into code. What is that called?",
+     "Name the change of readable information into coded data using a key."
+    ],
+    [
+     "A message is locked into code so only someone with a key can read it. What is this?",
+     "What is it called to lock a message in code that only a key can open?",
+     "Only someone with the key can read a message locked in code. Name the locking."
+    ],
+    [
+     "What is changing plain text into a protected form?",
+     "Plain text is changed into a protected form. What is that called?",
+     "Name the change of plain text into a protected form."
+    ]
+   ],
+   "lessons": [
+    [
+     "Before sending a message, an app turns it into secret jumbled code that only the friend can read. What is this called?",
+     "The message becomes scrambled so strangers cannot read it. What do we call scrambling it this way?",
+     "What is turning readable information into secret code so others cannot read it?"
+    ],
+    [
+     "When you buy online, your card number is scrambled before it travels. What is this scrambling called?",
+     "A thief who grabs the scrambled number sees only gibberish. What protects the number?",
+     "Hiding data by changing it into a secret code is called what?"
+    ],
+    [
+     "Kids write notes using a secret letter-swap code so others cannot read them. On a computer, what is this called?",
+     "The computer jumbles a file with a secret key. What do we call this?",
+     "What do we call scrambling data so only someone with the key can read it?"
+    ],
+    [
+     "Decryption turns secret code back into words. Turning words into secret code is called what?",
+     "A firewall blocks bad traffic. Scrambling data so it cannot be read is called what?",
+     "One locks the message into code. The other unlocks it. What is the locking called?"
+    ]
+   ],
+   "practice": [
+    "What turns a message into secret code?",
+    "A chat app scrambles messages so only friends with the key can read them. What is this?"
+   ],
+   "sealed": [
+    [
+     "Which word names turning readable words into code with a key?",
+     "A note is scrambled so strangers cannot read it. What is that?"
+    ],
+    [
+     "What changes plain text into a safe, coded form?",
+     "Name the locking of a message in code."
+    ],
+    [
+     "Only a person with the key can read your coded message. What made it coded?",
+     "What do we call turning information into code?"
+    ],
+    [
+     "What is making readable data into coded data?",
+     "An app turns your messages into code before sending them. Name this."
+    ],
+    [
+     "Name the change from plain text to a protected form.",
+     "What is it when a key is used to put information into code?"
+    ],
+    [
+     "What is it called to hide a message inside code?",
+     "Which word means making data unreadable without a key?"
+    ],
+    [
+     "A bank turns your details into code so thieves cannot read them. What is that?",
+     "What is the name for changing plain words into code?"
+    ],
+    [
+     "What do we call protecting a message by turning it into code?",
+     "Name the step that turns readable data into secret code."
+    ],
+    [
+     "What locks information in code using a key?",
+     "Plain text becomes a protected form. What is this change called?"
+    ]
+   ]
+  },
+  {
+   "id": "decryption",
+   "term": "decryption",
+   "forms": [
+    "decryption",
+    "decrypt",
+    "decrypting",
+    "decrypted",
+    "decrypts",
+    "decoding",
+    "decode"
+   ],
+   "rivals": [
+    "encryption",
+    "restore",
+    "authentication"
+   ],
+   "meaning": "What is turning coded data back into readable information?",
+   "statements": [
+    "What is turning coded data back into readable information?",
+    "You use the right key to read a protected message. What is this?",
+    "What is changing a coded message back to plain words?"
+   ],
+   "teach": [
+    [
+     "What is turning coded data back into readable information?",
+     "Coded data is turned back into readable information. What is that called?",
+     "Name the change of coded data back into readable information."
+    ],
+    [
+     "You use the right key to read a protected message. What is this?",
+     "What is it called to read a protected message with the right key?",
+     "With the right key, a protected message can be read. Name this step."
+    ],
+    [
+     "What is changing a coded message back to plain words?",
+     "A coded message is changed back to plain words. What is that called?",
+     "Name the change of a coded message back into plain words."
+    ]
+   ],
+   "lessons": [
+    [
+     "The friend's app takes the jumbled secret code and turns it back into the message. What is this called?",
+     "The scrambled message becomes readable again with the right key. What do we call that?",
+     "What is turning secret code back into readable information called?"
+    ],
+    [
+     "Kids use the secret letter-swap key to read a coded note. On a computer, what is unscrambling called?",
+     "The key turns the code back into plain words. What do we call this step?",
+     "Changing coded data back into its original form is called what?"
+    ],
+    [
+     "A bank's computer gets a scrambled card number and uses its key to read it. What is that step called?",
+     "Only the bank has the key to turn the scrambled number back. What is that called?",
+     "What do we call unscrambling data with a key?"
+    ],
+    [
+     "Encryption turns words into code. Turning the code back into words is called what?",
+     "Backup makes a copy. Unscrambling a secret message is called what?",
+     "One scrambles the message. The other unscrambles it. What is the unscrambling called?"
+    ]
+   ],
+   "practice": [
+    "What turns secret code back into words you can read?",
+    "A friend uses the key to read your coded note. What is the friend doing?"
+   ],
+   "sealed": [
+    [
+     "Which word names turning code back into readable words?",
+     "Your app uses a key to show a coded message as plain text. What is that?"
+    ],
+    [
+     "What changes coded data back to plain information?",
+     "Name the use of the right key to read a protected message."
+    ],
+    [
+     "A scrambled message is made readable again with a key. What is this?",
+     "What do we call changing code back into plain words?"
+    ],
+    [
+     "What is making coded data readable again?",
+     "A spy uses a key to read a secret message. Name this."
+    ],
+    [
+     "Name the change from code back to plain text.",
+     "What is it when the right key unlocks a coded message?"
+    ],
+    [
+     "What is it called to undo code and read the message?",
+     "Which word means turning coded data back into words?"
+    ],
+    [
+     "The right key turns a protected file back into readable text. What is that?",
+     "What is the name for changing code back to plain words?"
+    ],
+    [
+     "What do we call reading a coded message by using its key?",
+     "Name the step that turns secret code into readable data."
+    ],
+    [
+     "What unlocks coded information with a key so it can be read?",
+     "A coded message becomes plain words again. What is this change called?"
+    ]
+   ]
+  },
+  {
+   "id": "firewall",
+   "term": "firewall",
+   "forms": [
+    "firewall",
+    "firewalls",
+    "fire wall"
+   ],
+   "rivals": [
+    "antivirus",
+    "encryption",
+    "screen lock"
+   ],
+   "meaning": "What tool filters network traffic by rules?",
+   "statements": [
+    "What tool filters network traffic by rules?",
+    "A network gate blocks connections its rules forbid. What is it?",
+    "What is a safety barrier for network data coming in and going out?"
+   ],
+   "teach": [
+    [
+     "What tool filters network traffic by rules?",
+     "A tool uses rules to filter network traffic. What is it called?",
+     "Name the tool that filters network traffic using rules."
+    ],
+    [
+     "A network gate blocks connections its rules forbid. What is it?",
+     "What is a network gate that blocks connections against its rules?",
+     "A gate on the network stops any connection its rules do not allow. Name it."
+    ],
+    [
+     "What is a safety barrier for network data coming in and going out?",
+     "Network data coming in and going out passes a safety barrier. What is it called?",
+     "Name the safety barrier for incoming and outgoing network data."
+    ]
+   ],
+   "lessons": [
+    [
+     "A school computer network has a guard program that blocks strange traffic from the internet. What is that guard called?",
+     "The guard checks what comes in and stops anything not allowed. What do we call it?",
+     "What is a security system that watches and blocks unsafe network traffic?"
+    ],
+    [
+     "A home router stops unknown computers from reaching the family's laptops. What is this blocking part called?",
+     "It works like a gate between the home network and the internet. What is it called?",
+     "A barrier that controls what traffic can enter or leave a network is called what?"
+    ],
+    [
+     "A company sets rules so only safe messages can reach its computers from outside. What enforces these rules?",
+     "The rule-keeper sits between the company and the internet. What do we call it?",
+     "What do we call a network guard that blocks unwanted connections?"
+    ],
+    [
+     "Antivirus finds bad programs on your computer. The guard that blocks unsafe traffic at the network door is called what?",
+     "A screen lock stops people at your desk. The gate that blocks unsafe internet traffic is called what?",
+     "One scans files on the computer. The other guards the network door. What is the door guard called?"
+    ]
+   ],
+   "practice": [
+    "What guards a network by letting only allowed traffic through?",
+    "A school network blocks game sites using set rules. What tool does this?"
+   ],
+   "sealed": [
+    [
+     "Which tool checks network traffic against rules?",
+     "A home network blocks a strange connection because of its rules. What did that?"
+    ],
+    [
+     "What barrier protects data moving in and out of a network?",
+     "Name the network gate that stops forbidden connections."
+    ],
+    [
+     "What tool uses rules to decide which network traffic gets through?",
+     "A company blocks unwanted connections at a network gate. What is the gate?"
+    ],
+    [
+     "What do we call a barrier that filters network data?",
+     "Which tool sits at the edge of a network and blocks traffic its rules forbid?"
+    ],
+    [
+     "Name the safety wall for network data.",
+     "What blocks network connections that break the rules?"
+    ],
+    [
+     "What is a filter for network traffic based on rules?",
+     "A computer stops an outside connection its rules do not allow. What tool stopped it?"
+    ],
+    [
+     "Which barrier guards both incoming and outgoing network data?",
+     "What is the name for a rule-based network filter?"
+    ],
+    [
+     "What do we call the gate that keeps forbidden connections off a network?",
+     "Name the tool that sorts network traffic by its rules."
+    ],
+    [
+     "What tool stands guard over network traffic using rules?",
+     "Data coming in and going out passes through which safety barrier?"
+    ]
+   ]
+  },
+  {
+   "id": "antivirus",
+   "term": "antivirus",
+   "forms": [
+    "antivirus",
+    "anti-virus",
+    "antivirus software",
+    "antivirus program",
+    "virus scanner"
+   ],
+   "rivals": [
+    "firewall",
+    "security patch",
+    "backup"
+   ],
+   "meaning": "What software finds and helps remove harmful programs?",
+   "statements": [
+    "What software finds and helps remove harmful programs?",
+    "A program scans for computer viruses. What is it?",
+    "What software is made to spot and block harmful files?"
+   ],
+   "teach": [
+    [
+     "What software finds and helps remove harmful programs?",
+     "Some software finds harmful programs and helps remove them. What is it called?",
+     "Name the software that finds and helps get rid of harmful programs."
+    ],
+    [
+     "A program scans for computer viruses. What is it?",
+     "What is a program that scans a computer for viruses?",
+     "A program checks your computer for viruses. Name this program."
+    ],
+    [
+     "What software is made to spot and block harmful files?",
+     "Software spots harmful files and blocks them. What is it called?",
+     "Name the software made to spot and block harmful files."
+    ]
+   ],
+   "lessons": [
+    [
+     "Mom runs a program that scans the laptop and finds a harmful program hidden in a download. What is the scanning program called?",
+     "The program finds and removes bad software. What do we call this kind of program?",
+     "What is software that finds and removes viruses and other harmful programs called?"
+    ],
+    [
+     "A school installs a program that checks every file for computer germs. What is that program called?",
+     "It stops harmful programs before they can hurt the computer. What do we call it?",
+     "A program that protects a computer from viruses is called what?"
+    ],
+    [
+     "A pop-up says, \"Threat found and removed!\" after a scan. What kind of program found it?",
+     "The program cleaned the bad file off the computer. What is it called?",
+     "What do we call a program that hunts for harmful software?"
+    ],
+    [
+     "A firewall guards the network door. A program that scans files for viruses is called what?",
+     "A security patch fixes a weak spot. A program that hunts down viruses is called what?",
+     "One fixes holes. The other finds and removes harmful programs. What is the second called?"
+    ]
+   ],
+   "practice": [
+    "What software protects a computer from harmful programs?",
+    "A program warns that a download has a virus and blocks it. What kind of program is it?"
+   ],
+   "sealed": [
+    [
+     "Which software hunts for harmful programs?",
+     "A program checks every file for viruses. What is it?"
+    ],
+    [
+     "What helps remove harmful programs from a computer?",
+     "Name the software that spots bad files and blocks them."
+    ],
+    [
+     "Your computer has a program that looks for viruses. What is it called?",
+     "What do we call software that finds harmful programs?"
+    ],
+    [
+     "What software blocks harmful files from running?",
+     "A program finds a virus in an email and removes it. Name this program."
+    ],
+    [
+     "Name the program that scans for viruses.",
+     "What is software that catches harmful programs?"
+    ],
+    [
+     "What kind of software keeps viruses off a computer?",
+     "Which program helps get rid of harmful files?"
+    ],
+    [
+     "A program stops a harmful file before it opens. What kind of software is this?",
+     "What is the name for software that fights viruses?"
+    ],
+    [
+     "What do we call a program made to spot harmful files?",
+     "Name the software that finds and helps remove bad programs."
+    ],
+    [
+     "What software scans a computer and blocks harmful files?",
+     "A computer program finds viruses and removes them. What is it called?"
+    ]
+   ]
+  },
+  {
+   "id": "security_patch",
+   "term": "security patch",
+   "forms": [
+    "security patch",
+    "security patches",
+    "patch",
+    "patches",
+    "security update",
+    "security fix"
+   ],
+   "rivals": [
+    "antivirus",
+    "firewall",
+    "backup"
+   ],
+   "meaning": "What is a software fix for a safety flaw?",
+   "statements": [
+    "What is a software fix for a safety flaw?",
+    "A small update closes a gap in an app's protection. What is it?",
+    "What is a repair for a known weak spot in software?"
+   ],
+   "teach": [
+    [
+     "What is a software fix for a safety flaw?",
+     "Software gets a fix for a safety flaw. What is the fix called?",
+     "Name the software fix for a safety flaw."
+    ],
+    [
+     "A small update closes a gap in an app's protection. What is it?",
+     "What is a small update that closes a gap in an app's protection?",
+     "An app gets a small update that seals a hole in its protection. Name it."
+    ],
+    [
+     "What is a repair for a known weak spot in software?",
+     "A known weak spot in software gets repaired. What is the repair called?",
+     "Name the repair for a known weak spot in software."
+    ]
+   ],
+   "lessons": [
+    [
+     "A game company finds a weak spot that lets cheaters in. It sends out a small fix to close it. What is that fix called?",
+     "The update closes the hole cheaters used. What do we call a fix for a safety hole?",
+     "What is a small software update that fixes a security weakness called?"
+    ],
+    [
+     "The tablet says, \"Install this update to fix a safety problem.\" What is that update called?",
+     "Dad installs the update so hackers cannot use the problem. What is it?",
+     "A fix that closes a security hole in software is called what?"
+    ],
+    [
+     "A phone maker learns thieves can break in through a bug. It sends every phone a fix. What is that fix called?",
+     "The fix stops thieves from using the bug. What do we call it?",
+     "What do we call a software fix for a safety weakness?"
+    ],
+    [
+     "Antivirus removes bad programs. A fix that closes a weak spot in software is called what?",
+     "A backup is a copy. An update that seals a safety hole is called what?",
+     "One copies files. The other fixes a weak spot. What is the fix called?"
+    ]
+   ],
+   "practice": [
+    "What fixes a safety hole in a program?",
+    "A phone app gets a tiny update to stop hackers getting in. What is the update?"
+   ],
+   "sealed": [
+    [
+     "Which fix closes a safety flaw in software?",
+     "An app maker sends a small update to close a hole in its protection. What is it?"
+    ],
+    [
+     "What repairs a known weak spot in a program?",
+     "Name the small update that seals a gap in an app's safety."
+    ],
+    [
+     "A game gets a fix so hackers cannot use a flaw. What is the fix?",
+     "What do we call a software repair for a safety problem?"
+    ],
+    [
+     "What small update makes an app safer by closing a gap?",
+     "A computer gets a fix for a known weak spot. Name it."
+    ],
+    [
+     "Name the software fix for a weak spot in safety.",
+     "What is it when a company repairs a flaw that hackers could use?"
+    ],
+    [
+     "What is a fix sent out to close a safety gap?",
+     "Which software update repairs a known safety flaw?"
+    ],
+    [
+     "A web browser gets a small repair for a known safety hole. What is that repair?",
+     "What is the name for a fix to a software safety flaw?"
+    ],
+    [
+     "What do we call the repair of a known weak spot in an app?",
+     "Name the small update that fixes a safety gap."
+    ],
+    [
+     "What fixes a flaw in software that could let attackers in?",
+     "An app's weak spot gets repaired by a small update. What is the update called?"
+    ]
+   ]
+  },
+  {
+   "id": "screen_lock",
+   "term": "screen lock",
+   "forms": [
+    "screen lock",
+    "screen locks",
+    "lock screen",
+    "lockscreen",
+    "auto-lock"
+   ],
+   "rivals": [
+    "password",
+    "logout",
+    "biometrics"
+   ],
+   "meaning": "What feature blocks a device until you unlock it?",
+   "statements": [
+    "What feature blocks a device until you unlock it?",
+    "A phone asks for a code after sitting idle. What feature is this?",
+    "What barrier protects a display left unattended?"
+   ],
+   "teach": [
+    [
+     "What feature blocks a device until you unlock it?",
+     "A feature blocks use of a device until it is unlocked. What is it called?",
+     "Name the feature that blocks a device until you unlock it."
+    ],
+    [
+     "A phone asks for a code after sitting idle. What feature is this?",
+     "What feature makes a phone ask for a code after it sits unused?",
+     "Your phone sits still for a while, then asks for a code. Name this feature."
+    ],
+    [
+     "What barrier protects a display left unattended?",
+     "A display is left alone, and a barrier protects it. What is it called?",
+     "Name the barrier that protects a display nobody is watching."
+    ]
+   ],
+   "lessons": [
+    [
+     "Mia walks away from the tablet, and after one minute it goes dark and needs a secret code to open. What is this feature called?",
+     "The tablet stays shut until Mia types the code again. What do we call this safety feature?",
+     "What is a feature that locks a device screen until you prove it is you?"
+    ],
+    [
+     "Dad sets his phone to need a fingerprint every time the screen turns on. What is this feature called?",
+     "No one can use the phone without opening it first. What protects it?",
+     "A setting that locks the display when you are not using it is called what?"
+    ],
+    [
+     "A teacher's computer locks itself when the teacher leaves the desk. What is that called?",
+     "The computer stays locked so students cannot see grades. What is this feature?",
+     "What do we call a lock on a device's display?"
+    ],
+    [
+     "Logout ends your session in an app. A lock that keeps your whole phone display shut is called what?",
+     "A password is the secret. The feature that locks the display until you enter it is called what?",
+     "One closes an app account. The other locks the device display. What is the second called?"
+    ]
+   ],
+   "practice": [
+    "What feature stops others from using your tablet until it is unlocked?",
+    "You leave your laptop for a minute, and it asks for a code when you return. What feature is this?"
+   ],
+   "sealed": [
+    [
+     "Which feature keeps a device closed until it is unlocked?",
+     "A tablet left alone asks for a code to open. What feature is that?"
+    ],
+    [
+     "What protects a screen when no one is near it?",
+     "Name the feature that makes an idle phone ask for a code."
+    ],
+    [
+     "A laptop blocks use until you type a code. What feature is this?",
+     "What do we call the barrier on an unattended display?"
+    ],
+    [
+     "What feature blocks a phone after it is left unused?",
+     "Your computer shows a code box after you step away. Name this feature."
+    ],
+    [
+     "Name the feature that stops device use until you unlock it.",
+     "What guards a display that is left alone?"
+    ],
+    [
+     "What is it called when a device needs unlocking before use?",
+     "Which feature asks for a code when a phone has been idle?"
+    ],
+    [
+     "A phone goes dark and needs a code after a few minutes alone. What is that?",
+     "What is the name for the barrier that protects an unwatched display?"
+    ],
+    [
+     "What do we call a feature that keeps a device blocked until unlocked?",
+     "Name what protects a display while its owner is away."
+    ],
+    [
+     "What feature makes an idle device ask for a code?",
+     "A tablet will not let anyone in until it is unlocked. What feature does that?"
+    ]
+   ]
+  },
+  {
+   "id": "privacy",
+   "term": "privacy",
+   "forms": [
+    "privacy",
+    "private",
+    "personal privacy"
+   ],
+   "rivals": [
+    "encryption",
+    "authorization",
+    "screen lock"
+   ],
+   "meaning": "What is control over who can see personal information?",
+   "statements": [
+    "What is control over who can see personal information?",
+    "You choose who can see your personal photos. What are you protecting?",
+    "What is keeping personal details away from unwanted viewers?"
+   ],
+   "teach": [
+    [
+     "What is control over who can see personal information?",
+     "You control who can see your personal information. What is that called?",
+     "Name the control over who sees personal information."
+    ],
+    [
+     "You choose who can see your personal photos. What are you protecting?",
+     "What is it called to pick who can see your personal photos?",
+     "Only people you choose can see your personal photos. Name this."
+    ],
+    [
+     "What is keeping personal details away from unwanted viewers?",
+     "Personal details are kept from unwanted viewers. What is that called?",
+     "Name the keeping of personal details from people you do not want to see them."
+    ]
+   ],
+   "lessons": [
+    [
+     "Lily does not post a home address or school name online. What is Lily protecting?",
+     "Lily keeps personal facts away from strangers online. What do we call this?",
+     "What is the right to keep your personal information to yourself called?"
+    ],
+    [
+     "A game asks for your birthday and phone number, but Mom says not to share them. What is Mom protecting?",
+     "Keeping your own details away from apps and strangers protects what?",
+     "Control over who sees your personal facts is called what?"
+    ],
+    [
+     "An app lets you choose who can see your photos: only family. What is this setting about?",
+     "The setting keeps your photos away from strangers. What do we call this?",
+     "What do we call keeping your personal life and data safe from others?"
+    ],
+    [
+     "Encryption scrambles data. Keeping your personal facts to yourself is called what?",
+     "Security keeps out attackers. Choosing who may know your personal facts is called what?",
+     "One is a tool for scrambling. The other is your right to keep things to yourself. What is the right called?"
+    ]
+   ],
+   "practice": [
+    "What lets you decide who knows your personal facts?",
+    "Kim sets a photo album so only family can see it. What is Kim protecting?"
+   ],
+   "sealed": [
+    [
+     "Which word names control over your personal information?",
+     "A kid shares pictures with only close friends. What is the kid keeping?"
+    ],
+    [
+     "What keeps personal details from people you do not want seeing them?",
+     "Name what you protect when you choose who sees your photos."
+    ],
+    [
+     "You hide your home address from strangers online. What are you protecting?",
+     "What do we call deciding who can see your personal facts?"
+    ],
+    [
+     "What is control of who sees your personal details?",
+     "A setting lets only friends see your posts. Which word names what it guards?"
+    ],
+    [
+     "Name the keeping of personal details from unwanted eyes.",
+     "What is it when you control who views your information?"
+    ],
+    [
+     "What is it called to choose who can look at your personal photos?",
+     "Which word means keeping personal things from unwanted viewers?"
+    ],
+    [
+     "An app lets you hide your birthday from strangers. What does that protect?",
+     "What is the name for control over personal information?"
+    ],
+    [
+     "What do we call keeping your personal facts to yourself and people you pick?",
+     "Name what a setting protects when it hides your photos from strangers."
+    ],
+    [
+     "What lets you control who sees your personal information?",
+     "You only let family see your photos. What are you keeping?"
+    ]
+   ]
+  },
+  {
+   "id": "logout",
+   "term": "logout",
+   "forms": [
+    "logout",
+    "log out",
+    "logging out",
+    "logged out",
+    "sign out",
+    "signing out",
+    "signout",
+    "log off"
+   ],
+   "rivals": [
+    "username",
+    "screen lock",
+    "authentication"
+   ],
+   "meaning": "What is ending a signed-in session?",
+   "statements": [
+    "What is ending a signed-in session?",
+    "You click the button to leave your account. What are you doing?",
+    "What is closing your current session on a website?"
+   ],
+   "teach": [
+    [
+     "What is ending a signed-in session?",
+     "You end a session you were signed in to. What is that called?",
+     "Name the ending of a signed-in session."
+    ],
+    [
+     "You click the button to leave your account. What are you doing?",
+     "What is it called to leave your account with a button click?",
+     "Clicking to leave an account when you are done is called what?"
+    ],
+    [
+     "What is closing your current session on a website?",
+     "You close your current session on a website. What is that called?",
+     "Name the act of closing your current session on a website."
+    ]
+   ],
+   "lessons": [
+    [
+     "When Sam is done on the library computer, Sam clicks a button to end the session so others cannot use the account. What is this called?",
+     "Sam leaves the account closed for the next kid. What do we call ending your session?",
+     "What is it called when you end your session and leave an account?"
+    ],
+    [
+     "After checking grades on a school laptop, Mia clicks a button so the account is closed. What is that step called?",
+     "Closing your account session on a shared computer is called what?",
+     "Ending a signed-in session on a website is called what?"
+    ],
+    [
+     "The email site has a button at the top that closes your account session. What does pressing it do?",
+     "After pressing it, you must sign in again next time. What do we call that action?",
+     "What do we call leaving your account properly when you finish?"
+    ],
+    [
+     "Signing in starts a session. Ending the session when you are done is called what?",
+     "A screen lock shuts the display. Fully leaving your account on a website is called what?",
+     "One starts using the account. The other ends it. What is ending it called?"
+    ]
+   ],
+   "practice": [
+    "What should you do on a shared computer when you are done with your account?",
+    "Max finishes email at the library and leaves the account. What is this?"
+   ],
+   "sealed": [
+    [
+     "Which word names ending your signed-in time on a site?",
+     "You finish your game and leave your account. What is that?"
+    ],
+    [
+     "What ends a session you were signed in to?",
+     "Name the step of leaving your account when you are done."
+    ],
+    [
+     "At a library computer, you close your account before you go. What is this?",
+     "What do we call closing a website session?"
+    ],
+    [
+     "What is it called to leave a website account?",
+     "A student ends the class app session at the end of the day. Name this."
+    ],
+    [
+     "Name the act of ending a signed-in session.",
+     "What is it when you close your session so no one else can use it?"
+    ],
+    [
+     "What is closing your account session called?",
+     "Which word means leaving your account on purpose?"
+    ],
+    [
+     "A parent finishes shopping online and leaves the account. What is this called?",
+     "What is the name for ending a signed-in session?"
+    ],
+    [
+     "What do we call clicking to leave your account?",
+     "Name the closing of your session on a website."
+    ],
+    [
+     "What ends your time signed in on a website?",
+     "You are done with your email, so you close the session. What is that called?"
+    ]
+   ]
+  },
+  {
+   "id": "biometrics",
+   "term": "biometrics",
+   "forms": [
+    "biometrics",
+    "biometric",
+    "biometric authentication"
+   ],
+   "rivals": [
+    "password",
+    "two-factor authentication",
+    "screen lock"
+   ],
+   "meaning": "What is using body traits to check who someone is?",
+   "statements": [
+    "What is using body traits to check who someone is?",
+    "You unlock a device with your fingerprint. What is this?",
+    "What identifies a person by traits such as a face?"
+   ],
+   "teach": [
+    [
+     "What is using body traits to check who someone is?",
+     "Body traits are used to check a person's identity. What is that called?",
+     "Name the use of body traits to check identity."
+    ],
+    [
+     "You unlock a device with your fingerprint. What is this?",
+     "What is it called to unlock a device with a fingerprint?",
+     "A fingerprint opens your phone. Name this kind of security."
+    ],
+    [
+     "What identifies a person by traits such as a face?",
+     "A person is identified by a face or fingerprint. What is that called?",
+     "Name the way of identifying someone by face or fingerprint."
+    ]
+   ],
+   "lessons": [
+    [
+     "Dad's phone opens when he touches his fingerprint to the button. What is using body features to sign in called?",
+     "The fingerprint proves it is Dad. What do we call using parts of your body to prove who you are?",
+     "What is using body features like fingerprints or faces to prove who someone is called?"
+    ],
+    [
+     "A school door opens only after scanning a teacher's face. What is this kind of check called?",
+     "The face scan proves the teacher is allowed in. What do we call this?",
+     "Using a face, eye or fingerprint to identify a person is called what?"
+    ],
+    [
+     "Some phones scan your eye to unlock. What is this body-based sign-in called?",
+     "The eye pattern is unique to you, so it can prove who you are. What do we call that?",
+     "What do we call security that uses your unique body features?"
+    ],
+    [
+     "A password is something you know. Using your fingerprint or face is called what?",
+     "Two-factor sign-in uses two proofs. Using your face as a proof is called what?",
+     "One is a secret word. The other is a part of your body. What is using your body called?"
+    ]
+   ],
+   "practice": [
+    "What uses parts of your body to prove who you are?",
+    "A phone opens when it sees its owner's face. What is this?"
+   ],
+   "sealed": [
+    [
+     "Which word names checking identity with body traits?",
+     "A laptop unlocks when you touch it with your finger. What is that?"
+    ],
+    [
+     "What identifies people by their faces and fingerprints?",
+     "Name the use of a fingerprint to open a device."
+    ],
+    [
+     "A door opens when it scans your eye. What is this called?",
+     "What do we call using body features to confirm who you are?"
+    ],
+    [
+     "What uses a face to check a person's identity?",
+     "Your thumb unlocks your tablet. Name this."
+    ],
+    [
+     "Name the checking of identity using body traits.",
+     "What is it when a device knows you by your fingerprint?"
+    ],
+    [
+     "What is it called to prove who you are with your body?",
+     "Which word means identifying someone by face and fingerprint?"
+    ],
+    [
+     "A phone scans your face before it opens. What security method is that?",
+     "What is the name for using body traits to identify a person?"
+    ],
+    [
+     "What do we call security that reads your fingerprint?",
+     "Name the method that checks identity by traits of the body."
+    ],
+    [
+     "What identifies someone by body traits like a face?",
+     "You press your finger on a pad, and the device unlocks. What is this?"
+    ]
+   ]
+  }
+ ]
+}

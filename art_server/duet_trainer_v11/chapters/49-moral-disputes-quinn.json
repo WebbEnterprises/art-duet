@@ -1,0 +1,1642 @@
+{
+ "title": "MMLU 49: Moral Disputes",
+ "level": "second grade",
+ "concepts": [
+  {
+   "id": "animal_welfare",
+   "term": "animal welfare",
+   "forms": [
+    "animal welfare",
+    "welfare of animals",
+    "animal well-being",
+    "animal wellbeing",
+    "welfare"
+   ],
+   "rivals": [
+    "conservation",
+    "animal rights",
+    "ownership"
+   ],
+   "meaning": "What idea is about how well animals live and feel?",
+   "statements": [
+    "What idea is about how well animals live and feel?",
+    "Food and shelter matter for which idea about animals?",
+    "People argue about stopping needless pain in animals. What topic is this?"
+   ],
+   "teach": [
+    [
+     "What idea is about how well animals live and feel?",
+     "Which topic looks at how well animals live and how they feel?",
+     "Name the concern for how well animals live and feel."
+    ],
+    [
+     "Food and shelter matter for which idea about animals?",
+     "Giving a pet food and shelter helps with what?",
+     "Name the idea about animals that food and shelter affect."
+    ],
+    [
+     "People argue about stopping needless pain in animals. What topic is this?",
+     "Which topic asks how to stop animals from suffering for no reason?",
+     "Name the debate about preventing needless suffering in animals."
+    ]
+   ],
+   "lessons": [
+    [
+     "A farmer makes sure his cows have clean water, food, shade, and room to move. What is caring for how animals live and feel called?",
+     "Making sure animals are fed, safe, and not hurt is about what idea?",
+     "What is the idea that animals should be treated well and not made to suffer?"
+    ],
+    [
+     "A pet shelter gives dogs a warm bed, a vet visit, and daily walks. What is the shelter caring about?",
+     "A shelter giving dogs warm beds, vet visits, and walks cares about what?",
+     "What do we call the health and good treatment of animals?"
+    ],
+    [
+     "People ask zoos to give animals big, natural spaces instead of tiny cages. What are they speaking up for?",
+     "Asking zoos to give animals big spaces instead of tiny cages is about what?",
+     "In moral debates, what is the concern for how well animals are treated called?"
+    ],
+    [
+     "Conservation saves nature and wild places. Caring that each animal is treated kindly and not hurt is called what?",
+     "Recycling saves materials. Making sure animals are not made to suffer is called what?",
+     "Not conservation, but the good treatment of each animal, is called what?"
+    ]
+   ],
+   "practice": [
+    "What do we call caring about how animals live and feel?",
+    "A farmer gives cows a dry barn and good hay. What is the farmer caring for?"
+   ],
+   "sealed": [
+    [
+     "How well a dog lives and feels is part of what idea?",
+     "Keeping animals from hurting for no reason is a goal of what?"
+    ],
+    [
+     "Which idea says animals need good food and a safe home?",
+     "What do we call the care of animals' lives and feelings?"
+    ],
+    [
+     "A shelter gives stray cats warm beds and meals. This helps what?",
+     "Rules against cruel treatment of animals protect what?"
+    ],
+    [
+     "People talk about how to keep animals from needless pain. What is the topic?",
+     "Is a horse happy and healthy? That question is about what?"
+    ],
+    [
+     "Food and a roof for a pig improve what?",
+     "What topic covers whether animals feel well and live well?"
+    ],
+    [
+     "Laws that stop cruelty to animals are about what?",
+     "Clean water and shelter for farm animals support what?"
+    ],
+    [
+     "What topic is about the lives and feelings of animals?",
+     "Groups that work to end needless animal suffering care about what?"
+    ],
+    [
+     "A hungry, cold puppy has poor what?",
+     "Which concern asks if animals are living and feeling well?"
+    ],
+    [
+     "Stopping needless suffering in zoo animals is part of what?",
+     "A vet checks that a goat eats well and has shelter. What is the vet looking after?"
+    ]
+   ]
+  },
+  {
+   "id": "privacy",
+   "term": "privacy",
+   "forms": [
+    "privacy",
+    "private"
+   ],
+   "rivals": [
+    "freedom of speech",
+    "consent",
+    "ownership"
+   ],
+   "meaning": "What means having control over who can reach your personal matters?",
+   "statements": [
+    "What means having control over who can reach your personal matters?",
+    "You want your messages kept to yourself. What do you want?",
+    "People argue about when others may see your personal details. What is the topic?"
+   ],
+   "teach": [
+    [
+     "What means having control over who can reach your personal matters?",
+     "Which word means you decide who gets into your personal business?",
+     "Name the right to control access to your personal matters."
+    ],
+    [
+     "You want your messages kept to yourself. What do you want?",
+     "Keeping your notes and texts to yourself is about what?",
+     "Name what a person wants when they keep their messages to themselves."
+    ],
+    [
+     "People argue about when others may see your personal details. What is the topic?",
+     "Which topic asks when others are allowed to look at personal details?",
+     "Name the issue of when other people may see someone's personal facts."
+    ]
+   ],
+   "lessons": [
+    [
+     "A girl writes in her diary and does not want her brother to read it. What does she want to keep?",
+     "The right to keep your own things and thoughts to yourself is called what?",
+     "What is a person's right to keep personal things away from others called?"
+    ],
+    [
+     "Mom closes the bathroom door and expects no one to walk in. What is she expecting?",
+     "Closing a door and expecting to be left alone is about what?",
+     "What do we call being free from being watched or bothered by others?"
+    ],
+    [
+     "People argue about whether apps should be allowed to read your messages. What right is this debate about?",
+     "Debating whether apps may read your messages is about what right?",
+     "In moral debates, what is the right to control your own personal information?"
+    ],
+    [
+     "Freedom of speech is the right to say what you think. The right to keep your own things to yourself is called what?",
+     "Consent is giving permission. Keeping your diary and messages to yourself is called what?",
+     "Not free speech, but the right to be left alone, is called what?"
+    ]
+   ],
+   "practice": [
+    "What do we call control over who sees your personal things?",
+    "You close the door to change clothes. What do you want?"
+   ],
+   "sealed": [
+    [
+     "A diary with a lock protects what?",
+     "What word means your personal matters stay under your control?"
+    ],
+    [
+     "Not reading a friend's texts without asking respects their what?",
+     "A website asks before sharing your address. It is guarding your what?"
+    ],
+    [
+     "Which idea lets you choose who sees your personal life?",
+     "Your mail is for you alone. What right is that?"
+    ],
+    [
+     "Should a school see students' messages? That debate is about what?",
+     "A curtain on a window gives a family some what?"
+    ],
+    [
+     "What do you keep when your secrets stay yours?",
+     "Who may look at your health records? This question is about what?"
+    ],
+    [
+     "Being left alone in your own room gives you what?",
+     "A password keeps others out of your account. What does it protect?"
+    ],
+    [
+     "What do we call keeping personal matters away from other eyes?",
+     "A phone app tracks where you go. Some say it hurts your what?"
+    ],
+    [
+     "What right is broken when someone snoops in your bag?",
+     "Which word means you decide when to share your personal details?"
+    ],
+    [
+     "Keeping messages just between two friends is about what?",
+     "What is lost when strangers can see all your personal facts?"
+    ]
+   ]
+  },
+  {
+   "id": "freedom_of_speech",
+   "term": "freedom of speech",
+   "forms": [
+    "freedom of speech",
+    "free speech",
+    "freedom of expression",
+    "free expression",
+    "right to speak"
+   ],
+   "rivals": [
+    "censorship",
+    "privacy",
+    "majority rule"
+   ],
+   "meaning": "What lets people share their ideas out loud and in writing?",
+   "statements": [
+    "What lets people share their ideas out loud and in writing?",
+    "What protects your right to say you disagree?",
+    "People argue about fair limits on what can be said. Which right is that about?"
+   ],
+   "teach": [
+    [
+     "What lets people share their ideas out loud and in writing?",
+     "Which right lets people express their ideas?",
+     "Name the right to say what you think."
+    ],
+    [
+     "What protects your right to say you disagree?",
+     "Which right lets people speak up against a plan?",
+     "Name the right that guards voicing disagreement."
+    ],
+    [
+     "People argue about fair limits on what can be said. Which right is that about?",
+     "Fair limits on expression are debated under which right?",
+     "Name the right whose fair limits people debate."
+    ]
+   ],
+   "lessons": [
+    [
+     "A student stands up at a town meeting and says she disagrees with the mayor, and no one stops her. What right is she using?",
+     "The right to say what you think, even if others disagree, is called what?",
+     "What is the right to share your opinions without being punished by the government?"
+    ],
+    [
+     "A man writes a letter to the newspaper that says a new law is bad. What right lets him do this?",
+     "Writing to the newspaper that a law is bad uses what right?",
+     "In moral debates, what is the right to express your ideas out loud or in writing?"
+    ],
+    [
+     "Kids make posters for a peaceful march about clean parks. What right lets people share their views like this?",
+     "Making posters to share views at a peaceful march uses what right?",
+     "What do we call the freedom to share opinions and ideas?"
+    ],
+    [
+     "Censorship blocks what people can say. The right to say what you think is called what?",
+     "Privacy is keeping things to yourself. The right to share your opinions openly is called what?",
+     "Not censorship, but the freedom to say your own ideas out loud, is called what?"
+    ]
+   ],
+   "practice": [
+    "What right lets you tell others your ideas?",
+    "A girl writes a letter saying she dislikes a new rule. Which right lets her?"
+   ],
+   "sealed": [
+    [
+     "Which right lets a person give a talk about their beliefs?",
+     "Saying you disagree with the mayor is protected by what?"
+    ],
+    [
+     "Should hurtful words have limits? This is a debate about what right?",
+     "What right lets newspapers print many opinions?"
+    ],
+    [
+     "A boy says the lunch rule is unfair. Which right covers him?",
+     "What right do people use when they share ideas in a crowd?"
+    ],
+    [
+     "Which right means you won't be punished for voicing a different view?",
+     "Where should lines be drawn on what people say? That debate is about which right?"
+    ],
+    [
+     "Holding a sign at a rally uses which right?",
+     "What right protects people who talk against leaders?"
+    ],
+    [
+     "Being able to put an idea into words for others is which right?",
+     "What do people use when they write a blog about their views?"
+    ],
+    [
+     "Limits on threats are argued over as part of what right?",
+     "Which right keeps a person free to say what they think?"
+    ],
+    [
+     "Talking out loud to disagree is protected by which right?",
+     "What right is it when anyone may share an idea?"
+    ],
+    [
+     "Debates over fair rules on talking are about what?",
+     "A person tells the town they think a law is wrong. Which right lets them?"
+    ]
+   ]
+  },
+  {
+   "id": "censorship",
+   "term": "censorship",
+   "forms": [
+    "censorship",
+    "censor",
+    "censoring",
+    "censored",
+    "censors"
+   ],
+   "rivals": [
+    "freedom of speech",
+    "privacy",
+    "ownership"
+   ],
+   "meaning": "What blocks or takes away ideas people could share?",
+   "statements": [
+    "What blocks or takes away ideas people could share?",
+    "A leader stops a story from being printed. What is this?",
+    "People argue over what material should be blocked. What is the topic?"
+   ],
+   "teach": [
+    [
+     "What blocks or takes away ideas people could share?",
+     "Which word names removing ideas so people can't share them?",
+     "Name the act of blocking ideas from being shared."
+    ],
+    [
+     "A leader stops a story from being printed. What is this?",
+     "Which word names an authority keeping a story out of print?",
+     "Name it when someone in charge will not let a story be printed."
+    ],
+    [
+     "People argue over what material should be blocked. What is the topic?",
+     "Which topic asks what material ought to be blocked?",
+     "Name the issue of deciding what material gets blocked."
+    ]
+   ],
+   "lessons": [
+    [
+     "A government blocks a newspaper from printing a story it does not like. What is blocking words or ideas called?",
+     "Stopping people from saying, printing, or showing certain things is called what?",
+     "What is it called when someone in power blocks books, news, or speech?"
+    ],
+    [
+     "A school takes a book off the library shelf so kids cannot read it. What is this an example of?",
+     "Taking a book off a school shelf so no one can read it is an example of what?",
+     "What do we call removing or hiding words, pictures, or ideas so people cannot see them?"
+    ],
+    [
+     "A TV station covers up bad words with a beep. What is this kind of blocking called?",
+     "Beeping out words on TV is a kind of what?",
+     "In moral debates, what is the control of what people may read, see, or hear?"
+    ],
+    [
+     "Freedom of speech lets people speak. Blocking what people can say or print is called what?",
+     "Privacy keeps your things to yourself. A ruler blocking a news story is called what?",
+     "Not free speech, but blocking speech or news, is called what?"
+    ]
+   ],
+   "practice": [
+    "What do we call blocking ideas people want to share?",
+    "A school removes a book from its library to keep kids from reading it. What is this?"
+   ],
+   "sealed": [
+    [
+     "A government deletes posts it does not like. What is that?",
+     "Which act keeps a news story from being printed?"
+    ],
+    [
+     "Should some movies be blocked? That argument is about what?",
+     "Blacking out words in a letter so no one reads them is what?"
+    ],
+    [
+     "What do we call taking ideas away so others cannot share them?",
+     "A ruler bans a song from the radio. What is this?"
+    ],
+    [
+     "Which act blocks material from reaching people?",
+     "People disagree about which books to pull from shelves. What is the topic?"
+    ],
+    [
+     "An editor is told by the king to drop a story. What is happening?",
+     "What is it when an authority stops people from seeing certain ideas?"
+    ],
+    [
+     "Cutting scenes from a show so no one sees them is what?",
+     "A website hides news its owner dislikes. What is this called?"
+    ],
+    [
+     "What word means stopping a story before it is printed?",
+     "Blocking and removing shared ideas is called what?"
+    ],
+    [
+     "Which topic asks what material should be kept from people?",
+     "What takes away ideas before people can share them?"
+    ],
+    [
+     "A town bans a newspaper from printing a report. What is that?",
+     "The opposite of letting all ideas be shared is what?"
+    ]
+   ]
+  },
+  {
+   "id": "equality",
+   "term": "equality",
+   "forms": [
+    "equality",
+    "equal",
+    "equally",
+    "sameness"
+   ],
+   "rivals": [
+    "equity",
+    "majority rule",
+    "fair trade"
+   ],
+   "meaning": "What can mean giving everyone the same amount?",
+   "statements": [
+    "What can mean giving everyone the same amount?",
+    "One vote for each person shows what idea?",
+    "Folks argue over when identical shares are fair. Which idea is that about?"
+   ],
+   "teach": [
+    [
+     "What can mean giving everyone the same amount?",
+     "Which idea gives each person the same amount?",
+     "Name the idea of the same amount for everyone."
+    ],
+    [
+     "One vote for each person shows what idea?",
+     "Each voter's vote counts the same. Which idea is this?",
+     "Name the idea behind one vote per person."
+    ],
+    [
+     "Folks argue over when identical shares are fair. Which idea is that about?",
+     "Which idea makes people ask when the same share is fair?",
+     "Name the idea people debate when they ask if identical shares are fair."
+    ]
+   ],
+   "lessons": [
+    [
+     "A teacher gives every student the same number of crayons, no matter who they are. What idea is this?",
+     "Giving everyone the same thing and the same rights is called what?",
+     "What is the idea that all people should have the same rights and be treated the same?"
+    ],
+    [
+     "Every grown-up citizen gets one vote, rich or poor. What idea does this show?",
+     "One vote for each citizen, rich or poor, shows what idea?",
+     "In moral debates, what is the idea that everyone has the same worth and rights?"
+    ],
+    [
+     "A rule says boys and girls get the same pay for the same job. What idea is this?",
+     "The same pay for the same job, for boys and girls, is about what?",
+     "What do we call treating all people the same, with the same rights?"
+    ],
+    [
+     "Equity gives each person what they need. Giving everyone exactly the same is called what?",
+     "Three kids of different heights each get exactly one box to stand on. Giving all of them the same is called what?",
+     "Not equity, but giving everyone the very same thing, is called what?"
+    ]
+   ],
+   "practice": [
+    "What do we call giving every person the same amount?",
+    "Every child gets two cookies, no more and no less. What idea is this?"
+   ],
+   "sealed": [
+    [
+     "Everyone in class gets one pencil each. Which idea is this?",
+     "Each person's vote counts once. What idea does this show?"
+    ],
+    [
+     "Is giving everyone the same thing always fair? That asks about what?",
+     "Cutting a pizza into the same size slices for all shows what?"
+    ],
+    [
+     "Which idea means no one gets more than anyone else?",
+     "Each voter has one vote, the same as the next. What is this?"
+    ],
+    [
+     "What idea is it when every worker gets the same bonus?",
+     "When are identical shares fair? That is a debate about what?"
+    ],
+    [
+     "Same amount for every person is which idea?",
+     "A teacher gives every student ten minutes to talk. What idea is this?"
+    ],
+    [
+     "Which idea makes every vote count the same?",
+     "What idea says all people should get the same share?"
+    ],
+    [
+     "Everyone gets the same size box of crayons. Name the idea.",
+     "One person, one vote is an example of what?"
+    ],
+    [
+     "People argue whether the same share fits everyone. What idea is this?",
+     "Which idea treats everyone with the very same amount?"
+    ],
+    [
+     "Every runner starts at the same line. Which idea does that show?",
+     "What word names giving identical shares to all?"
+    ]
+   ]
+  },
+  {
+   "id": "equity",
+   "term": "equity",
+   "forms": [
+    "equity",
+    "equitable",
+    "equitably"
+   ],
+   "rivals": [
+    "equality",
+    "impartiality",
+    "minority rights"
+   ],
+   "meaning": "What can mean changing help to fit each person's needs?",
+   "statements": [
+    "What can mean changing help to fit each person's needs?",
+    "Extra support removes a barrier for one person. What idea is this?",
+    "Which idea aims to give everyone a fair chance?"
+   ],
+   "teach": [
+    [
+     "What can mean changing help to fit each person's needs?",
+     "Which idea fits the help to different needs?",
+     "Name the idea of adjusting help to match what each person needs."
+    ],
+    [
+     "Extra support removes a barrier for one person. What idea is this?",
+     "Which idea gives one person extra help to get past a barrier?",
+     "Name the idea of giving extra support to clear a barrier."
+    ],
+    [
+     "Which idea aims to give everyone a fair chance?",
+     "A fair chance for all is the goal of which idea?",
+     "Name the idea whose aim is a fair chance for everyone."
+    ]
+   ],
+   "lessons": [
+    [
+     "Three kids want to see over a fence. The shortest gets two boxes, the middle gets one, and the tallest gets none. What idea is this?",
+     "Giving each person what they need so all have a fair chance is called what?",
+     "What is fairness that gives people different help based on their needs?"
+    ],
+    [
+     "A teacher gives glasses to the student who cannot see the board, so he can learn like the others. What idea is the teacher using?",
+     "Giving a student glasses so he can learn like the others is an example of what?",
+     "In moral debates, what is giving each person the support they need to have a fair chance?"
+    ],
+    [
+     "A building adds a ramp so people in wheelchairs can get in too. What idea does this show?",
+     "Adding a ramp so people in wheelchairs can get in shows what idea?",
+     "What do we call making things fair by meeting each person's needs?"
+    ],
+    [
+     "Equality gives everyone the same. Giving each person what they need is called what?",
+     "One box for each kid is the same for all. Giving more boxes to shorter kids is called what?",
+     "Not equality, but fairness by need, is called what?"
+    ]
+   ],
+   "practice": [
+    "What do we call giving help that fits each person's needs?",
+    "A short boy gets a step stool to see over the fence. What idea is this?"
+   ],
+   "sealed": [
+    [
+     "A student who cannot see well sits up front. What idea is this?",
+     "Which idea gives more help to those who need more?"
+    ],
+    [
+     "Glasses for one child so they can read the board show what?",
+     "What idea aims for everyone to have a fair chance?"
+    ],
+    [
+     "A ramp lets a wheelchair user enter a building. Which idea is that?",
+     "Help that is shaped to each person's need is called what?"
+    ],
+    [
+     "A new reader gets extra reading time. What idea does this show?",
+     "Which idea removes a barrier with extra support?"
+    ],
+    [
+     "Different help for different needs is which idea?",
+     "Everyone gets what they need to have a fair shot. Name the idea."
+    ],
+    [
+     "A tutor helps one child catch up. Which idea is this?",
+     "What idea adjusts help so all can reach the same goal?"
+    ],
+    [
+     "Which idea is about fitting support to each person?",
+     "Extra support for one person to clear a hurdle shows what?"
+    ],
+    [
+     "What idea gives each person a fair chance, even with different help?",
+     "Large print books for a child with poor eyesight show which idea?"
+    ],
+    [
+     "Which idea means help is fair because it fits the need?",
+     "Not the same amount, but what each person needs. Name the idea."
+    ]
+   ]
+  },
+  {
+   "id": "majority_rule",
+   "term": "majority rule",
+   "forms": [
+    "majority rule",
+    "majority",
+    "majority vote",
+    "rule of the majority"
+   ],
+   "rivals": [
+    "minority rights",
+    "compromise",
+    "equality"
+   ],
+   "meaning": "What lets more than half the votes decide?",
+   "statements": [
+    "What lets more than half the votes decide?",
+    "A vote settles which plan a group follows. What way of deciding is this?",
+    "A close vote can leave many unhappy. Which way of deciding does this happen under?"
+   ],
+   "teach": [
+    [
+     "What lets more than half the votes decide?",
+     "Which way of deciding goes with more than half of the votes?",
+     "Name the rule where over half the votes win."
+    ],
+    [
+     "A vote settles which plan a group follows. What way of deciding is this?",
+     "Which way of deciding lets a vote pick the group's plan?",
+     "Name the way a group picks its plan by going with over half the votes."
+    ],
+    [
+     "A close vote can leave many unhappy. Which way of deciding does this happen under?",
+     "Under which way of deciding can a close vote upset many people?",
+     "Name the way of deciding where a close win can leave lots of people unhappy."
+    ]
+   ],
+   "lessons": [
+    [
+     "A class votes on a field trip. Fifteen kids pick the zoo and ten pick the museum, so they go to the zoo. What is this way of deciding called?",
+     "When the choice with the most votes wins, what is that way of deciding called?",
+     "What is the rule that the side with more than half the votes decides?"
+    ],
+    [
+     "A family votes on dinner: three want pizza and one wants soup, so it is pizza. What idea is this?",
+     "Three votes for pizza beat one for soup. What way of deciding is this?",
+     "In a democracy, what is the idea that the larger group gets its way?"
+    ],
+    [
+     "A town votes on a new park, and the side with more votes wins. What is this called?",
+     "A town vote where the side with more votes wins is called what?",
+     "What do we call deciding by what most people want?"
+    ],
+    [
+     "Minority rights protect the smaller group. Letting the side with the most votes decide is called what?",
+     "Compromise means each side gives a little. Letting the bigger side win the vote is called what?",
+     "Not minority rights, but letting most voters decide, is called what?"
+    ]
+   ],
+   "practice": [
+    "What do we call letting more than half the votes decide?",
+    "Twelve kids vote for tag and eight vote for ball. They play tag. What rule decided?"
+   ],
+   "sealed": [
+    [
+     "Over half of the class votes for a pizza party. What rule picks it?",
+     "Which rule lets the side with more votes win?"
+    ],
+    [
+     "A club votes 6 to 5 and many members feel sad. Which rule caused this?",
+     "What rule settles a group's plan by votes?"
+    ],
+    [
+     "More than half say yes, so the plan passes. Which rule is this?",
+     "Which rule can leave the losing side unhappy after a close vote?"
+    ],
+    [
+     "A town picks a new park with more than half the votes. Name the rule.",
+     "What rule lets the bigger side of a vote decide?"
+    ],
+    [
+     "Which way of deciding uses over half of the votes?",
+     "A family votes 3 to 2 on a movie. What rule picks the film?"
+    ],
+    [
+     "What rule decides by who gets more than half?",
+     "After a close vote, almost half the people are upset. Which rule did they use?"
+    ],
+    [
+     "Which rule lets a vote settle what a team will do?",
+     "Name the rule where the larger number of votes wins."
+    ],
+    [
+     "What rule do groups follow when the side with over half wins?",
+     "A vote settles the class trip. What rule is this?"
+    ],
+    [
+     "Which rule says the side with the most votes makes the choice?",
+     "A close win can still pass a plan. Which rule allows this?"
+    ]
+   ]
+  },
+  {
+   "id": "minority_rights",
+   "term": "minority rights",
+   "forms": [
+    "minority rights",
+    "minority right",
+    "rights of the minority",
+    "minority"
+   ],
+   "rivals": [
+    "majority rule",
+    "equality",
+    "freedom of speech"
+   ],
+   "meaning": "What protects people in a smaller group?",
+   "statements": [
+    "What protects people in a smaller group?",
+    "Losing a vote does not erase your basic freedoms. Which rights make sure of this?",
+    "A smaller group still has a voice in a decision. What gives them that?"
+   ],
+   "teach": [
+    [
+     "What protects people in a smaller group?",
+     "Which rights keep people in a smaller group safe?",
+     "Name the rights that guard people in a smaller group."
+    ],
+    [
+     "Losing a vote does not erase your basic freedoms. Which rights make sure of this?",
+     "Which rights keep basic freedoms after you lose a vote?",
+     "Name the rights that keep freedoms safe for the losing side."
+    ],
+    [
+     "A smaller group still has a voice in a decision. What gives them that?",
+     "Which rights let a smaller group still be heard?",
+     "Name the rights that give a smaller group a voice in decisions."
+    ]
+   ],
+   "lessons": [
+    [
+     "Most kids vote to play soccer, but the vote cannot take away the other kids' right to join in. What idea protects the smaller group?",
+     "Rights that protect a smaller group even when most people vote the other way are called what?",
+     "What are the rights that stop the bigger group from taking away a smaller group's freedoms?"
+    ],
+    [
+     "A town where most people speak English still lets a small group keep their own language and faith. What idea is this?",
+     "Letting a small group keep their language and faith, even in a big town, protects what?",
+     "In moral debates, what is the protection of smaller groups in society called?"
+    ],
+    [
+     "Even if most people want it, a law cannot stop a small group from voting. What idea is this?",
+     "A law cannot stop a small group from voting, even if most want it. What idea is that?",
+     "What do we call the rights of groups that have fewer members?"
+    ],
+    [
+     "Majority rule lets the bigger side decide. Protecting the smaller side is called what?",
+     "Equality treats all the same. Protecting the rights of a smaller group from the bigger side is called what?",
+     "Not majority rule, but protecting the smaller group, is called what?"
+    ]
+   ],
+   "practice": [
+    "What do we call the protections for people in a smaller group?",
+    "Most kids vote against Sam's idea, but Sam can still speak. Which rights protect Sam?"
+   ],
+   "sealed": [
+    [
+     "Which rights guard the people who lose a vote?",
+     "A small group keeps its freedoms even after losing. What protects them?"
+    ],
+    [
+     "What rights let a smaller group still speak up?",
+     "The bigger side cannot take away the smaller side's freedoms. What protects them?"
+    ],
+    [
+     "Which rights protect people who are fewer in number?",
+     "The losing side still keeps basic freedoms. Name these rights."
+    ],
+    [
+     "What rights make sure a smaller group is heard?",
+     "A few students who voted no still get a say. Which rights give them that?"
+    ],
+    [
+     "What rights shield people who belong to a smaller group?",
+     "Which rights keep a vote from erasing basic freedoms?"
+    ],
+    [
+     "A small town group keeps a voice in the city plan. What rights are these?",
+     "Which rights balance the power of the bigger group?"
+    ],
+    [
+     "Even after a vote, a smaller group keeps its freedoms. Why? Name the rights.",
+     "What protects the few from the many?"
+    ],
+    [
+     "Which rights let fewer people still have a say?",
+     "People in a smaller group are protected by what rights?"
+    ],
+    [
+     "What rights stop the winners of a vote from erasing others' freedoms?",
+     "A smaller group still has a voice. Which rights give it?"
+    ]
+   ]
+  },
+  {
+   "id": "fair_trade",
+   "term": "fair trade",
+   "forms": [
+    "fair trade",
+    "fairtrade",
+    "fair traded"
+   ],
+   "rivals": [
+    "recycling",
+    "ownership",
+    "conservation"
+   ],
+   "meaning": "What aims for better pay and conditions for producers?",
+   "statements": [
+    "What aims for better pay and conditions for producers?",
+    "Shoppers look for labels showing these pay standards. Which standards?",
+    "Farmers work together to get a better deal. What idea helps them?"
+   ],
+   "teach": [
+    [
+     "What aims for better pay and conditions for producers?",
+     "Which idea tries to get makers better pay and work conditions?",
+     "Name the idea of better pay and conditions for producers."
+    ],
+    [
+     "Shoppers look for labels showing these pay standards. Which standards?",
+     "Which labels do shoppers look for to buy from well-paid producers?",
+     "Name the kind of label shoppers seek for better pay for producers."
+    ],
+    [
+     "Farmers work together to get a better deal. What idea helps them?",
+     "Which idea has farmers join up to seek a better deal?",
+     "Name the idea where farmers team up for a better deal."
+    ]
+   ],
+   "lessons": [
+    [
+     "A chocolate bar has a label that says the cocoa farmers were paid well and worked safely. What is this kind of buying and selling called?",
+     "Buying goods where farmers and workers are paid well and treated right is called what?",
+     "What is a way of trading that makes sure growers get good pay and safe work?"
+    ],
+    [
+     "A shop sells coffee and promises the farmers got a good price for their beans. What kind of coffee is it?",
+     "Coffee where farmers got a good price for their beans is what kind of coffee?",
+     "In moral debates, what is trade that pays producers a decent price called?"
+    ],
+    [
+     "Mom picks bananas with a label showing the workers got good pay. What kind of bananas are these?",
+     "Bananas labeled to show the workers got good pay are what kind?",
+     "What do we call products made by workers who are paid well and treated right?"
+    ],
+    [
+     "Recycling saves materials. Paying farmers well for what they grow is called what?",
+     "Ownership is having things. Buying goods where growers get good pay is called what?",
+     "Not recycling, but trade that treats growers right, is called what?"
+    ]
+   ],
+   "practice": [
+    "What do we call trade that aims for better pay for producers?",
+    "A coffee bag has a label saying the growers were paid well. What kind of label is it?"
+   ],
+   "sealed": [
+    [
+     "Which idea helps cocoa farmers earn better pay?",
+     "A chocolate bar label says workers got good pay. Name the label."
+    ],
+    [
+     "What idea has farmers team up to get better prices?",
+     "Which kind of trade seeks good working conditions for producers?"
+    ],
+    [
+     "Shoppers pick bananas with a label for better farmer pay. What label is it?",
+     "What idea tries to give growers a better deal?"
+    ],
+    [
+     "Which trade standard aims for better pay and safe work?",
+     "Tea farmers work together for a better price. What idea is this?"
+    ],
+    [
+     "What label tells shoppers producers were treated well?",
+     "Better pay for the people who grow our food is a goal of what?"
+    ],
+    [
+     "Which idea links shoppers' choices to farmers' pay?",
+     "Farmers join a group to sell their crops for more. What idea is this?"
+    ],
+    [
+     "What kind of trade cares about producers' pay?",
+     "A shop sells only goods made with better pay for makers. What kind of trade is that?"
+    ],
+    [
+     "Which idea looks for better conditions for producers?",
+     "Labels for better pay standards are part of what?"
+    ],
+    [
+     "Name the trade idea that seeks a better deal for farmers.",
+     "What kind of trade do buyers support when they look for its label?"
+    ]
+   ]
+  },
+  {
+   "id": "conservation",
+   "term": "conservation",
+   "forms": [
+    "conservation",
+    "conserve",
+    "conserving",
+    "conserved",
+    "conserves"
+   ],
+   "rivals": [
+    "recycling",
+    "animal welfare",
+    "fair trade"
+   ],
+   "meaning": "What protects nature and saves resources?",
+   "statements": [
+    "What protects nature and saves resources?",
+    "People protect habitats for future generations. What is this called?",
+    "Careful use helps water supplies last. What idea is this?"
+   ],
+   "teach": [
+    [
+     "What protects nature and saves resources?",
+     "Which idea saves resources and takes care of nature?",
+     "Name the work of protecting nature and saving resources."
+    ],
+    [
+     "People protect habitats for future generations. What is this called?",
+     "Which idea keeps habitats safe for people in the future?",
+     "Name the idea of saving habitats for later generations."
+    ],
+    [
+     "Careful use helps water supplies last. What idea is this?",
+     "Which idea uses water carefully so it lasts?",
+     "Name the idea of making water supplies last through careful use."
+    ]
+   ],
+   "lessons": [
+    [
+     "A town protects a forest so the trees and animals there stay safe. What is protecting nature called?",
+     "Saving forests, water, and wild animals for the future is called what?",
+     "What is the careful protection of nature and natural resources called?"
+    ],
+    [
+     "A family turns off the tap while brushing teeth to save water. What are they practicing?",
+     "Turning off the tap to save water is an example of what?",
+     "What do we call using less of Earth's resources so they last longer?"
+    ],
+    [
+     "Rangers keep a park safe so bears and birds have a home. What is this work called?",
+     "Keeping a park safe so animals have a home is called what?",
+     "In moral debates, what is the protection of wild places and wildlife called?"
+    ],
+    [
+     "Recycling makes old things into new ones. Protecting forests and wild animals is called what?",
+     "Animal welfare cares about how each animal is treated. Saving whole forests and species is called what?",
+     "Not recycling, but protecting nature and its resources, is called what?"
+    ]
+   ],
+   "practice": [
+    "What do we call protecting nature and saving resources?",
+    "A family takes short showers to save water. What are they practicing?"
+   ],
+   "sealed": [
+    [
+     "Turning off the tap while brushing teeth is an example of what?",
+     "Which idea keeps forests safe for our grandchildren?"
+    ],
+    [
+     "Saving resources and caring for nature is called what?",
+     "What is it when a park protects a wetland for future kids?"
+    ],
+    [
+     "Using less water so the lake does not dry up is what?",
+     "Which idea protects animals' homes for later years?"
+    ],
+    [
+     "What do we call careful use of nature's resources?",
+     "A town limits watering lawns to save water. What is this?"
+    ],
+    [
+     "Which idea protects nature so it lasts?",
+     "Keeping a habitat safe for future generations is called what?"
+    ],
+    [
+     "What idea helps water supplies last longer?",
+     "Planting trees and protecting land are part of what?"
+    ],
+    [
+     "Which idea means not wasting nature's resources?",
+     "Setting land aside so wild animals keep their home is what?"
+    ],
+    [
+     "What do people practice when they save resources for the future?",
+     "Fixing a leaky pipe to save water is an act of what?"
+    ],
+    [
+     "Which idea protects nature for people not yet born?",
+     "Name the care of nature and resources so they last."
+    ]
+   ]
+  },
+  {
+   "id": "recycling",
+   "term": "recycling",
+   "forms": [
+    "recycling",
+    "recycle",
+    "recycled",
+    "recycles"
+   ],
+   "rivals": [
+    "conservation",
+    "fair trade",
+    "ownership"
+   ],
+   "meaning": "What turns used materials into material for new goods?",
+   "statements": [
+    "What turns used materials into material for new goods?",
+    "Old cans are melted to make new cans. What is this?",
+    "Old paper is processed into fresh sheets. What is this?"
+   ],
+   "teach": [
+    [
+     "What turns used materials into material for new goods?",
+     "Which process makes old materials into stuff for new things?",
+     "Name the process of turning used materials into new goods."
+    ],
+    [
+     "Old cans are melted to make new cans. What is this?",
+     "Which process melts old cans into new ones?",
+     "Name the process when old cans become new cans by melting."
+    ],
+    [
+     "Old paper is processed into fresh sheets. What is this?",
+     "Which process turns used paper into new sheets?",
+     "Name the process that makes fresh sheets from old paper."
+    ]
+   ],
+   "lessons": [
+    [
+     "A boy puts empty cans and bottles in a blue bin so they can be made into new things. What is this called?",
+     "Turning used things like cans, paper, and bottles into new things is called what?",
+     "What is the process of making used materials into new products?"
+    ],
+    [
+     "Old newspapers are collected and made into new paper. What is this process called?",
+     "Collecting old newspapers to make new paper is called what?",
+     "What do we call sending used items to be made into something new?"
+    ],
+    [
+     "At school, kids sort plastic, glass, and paper into different bins so they can be used again. What are they doing?",
+     "Sorting plastic, glass, and paper so they can be made into new things is called what?",
+     "In moral debates, what is reusing materials to cut down on waste called?"
+    ],
+    [
+     "Conservation protects nature. Making old bottles into new things is called what?",
+     "Throwing things in the trash wastes them. Sending them to be made into new things is called what?",
+     "Not conservation, but making used things into new things, is called what?"
+    ]
+   ],
+   "practice": [
+    "What do we call making used things into material for new goods?",
+    "Old plastic bottles get turned into a new park bench. What is this?"
+   ],
+   "sealed": [
+    [
+     "Putting cans in the blue bin so they can be made new is what?",
+     "Which process gives used glass a new life as new jars?"
+    ],
+    [
+     "Melting old soda cans into new ones is called what?",
+     "What turns old newspapers into fresh paper?"
+    ],
+    [
+     "Which process makes new goods from used materials?",
+     "A factory melts old metal cans to make new ones. What is it doing?"
+    ],
+    [
+     "Old paper becomes clean new sheets. What process is this?",
+     "What do we call using old materials to make new products?"
+    ],
+    [
+     "Which process saves used cans from the trash by remaking them?",
+     "Turning a cereal box into new cardboard is what?"
+    ],
+    [
+     "What process uses waste to make material for new goods?",
+     "Old cans melt down and come back as new cans. Name the process."
+    ],
+    [
+     "Which process gives paper a second use as fresh sheets?",
+     "Sorting bottles so they can become new bottles is part of what?"
+    ],
+    [
+     "What is it called when used materials become new goods?",
+     "Which process turns old paper into new paper?"
+    ],
+    [
+     "Melting cans to make fresh cans is an example of what?",
+     "What keeps used material out of the dump by making it new?"
+    ]
+   ]
+  },
+  {
+   "id": "ownership",
+   "term": "ownership",
+   "forms": [
+    "ownership",
+    "owning",
+    "property",
+    "property rights"
+   ],
+   "rivals": [
+    "privacy",
+    "consent",
+    "fair trade"
+   ],
+   "meaning": "What means something belongs to a person or group?",
+   "statements": [
+    "What means something belongs to a person or group?",
+    "The person a bike belongs to can decide how it is used. What idea gives them that say?",
+    "Two people disagree over whose claim to a dog is rightful. What is the argument about?"
+   ],
+   "teach": [
+    [
+     "What means something belongs to a person or group?",
+     "Which word tells that a thing belongs to someone?",
+     "Name the idea that an item belongs to a person or a group."
+    ],
+    [
+     "The person a bike belongs to can decide how it is used. What idea gives them that say?",
+     "Which idea lets the one a thing belongs to choose how it is used?",
+     "Name the idea that lets someone decide how their item is used."
+    ],
+    [
+     "Two people disagree over whose claim to a dog is rightful. What is the argument about?",
+     "Which idea is in question when people fight over who a thing truly belongs to?",
+     "Name the idea people argue about when they ask who has the rightful claim."
+    ]
+   ],
+   "lessons": [
+    [
+     "A boy saved up and bought a bike, so it belongs to him. What is the right to have and control something called?",
+     "When something belongs to you and you decide how it is used, what is that called?",
+     "What is the legal right to have and control a thing?"
+    ],
+    [
+     "A family buys a house, and the papers say it is theirs. What do they have over the house?",
+     "Papers showing a house belongs to a family show their what?",
+     "In moral debates, what is the right to possess something called?"
+    ],
+    [
+     "A girl writes her name inside her book to show it is hers. What is she showing?",
+     "Writing your name in a book to show it is yours shows what?",
+     "What do we call the state of something belonging to someone?"
+    ],
+    [
+     "Privacy is keeping things to yourself. Having a thing belong to you is called what?",
+     "Borrowing means using something for a while. Having it belong to you is called what?",
+     "Not borrowing, but having something belong to you, is called what?"
+    ]
+   ],
+   "practice": [
+    "What do we call it when something belongs to someone?",
+    "Mia bought a ball, so it belongs to her. What idea is this?"
+   ],
+   "sealed": [
+    [
+     "The bike belongs to Leo. What does Leo have?",
+     "Who gets to decide how a toy is used? The person with what?"
+    ],
+    [
+     "Two kids say the same book is theirs. What are they arguing over?",
+     "A house belongs to a family. What do they have of it?"
+    ],
+    [
+     "Which idea lets the one who has a thing decide its use?",
+     "Whose land is it? That question is about what?"
+    ],
+    [
+     "What do we call belonging to a person?",
+     "A club's clubhouse belongs to the whole club. What idea is this?"
+    ],
+    [
+     "Which idea says you choose how your own coat is used?",
+     "Neighbors fight over who the tree really belongs to. What idea is in dispute?"
+    ],
+    [
+     "What gives a person the right to decide about their phone?",
+     "A receipt can prove what?"
+    ],
+    [
+     "Which idea means an item is yours?",
+     "A farm belongs to a group of farmers. What do they share?"
+    ],
+    [
+     "Who has the rightful claim to a lost wallet? This is about what?",
+     "What idea lets you decide whether to lend your bike?"
+    ],
+    [
+     "Something that belongs to you shows what idea?",
+     "What idea is in question when two people claim one car?"
+    ]
+   ]
+  },
+  {
+   "id": "consent",
+   "term": "consent",
+   "forms": [
+    "consent",
+    "consents",
+    "consenting",
+    "consented",
+    "permission"
+   ],
+   "rivals": [
+    "compromise",
+    "privacy",
+    "ownership"
+   ],
+   "meaning": "What is freely saying yes to something?",
+   "statements": [
+    "What is freely saying yes to something?",
+    "A person can say no to a request. What idea includes this?",
+    "An earlier yes can be taken back. What idea allows this?"
+   ],
+   "teach": [
+    [
+     "What is freely saying yes to something?",
+     "Which word means saying yes freely?",
+     "Name a yes that is given freely."
+    ],
+    [
+     "A person can say no to a request. What idea includes this?",
+     "Which idea means you are allowed to refuse a request?",
+     "Name the idea that lets someone turn down a request."
+    ],
+    [
+     "An earlier yes can be taken back. What idea allows this?",
+     "Which idea lets a person take back a yes they gave before?",
+     "Name the idea that lets a yes be withdrawn later."
+    ]
+   ],
+   "lessons": [
+    [
+     "Before Sam borrows Mia's markers, he asks, and Mia says yes. What is Mia's yes called?",
+     "Saying yes and agreeing to let something happen is called what?",
+     "What is agreement or a yes given freely to let something happen?"
+    ],
+    [
+     "A doctor asks a mom if she agrees to let her child have a shot, and she says yes. What did she give?",
+     "A mom saying yes to her child's shot gives what?",
+     "In moral debates, what is a person's free agreement called?"
+    ],
+    [
+     "Before a game of tag, a kid asks his friend, \"Can I give you a hug?\" and waits for a yes. What is he asking for?",
+     "Asking \"Can I give you a hug?\" and waiting for a yes is asking for what?",
+     "What do we call a clear yes from someone before you do something that affects them?"
+    ],
+    [
+     "Privacy is keeping things to yourself. Giving a clear yes is called what?",
+     "Ownership means something is yours. Saying yes to let someone use it is called what?",
+     "Not privacy, but a free yes to something, is called what?"
+    ]
+   ],
+   "practice": [
+    "What do we call freely agreeing to something?",
+    "Before a hug, Ava asks and Ben says yes. What did Ben give?"
+   ],
+   "sealed": [
+    [
+     "Asking a friend before borrowing their pencil seeks their what?",
+     "A yes given without pressure is called what?"
+    ],
+    [
+     "You said yes to a game but changed your mind. What can you take back?",
+     "Which idea means no one can force you to say yes?"
+    ],
+    [
+     "A doctor asks before giving a shot. The doctor wants your what?",
+     "What is it called when you freely agree?"
+    ],
+    [
+     "Saying no to a dare is part of which idea?",
+     "Which idea lets you stop, even after you said yes?"
+    ],
+    [
+     "Parents sign a form for a field trip. What are they giving?",
+     "What do we call a free and willing yes?"
+    ],
+    [
+     "A person refuses a request and that is okay. Which idea is this?",
+     "What can be withdrawn after it is given?"
+    ],
+    [
+     "Which idea needs a yes with no pushing?",
+     "A girl first agrees, then says stop. Which idea respects her stop?"
+    ],
+    [
+     "What is a yes that is truly chosen?",
+     "You may refuse a request. That right is part of what?"
+    ],
+    [
+     "What must you get before using someone's things?",
+     "Which idea means a yes can later change to a no?"
+    ]
+   ]
+  },
+  {
+   "id": "compromise",
+   "term": "compromise",
+   "forms": [
+    "compromise",
+    "compromises",
+    "compromising",
+    "compromised",
+    "middle ground",
+    "meet halfway",
+    "meeting halfway"
+   ],
+   "rivals": [
+    "consent",
+    "majority rule",
+    "conflict of interest"
+   ],
+   "meaning": "What settles a fight by having each side give up something?",
+   "statements": [
+    "What settles a fight by having each side give up something?",
+    "Each side gets part of what it wanted. What kind of deal is this?",
+    "The agreement lands between two starting plans. What is it?"
+   ],
+   "teach": [
+    [
+     "What settles a fight by having each side give up something?",
+     "Which way of ending a dispute asks each side to give a little?",
+     "Name the deal where both sides give up something."
+    ],
+    [
+     "Each side gets part of what it wanted. What kind of deal is this?",
+     "Which kind of agreement gives each side some of what it wanted?",
+     "Name the deal where both sides get part of their wish."
+    ],
+    [
+     "The agreement lands between two starting plans. What is it?",
+     "Which kind of deal falls between the two first plans?",
+     "Name the agreement that ends up between two starting plans."
+    ]
+   ],
+   "lessons": [
+    [
+     "Two kids both want the swing. They agree that each gets five minutes. What is it when each side gives a little to agree?",
+     "When each side gives up a little to reach a deal, what is that called?",
+     "What is a settlement of a fight where each side gives up something?"
+    ],
+    [
+     "Dad wants to watch a movie and his son wants to play a game. They play for half an hour and then watch. What did they reach?",
+     "Splitting the time so both get some of what they want is called what?",
+     "In moral debates, what is an agreement where both sides give a little?"
+    ],
+    [
+     "One friend wants pizza and one wants tacos, so they pick a place with both. What did they make?",
+     "Picking a place with both pizza and tacos so both friends are happy is called what?",
+     "What do we call finding a deal that both sides can live with?"
+    ],
+    [
+     "Majority rule lets the bigger side win. When both sides give a little, what is it called?",
+     "Conflict is a fight. When each side gives up something to end it, what is that called?",
+     "Not majority rule, but each side giving a little, is called what?"
+    ]
+   ],
+   "practice": [
+    "What do we call ending a dispute by each side giving a little?",
+    "One kid wants to play for an hour, the other wants none. They play half an hour. What is this?"
+   ],
+   "sealed": [
+    [
+     "Two friends split the time on the swing. What did they reach?",
+     "Each side gives up a little to end a fight. What is this?"
+    ],
+    [
+     "Mom wants bed at 8 and you want 9. You agree on 8:30. What is that?",
+     "Which kind of deal gives both sides part of what they want?"
+    ],
+    [
+     "What settles a dispute with give and take?",
+     "A deal that falls in the middle of two plans is called what?"
+    ],
+    [
+     "One wants pizza and one wants tacos, so they get half of each. What is this?",
+     "What do two sides reach when each lets go of something?"
+    ],
+    [
+     "Which kind of agreement ends between where both sides started?",
+     "Both teams get some of their plan. What did they make?"
+    ],
+    [
+     "What is it when no side gets all it wanted, but each gets some?",
+     "Two towns argue over a road and settle on a path in between. What is this?"
+    ],
+    [
+     "Which way of settling a fight has everyone give a bit?",
+     "What deal gives each side a part of its wish?"
+    ],
+    [
+     "Splitting the difference on a price is an example of what?",
+     "What agreement sits between two first ideas?"
+    ],
+    [
+     "Each side giving up something to agree is called what?",
+     "Sharing the last cookie half and half is a small what?"
+    ]
+   ]
+  },
+  {
+   "id": "impartiality",
+   "term": "impartiality",
+   "forms": [
+    "impartiality",
+    "impartial",
+    "impartially",
+    "unbiased",
+    "neutrality",
+    "neutral"
+   ],
+   "rivals": [
+    "conflict of interest",
+    "equity",
+    "compromise"
+   ],
+   "meaning": "What means judging without favoring a side?",
+   "statements": [
+    "What means judging without favoring a side?",
+    "A judge uses the same standards for friends and strangers. What quality is that?",
+    "A decision is based on facts, not personal ties. What quality is this?"
+   ],
+   "teach": [
+    [
+     "What means judging without favoring a side?",
+     "Which word means deciding without picking favorites?",
+     "Name the quality of judging without taking a side."
+    ],
+    [
+     "A judge uses the same standards for friends and strangers. What quality is that?",
+     "Which quality makes a judge treat friends and strangers the same way?",
+     "Name the quality of using one set of rules for friends and strangers."
+    ],
+    [
+     "A decision is based on facts, not personal ties. What quality is this?",
+     "Which quality makes a decision rest on facts instead of who you know?",
+     "Name the quality of deciding by facts rather than friendships."
+    ]
+   ],
+   "lessons": [
+    [
+     "A referee makes the same calls for both teams and does not favor either side. What quality is this?",
+     "Not taking sides and treating each side the same way is called what?",
+     "What is the quality of not favoring one side over another?"
+    ],
+    [
+     "A teacher grades all tests the same way, even her own niece's test. What is she showing?",
+     "Grading all tests the same, even a family member's, shows what?",
+     "In moral debates, what is fair judging without favorites called?"
+    ],
+    [
+     "A judge listens to both sides equally and does not decide before hearing them. What quality does the judge show?",
+     "A judge who hears both sides and has no favorite shows what quality?",
+     "What do we call deciding fairly with no favorite side?"
+    ],
+    [
+     "A conflict of interest means you might favor one side. Not favoring any side is called what?",
+     "Prejudice judges before knowing. Treating all sides the same, with no favorite, is called what?",
+     "Not a conflict of interest, but having no favorite side, is called what?"
+    ]
+   ],
+   "practice": [
+    "What do we call judging without favoring either side?",
+    "A referee calls fouls the same for both teams. What quality is this?"
+   ],
+   "sealed": [
+    [
+     "A coach picks players by skill, not friendship. What quality does the coach show?",
+     "Which quality means not taking sides?"
+    ],
+    [
+     "A teacher grades their own child's test like everyone else's. What is this?",
+     "What quality makes a judge use the same rules for all?"
+    ],
+    [
+     "Deciding by facts and not by family ties shows what?",
+     "Which quality keeps a referee from favoring one team?"
+    ],
+    [
+     "What is it called to judge fairly without a favorite?",
+     "A judge treats a stranger just like a friend. What quality is that?"
+    ],
+    [
+     "Which quality looks at facts, not friendships?",
+     "A contest judge does not care whose drawing it is. What quality is this?"
+    ],
+    [
+     "What quality means one standard for everyone?",
+     "Which quality is missing if a judge helps a pal win?"
+    ],
+    [
+     "Making a choice based only on facts shows what?",
+     "What quality do we want in someone who settles an argument?"
+    ],
+    [
+     "Treating both sides the same is which quality?",
+     "A fair umpire shows what quality?"
+    ],
+    [
+     "Which quality ignores personal ties when deciding?",
+     "What quality keeps favorites out of a decision?"
+    ]
+   ]
+  },
+  {
+   "id": "conflict_of_interest",
+   "term": "conflict of interest",
+   "forms": [
+    "conflict of interest",
+    "conflicts of interest"
+   ],
+   "rivals": [
+    "impartiality",
+    "compromise",
+    "consent"
+   ],
+   "meaning": "A personal benefit could sway someone's duty. What is that called?",
+   "statements": [
+    "A personal benefit could sway someone's duty. What is that called?",
+    "A judge has a relative in the contest. What problem is this?",
+    "The risk is there even if the person acts fairly. What risk is this?"
+   ],
+   "teach": [
+    [
+     "A personal benefit could sway someone's duty. What is that called?",
+     "Which problem comes up when a person's gain could pull on their duty?",
+     "Name the problem when personal benefit might sway a duty."
+    ],
+    [
+     "A judge has a relative in the contest. What problem is this?",
+     "Which problem exists if a judge's cousin is a contestant?",
+     "Name the problem when a judge has family in a contest."
+    ],
+    [
+     "The risk is there even if the person acts fairly. What risk is this?",
+     "Which problem can exist even when someone acts fairly?",
+     "Name the problem that is there even if a person stays fair."
+    ]
+   ],
+   "lessons": [
+    [
+     "A referee is asked to judge a game where his own son plays. He might favor his son. What is this problem called?",
+     "When a person's own gain might stop them from deciding fairly, what is that called?",
+     "What is it called when personal interests could unfairly affect someone's duty?"
+    ],
+    [
+     "A judge at a baking contest is also the aunt of one baker. What problem does this create?",
+     "A contest judge who is the aunt of one baker has what problem?",
+     "In moral debates, what is a clash between a person's private gain and their job?"
+    ],
+    [
+     "A town leader votes to give a big job to his own company. What is the problem here?",
+     "A leader voting to give a job to his own company is an example of what?",
+     "What do we call a situation where someone could benefit from a choice they are supposed to make fairly?"
+    ],
+    [
+     "Impartiality means having no favorite. A situation where you might favor someone because of your own gain is called what?",
+     "Being neutral is good. A teacher grading her own child's test faces what problem?",
+     "Not impartiality, but a personal tie that could make you unfair, is called what?"
+    ]
+   ],
+   "practice": [
+    "What do we call it when personal gain could sway a duty?",
+    "A spelling bee judge's son is in the bee. What problem is this?"
+   ],
+   "sealed": [
+    [
+     "A mayor picks a company owned by a friend. What problem might this be?",
+     "Which problem happens when a duty and a personal gain clash?"
+    ],
+    [
+     "A referee's brother plays on one team. What is the problem?",
+     "Even a fair person can have this problem. What is it?"
+    ],
+    [
+     "A teacher grades a nephew's project. What problem could come up?",
+     "What is it when personal benefit could pull someone away from their duty?"
+    ],
+    [
+     "A judge's sister enters the pie contest. Name the problem.",
+     "Which problem means a person might gain from their own choice?"
+    ],
+    [
+     "A buyer gets gifts from a seller. What problem could this cause?",
+     "What problem can be there even if nothing unfair happens?"
+    ],
+    [
+     "Why might a judge step aside when a relative competes? To avoid what?",
+     "What do we call a duty that could be swayed by personal gain?"
+    ],
+    [
+     "A coach picks their own child as captain. What problem might this be?",
+     "Which problem should people tell others about, even if they act fairly?"
+    ],
+    [
+     "A vote helps the voter's own business. What problem is that?",
+     "What problem comes from personal ties to a contest?"
+    ],
+    [
+     "Name the clash between personal gain and duty.",
+     "The risk of being swayed, even when acting fairly, is called what?"
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1604 @@
+{
+ "title": "MMLU 23: College Physics",
+ "level": "second grade",
+ "concepts": [
+  {
+   "id": "speed",
+   "term": "speed",
+   "forms": [
+    "speed",
+    "speeds"
+   ],
+   "rivals": [
+    "velocity",
+    "acceleration",
+    "momentum"
+   ],
+   "meaning": "It is how fast a thing moves. What is it?",
+   "statements": [
+    "It is how fast a thing moves. What is it?",
+    "It can be measured in miles per hour. What is it?",
+    "For steady motion it equals distance over time. What is it?"
+   ],
+   "teach": [
+    [
+     "It is how fast a thing moves. What is it?",
+     "Which word means how fast a thing moves?",
+     "Name how fast a thing moves."
+    ],
+    [
+     "It can be measured in miles per hour. What is it?",
+     "Which measure can be measured in miles per hour?",
+     "Name what can be measured in miles per hour."
+    ],
+    [
+     "For steady motion it equals distance over time. What is it?",
+     "What equals distance over time for steady motion?",
+     "Name what equals distance over time for steady motion."
+    ]
+   ],
+   "lessons": [
+    [
+     "A kid rides a bike 10 miles in 1 hour. How fast the kid goes, 10 miles per hour, is called what?",
+     "Distance traveled divided by the time it took is called what?",
+     "What is how fast something moves, with no direction given, called?"
+    ],
+    [
+     "A car's dashboard shows 30 miles per hour. What does that number show?",
+     "The number on a car's dial that says how fast it goes is called what?",
+     "What do we call the rate of moving a distance over time?"
+    ],
+    [
+     "A snail moves 1 inch a minute and a cheetah runs 60 miles an hour. What are we comparing?",
+     "How quickly something covers ground is called what?",
+     "What is distance per unit of time called?"
+    ],
+    [
+     "Velocity is how fast plus which direction. How fast with no direction is called what?",
+     "\"50 miles per hour north\" is a velocity. \"50 miles per hour\" alone is called what?",
+     "Acceleration is a change in how fast. How fast something is going right now is called what?"
+    ]
+   ],
+   "practice": [
+    "What tells how fast a thing moves?",
+    "Miles per hour is a unit for what?"
+   ],
+   "sealed": [
+    [
+     "What do we call how fast something moves?",
+     "For steady motion, distance divided by time gives what?"
+    ],
+    [
+     "Which measure can be given in miles per hour?",
+     "Distance over time equals what, when motion is steady?"
+    ],
+    [
+     "How quickly does a bike travel? Name that measure.",
+     "A car's dial shows miles per hour. What does it show?"
+    ],
+    [
+     "What is found by dividing distance by time for steady motion?",
+     "Which word means how fast an object goes?"
+    ],
+    [
+     "Miles per hour can measure what?",
+     "You go a steady distance in some time. Divide them. What do you get?"
+    ],
+    [
+     "Name the measure of how fast something travels.",
+     "Name what equals distance over time for an object moving steadily."
+    ],
+    [
+     "A runner goes ten miles in two hours at a steady pace. Five miles per hour is the runner's what?",
+     "What word tells how quick a moving thing is?"
+    ],
+    [
+     "Which measure equals distance divided by time when motion stays steady?",
+     "Sixty miles per hour describes a car's what?"
+    ],
+    [
+     "How fast an object travels is called what?",
+     "What measure might a road sign show in miles per hour?"
+    ]
+   ]
+  },
+  {
+   "id": "velocity",
+   "term": "velocity",
+   "forms": [
+    "velocity",
+    "velocities"
+   ],
+   "rivals": [
+    "speed",
+    "acceleration",
+    "momentum"
+   ],
+   "meaning": "It is speed with a direction. What is it?",
+   "statements": [
+    "It is speed with a direction. What is it?",
+    "It changes when you turn, even at the same speed. What is it?",
+    "It can be given as five meters per second east. What is it?"
+   ],
+   "teach": [
+    [
+     "It is speed with a direction. What is it?",
+     "Which word means speed with a direction?",
+     "Name speed with a direction."
+    ],
+    [
+     "It changes when you turn, even at the same speed. What is it?",
+     "What changes when you turn even at the same speed?",
+     "Name what changes when you turn, even at the same speed."
+    ],
+    [
+     "It can be given as five meters per second east. What is it?",
+     "Which measure can be given as five meters per second east?",
+     "Name the measure that can be given as five meters per second east."
+    ]
+   ],
+   "lessons": [
+    [
+     "A plane flies 500 miles per hour toward the east. How fast plus which way is called what?",
+     "Speed with a direction, like 20 miles per hour north, is called what?",
+     "What is speed in a given direction called?"
+    ],
+    [
+     "A kid runs 5 meters per second to the left. What do we call that speed and direction together?",
+     "\"5 meters per second to the left\" tells both how fast and which way. What is it called?",
+     "What do we call the rate of change of position, with direction?"
+    ],
+    [
+     "Two cars both go 40 miles per hour, but one goes north and one goes south. What is different about them?",
+     "Same speed, opposite directions means a different what?",
+     "What is the quantity that includes both speed and direction called?"
+    ],
+    [
+     "Speed is how fast with no direction. How fast with a direction is called what?",
+     "Acceleration is how fast this changes. What is speed with direction called?",
+     "Momentum is mass times this. What is speed in a direction called?"
+    ]
+   ],
+   "practice": [
+    "What is speed with a direction called?",
+    "Five meters per second east is an example of what?"
+   ],
+   "sealed": [
+    [
+     "Speed plus a direction makes what?",
+     "You turn a corner at the same speed. What changes?"
+    ],
+    [
+     "Which measure could be ten meters per second north?",
+     "What do we call speed that includes a direction?"
+    ],
+    [
+     "A car keeps the same speed but turns. Which measure changes?",
+     "Name the measure that gives both speed and direction."
+    ],
+    [
+     "What is five meters per second east?",
+     "What tells how fast and which way something moves?"
+    ],
+    [
+     "Even at the same speed, turning changes your what?",
+     "Three meters per second west describes which measure?"
+    ],
+    [
+     "Name speed that has a direction attached.",
+     "Which measure changes when a runner turns but keeps the same speed?"
+    ],
+    [
+     "Which measure is speed together with a direction?",
+     "A boat moves at four meters per second south. What does that describe?"
+    ],
+    [
+     "What changes when a bike turns left at a steady speed?",
+     "How fast and in which direction: what is that measure called?"
+    ],
+    [
+     "Name a measure like five meters per second east.",
+     "Which measure tells speed and also the way an object is heading?"
+    ]
+   ]
+  },
+  {
+   "id": "acceleration",
+   "term": "acceleration",
+   "forms": [
+    "acceleration",
+    "accelerate",
+    "accelerating",
+    "accelerated"
+   ],
+   "rivals": [
+    "velocity",
+    "speed",
+    "momentum"
+   ],
+   "meaning": "It is the rate at which velocity changes. What is it?",
+   "statements": [
+    "It is the rate at which velocity changes. What is it?",
+    "It can mean speeding up or slowing down in a straight line. What is it?",
+    "It can point inward on a circular path. What is it?"
+   ],
+   "teach": [
+    [
+     "It is the rate at which velocity changes. What is it?",
+     "Which word means the rate at which velocity changes?",
+     "Name the rate at which velocity changes."
+    ],
+    [
+     "It can mean speeding up or slowing down in a straight line. What is it?",
+     "What can mean speeding up or slowing down in a straight line?",
+     "Name what can mean speeding up or slowing down in a straight line."
+    ],
+    [
+     "It can point inward on a circular path. What is it?",
+     "What can point inward on a circular path?",
+     "Name what can point inward on a circular path."
+    ]
+   ],
+   "lessons": [
+    [
+     "A car at a green light goes from stopped to 30 miles per hour in a few seconds. What is that speeding up called?",
+     "A change in velocity over time is called what?",
+     "What is the rate at which velocity changes called?"
+    ],
+    [
+     "A kid on a sled goes faster and faster down a hill. What is happening to the sled?",
+     "Getting faster each second is called what?",
+     "What do we call speeding up, slowing down, or changing direction?"
+    ],
+    [
+     "A roller coaster drops and you feel pushed into your seat as it gets faster. What is it doing?",
+     "The roller coaster's change in speed each second is called what?",
+     "What is change in velocity divided by time called?"
+    ],
+    [
+     "Velocity is speed with direction. How fast velocity changes is called what?",
+     "Speed is how fast. Getting faster over time is called what?"
+    ]
+   ],
+   "practice": [
+    "What is the rate at which velocity changes?",
+    "A car speeds up on a straight road. What is it doing?"
+   ],
+   "sealed": [
+    [
+     "How quickly velocity changes is called what?",
+     "A bike slows down in a straight line. What is it undergoing?"
+    ],
+    [
+     "Something travels in a circle. What of its motion points inward?",
+     "Which word names the rate of change of velocity?"
+    ],
+    [
+     "A train speeds up along a straight track. Name what it has.",
+     "What points toward the center when a ball swings in a circle?"
+    ],
+    [
+     "What do we call a change in velocity over time?",
+     "Slowing down in a straight line is a kind of what?"
+    ],
+    [
+     "A car going around a circle has what pointing inward?",
+     "Velocity changing over time has a rate. What is it called?"
+    ],
+    [
+     "Speeding up is one kind of what?",
+     "What measures how fast velocity is changing?"
+    ],
+    [
+     "Something moving in a circle has an inward what?",
+     "A sled slows to a stop on a straight path. What did it have?"
+    ],
+    [
+     "Which rate tells how fast velocity changes?",
+     "A runner speeds up on a straight track. What is the runner doing?"
+    ],
+    [
+     "Name what can point inward for an object on a circular path.",
+     "Speeding up and slowing down in a straight line are both what?"
+    ]
+   ]
+  },
+  {
+   "id": "inertia",
+   "term": "inertia",
+   "forms": [
+    "inertia"
+   ],
+   "rivals": [
+    "momentum",
+    "mass",
+    "friction"
+   ],
+   "meaning": "It is the tendency to keep moving or stay still. What is it?",
+   "statements": [
+    "It is the tendency to keep moving or stay still. What is it?",
+    "It grows as an object's mass grows. What is it?",
+    "It makes changes in motion harder for heavy things. What is it?"
+   ],
+   "teach": [
+    [
+     "It is the tendency to keep moving or stay still. What is it?",
+     "Which word means the tendency to keep moving or stay still?",
+     "Name the tendency to keep moving or stay still."
+    ],
+    [
+     "It grows as an object's mass grows. What is it?",
+     "What grows as an object's mass grows?",
+     "Name what grows as an object's mass grows."
+    ],
+    [
+     "It makes changes in motion harder for heavy things. What is it?",
+     "What makes changes in motion harder for heavy things?",
+     "Name what makes changes in motion harder for heavy things."
+    ]
+   ],
+   "lessons": [
+    [
+     "When a bus stops fast, the kids lean forward because their bodies keep moving. What is this called?",
+     "Things keep doing what they're doing, moving or still, unless pushed. What is that called?",
+     "What is an object's tendency to resist a change in its motion called?"
+    ],
+    [
+     "A kid pulls a tablecloth fast and the dishes stay put. What property keeps the dishes still?",
+     "The dishes resist moving when the cloth is pulled. What is that called?",
+     "What do we call the resistance of an object to starting, stopping, or turning?"
+    ],
+    [
+     "A heavy shopping cart is hard to start pushing and hard to stop. What property is that?",
+     "Heavier things are harder to get moving. What property explains that?",
+     "What is the property described by Newton's first law called?"
+    ],
+    [
+     "Momentum is mass times velocity. An object's resistance to changes in motion is called what?",
+     "Friction slows things down. The tendency to keep moving the same way is called what?",
+     "Mass is the measure of it. What is the resistance to change in motion called?"
+    ]
+   ],
+   "practice": [
+    "What is the tendency of an object to keep moving or stay still?",
+    "Why is it hard to change how a heavy thing moves? Name the property."
+   ],
+   "sealed": [
+    [
+     "A ball at rest tends to stay at rest. What is this tendency?",
+     "As an object's mass grows, what else grows?"
+    ],
+    [
+     "Heavy things are harder to start and stop because of what?",
+     "What do we call an object's tendency to keep its motion?"
+    ],
+    [
+     "A rolling cart tends to keep rolling. Name this tendency.",
+     "More mass means more of what?"
+    ],
+    [
+     "Which property makes it hard to change the motion of heavy things?",
+     "Objects tend to stay still unless pushed. What is that tendency called?"
+    ],
+    [
+     "What grows bigger when an object gets more massive?",
+     "Name the tendency of a moving thing to keep moving."
+    ],
+    [
+     "A heavy truck is hard to get moving. Which property explains this?",
+     "Name the tendency of a still object to stay still."
+    ],
+    [
+     "What tendency keeps a sliding puck going?",
+     "Which property increases along with an object's mass?"
+    ],
+    [
+     "It is harder to change a heavy object's motion. What makes it harder?",
+     "What is an object's tendency to resist changes in motion?"
+    ],
+    [
+     "Name the property that gets larger as mass gets larger.",
+     "Things keep moving, or keep resting, unless something acts. What is this tendency?"
+    ]
+   ]
+  },
+  {
+   "id": "mass",
+   "term": "mass",
+   "forms": [
+    "mass"
+   ],
+   "rivals": [
+    "weight",
+    "inertia",
+    "density"
+   ],
+   "meaning": "It is a measure of how much matter an object holds. What is it?",
+   "statements": [
+    "It is a measure of how much matter an object holds. What is it?",
+    "It is measured in kilograms. What is it?",
+    "It stays the same when you carry a rock to the Moon. What is it?"
+   ],
+   "teach": [
+    [
+     "It is a measure of how much matter an object holds. What is it?",
+     "Which word means how much matter an object holds?",
+     "Name the measure of how much matter an object holds."
+    ],
+    [
+     "It is measured in kilograms. What is it?",
+     "Which measure is given in kilograms?",
+     "Name the measure that uses kilograms as its unit."
+    ],
+    [
+     "It stays the same when you carry a rock to the Moon. What is it?",
+     "What stays the same when you carry a rock to the Moon?",
+     "Name what stays the same when a rock goes to the Moon."
+    ]
+   ],
+   "lessons": [
+    [
+     "A bowling ball has more matter in it than a beach ball. How much matter it has is called what?",
+     "The amount of matter in an object, measured in kilograms, is called what?",
+     "What is the amount of matter in an object called?"
+    ],
+    [
+     "An astronaut goes to the Moon and still has the same amount of body matter. What stays the same?",
+     "The amount of matter that does not change on the Moon is called what?",
+     "What do we call the quantity of matter in something, the same anywhere?"
+    ],
+    [
+     "On a balance scale, a kid compares a toy car with gram blocks. What is the balance measuring?",
+     "Kilograms and grams measure what?",
+     "What is the property measured in kilograms called?"
+    ],
+    [
+     "Weight is the pull of gravity on you. The amount of matter in you is called what?",
+     "On the Moon your weight goes down. What stays the same?",
+     "Weight is measured in newtons. What is measured in kilograms?"
+    ]
+   ],
+   "practice": [
+    "What measures how much matter an object holds?",
+    "What is measured in kilograms?"
+   ],
+   "sealed": [
+    [
+     "How much matter is in an object? What is that measure called?",
+     "A rock goes to the Moon. Which of its measures stays the same?"
+    ],
+    [
+     "Which measure uses kilograms?",
+     "What do we call the amount of matter something holds?"
+    ],
+    [
+     "Carry a rock to the Moon. What does not change about it?",
+     "Name the measure of how much matter is in a thing."
+    ],
+    [
+     "Kilograms are the unit for what?",
+     "Which measure tells the matter an object contains?"
+    ],
+    [
+     "What about a rock is the same on the Moon as on Earth?",
+     "A bag of flour holds two kilograms. Two kilograms is its what?"
+    ],
+    [
+     "Name a measure given in kilograms.",
+     "What measure counts how much matter there is in an object?"
+    ],
+    [
+     "Which measure of a rock stays put when the rock travels to the Moon?",
+     "What is the amount of matter in a ball called?"
+    ],
+    [
+     "An object holds a certain amount of matter. What is that called?",
+     "What can you measure in kilograms?"
+    ],
+    [
+     "On Earth and on the Moon, a rock has the same what?",
+     "What measure tells how much stuff makes up an object?"
+    ]
+   ]
+  },
+  {
+   "id": "weight",
+   "term": "weight",
+   "forms": [
+    "weight",
+    "weights"
+   ],
+   "rivals": [
+    "mass",
+    "inertia",
+    "pressure"
+   ],
+   "meaning": "It is the force of gravity on an object. What is it?",
+   "statements": [
+    "It is the force of gravity on an object. What is it?",
+    "It is smaller on the Moon than on Earth. What is it?",
+    "It equals mass times local gravitational acceleration. What is it?"
+   ],
+   "teach": [
+    [
+     "It is the force of gravity on an object. What is it?",
+     "Which force is the force of gravity on an object?",
+     "Name the force of gravity on an object."
+    ],
+    [
+     "It is smaller on the Moon than on Earth. What is it?",
+     "What is smaller on the Moon than on Earth?",
+     "Name what is smaller on the Moon than on Earth."
+    ],
+    [
+     "It equals mass times local gravitational acceleration. What is it?",
+     "What equals mass times local gravitational acceleration?",
+     "Name what equals mass times local gravitational acceleration."
+    ]
+   ],
+   "lessons": [
+    [
+     "A kid stands on a bathroom scale and it shows how hard gravity pulls them down. What is that pull called?",
+     "The pull of gravity on an object is called what?",
+     "What is the force of gravity on an object called?"
+    ],
+    [
+     "An astronaut on the Moon feels lighter because gravity is weaker there. What went down?",
+     "The gravity pull that is smaller on the Moon is called what?",
+     "What do we call how strongly gravity pulls something toward the ground?"
+    ],
+    [
+     "A heavy backpack pulls down on your shoulders because of gravity. What is that pull called?",
+     "Mass times gravity gives what?",
+     "What is measured in newtons and changes on different planets?"
+    ],
+    [
+     "Mass is the amount of matter. The pull of gravity on that matter is called what?",
+     "On the Moon your mass stays the same. What goes down?",
+     "Mass is in kilograms. What is in newtons because it is a force?"
+    ]
+   ],
+   "practice": [
+    "What is the force of gravity on an object called?",
+    "An astronaut has less of this on the Moon than on Earth. What is it?"
+   ],
+   "sealed": [
+    [
+     "Gravity pulls on an object with a force. What is that force called?",
+     "What equals mass times the local pull of gravity?"
+    ],
+    [
+     "What gets smaller when you go from Earth to the Moon?",
+     "Which force is the pull of gravity on a thing?"
+    ],
+    [
+     "Mass times local gravitational acceleration gives what?",
+     "Name the force gravity puts on an object."
+    ],
+    [
+     "A scale on the Moon shows a smaller number. Which measure dropped?",
+     "What do we call gravity's force on an object?"
+    ],
+    [
+     "Multiply mass by local gravity. What do you get?",
+     "On the Moon, which force on you is less than on Earth?"
+    ],
+    [
+     "What is gravity's pull on a body called?",
+     "Name what equals mass times the gravity where you are."
+    ],
+    [
+     "Why does a box feel lighter on the Moon? Its what is smaller?",
+     "Name the force of gravity acting on an object."
+    ],
+    [
+     "Which force comes from gravity pulling on an object?",
+     "Mass times gravitational acceleration equals which force?"
+    ],
+    [
+     "What is less for a rock on the Moon than for the same rock on Earth?",
+     "The force from gravity on a person has what name?"
+    ]
+   ]
+  },
+  {
+   "id": "force",
+   "term": "force",
+   "forms": [
+    "force",
+    "forces"
+   ],
+   "rivals": [
+    "friction",
+    "pressure",
+    "torque"
+   ],
+   "meaning": "It is a push or a pull. What is it?",
+   "statements": [
+    "It is a push or a pull. What is it?",
+    "It can change how an object moves. What is it?",
+    "It is measured in newtons. What is it?"
+   ],
+   "teach": [
+    [
+     "It is a push or a pull. What is it?",
+     "Which word means a push or a pull?",
+     "Name a push or a pull in one word."
+    ],
+    [
+     "It can change how an object moves. What is it?",
+     "What can change how an object moves?",
+     "Name what can change how an object moves."
+    ],
+    [
+     "It is measured in newtons. What is it?",
+     "What is measured in newtons?",
+     "Name what is measured in newtons."
+    ]
+   ],
+   "lessons": [
+    [
+     "A kid pushes a swing to make it move. What is a push or a pull called?",
+     "Kicking a ball changes its motion. A push or pull like the kick is called what?",
+     "What is a push or a pull on an object called?"
+    ],
+    [
+     "A magnet pulls a paper clip toward it. What is that pull called in physics?",
+     "Anything that pushes or pulls is a what?",
+     "What do we call something that can change an object's motion?"
+    ],
+    [
+     "In tug of war, both teams pull on the rope. What is each pull called?",
+     "Pulls and pushes measured in newtons are called what?",
+     "What is measured in newtons and can make things speed up or slow down?"
+    ],
+    [
+     "Mass is how much matter. A push or pull is called what?",
+     "Friction is one kind and gravity is another. What is the general name for pushes and pulls?",
+     "Pressure is this spread over an area. What is a push or pull called?"
+    ]
+   ],
+   "practice": [
+    "What is a push or a pull called?",
+    "Which quantity uses newtons as its unit?"
+   ],
+   "sealed": [
+    [
+     "You push a door. What are you using?",
+     "A still box starts to slide. What acted on it?"
+    ],
+    [
+     "Newtons are the unit for what?",
+     "A pull on a rope is one kind of what?"
+    ],
+    [
+     "What can make a rolling ball change direction?",
+     "Pushes and pulls have one name. What is it?"
+    ],
+    [
+     "A shove is a push. What general word names it?",
+     "What do we measure in newtons?"
+    ],
+    [
+     "What makes a still cart start moving?",
+     "Which word means any push or pull?"
+    ],
+    [
+     "Name the quantity whose unit is the newton.",
+     "A kick changes how a ball moves. What did the kick give?"
+    ],
+    [
+     "A magnet pulls a nail. The pull is a what?",
+     "What is needed to change how something moves?"
+    ],
+    [
+     "Ten newtons is the size of what?",
+     "Pushing and pulling are both kinds of what?"
+    ],
+    [
+     "What changes an object's motion when it acts on it?",
+     "A tug is a pull. What is a pull called in science?"
+    ]
+   ]
+  },
+  {
+   "id": "friction",
+   "term": "friction",
+   "forms": [
+    "friction"
+   ],
+   "rivals": [
+    "force",
+    "inertia",
+    "pressure"
+   ],
+   "meaning": "It is a force that resists sliding between surfaces. What is it?",
+   "statements": [
+    "It is a force that resists sliding between surfaces. What is it?",
+    "It helps shoes grip the ground. What is it?",
+    "It can turn motion into heat when surfaces rub. What is it?"
+   ],
+   "teach": [
+    [
+     "It is a force that resists sliding between surfaces. What is it?",
+     "Which force resists sliding between surfaces?",
+     "Name the force that resists sliding between surfaces."
+    ],
+    [
+     "It helps shoes grip the ground. What is it?",
+     "Which force helps shoes grip the ground?",
+     "Name the force that helps shoes grip the ground."
+    ],
+    [
+     "It can turn motion into heat when surfaces rub. What is it?",
+     "Which force can turn motion into heat when surfaces rub?",
+     "Name the force that turns motion into heat when surfaces rub."
+    ]
+   ],
+   "lessons": [
+    [
+     "A kid slides a book across a table and it slows down and stops. What slows it?",
+     "The rubbing that slows down things sliding against each other is called what?",
+     "What is the force that resists sliding between two surfaces called?"
+    ],
+    [
+     "Rubbing your hands together makes them warm. What causes the heat?",
+     "The rubbing force that turns motion into heat is called what?",
+     "What do we call the force between touching surfaces that slows motion?"
+    ],
+    [
+     "Sneakers grip the gym floor, but socks slip. What is stronger with the sneakers?",
+     "The grip between shoes and the floor is called what?",
+     "What is the force that keeps your feet from slipping called?"
+    ],
+    [
+     "Gravity pulls things down. The force that slows sliding things is called what?",
+     "Ice has little of it. Sandpaper has a lot. What is it?",
+     "Inertia keeps things moving. What force makes a rolling ball slow down and stop?"
+    ]
+   ],
+   "practice": [
+    "What force pushes back on two surfaces sliding past each other?",
+    "What helps your shoes grip the ground?"
+   ],
+   "sealed": [
+    [
+     "Two surfaces slide against each other. What force fights the sliding?",
+     "Rubbing your hands makes them warm. What turns the motion into heat?"
+    ],
+    [
+     "Why don't shoes slip on the ground? Name the force.",
+     "What force pushes back against sliding?"
+    ],
+    [
+     "When surfaces rub, motion can become heat. What causes that?",
+     "Name the force that resists one surface sliding over another."
+    ],
+    [
+     "Which force lets your sneakers hold on to the floor?",
+     "What do we call the force that opposes sliding?"
+    ],
+    [
+     "What can change motion into heat when two things rub?",
+     "Shoes grip the ground thanks to what?"
+    ],
+    [
+     "A box slides and slows down. Which force resists the sliding?",
+     "Rubbing surfaces get warm because of what force?"
+    ],
+    [
+     "Which force gives your shoe soles their hold?",
+     "Surfaces don't slide freely because of what force?"
+    ],
+    [
+     "A sled's runners rub on snow and warm up. Which force is at work?",
+     "What force keeps your feet from slipping?"
+    ],
+    [
+     "Which force works against things sliding past each other?",
+     "What turns the motion of rubbing surfaces into heat?"
+    ]
+   ]
+  },
+  {
+   "id": "momentum",
+   "term": "momentum",
+   "forms": [
+    "momentum",
+    "momenta"
+   ],
+   "rivals": [
+    "impulse",
+    "inertia",
+    "kinetic energy"
+   ],
+   "meaning": "It is mass times velocity. What is it?",
+   "statements": [
+    "It is mass times velocity. What is it?",
+    "It has the same direction as a moving object's velocity. What is it?",
+    "It is conserved in an isolated collision. What is it?"
+   ],
+   "teach": [
+    [
+     "It is mass times velocity. What is it?",
+     "Which quantity is mass times velocity?",
+     "Name the quantity equal to mass times velocity."
+    ],
+    [
+     "It has the same direction as a moving object's velocity. What is it?",
+     "Which quantity has the same direction as a moving object's velocity?",
+     "Name the quantity with the same direction as a moving object's velocity."
+    ],
+    [
+     "It is conserved in an isolated collision. What is it?",
+     "What quantity is conserved in an isolated collision?",
+     "Name the quantity conserved in an isolated collision."
+    ]
+   ],
+   "lessons": [
+    [
+     "A big truck rolling slowly is very hard to stop. How much motion it carries, mass times velocity, is called what?",
+     "Mass times velocity is called what?",
+     "What is the product of an object's mass and its velocity called?"
+    ],
+    [
+     "A bowling ball rolling fast knocks down pins easily because it has a lot of what?",
+     "A heavy, fast object is hard to stop because it has lots of what?",
+     "What do we call the quantity of motion an object has?"
+    ],
+    [
+     "A fast hockey puck slides into the goal and is hard to stop. What does it carry?",
+     "In a crash, what passes from one moving car to the other?",
+     "What is conserved when two objects collide?"
+    ],
+    [
+     "Inertia is resistance to change. Mass times velocity is called what?",
+     "Impulse changes it. What is mass times velocity called?",
+     "Kinetic energy is half mass times speed squared. Mass times velocity is called what?"
+    ]
+   ],
+   "practice": [
+    "What is mass times velocity called?",
+    "In an isolated collision, what is conserved?"
+   ],
+   "sealed": [
+    [
+     "Multiply mass by velocity. What do you get?",
+     "Which quantity points the same way as a moving object's velocity?"
+    ],
+    [
+     "What stays the same in total during an isolated collision?",
+     "What do we call the product of mass and velocity?"
+    ],
+    [
+     "A moving object has a quantity aimed the same way as its velocity. What is it?",
+     "Name what is kept the same when two carts crash with nothing else acting."
+    ],
+    [
+     "Name mass times velocity.",
+     "The total before and after an isolated collision is equal. Equal amounts of what?"
+    ],
+    [
+     "Which quantity has the direction of the object's velocity?",
+     "What is conserved when objects collide in isolation?"
+    ],
+    [
+     "What is the mass of an object multiplied by its velocity?",
+     "In a crash with no outside forces, which quantity is conserved?"
+    ],
+    [
+     "A heavy, fast truck has a lot of what?",
+     "The direction of this quantity matches the velocity. What is it?"
+    ],
+    [
+     "Before and after an isolated crash, which total does not change?",
+     "Velocity times mass gives which quantity?"
+    ],
+    [
+     "Name the quantity that shares its direction with a moving object's velocity.",
+     "Two balls collide alone in space. What total stays the same?"
+    ]
+   ]
+  },
+  {
+   "id": "impulse",
+   "term": "impulse",
+   "forms": [
+    "impulse"
+   ],
+   "rivals": [
+    "momentum",
+    "work",
+    "power"
+   ],
+   "meaning": "It is a force applied over time that changes momentum. What is it?",
+   "statements": [
+    "It is a force applied over time that changes momentum. What is it?",
+    "It equals average force times the time it acts. What is it?",
+    "It can be measured in newton seconds. What is it?"
+   ],
+   "teach": [
+    [
+     "It is a force applied over time that changes momentum. What is it?",
+     "Which word means a force applied over time that changes momentum?",
+     "Name a force applied over time that changes momentum."
+    ],
+    [
+     "It equals average force times the time it acts. What is it?",
+     "What equals average force times the time it acts?",
+     "Name what equals average force times the time it acts."
+    ],
+    [
+     "It can be measured in newton seconds. What is it?",
+     "What can be measured in newton seconds?",
+     "Name what can be measured in newton seconds."
+    ]
+   ],
+   "lessons": [
+    [
+     "A kid kicks a soccer ball hard for a short moment and it shoots away. The push times the time it lasts is called what?",
+     "Force multiplied by the time it acts is called what?",
+     "What is force times the time over which it acts called?"
+    ],
+    [
+     "A baseball bat hits the ball for a split second and changes its momentum. What is that called?",
+     "The change in momentum caused by a hit is called what?",
+     "What do we call the change in an object's momentum?"
+    ],
+    [
+     "Bending your knees when you land makes the stop take longer and hurt less. Same change in momentum, spread over more time. What is the force times time called?",
+     "Airbags make a stop take longer so the push is smaller. What stays the same, force times time?",
+     "What is the quantity that equals the change in momentum called?"
+    ],
+    [
+     "Momentum is mass times velocity. What is force times time called?",
+     "Work is force times distance. What is force times time called?",
+     "Torque is a turning effect. What is a push multiplied by how long it lasts called?"
+    ]
+   ],
+   "practice": [
+    "What is a force applied over time that changes momentum?",
+    "A kick gives a ball a force over time that changes its momentum. What is that?"
+   ],
+   "sealed": [
+    [
+     "A force acts for a short time and changes momentum. What is that called?",
+     "Average force times the time it acts equals what?"
+    ],
+    [
+     "Newton seconds are a unit for what?",
+     "What changes an object's momentum when a force acts over time?"
+    ],
+    [
+     "Multiply average force by how long it acts. Name the result.",
+     "A bat hits a ball for a moment and changes its momentum. What did the bat give?"
+    ],
+    [
+     "What do we call force over time that changes momentum?",
+     "Which quantity is measured in newton seconds?"
+    ],
+    [
+     "Take the average force and the time it lasts, and multiply. What do you get?",
+     "Name a quantity with units of newton seconds."
+    ],
+    [
+     "Name what a force applied over time gives an object to change its momentum.",
+     "Force multiplied by time gives what?"
+    ],
+    [
+     "Which quantity has the unit newton second?",
+     "A push lasts two seconds and changes momentum. What is the push over time called?"
+    ],
+    [
+     "What changes momentum by acting with a force over a stretch of time?",
+     "Ten newton seconds measures what?"
+    ],
+    [
+     "Average force and time multiplied together make what?",
+     "What quantity changes momentum through a force over time?"
+    ]
+   ]
+  },
+  {
+   "id": "kinetic_energy",
+   "term": "kinetic energy",
+   "forms": [
+    "kinetic energy",
+    "kinetic",
+    "energy of motion",
+    "motion energy"
+   ],
+   "rivals": [
+    "potential energy",
+    "work",
+    "momentum"
+   ],
+   "meaning": "It is energy an object has because it moves. What is it?",
+   "statements": [
+    "It is energy an object has because it moves. What is it?",
+    "It grows with the square of speed for ordinary objects. What is it?",
+    "It is zero for a resting object in its own frame. What is it?"
+   ],
+   "teach": [
+    [
+     "It is energy an object has because it moves. What is it?",
+     "Which energy does an object have because it moves?",
+     "Name the energy an object has because it moves."
+    ],
+    [
+     "It grows with the square of speed for ordinary objects. What is it?",
+     "Which energy grows with the square of speed for ordinary objects?",
+     "Name the energy that grows with the square of speed."
+    ],
+    [
+     "It is zero for a resting object in its own frame. What is it?",
+     "Which energy is zero for a resting object in its own frame?",
+     "Name the energy that is zero for a resting object in its own frame."
+    ]
+   ],
+   "lessons": [
+    [
+     "A kid runs fast across the playground. The energy the kid has because of moving is called what?",
+     "The energy something has because it is moving is called what?",
+     "What is the energy an object has due to its motion called?"
+    ],
+    [
+     "A rolling bowling ball has energy that knocks down pins. What kind of energy is that?",
+     "A thrown baseball has energy from its speed. What energy is it?",
+     "What do we call the energy of a moving thing?"
+    ],
+    [
+     "Wind turns a windmill because moving air has energy. What kind of energy does moving air have?",
+     "Half of mass times speed squared gives what energy?",
+     "What is the energy that grows when speed grows called?"
+    ],
+    [
+     "Potential energy is stored energy. The energy of a moving object is called what?",
+     "A ball held high has potential energy. When it falls fast, what energy does it have?",
+     "Work can give an object speed. What energy does speed give it?"
+    ]
+   ],
+   "practice": [
+    "What energy does an object have because it is moving?",
+    "A resting object has zero of which energy in its own frame?"
+   ],
+   "sealed": [
+    [
+     "A rolling ball has energy because it moves. What energy is it?",
+     "This energy goes up with speed times speed. Which energy is it?"
+    ],
+    [
+     "Double the speed, and this energy becomes four times as big. What is it?",
+     "What energy does a parked car have none of, in its own frame?"
+    ],
+    [
+     "Name the energy of a moving object.",
+     "Which energy is zero for something resting in its own frame?"
+    ],
+    [
+     "What energy comes from an object's movement?",
+     "Speed squared shapes which energy of ordinary objects?"
+    ],
+    [
+     "A thrown ball carries energy from its movement. What is that energy?",
+     "A still rock, in its own frame, has none of which energy?"
+    ],
+    [
+     "Which energy rises with the square of an object's speed?",
+     "What do we call the energy something has from moving?"
+    ],
+    [
+     "A sitting cat has zero of which energy, seen in its own frame?",
+     "Moving things have which kind of energy?"
+    ],
+    [
+     "What energy gets much bigger as speed goes up, by the square?",
+     "Name the energy a speeding bike has because it moves."
+    ],
+    [
+     "What energy does an object at rest in its own frame lack?",
+     "Energy because of motion is called what?"
+    ]
+   ]
+  },
+  {
+   "id": "potential_energy",
+   "term": "potential energy",
+   "forms": [
+    "potential energy",
+    "potential",
+    "stored energy"
+   ],
+   "rivals": [
+    "kinetic energy",
+    "work",
+    "power"
+   ],
+   "meaning": "It is energy stored because of position or shape. What is it?",
+   "statements": [
+    "It is energy stored because of position or shape. What is it?",
+    "It can be stored in a stretched spring. What is it?",
+    "It can increase when you lift a stone. What is it?"
+   ],
+   "teach": [
+    [
+     "It is energy stored because of position or shape. What is it?",
+     "Which energy is stored because of position or shape?",
+     "Name the energy stored because of position or shape."
+    ],
+    [
+     "It can be stored in a stretched spring. What is it?",
+     "Which energy can be stored in a stretched spring?",
+     "Name the energy that can be stored in a stretched spring."
+    ],
+    [
+     "It can increase when you lift a stone. What is it?",
+     "Which energy can increase when you lift a stone?",
+     "Name the energy that can increase when you lift a stone."
+    ]
+   ],
+   "lessons": [
+    [
+     "A kid holds a ball up high. The ball has energy saved up because of how high it is. What is that energy called?",
+     "Energy an object has because of its position or height is called what?",
+     "What is the energy stored in an object because of where it is called?"
+    ],
+    [
+     "A stretched rubber band holds energy, ready to snap. What kind of energy is that?",
+     "A wound-up toy spring holds energy waiting to be used. What is that called?",
+     "What do we call energy that is saved and ready to be used later?"
+    ],
+    [
+     "A roller coaster at the top of the hill has the most energy saved from its height. What energy is that?",
+     "Height times weight gives what kind of energy?",
+     "What is the energy of height called?"
+    ],
+    [
+     "Kinetic energy is energy of moving. Energy saved because of height or stretch is called what?",
+     "A falling ball changes this into kinetic energy. What energy did it have at the top?",
+     "A moving car has kinetic energy. A car parked on a hilltop has what energy?"
+    ]
+   ],
+   "practice": [
+    "What energy is stored because of position or shape?",
+    "A stretched spring holds which energy?"
+   ],
+   "sealed": [
+    [
+     "Energy kept because of where something is, or how it is shaped, is called what?",
+     "Lifting a stone raises which energy?"
+    ],
+    [
+     "Which energy does a stretched spring store?",
+     "What energy is held in an object because of its position?"
+    ],
+    [
+     "You lift a stone up high. Which energy goes up?",
+     "Name the energy stored because of an object's shape."
+    ],
+    [
+     "What energy waits inside a stretched spring?",
+     "Which energy depends on position or shape?"
+    ],
+    [
+     "What energy increases as a stone is raised?",
+     "What do we call energy saved up because of position?"
+    ],
+    [
+     "Name the energy a spring holds when it is stretched.",
+     "Which energy is saved because of where an object sits?"
+    ],
+    [
+     "A rock on a high shelf has which kind of energy?",
+     "Stretch a spring. What energy gets stored?"
+    ],
+    [
+     "Which energy grows when a stone is carried upward?",
+     "Energy saved because of shape or position has what name?"
+    ],
+    [
+     "What energy does a pulled-back spring keep?",
+     "Name the energy a lifted stone gains."
+    ]
+   ]
+  },
+  {
+   "id": "work",
+   "term": "work",
+   "forms": [
+    "work",
+    "work done"
+   ],
+   "rivals": [
+    "power",
+    "impulse",
+    "torque"
+   ],
+   "meaning": "It is energy transferred by a force acting through a distance. What is it?",
+   "statements": [
+    "It is energy transferred by a force acting through a distance. What is it?",
+    "It is measured in joules. What is it?",
+    "It equals force times distance when the two point the same way. What is it?"
+   ],
+   "teach": [
+    [
+     "It is energy transferred by a force acting through a distance. What is it?",
+     "Which word means energy transferred by a force acting through a distance?",
+     "Name the energy transferred by a force acting through a distance."
+    ],
+    [
+     "It is measured in joules. What is it?",
+     "Which quantity is measured in joules?",
+     "Name the quantity measured in joules."
+    ],
+    [
+     "It equals force times distance when the two point the same way. What is it?",
+     "What equals force times distance when the two point the same way?",
+     "Name what equals force times distance when they point the same way."
+    ]
+   ],
+   "lessons": [
+    [
+     "A kid pushes a box across the floor. In physics, the push times the distance moved is called what?",
+     "Force times the distance an object moves is called what?",
+     "What is force multiplied by the distance moved in the direction of the force called?"
+    ],
+    [
+     "Lifting a bag of groceries onto a shelf uses energy to move it up. What is that called in physics?",
+     "Moving something by pushing or pulling it a distance is called what in physics?",
+     "What do we call energy moved by a force acting over a distance?"
+    ],
+    [
+     "Pushing a wall that doesn't move does none of this in physics, no matter how tired you get. What is it?",
+     "If nothing moves, no energy is moved in physics. What is zero then?",
+     "What is measured in joules and equals force times distance?"
+    ],
+    [
+     "Power is how fast it is done. Force times distance is called what?",
+     "Impulse is force times time. What is force times distance called?",
+     "Energy is the ability to do it. What is force times distance called?"
+    ]
+   ],
+   "practice": [
+    "What is energy moved by a force acting through a distance?",
+    "A force moves a box forward. Force times distance gives what?"
+   ],
+   "sealed": [
+    [
+     "A force pushes a box across the floor and moves energy. What is that called?",
+     "Which quantity is measured in joules and comes from a force over a distance?"
+    ],
+    [
+     "Force times distance, in the same direction, gives what?",
+     "What do we call energy passed on by a force moving something a distance?"
+    ],
+    [
+     "Joules are a unit for which quantity done by a force?",
+     "You lift a box one meter. What did your force do on it?"
+    ],
+    [
+     "Name the energy transfer made by a force acting over a distance.",
+     "A force of ten newtons moves a cart two meters forward. Twenty joules of what?"
+    ],
+    [
+     "What is measured in joules when a force moves something?",
+     "Multiply force by distance when they point the same way. What is it?"
+    ],
+    [
+     "What does a force do on an object it moves through a distance?",
+     "Which quantity equals force times distance in the same direction?"
+    ],
+    [
+     "Energy moved by a force through a distance has what name?",
+     "A crane lifts a load and uses joules of energy. What is it doing, in science words?"
+    ],
+    [
+     "Which quantity uses joules and needs a force and a distance?",
+     "Pushing a sled forward some meters transfers energy. What is that transfer called?"
+    ],
+    [
+     "Name the quantity equal to force times distance along the push.",
+     "What is done when a force moves an object, measured in joules?"
+    ]
+   ]
+  },
+  {
+   "id": "power",
+   "term": "power",
+   "forms": [
+    "power"
+   ],
+   "rivals": [
+    "work",
+    "torque",
+    "pressure"
+   ],
+   "meaning": "It is how fast work is done. What is it?",
+   "statements": [
+    "It is how fast work is done. What is it?",
+    "It is measured in watts. What is it?",
+    "It equals energy transferred divided by time. What is it?"
+   ],
+   "teach": [
+    [
+     "It is how fast work is done. What is it?",
+     "Which word means how fast work is done?",
+     "Name how fast work is done."
+    ],
+    [
+     "It is measured in watts. What is it?",
+     "Which quantity is measured in watts?",
+     "Name the quantity measured in watts."
+    ],
+    [
+     "It equals energy transferred divided by time. What is it?",
+     "What equals energy transferred divided by time?",
+     "Name what equals energy transferred divided by time."
+    ]
+   ],
+   "lessons": [
+    [
+     "Two kids carry the same box up the stairs, but one runs and one walks. The runner uses energy faster. What is that called?",
+     "How fast work is done is called what?",
+     "What is the rate of doing work called?"
+    ],
+    [
+     "A 100-watt light bulb uses energy faster than a 40-watt bulb. What do watts measure?",
+     "Energy used each second, measured in watts, is called what?",
+     "What do we call work done per second?"
+    ],
+    [
+     "A strong motor lifts a heavy load quickly. What does a strong motor have a lot of?",
+     "Work divided by time is called what?",
+     "What is measured in watts?"
+    ],
+    [
+     "Work is force times distance. How fast work is done is called what?",
+     "Energy is measured in joules. Joules per second is called what?",
+     "Two climbers do the same work, but one is faster. The faster one has more what?"
+    ]
+   ],
+   "practice": [
+    "What tells how fast work is done?",
+    "What is measured in watts?"
+   ],
+   "sealed": [
+    [
+     "Work done quickly means more of what?",
+     "Energy transferred divided by time gives what?"
+    ],
+    [
+     "Which quantity uses watts?",
+     "What do we call the rate of doing work?"
+    ],
+    [
+     "A light bulb is rated in watts. What do watts measure?",
+     "Name what you get when you divide energy transferred by time."
+    ],
+    [
+     "How quickly is work being done? Name that quantity.",
+     "What is a hundred watts a measure of?"
+    ],
+    [
+     "Divide energy moved by the time it took. What is the answer?",
+     "Name the quantity whose unit is the watt."
+    ],
+    [
+     "Which quantity tells the speed of doing work?",
+     "What is measured when a motor is rated in watts?"
+    ],
+    [
+     "What equals energy transferred over time?",
+     "Two people do the same work, but one is faster. That one has more what?"
+    ],
+    [
+     "Name the rate at which work gets done.",
+     "Watts are used to measure which quantity?"
+    ],
+    [
+     "Energy per second is called what?",
+     "What quantity is energy transferred divided by the time taken?"
+    ]
+   ]
+  },
+  {
+   "id": "pressure",
+   "term": "pressure",
+   "forms": [
+    "pressure"
+   ],
+   "rivals": [
+    "force",
+    "weight",
+    "torque"
+   ],
+   "meaning": "It is a force spread over a given area. What is it?",
+   "statements": [
+    "It is a force spread over a given area. What is it?",
+    "It is measured in pascals. What is it?",
+    "It increases if the same push acts on a smaller area. What is it?"
+   ],
+   "teach": [
+    [
+     "It is a force spread over a given area. What is it?",
+     "Which word means a force spread over a given area?",
+     "Name a force spread over a given area."
+    ],
+    [
+     "It is measured in pascals. What is it?",
+     "Which quantity is measured in pascals?",
+     "Name the quantity measured in pascals."
+    ],
+    [
+     "It increases if the same push acts on a smaller area. What is it?",
+     "What increases if the same push acts on a smaller area?",
+     "Name what increases if the same push acts on a smaller area."
+    ]
+   ],
+   "lessons": [
+    [
+     "A kid presses a thumbtack with a thumb, and the sharp point goes into the board easily. Force on a small area makes a lot of what?",
+     "Force spread over an area is called what?",
+     "What is force divided by area called?"
+    ],
+    [
+     "Snowshoes spread your weight out so you don't sink in the snow. What do they lower?",
+     "Wide shoes push less on each bit of snow. What is that called?",
+     "What do we call how hard a force pushes on each square inch?"
+    ],
+    [
+     "A bike tire is pumped full of air that pushes out on the inside. What is that push per area called?",
+     "Air pushing on the inside of a balloon creates what?",
+     "What is measured in pounds per square inch?"
+    ],
+    [
+     "A force is a push. That push divided by the area it pushes on is called what?",
+     "Weight is the pull of gravity. Weight spread over an area is called what?",
+     "Density is mass per volume. Force per area is called what?"
+    ]
+   ],
+   "practice": [
+    "What is force spread over an area called?",
+    "What is measured in pascals?"
+   ],
+   "sealed": [
+    [
+     "A push is spread out over an area. What is that called?",
+     "The same push acts on a smaller area. What goes up?"
+    ],
+    [
+     "Which quantity uses pascals?",
+     "Force divided by area gives what?"
+    ],
+    [
+     "A sharp knife cuts well because the push is on a tiny area. What is high?",
+     "What do pascals measure?"
+    ],
+    [
+     "What do we call force per area?",
+     "Squeeze the same push onto less area. What increases?"
+    ],
+    [
+     "Pascals are a unit for what?",
+     "What tells how much force acts on each bit of area?"
+    ],
+    [
+     "A force covers some area. What is that force-per-area called?",
+     "Why does a thumbtack poke in easily? The same push on a small area makes high what?"
+    ],
+    [
+     "Which quantity rises when a force acts on a smaller area?",
+     "Ten pascals measures what?"
+    ],
+    [
+     "What is the force on an area called?",
+     "Snowshoes spread your push over a big area. What gets lower?"
+    ],
+    [
+     "What grows if one push is put on less area?",
+     "Which quantity tells how spread out a force is over an area?"
+    ]
+   ]
+  },
+  {
+   "id": "torque",
+   "term": "torque",
+   "forms": [
+    "torque",
+    "turning force"
+   ],
+   "rivals": [
+    "force",
+    "pressure",
+    "work"
+   ],
+   "meaning": "It is the turning effect of a force. What is it?",
+   "statements": [
+    "It is the turning effect of a force. What is it?",
+    "It can increase with a longer lever arm. What is it?",
+    "It is measured in newton meters. What is it?"
+   ],
+   "teach": [
+    [
+     "It is the turning effect of a force. What is it?",
+     "Which word means the turning effect of a force?",
+     "Name the turning effect of a force."
+    ],
+    [
+     "It can increase with a longer lever arm. What is it?",
+     "What can increase with a longer lever arm?",
+     "Name what can increase with a longer lever arm."
+    ],
+    [
+     "It is measured in newton meters. What is it?",
+     "Which quantity is measured in newton meters?",
+     "Name the quantity measured in newton meters."
+    ]
+   ],
+   "lessons": [
+    [
+     "A kid pushes a door far from the hinges and it opens easily. The turning effect of the push is called what?",
+     "A push that makes something spin around a point is called what?",
+     "What is the twisting effect of a force about a pivot called?"
+    ],
+    [
+     "A wrench with a long handle makes turning a stuck bolt easier. What does the long handle increase?",
+     "Force times the distance from the turning point is called what?",
+     "What do we call the turning power of a force?"
+    ],
+    [
+     "On a seesaw, a kid sitting farther out can lift a heavier kid. What is bigger farther out?",
+     "The twist a force makes around a pivot is called what?",
+     "What is the rotational version of a force called?"
+    ],
+    [
+     "Force makes things move in a line. What makes things turn?",
+     "Pressure is force per area. Force times distance from a pivot is called what?",
+     "Work is force times distance moved. Force times lever arm about a pivot is called what?"
+    ]
+   ],
+   "practice": [
+    "What is the turning effect of a force called?",
+    "What is measured in newton meters?"
+   ],
+   "sealed": [
+    [
+     "A wrench turns a bolt. What turning effect does the force make?",
+     "A longer lever arm can increase what?"
+    ],
+    [
+     "Which quantity uses newton meters?",
+     "What do we call how strongly a force makes something turn?"
+    ],
+    [
+     "Pushing a door far from the hinges gives more of what?",
+     "A force makes things spin around a point. What is that effect called?"
+    ],
+    [
+     "Newton meters are the unit of what?",
+     "What gets bigger when you use a longer handle on a wrench?"
+    ],
+    [
+     "What is the twisting effect of a force?",
+     "Which turning quantity is given in newton meters?"
+    ],
+    [
+     "A longer lever arm gives more of which quantity?",
+     "What makes a wheel start to turn when a force acts on its edge?"
+    ],
+    [
+     "Which quantity tells the turning effect of a force?",
+     "Five newton meters measures what?"
+    ],
+    [
+     "Grab a wrench near the end to get more of what?",
+     "What do we call a force's ability to turn things?"
+    ],
+    [
+     "Name the quantity whose unit is the newton meter.",
+     "What increases as the lever arm gets longer?"
+    ]
+   ]
+  }
+ ]
+}

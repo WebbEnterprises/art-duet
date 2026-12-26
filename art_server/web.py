@@ -416,10 +416,12 @@ def run_get(rid: str):
             if rec: rec = {k: v for k, v in rec.items() if k != "settings"}; chapters.append(rec)
     logp = os.path.join(d, "log.txt"); log = open(logp).read()[-12000:] if os.path.exists(logp) else ""
     ex = os.path.join(d, "export")
-    return dict(run=RU.read_json(os.path.join(d, "run.json")), status=RU.status(rid), settings=RU.read_json(os.path.join(d, "settings.json")),
+    st=RU.status(rid)
+    has_model=os.path.isdir(os.path.join(ex,"taught-model"))
+    return dict(run=RU.read_json(os.path.join(d, "run.json")), status=st, settings=RU.read_json(os.path.join(d, "settings.json")),
                 chapters=chapters, results=RU.read_json(os.path.join(d, "results.json")), metrics=RU.read_json(os.path.join(d, "metrics.json")),
                 usage=RU.read_json(os.path.join(d, "api_usage.json")), roles=RU.read_json(os.path.join(d, "roles.json")), own_keys=K.public(d),
-                log=log, has_model=os.path.isdir(os.path.join(ex, "taught-model")),
+                log=log, has_model=has_model,
                 ggufs=[f for f in os.listdir(ex) if f.endswith(".gguf")] if os.path.isdir(ex) else [])
 
 

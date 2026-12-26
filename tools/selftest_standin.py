@@ -12,7 +12,7 @@ form the trainer posts them, and checks each reply three ways:
 
 The tasks are built from a small chapter written out below, in the chapter format with statements of truth, and
 from the chapters that come with the trainer when their folder is found (--chapters, or ../art_server/
-duet_trainer_v10/chapters beside this file's folder).
+duet_trainer_v11/chapters beside this file's folder).
 
 The trainer's modules cannot be imported without its packages, so these small pure functions are copied here, each
 named with the file it comes from. If one of them changes in the trainer, change it here too:
@@ -20,14 +20,17 @@ named with the file it comes from. If one of them changes in the trainer, change
   normalize                               art_server/data.py
   S_obj, S_str, S_strs, GRADE, REVIEW     art_server/roles.py
   WORDS, WORDS_LONG, EXAM, EASY, DROP, BLIND_READ, READ, READ_LONG, SHORT, SHORT_LONG, the first lines of COMMON
-  and COMMON_LONG                         art_server/duet_trainer_v10/agents.py
+  and COMMON_LONG                         art_server/duet_trainer_v11/agents.py
   fingerprint, gives_away, near, and the filters inside write(), told(), review(), sheeted(), sealed() and exam()
-                                          art_server/duet_trainer_v10/chapter.py
+                                          art_server/duet_trainer_v11/chapter.py
   awkward, EITHER, the text of for_model(), and the first lines of astray() and reads_blind()
-                                          art_server/duet_trainer_v10/fair.py
-  for_a_name, and the checks inside consult()      art_server/duet_trainer_v10/reading.py
-  found, plain, score, SMALL              art_server/duet_trainer_v10/method.py
-  the filter inside more_short()          art_server/duet_trainer_v10/one.py
+                                          art_server/duet_trainer_v11/fair.py
+  for_a_name, and the checks inside consult()      art_server/duet_trainer_v11/reading.py
+  found, plain, score, SMALL              art_server/duet_trainer_v11/method.py
+  the filter inside more_short()          art_server/duet_trainer_v11/one.py
+  STORIES, STORY_ASK, the filter inside scenes()   art_server/duet_trainer_v11/stories.py
+  ECHO, ECHO_ASK and its parts, told(), the filters inside echo_stories()   art_server/duet_trainer_v11/echo.py
+READ_V10 and READ_LONG_V10 are the grader's reply as trainer versions 9 and 10 ask for it, without "side", "kindest" and "kindest_passes".
 """
 import argparse, glob, hashlib, json, os, re, sys, threading, urllib.error, urllib.request
 
@@ -97,8 +100,27 @@ DROP = S_obj(dict(drop={"type": "array", "items": S_obj(dict(n=N, why=S_str, rew
                   sheet={"type": "array", "items": S_obj(dict(id=S_str, also_right=S_strs, not_right=S_strs, easier=S_strs, details=S_strs))}))
 BLIND_READ = S_obj(dict(questions={"type": "array", "items": S_obj(dict(n=N, answer=S_str, clear=B, fits=B, why=S_str))}))
 VERDICTS = ("right", "fair", "part", "wrong")
-READ = S_obj(dict(replies={"type": "array", "items": S_obj(dict(n=N, starts=S_str, verdict={"type": "string", "enum": list(VERDICTS)}, why=S_str, first_false=S_str, corrected=S_str, clearer=S_str))}))
-READ_LONG = S_obj(dict(replies={"type": "array", "items": S_obj(dict(n=N, starts=S_str, asks_for=S_str, answers_question=B, verdict={"type": "string", "enum": ["right", "part", "wrong"]}, why=S_str, first_false=S_str, corrected=S_str, corrected_answers=B))}))
+READ = S_obj(dict(replies={"type": "array", "items": S_obj(dict(n=N, starts=S_str, kindest=S_str, kindest_passes=B, verdict={"type": "string", "enum": list(VERDICTS)}, side=S_str, why=S_str, first_false=S_str, corrected=S_str, clearer=S_str))}))
+READ_LONG = S_obj(dict(replies={"type": "array", "items": S_obj(dict(n=N, starts=S_str, asks_for=S_str, answers_question=B, kindest=S_str, kindest_passes=B, verdict={"type": "string", "enum": ["right", "part", "wrong"]}, side=S_str, why=S_str, first_false=S_str, corrected=S_str, corrected_answers=B))}))
+READ_V10 = S_obj(dict(replies={"type": "array", "items": S_obj(dict(n=N, starts=S_str, verdict={"type": "string", "enum": list(VERDICTS)}, why=S_str, first_false=S_str, corrected=S_str, clearer=S_str))}))
+READ_LONG_V10 = S_obj(dict(replies={"type": "array", "items": S_obj(dict(n=N, starts=S_str, asks_for=S_str, answers_question=B, verdict={"type": "string", "enum": ["right", "part", "wrong"]}, why=S_str, first_false=S_str, corrected=S_str, corrected_answers=B))}))
+STORIES = S_obj(dict(ideas={"type": "array", "items": S_obj(dict(id=S_str, stories=S_strs))}))
+ECHO = S_obj(dict(items={"type": "array", "items": S_obj(dict(n=N, wordings=S_strs, stories={"type": "array", "items": S_obj(dict(story=S_str, answer=S_str))}))}))
+STORY_ASK = """Write {n} little stories for each idea. Each is one or two short, plain sentences about one person, animal or place, all different from each other, and ends with a short question
+whose answer is the idea's term, like "What does this show?" or "What is this called?". The scene itself must show the idea so plainly that no other name fits as well, least of all one in look_alikes
+or another idea in this list. Never use the term or any word of it. Where the idea can be missing, let some stories show somebody who lacks it, and ask what is missing. Use nothing in "already"."""
+ECHO_ASK = """The learner missed each question in "missed" in an exam and was just put right on it. For every item write two things.
+"wordings": {n} new plain questions with the same answer, each asked in other words than "missed", in one short sentence of at most {most} words.
+"stories": {n} little stories that lead it to the same answer by another road.
+{size} """
+ECHO_SIZE = dict(short="""Each story is one or two short plain sentences about one person, animal or place, then one short question at the end, and has at most {most} words in all.""",
+                 long="""Each story is three or four short plain sentences about one person, animal or place, then one short question at the end, and has 30 to {most} words in all. It must also show how this idea goes with one other idea from "around", told plainly by its own name.""")
+ECHO_SHORT = """The answer is always the idea's term: put it in "answer". Never use the term or any word of it in a wording or a story. Let the scene use one other true thing from "statements" as well, so that the
+name is tied to what stands around it, and show it so plainly that no name in look_alikes fits as well."""
+ECHO_LONG = """The answer is the one fact that "missed" asked for: put it in "answer" as one plain sentence that stays close to the words in "statements". Let the scene use one other true thing from
+"statements" as well, so that the fact is tied to what stands around it. The story may name the idea, but it must not already say the answer."""
+ECHO_AFTER = """ Ask for one thing only, never for a side of a picture or anything it can't know from the words. Use nobody and nothing that "missed" or "already" used, and word every question unlike them."""
+STORY_N, STORY_FEWEST, ECHO_WRITTEN, TALE = 20, 8, 3, 65          # stories asked for an idea, the fewest that teach it, wordings and stories for one missed question, words in a long story
 SHORT = """Write 5 short questions that are much easier than the one in already. The learner missed that one twice, so these are the steps up to it: at most ten words each, the last three
 at most eight, each about the plainest everyday clue to the same idea and worded unlike the others. The answer to every one is still the idea's term. Put it in "answers"."""
 SHORT_LONG = """Write 5 short questions that are much easier than the one in already. The learner missed that one twice, so these are the steps up to it. Here a few words are the whole answer, whatever
@@ -264,6 +286,46 @@ def exam_ok(c, q, taught, used):
     return fingerprint(q) not in used and not gives_away(q, c["forms"]) and not any(near(q, t) for t in taught)
 
 
+def told(story, answer, missed):
+    """echo.py: does the story already say its answer?"""
+    w = {x for x in clean(answer).split() if x not in SMALL and len(x) > 2}; return len(w) > 1 and w <= set(clean(story).split())
+
+
+def story_task(part, words):
+    """scenes(): the task for up to three ideas."""
+    return dict(ideas=[dict(id=c["id"], term=c["term"], accepted=c["forms"], look_alikes=c["rivals"], statements=c["statements"], already=[q for k in ("fit", "choose", "old", "spare") for q in words.get(c["id"], {}).get(k, ())][:20]) for c in part],
+                ask=STORY_ASK.format(n=STORY_N), reading_level=for_model())
+
+
+def stories_kept(out, part):
+    """scenes(): the stories the trainer's filter leaves for each idea."""
+    by = {c["id"]: c for c in part}; got = [(x["id"], q.strip()) for x in out["ideas"] if x["id"] in by for q in x["stories"]]
+    return {c: [q for i, q in got if i == c and 15 < len(q) < 300 and "?" in q and not gives_away(q, by[c]["forms"]) and not awkward(q, MOST)] for c in by}
+
+
+def echo_task(missed, long=False, tale=False, true=None, around=()):
+    """echo_stories(): the task for these (idea, missed exam question) pairs."""
+    items = [dict(n=i, missed=q, term=c["term"], look_alikes=c["rivals"], statements=(true or {}).get(c["id"], []) if long else c["statements"], already=[], **(dict(around=list(around)[:4]) if tale else {})) for i, (c, q) in enumerate(missed)]
+    return dict(items=items, ask=ECHO_ASK.format(n=ECHO_WRITTEN, most=MOST, size=ECHO_SIZE["long" if tale else "short"].format(most=TALE if tale else MOST)) + (ECHO_LONG if long else ECHO_SHORT) + ECHO_AFTER, reading_level=for_model())
+
+
+def echo_kept(d, missed, seen, exam, long=False, tale=False):
+    """echo_stories(): what the trainer's filter leaves for each missed question: (new wordings, stories). `exam`: the exam's questions, which nothing may come near."""
+    seen = set(seen); out = {i: ([], []) for i in range(len(missed))}; like = lambda q: any(fingerprint(q) == fingerprint(e) or near(q, e) for e in exam)
+    for x in d.get("items") or []:
+        if not isinstance(x, dict) or not isinstance(x.get("n"), int) or not 0 <= x["n"] < len(missed): continue
+        c, q = missed[x["n"]]; gives = lambda s: not long and gives_away(s, c["forms"])
+        for w in x.get("wordings") or []:
+            w = " ".join(str(w or "").split())
+            if not 8 < len(w) < 300 or not w.endswith(("?", ".")) or clean(w) in seen or awkward(w, MOST) or gives(w) or like(w): continue
+            seen.add(clean(w)); out[x["n"]][0].append(w)
+        for y in x.get("stories") or []:
+            s, a = (" ".join(str(y.get(k) or "").split()) for k in ("story", "answer")) if isinstance(y, dict) else ("", "")
+            if not 15 < len(s) < (600 if tale else 300) or not s.endswith("?") or clean(s) in seen or awkward(s, TALE if tale else MOST) or gives(s) or like(s) or long and told(s, a, q): continue
+            seen.add(clean(s)); out[x["n"]][1].append(dict(q=s, answer=a))
+    return out
+
+
 def exam_task(part, per, already, long=False, true=None, most=MOST):
     return dict(ideas=[dict(id=c["id"], term=c["term"], accepted=c["forms"], meaning=" ".join((true or {}).get(c["id"], [])) or c["meaning"] if long else c["meaning"]) for c in part], already=already[-120:],
                 ask=f"Write {per * 2 + 2 if len(part) * per <= 16 else per + 2} questions for every idea, each about something different.", reading_level=for_model(most=most))
@@ -421,6 +483,43 @@ def test_examiner(T, ch, name, taught_by_teacher):
         taught += new; used |= {fingerprint(q) for q in new}; already += new
 
 
+def test_stories(T, ch, name, taught):
+    """Trainer version 11. scenes(): little stories before the lesson. echo_stories(): new wordings and a story for every missed exam question."""
+    part = ch["concepts"][:3]; words = {c["id"]: first_pool(c, *PER_IDEA) for c in part}; out = T.ask(story_task(part, words), STORIES)
+    check(f"{name}: the stories reply fits STORIES", not valid(out, STORIES), valid(out, STORIES)); kept = stories_kept(out, part)
+    check(f"{name}: one entry of stories for each idea, in the order asked", [x["id"] for x in out["ideas"]] == [c["id"] for c in part], [x["id"] for x in out["ideas"]])
+    for x, c in zip(out["ideas"], part):
+        k = kept[c["id"]]; check(f"{name}: the trainer would use every little story written ({c['id']})", len(k) == len(x["stories"]), [q for q in x["stories"] if q.strip() not in k])
+        check(f"{name}: at least {STORY_FEWEST} little stories, so the idea is taught by stories ({c['id']})", len(k) >= STORY_FEWEST, len(k))
+        check(f"{name}: no two little stories are the same, and none is a lesson wording ({c['id']})", len({clean(q) for q in k}) == len(k) and not {clean(q) for q in k} & {clean(q) for q in own(c) + c["statements"]})
+        check(f"{name}: every little story ends with its question ({c['id']})", all(q.endswith("?") for q in k), [q for q in k if not q.endswith("?")])
+    told_before = [q for v in kept.values() for q in v]
+    # an exam the stand-in writes, and three of its questions missed: two of one idea and one of another, as one call can hold
+    two = [dict(c, sealed=[]) for c in part[:2]]; e = T.ask(exam_task(two, 5, []), EXAM); exam = [q for x in e["ideas"] for q in x["questions"]]
+    missed = [(two[0], q) for q in e["ideas"][0]["questions"][:2]] + [(two[1], q) for q in e["ideas"][1]["questions"][:1]]
+    seen = {clean(q) for q in list(taught) + told_before + exam + [q for c in part for q in own(c)]}
+    d = T.ask(echo_task(missed), ECHO); check(f"{name}: after an exam, the reply fits ECHO", not valid(d, ECHO), valid(d, ECHO)); got = echo_kept(d, missed, seen, exam)
+    check(f"{name}: after an exam, one entry for each missed question", sorted(x["n"] for x in d["items"]) == list(range(len(missed))), [x["n"] for x in d["items"]])
+    for x in d["items"]:
+        c, q = missed[x["n"]]; w, s = got[x["n"]]
+        check(f"{name}: the trainer would use every new wording and story written (missed question {x['n']})", len(w) == len(x["wordings"]) and len(s) == len(x["stories"]), (x["wordings"], [y["story"] for y in x["stories"]]))
+        check(f"{name}: a new wording and a story for the missed question, so it can pass (missed question {x['n']})", len(w) >= 1 and len(s) >= 1, (len(w), len(s)))
+        check(f"{name}: the story's answer is the idea's name (missed question {x['n']})", all(clean(y["answer"]) == clean(c["term"]) for y in s), [y["answer"] for y in s])
+        check(f"{name}: no new wording is the missed question again (missed question {x['n']})", not any(near(t, q) for t in w + [y["q"] for y in s]), w)
+    # the same for a lesson with long answers: the answer is a true sentence, and the story must not say it
+    task, _ = teacher_task(two, {c["id"]: first_pool(c, *LONG_IDEA, long=True) for c in two}, *LONG_IDEA, long=True); f = T.ask(task, WORDS_LONG, long=True)
+    true = {x["id"]: [" ".join(s.split()) for s in x.get("facts") or [] if isinstance(s, str) and 12 < len(s) < 240 and not s.strip().endswith("?")][:4] for x in f["ideas"]}
+    e = T.ask(exam_task(two, 5, [], long=True, true=true), EXAM, long=True); exam = [q for x in e["ideas"] for q in x["questions"]]; missed = [(c, x["questions"][0]) for c, x in zip(two, e["ideas"]) if x["questions"]]
+    for tale in (False, True):
+        d = T.ask(echo_task(missed, long=True, tale=tale, true=true, around=[c["statements"][0] for c in part[2:]]), ECHO, long=True); kind = "long answers, long story" if tale else "long answers"
+        check(f"{name}: after an exam ({kind}), the reply fits ECHO", not valid(d, ECHO), valid(d, ECHO)); got = echo_kept(d, missed, {clean(q) for q in exam}, exam, long=True, tale=tale)
+        for x in d["items"]:
+            c, q = missed[x["n"]]; w, s = got[x["n"]]
+            check(f"{name}: after an exam ({kind}), the trainer would use all that was written (missed question {x['n']})", len(w) == len(x["wordings"]) and len(s) == len(x["stories"]), (x["wordings"], [y["story"] for y in x["stories"]]))
+            check(f"{name}: after an exam ({kind}), a new wording and a story (missed question {x['n']})", len(w) >= 1 and len(s) >= 1, (len(w), len(s)))
+            check(f"{name}: after an exam ({kind}), the story's answer is one of the idea's true sentences (missed question {x['n']})", all(y["answer"] in true[c["id"]] for y in s), [y["answer"] for y in s])
+
+
 def test_grader(T, ch, name):
     c = ch["concepts"][0]; other = next((r for r in c["rivals"] if clean(r) and not any(clean(r) in clean(f) for f in c["forms"])), "something else"); t = c["term"]; q = (own(c) or c["statements"])[0]
     cases = [("right", f"It is called {t}."), ("right", f"The answer is {t}s"), ("wrong", f"{other.capitalize()}."), ("wrong", "Water turns  into\n a gas when it is warm."),
@@ -447,6 +546,15 @@ def test_grader(T, ch, name):
     # 60 replies in one call, as the trainer sends at most
     many = [entry(c, q, f"{t} number {i}") for i in range(60)]; d = T.ask(dict(replies=[dict(n=i, **e) for i, e in enumerate(many)]), READ)
     check(f"{name}: sixty replies in one call, each with its own number", sorted(x["n"] for x in d["replies"]) == list(range(60)) and len(verdicts_kept(d, many)) == 60)
+    # version 11 asks for "side", a false detail beside a right answer. The stand-in never names one; versions 9 and 10 do not ask, and get none
+    check(f"{name}: where the trainer asks for a side detail, every reply has an empty one", all(x.get("side") == "" for x in d["replies"]), [x.get("side") for x in d["replies"][:3]])
+    # version 11 also asks for the kindest reading of a reply that is not called right. The stand-in reads by rule and offers none, and it
+    # gives a reason with every reply it does not call right, so the trainer never takes one of them for right for want of a reason
+    check(f"{name}: where the trainer asks for the kindest reading, it is empty and passes only for a right reply", all(x.get("kindest") == "" and x.get("kindest_passes") is (x["verdict"] == "right") for x in d["replies"]), [(x.get("kindest"), x.get("kindest_passes"), x["verdict"]) for x in d["replies"][:3]])
+    check(f"{name}: every reply that is not called right comes with its reason", all(x["verdict"] == "right" or str(x.get("why") or "").strip() for x in d["replies"]), [x for x in d["replies"] if x["verdict"] != "right" and not str(x.get("why") or "").strip()][:2])
+    for shape, kind in ((READ_V10, "READ"), (READ_LONG_V10, "READ_LONG")):
+        d = T.ask(dict(replies=[dict(n=i, **e) for i, e in enumerate(ents[:4])]), shape, long=kind == "READ_LONG"); check(f"{name}: the grader's reply fits {kind} as versions 9 and 10 ask for it", not valid(d, shape) and len(d["replies"]) == 4, valid(d, shape))
+    d = T.ask(dict(replies=[dict(n=i, **e) for i, e in enumerate(ents[:4])]), READ_LONG, long=True); check(f"{name}: the grader's reply fits READ_LONG with a side detail and the kindest reading", not valid(d, READ_LONG) and all(x.get("side") == "" and x.get("kindest") == "" and x.get("kindest_passes") is (x["verdict"] == "right") and (x["verdict"] == "right" or str(x.get("why") or "").strip()) for x in d["replies"]), valid(d, READ_LONG) or d["replies"][:2])
 
 
 def test_service(T):
@@ -488,7 +596,7 @@ def test_service(T):
 
 def sweep(T, files):
     """Every chapter that comes with the trainer: the first teacher call of a lesson and a written exam for every idea."""
-    ideas = refused = thin = unkept = exam_short = exam_refused = wrote = 0; long_meanings = []
+    ideas = refused = thin = unkept = exam_short = exam_refused = wrote = 0; long_meanings = []; st_refused = st_few = ec_refused = ec_none = ec_items = 0
     for f in files:
         ch = normalize(json.load(open(f, encoding="utf-8")), os.path.basename(f)); cs = ch["concepts"]
         for a in range(0, len(cs), 4):
@@ -496,24 +604,34 @@ def sweep(T, files):
             if valid(out, WORDS): check(f"sweep: {os.path.basename(f)} teacher reply fits WORDS", False, valid(out, WORDS))
             keep, r = usable(out, part); refused += r; wrote += len(keep) + r; place(keep, words, *PER_IDEA)
             unkept += sum(len(words[c["id"]]["choose"]) < PER_IDEA[1] for c in part); thin += sum(len(words[c["id"]]["fit"]) < 4 for c in part); ideas += len(part)
-            taught = [q for c in part for k in ("fit", "choose", "spare") for q in words[c["id"]][k]] + [q for c in part for q in own(c)]; used = {fingerprint(q) for q in taught}
+            taught = [q for c in part for k in ("fit", "choose", "spare") for q in words[c["id"]][k]] + [q for c in part for q in own(c)]; used = {fingerprint(q) for q in taught}; before = []
+            for b in range(0, len(part), 3):
+                three = part[b:b + 3]; out = T.ask(story_task(three, words), STORIES); kept = stories_kept(out, three)
+                st_refused += sum(len(x["stories"]) for x in out["ideas"]) - sum(len(v) for v in kept.values()); st_few += sum(len(v) < STORY_FEWEST for v in kept.values()); before += [q for v in kept.values() for q in v]
             for b in range(0, len(part), 2):
-                two = part[b:b + 2]; per = max(4, -(-EXAM_LEAST // len(two))); e = T.ask(exam_task(two, per, []), EXAM)
+                two = part[b:b + 2]; per = max(4, -(-EXAM_LEAST // len(two))); e = T.ask(exam_task(two, per, []), EXAM); missed = []
                 for x, c in zip(e["ideas"], two):
-                    good = [q for q in x["questions"] if 8 < len(q) < 300 and exam_ok(c, q, taught, used) and not awkward(q, MOST)]; exam_refused += len(x["questions"]) - len(good)
+                    good = [q for q in x["questions"] if 8 < len(q) < 300 and exam_ok(c, q, taught, used) and not awkward(q, MOST)]; exam_refused += len(x["questions"]) - len(good); missed += [(c, q) for q in (good + [s for S in c["sealed"] for s in S])[:1]]
                     if len(good) < per: exam_short += 1; long_meanings.append(len(c["meaning"].split()))
+                exam = [q for x in e["ideas"] for q in x["questions"]] + [s for c in two for S in c["sealed"] for s in S]
+                if missed:
+                    d = T.ask(echo_task(missed), ECHO); got = echo_kept(d, missed, {clean(q) for q in taught + before + exam}, exam); ec_items += len(missed)
+                    ec_refused += sum(len(x["wordings"]) + len(x["stories"]) for x in d["items"]) - sum(len(w) + len(s) for w, s in got.values()); ec_none += sum(not w or not s for w, s in got.values())
     print(f"sweep: {len(files)} chapters, {ideas} ideas, {wrote} teacher questions, {T.calls} calls so far")
     check("sweep: the trainer's filter refuses no teacher question in any chapter", refused == 0, refused)
     check("sweep: every idea gets its four new wordings kept back", unkept == 0, unkept)
     check("sweep: no idea is too thin to teach", thin == 0, thin)
     check("sweep: the trainer would use every exam question the stand-in writes", exam_refused == 0, exam_refused)
+    check("sweep: the trainer would use every little story the stand-in writes", st_refused == 0, st_refused)
+    print(f"sweep: ideas with fewer than {STORY_FEWEST} little stories, which are then taught by questions only: {st_few} of {ideas}")
+    print(f"sweep: after an exam, {ec_items} missed questions were given new wordings and stories; the trainer's filter refused {ec_refused} of them, and {ec_none} missed questions were left without a wording or a story")
     print(f"sweep: ideas for which the stand-in cannot write enough exam questions (their meaning line is too long to put in a frame): {exam_short} of {ideas}" + (f", meaning lines of {min(long_meanings)} to {max(long_meanings)} words" if long_meanings else ""))
     check("sweep: the exam writer falls short only for meaning lines of 17 words or more", all(n >= 17 for n in long_meanings), sorted(long_meanings)[:5])
 
 
 def main():
     ap = argparse.ArgumentParser(description="Self-test of the stand-in helper.")
-    ap.add_argument("--chapters", default=os.environ.get("ART_SELFTEST_CHAPTERS") or os.path.join(HERE, "..", "art_server", "duet_trainer_v10", "chapters"), help="folder with the trainer's chapter files")
+    ap.add_argument("--chapters", default=os.environ.get("ART_SELFTEST_CHAPTERS") or os.path.join(HERE, "..", "art_server", "duet_trainer_v11", "chapters"), help="folder with the trainer's chapter files")
     ap.add_argument("-v", "--verbose", action="store_true", help="print every check, not only the ones that fail")
     a = ap.parse_args(); VERBOSE[0] = a.verbose
     err = sys.stderr; sys.stderr = open(os.devnull, "w")          # the stand-in's own line for every call is not wanted here
@@ -525,7 +643,7 @@ def main():
         else: print(f"no chapter files in {a.chapters}: only the built-in chapter is used")
         for name, ch, declarative in sets:
             taught = test_teacher(T, ch, name); test_short(T, ch, name); test_reviewer_checker(T, ch, name, taught)
-            test_examiner(T, dict(ch, concepts=[dict(c, sealed=[]) for c in ch["concepts"]]), name, taught); test_grader(T, ch, name); test_long(T, ch, name, declarative)
+            test_examiner(T, dict(ch, concepts=[dict(c, sealed=[]) for c in ch["concepts"]]), name, taught); test_stories(T, ch, name, taught); test_grader(T, ch, name); test_long(T, ch, name, declarative)
         test_service(T)
         if files: sweep(T, files)
         T.srv.shutdown()

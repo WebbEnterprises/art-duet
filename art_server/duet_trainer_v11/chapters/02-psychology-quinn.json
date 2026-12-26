@@ -1,0 +1,1686 @@
+{
+ "title": "MMLU 2: Psychology",
+ "level": "second grade",
+ "concepts": [
+  {
+   "id": "assimilation",
+   "term": "assimilation",
+   "forms": [
+    "assimilation"
+   ],
+   "rivals": [
+    "accommodation"
+   ],
+   "meaning": "What is it called when you fit a new experience into a mental category you already have?",
+   "statements": [
+    "What is it called when you fit a new experience into a mental category you already have?",
+    "A child calls a zebra a horse by using an old category. What does that show?",
+    "Which process uses a schema just as it is?",
+    "You know a new chair by applying a rule you kept unchanged. What is that called?",
+    "You use your bird category, unchanged, for a robin. What is this an example of?"
+   ],
+   "teach": [
+    [
+     "What is it called when you fit a new experience into a mental category you already have?",
+     "A new experience goes into an existing mental category. What is that process called?",
+     "Tell me the name for fitting a new experience into an existing mental category."
+    ],
+    [
+     "A child calls a zebra a horse by using an old category. What does that show?",
+     "Using an old category, a child says a zebra is a horse. What is this an example of?",
+     "Name the process: a child uses an old category and calls a zebra a horse."
+    ],
+    [
+     "Which process uses a schema just as it is?",
+     "A schema is used as it is and stays the same. What is that called?",
+     "Name the process that takes a schema as it is and uses it."
+    ],
+    [
+     "You know a new chair by applying a rule you kept unchanged. What is that called?",
+     "An unchanged rule helps you recognize a new chair. Which process is that?",
+     "Tell me what it is called to recognize a new chair by applying an unchanged rule."
+    ],
+    [
+     "You use your bird category, unchanged, for a robin. What is this an example of?",
+     "A robin goes into your bird category, and the category stays unchanged. What is that called?",
+     "Which process do you use when you put a robin in an unchanged bird category?"
+    ]
+   ],
+   "lessons": [],
+   "practice": [
+    "Fitting a new experience into a mental category you already have is called what?",
+    "What do we call using an old category to call a zebra a horse?"
+   ],
+   "sealed": [
+    [
+     "Name the process that puts a new experience into an existing mental category.",
+     "A child sees a zebra and calls it a horse, using an old category. What is that?"
+    ],
+    [
+     "What do we call using a schema as it is?",
+     "A child applies an unchanged rule and recognizes a new chair. What is that called?"
+    ],
+    [
+     "Using a bird category that has stayed unchanged for a robin is an example of what?",
+     "A new experience is made to fit a mental category you already hold. What is this called?"
+    ],
+    [
+     "Calling a zebra a horse because you use your old category shows which process?",
+     "Which process leaves a schema as it is and just uses it?"
+    ],
+    [
+     "Recognizing a new chair with a rule that was left unchanged is which process?",
+     "A child sees a robin and uses an unchanged bird category. What process is that?"
+    ],
+    [
+     "What is the word for fitting something new into an existing mental category?",
+     "A zebra gets called a horse when a child uses an old category. Name this process."
+    ],
+    [
+     "A child uses a schema exactly as it is. What is the name for this?",
+     "The rule stays unchanged, and it helps you know a new chair. Name this process."
+    ],
+    [
+     "What is it called when an unchanged bird category is used for a robin?",
+     "Your mind fits a new experience into a category it already has. What is that process?"
+    ],
+    [
+     "What process is at work when an old category makes a child call a zebra a horse?",
+     "The bird category stays unchanged and a robin is put in it. Which process is this?"
+    ]
+   ]
+  },
+  {
+   "id": "accommodation",
+   "term": "accommodation",
+   "forms": [
+    "accommodation"
+   ],
+   "rivals": [
+    "assimilation"
+   ],
+   "meaning": "What is it called when you change a mental category to make room for a new experience?",
+   "statements": [
+    "What is it called when you change a mental category to make room for a new experience?",
+    "A child creates a separate category for zebras. What does that show?",
+    "Which process revises an existing schema?",
+    "You revise your rule about chair legs. What is that called?",
+    "You change your bird category to include birds that cannot fly. What is this an example of?"
+   ],
+   "teach": [
+    [
+     "What is it called when you change a mental category to make room for a new experience?",
+     "A mental category is changed so a new experience can fit. What is that process called?",
+     "To make room for a new experience, you change a mental category. Tell me the name for this."
+    ],
+    [
+     "A child creates a separate category for zebras. What does that show?",
+     "Making a separate category just for zebras is an example of what?",
+     "Name the process: a child creates a separate category for zebras."
+    ],
+    [
+     "Which process revises an existing schema?",
+     "A new schema is created. What is that process called?",
+     "Name the process that can revise an existing schema or create a new one."
+    ],
+    [
+     "You revise your rule about chair legs. What is that called?",
+     "The rule about chair legs gets revised. Which process is that?",
+     "Tell me what it is called to revise the rule about chair legs."
+    ],
+    [
+     "You change your bird category to include birds that cannot fly. What is this an example of?",
+     "The bird category is changed so it holds birds that cannot fly. What is that called?",
+     "Which process do you use when you change the bird category to include birds that cannot fly?"
+    ]
+   ],
+   "lessons": [],
+   "practice": [
+    "Changing a mental category to make room for a new experience is called what?",
+    "What do we call creating a separate category for zebras?"
+   ],
+   "sealed": [
+    [
+     "Name the process that changes a mental category so a new experience has room.",
+     "A child sees zebras and creates a separate category for them. What is that?"
+    ],
+    [
+     "What do we call revising an existing schema?",
+     "Revising the rule about chair legs is which process?"
+    ],
+    [
+     "Changing the bird category so it includes birds that cannot fly is an example of what?",
+     "A new experience makes you change a mental category. What is this called?"
+    ],
+    [
+     "Creating a new, separate category for zebras shows which process?",
+     "Which process can create a new schema?"
+    ],
+    [
+     "The old rule about chair legs is revised. Name this process.",
+     "A child changes the bird category to add birds that cannot fly. What process is that?"
+    ],
+    [
+     "What is the word for changing a mental category to make room for something new?",
+     "Zebras get their own separate category. Name this process."
+    ],
+    [
+     "A child makes a new schema. What is the name for this?",
+     "What is it called when the rule about chair legs is revised?"
+    ],
+    [
+     "What is it called when the bird category is changed to include birds that cannot fly?",
+     "Your mind changes a category to make room for a new experience. What is that process?"
+    ],
+    [
+     "What process is at work when a child makes a separate category for zebras?",
+     "Birds that cannot fly are added by changing the bird category. Which process is this?"
+    ]
+   ]
+  },
+  {
+   "id": "random-sampling",
+   "term": "random sampling",
+   "forms": [
+    "random sampling",
+    "random sample",
+    "sampling"
+   ],
+   "rivals": [
+    "random assignment",
+    "assignment"
+   ],
+   "meaning": "What uses chance to select people from a population?",
+   "statements": [
+    "What uses chance to select people from a population?",
+    "Names are drawn by chance from a school roster to recruit students. What is that?",
+    "A lottery selects the people who will answer a survey. What is that a form of?",
+    "Interview subjects are selected by chance from a town list. What does that show?",
+    "Which method concerns who is chosen to participate?"
+   ],
+   "teach": [
+    [
+     "What uses chance to select people from a population?",
+     "People are selected from a population by chance. What is this called?",
+     "Name the method that selects people from a population by using chance."
+    ],
+    [
+     "Names are drawn by chance from a school roster to recruit students. What is that?",
+     "To recruit students, you draw names by chance from the school roster. What is this called?",
+     "Which method do you use when you draw names by chance from a school roster to recruit students?"
+    ],
+    [
+     "A lottery selects the people who will answer a survey. What is that a form of?",
+     "Survey respondents are selected with a lottery. What is this called?",
+     "Name the method: a lottery is used to select survey respondents."
+    ],
+    [
+     "Interview subjects are selected by chance from a town list. What does that show?",
+     "You use chance to pick people from a town list for interviews. What is that called?",
+     "Tell me what it is called to select interview subjects by chance from a town list."
+    ],
+    [
+     "Which method concerns who is chosen to participate?",
+     "Who is chosen to participate in a study? Which method is about that?",
+     "Name the method that is concerned with who is chosen to participate."
+    ]
+   ],
+   "lessons": [],
+   "practice": [
+    "What do we call using chance to select people from a population?",
+    "A lottery picks who will answer a survey. What method is that?"
+   ],
+   "sealed": [
+    [
+     "One method uses chance to select people from a population. Name it.",
+     "A teacher draws names by chance from the school roster to recruit students. What is that?"
+    ],
+    [
+     "What is a lottery that selects survey respondents a form of?",
+     "People for interviews are selected by chance from a town list. What is that called?"
+    ],
+    [
+     "What is the method that is about who gets chosen to participate?",
+     "Chance decides which people are selected from a population. What is this called?"
+    ],
+    [
+     "Drawing names by chance from a school roster to recruit students is called what?",
+     "A lottery decides who the survey respondents will be. Name this method."
+    ],
+    [
+     "Selecting interview subjects by chance from a town list is an example of what?",
+     "One method concerns who is chosen to take part in a study. Name it."
+    ],
+    [
+     "What is the term for selecting people from a population by chance?",
+     "Students are recruited by drawing names by chance from a school roster. Name this method."
+    ],
+    [
+     "Using a lottery to select survey respondents is which method?",
+     "A town list is used to pick interview subjects by chance. Which method is this?"
+    ],
+    [
+     "Who is chosen to participate? Name the method that deals with this.",
+     "A researcher lets chance select people from a whole population. What method is that?"
+    ],
+    [
+     "What method recruits students by pulling names by chance from the school roster?",
+     "Which chance method decides who is chosen to participate?"
+    ]
+   ]
+  },
+  {
+   "id": "random-assignment",
+   "term": "random assignment",
+   "forms": [
+    "random assignment",
+    "assignment"
+   ],
+   "rivals": [
+    "random sampling",
+    "random sample",
+    "sampling"
+   ],
+   "meaning": "What uses chance to place participants into study groups?",
+   "statements": [
+    "What uses chance to place participants into study groups?",
+    "Names are drawn by chance to decide which enrolled students receive a lesson. What is that?",
+    "A lottery allocates volunteers to conditions. What is that a form of?",
+    "Volunteers are allocated by chance between study groups. What does that show?",
+    "Which method concerns which condition each participant receives?"
+   ],
+   "teach": [
+    [
+     "What uses chance to place participants into study groups?",
+     "Participants are placed into study groups by chance. What is this called?",
+     "Name the method that places participants into study groups by using chance."
+    ],
+    [
+     "Names are drawn by chance to decide which enrolled students receive a lesson. What is that?",
+     "Enrolled students get a lesson by having their names drawn by chance. What is this called?",
+     "Which method do you use when you draw names by chance to decide which enrolled students receive a lesson?"
+    ],
+    [
+     "A lottery allocates volunteers to conditions. What is that a form of?",
+     "Volunteers are allocated to conditions with a lottery. What is this called?",
+     "Name the method: a lottery is used to allocate volunteers to conditions."
+    ],
+    [
+     "Volunteers are allocated by chance between study groups. What does that show?",
+     "You use chance to split volunteers between study groups. What is that called?",
+     "Tell me what it is called to allocate volunteers by chance between study groups."
+    ],
+    [
+     "Which method concerns which condition each participant receives?",
+     "Which condition does each participant receive? Which method is about that?",
+     "Name the method that is concerned with which condition each participant receives."
+    ]
+   ],
+   "lessons": [],
+   "practice": [
+    "What do we call using chance to place participants into study groups?",
+    "A lottery puts volunteers into conditions. What method is that?"
+   ],
+   "sealed": [
+    [
+     "One method uses chance to place participants into study groups. Name it.",
+     "A teacher draws names by chance to decide which enrolled students receive a lesson. What is that?"
+    ],
+    [
+     "Volunteers go to their conditions by lottery. What is that lottery a form of?",
+     "Volunteers are divided by chance between study groups. What is that called?"
+    ],
+    [
+     "What is the method that is about which condition each participant gets?",
+     "Chance decides which study group each participant is placed in. What is this called?"
+    ],
+    [
+     "Drawing names by chance to decide which enrolled students get a lesson is called what?",
+     "A lottery decides which condition each volunteer goes to. Name this method."
+    ],
+    [
+     "Allocating volunteers by chance between study groups is an example of what?",
+     "Each participant receives a condition. Name the method that concerns which one."
+    ],
+    [
+     "What is the term for placing participants into study groups by chance?",
+     "Among enrolled students, drawing names by chance decides who receives a lesson. Name this method."
+    ],
+    [
+     "Using a lottery to allocate volunteers to conditions is which method?",
+     "Chance is used to allocate volunteers between the study groups. Which method is this?"
+    ],
+    [
+     "Which condition does each participant receive? Name the method that deals with this.",
+     "A researcher lets chance place the participants into study groups. What method is that?"
+    ],
+    [
+     "What method decides which enrolled students receive a lesson by drawing names by chance?",
+     "Which chance method decides the condition each participant receives?"
+    ]
+   ]
+  },
+  {
+   "id": "negative-reinforcement",
+   "term": "negative reinforcement",
+   "forms": [
+    "negative reinforcement"
+   ],
+   "rivals": [
+    "negative punishment",
+    "punishment"
+   ],
+   "meaning": "What increases a behavior by removing something unpleasant?",
+   "statements": [
+    "What increases a behavior by removing something unpleasant?",
+    "Ending the beep makes people buckle up more. What does removing the beep provide?",
+    "Relief from nagging increases homework completion. What does that show?",
+    "Ending an unpleasant noise strengthens an action. What can that act as?",
+    "A response increases after a nuisance is removed. What is that?"
+   ],
+   "teach": [
+    [
+     "What increases a behavior by removing something unpleasant?",
+     "A behavior increases because an unpleasant condition is removed. What is this called?",
+     "Removing an unpleasant consequence makes a behavior increase. Tell me the name for this."
+    ],
+    [
+     "Ending the beep makes people buckle up more. What does removing the beep provide?",
+     "Buckling increases because the beep ends. What is the beep's removal an example of?",
+     "Name what the removal of the beep provides when ending the beep increases buckling."
+    ],
+    [
+     "Relief from nagging increases homework completion. What does that show?",
+     "A child does more homework to get relief from nagging. What is this called?",
+     "Tell me the name for relief from nagging that increases homework completion."
+    ],
+    [
+     "Ending an unpleasant noise strengthens an action. What can that act as?",
+     "An action gets stronger because an unpleasant noise ends. What is that called?",
+     "When the end of an unpleasant noise strengthens an action, which process is at work?"
+    ],
+    [
+     "A response increases after a nuisance is removed. What is that?",
+     "Removal of a nuisance is followed by an increase in a response. What is this called?",
+     "Tell me the name for an increase in a response that follows the removal of a nuisance."
+    ]
+   ],
+   "lessons": [],
+   "practice": [
+    "What do we call it when removing something unpleasant increases a behavior?",
+    "A nuisance is removed and a response increases. What is the name for this?"
+   ],
+   "sealed": [
+    [
+     "Name the process that makes a behavior increase by removing an unpleasant consequence.",
+     "The beep ends when people buckle, and buckling increases. What is that?"
+    ],
+    [
+     "Homework completion increases because it brings relief from nagging. What is that called?",
+     "An unpleasant noise ends, and that makes an action stronger. Name this process."
+    ],
+    [
+     "What is an increase in a response after a nuisance is removed called?",
+     "When something unpleasant is removed, a behavior goes up. What is this called?"
+    ],
+    [
+     "Buckling goes up because it ends the beep. Name what the beep's removal provides.",
+     "Relief from nagging that makes a child finish more homework is an example of what?"
+    ],
+    [
+     "What can ending an unpleasant noise act as when it strengthens an action?",
+     "First a nuisance is removed. Then a response increases. Name this."
+    ],
+    [
+     "What is the term for increasing a behavior by taking away an unpleasant condition?",
+     "When ending a beep increases buckling, what is the removal of the beep called?"
+    ],
+    [
+     "The nagging stops, and homework completion goes up. Which process is this?",
+     "Stopping an unpleasant noise strengthens an action. What is that called?"
+    ],
+    [
+     "A response grows after removal of a nuisance. Which process is that?",
+     "A behavior happens more because an unpleasant consequence is removed. Which process is that?"
+    ],
+    [
+     "People buckle more so the beep will end. What is this an example of?",
+     "Taking away a nuisance leads to more of a response. What is this called?"
+    ]
+   ]
+  },
+  {
+   "id": "negative-punishment",
+   "term": "negative punishment",
+   "forms": [
+    "negative punishment"
+   ],
+   "rivals": [
+    "negative reinforcement",
+    "reinforcement"
+   ],
+   "meaning": "What decreases a behavior by removing something valued?",
+   "statements": [
+    "What decreases a behavior by removing something valued?",
+    "Losing car privileges makes a driver speed less. What is the removal of the privileges?",
+    "Losing game time reduces skipping homework. What does that show?",
+    "Taking away a favorite activity weakens an action. What can that act as?",
+    "A response decreases after a privilege is removed. What is that?"
+   ],
+   "teach": [
+    [
+     "What decreases a behavior by removing something valued?",
+     "A behavior decreases because something valued is removed. What is this called?",
+     "Removing something valued makes a behavior decrease. Tell me the name for this."
+    ],
+    [
+     "Losing car privileges makes a driver speed less. What is the removal of the privileges?",
+     "Speeding is reduced because car privileges are lost. What is their removal an example of?",
+     "Name what the removal of car privileges is when losing them reduces speeding."
+    ],
+    [
+     "Losing game time reduces skipping homework. What does that show?",
+     "A child skips homework less after losing game time. What is this called?",
+     "Tell me the name for losing game time in a way that reduces skipping homework."
+    ],
+    [
+     "Taking away a favorite activity weakens an action. What can that act as?",
+     "An action gets weaker because a favorite activity is taken away. What is that called?",
+     "When taking away a favorite activity weakens an action, which process is at work?"
+    ],
+    [
+     "A response decreases after a privilege is removed. What is that?",
+     "Removal of a privilege is followed by a decrease in a response. What is this called?",
+     "Tell me the name for a decrease in a response that follows the removal of a privilege."
+    ]
+   ],
+   "lessons": [],
+   "practice": [
+    "What do we call it when removing something valued decreases a behavior?",
+    "A privilege is removed and a response decreases. What is the name for this?"
+   ],
+   "sealed": [
+    [
+     "Name the process that makes a behavior decrease by removing something valued.",
+     "A driver loses car privileges, and speeding is reduced. What is that?"
+    ],
+    [
+     "Skipping homework is reduced because a child loses game time. What is that called?",
+     "A favorite activity is taken away, and that makes an action weaker. Name this process."
+    ],
+    [
+     "What is a decrease in a response after a privilege is removed called?",
+     "When something valued is removed, a behavior goes down. What is this called?"
+    ],
+    [
+     "Speeding goes down because car privileges are lost. Name what their removal is.",
+     "Losing game time that makes a child skip homework less is an example of what?"
+    ],
+    [
+     "What can taking away a favorite activity act as when it weakens an action?",
+     "First a privilege is removed. Then a response decreases. Name this."
+    ],
+    [
+     "What is the term for decreasing a behavior by taking away something valued?",
+     "When losing car privileges reduces speeding, what is the removal of the privileges called?"
+    ],
+    [
+     "Game time is lost, and skipping homework goes down. Which process is this?",
+     "Removing a favorite activity weakens an action. What is that called?"
+    ],
+    [
+     "A response shrinks after removal of a privilege. Which process is that?",
+     "A behavior happens less because something valued is removed. Which process is that?"
+    ],
+    [
+     "A driver speeds less after car privileges are taken away. What is this an example of?",
+     "Taking away a privilege leads to less of a response. What is this called?"
+    ]
+   ]
+  },
+  {
+   "id": "fluid-intelligence",
+   "term": "fluid intelligence",
+   "forms": [
+    "fluid intelligence",
+    "fluid"
+   ],
+   "rivals": [
+    "crystallized intelligence",
+    "crystallized"
+   ],
+   "meaning": "What kind of intelligence supports reasoning through new problems?",
+   "statements": [
+    "What kind of intelligence supports reasoning through new problems?",
+    "Solving a novel pattern of shapes mainly tests what kind of intelligence?",
+    "Discovering a rule in a new puzzle draws on what kind of intelligence?",
+    "Inferring a new sequence from patterns is an example of what kind of intelligence?",
+    "What kind of intelligence helps a person adapt to an unfamiliar reasoning task?"
+   ],
+   "teach": [
+    [
+     "What kind of intelligence supports reasoning through new problems?",
+     "Reasoning through new problems is supported by which kind of intelligence?",
+     "Name the kind of intelligence that supports you when you reason through new problems."
+    ],
+    [
+     "Solving a novel pattern of shapes mainly tests what kind of intelligence?",
+     "Which kind of intelligence is mainly tested by a novel pattern of shapes?",
+     "Tell me the kind of intelligence that solving a novel pattern of shapes mainly tests."
+    ],
+    [
+     "Discovering a rule in a new puzzle draws on what kind of intelligence?",
+     "You find the rule in a new puzzle. Which kind of intelligence do you draw on?",
+     "To discover a rule in a new puzzle, you draw on one kind of intelligence. Name it."
+    ],
+    [
+     "Inferring a new sequence from patterns is an example of what kind of intelligence?",
+     "You infer a new sequence from patterns. Which kind of intelligence is that?",
+     "Inferring a new sequence from patterns shows one kind of intelligence. Tell me its name."
+    ],
+    [
+     "What kind of intelligence helps a person adapt to an unfamiliar reasoning task?",
+     "A person adapts to an unfamiliar reasoning task. Which kind of intelligence helps?",
+     "When a reasoning task is unfamiliar, one kind of intelligence helps a person adapt. Name it."
+    ]
+   ],
+   "lessons": [],
+   "practice": [
+    "Which kind of intelligence helps you reason through new problems?",
+    "What kind of intelligence do you use to discover a rule in a new puzzle?"
+   ],
+   "sealed": [
+    [
+     "Reasoning through a new problem gets support from one kind of intelligence. Name it.",
+     "A test asks you to solve a novel pattern of shapes. What intelligence does it mainly test?"
+    ],
+    [
+     "Name the intelligence you draw on to discover a rule in a new puzzle.",
+     "A child infers a new sequence from patterns. What kind of intelligence is this an example of?"
+    ],
+    [
+     "Name the intelligence that helps a person adapt to an unfamiliar reasoning task.",
+     "A person reasons through a new problem. What kind of intelligence supports this?"
+    ],
+    [
+     "Name the intelligence mainly tested by solving a novel pattern of shapes.",
+     "A child discovers the rule in a new puzzle. What intelligence does the child draw on?"
+    ],
+    [
+     "Name the intelligence shown by inferring a new sequence from patterns.",
+     "A reasoning task is unfamiliar. Which intelligence helps a person adapt to it?"
+    ],
+    [
+     "New problems need reasoning. Which intelligence supports that reasoning?",
+     "You solve a pattern of shapes that is novel to you. Which intelligence is mainly tested?"
+    ],
+    [
+     "Discovering the rule in a brand new puzzle uses which kind of intelligence?",
+     "Working out a new sequence from patterns is an example of which intelligence?"
+    ],
+    [
+     "What kind of intelligence helps you adjust to a reasoning task that is unfamiliar?",
+     "What is the intelligence for reasoning through problems that are new?"
+    ],
+    [
+     "Solving a novel shape pattern is mainly a test of which intelligence?",
+     "Adapting to an unfamiliar reasoning task is helped by which kind of intelligence?"
+    ]
+   ]
+  },
+  {
+   "id": "crystallized-intelligence",
+   "term": "crystallized intelligence",
+   "forms": [
+    "crystallized intelligence",
+    "crystallized"
+   ],
+   "rivals": [
+    "fluid intelligence",
+    "fluid"
+   ],
+   "meaning": "What kind of intelligence draws on knowledge gained through learning and experience?",
+   "statements": [
+    "What kind of intelligence draws on knowledge gained through learning and experience?",
+    "Knowing the meanings of words mainly tests what kind of intelligence?",
+    "Recalling previously learned history facts draws on what kind of intelligence?",
+    "Using accumulated language knowledge is an example of what kind of intelligence?",
+    "What kind of intelligence reflects knowledge and skills accumulated over time?"
+   ],
+   "teach": [
+    [
+     "What kind of intelligence draws on knowledge gained through learning and experience?",
+     "Knowledge gained through learning and experience is used by which kind of intelligence?",
+     "You gained knowledge through learning and experience. Name the kind of intelligence that draws on it."
+    ],
+    [
+     "Knowing the meanings of words mainly tests what kind of intelligence?",
+     "Which kind of intelligence is mainly tested by knowing what words mean?",
+     "Tell me the kind of intelligence that knowing the meanings of words mainly tests."
+    ],
+    [
+     "Recalling previously learned history facts draws on what kind of intelligence?",
+     "You recall history facts you learned before. Which kind of intelligence do you draw on?",
+     "To recall previously learned history facts, you draw on one kind of intelligence. Name it."
+    ],
+    [
+     "Using accumulated language knowledge is an example of what kind of intelligence?",
+     "You use the language knowledge you have built up. Which kind of intelligence is that?",
+     "Using accumulated language knowledge shows one kind of intelligence. Tell me its name."
+    ],
+    [
+     "What kind of intelligence reflects knowledge and skills accumulated over time?",
+     "Knowledge and skills build up over time. Which kind of intelligence reflects them?",
+     "One kind of intelligence reflects the knowledge and skills you accumulated over time. Tell me its name."
+    ]
+   ],
+   "lessons": [],
+   "practice": [
+    "Which kind of intelligence uses knowledge you gained through learning and experience?",
+    "What kind of intelligence do you use to recall history facts you already learned?"
+   ],
+   "sealed": [
+    [
+     "One kind of intelligence draws on knowledge from learning and experience. Name it.",
+     "A test asks you the meanings of words. What intelligence does it mainly test?"
+    ],
+    [
+     "Name the intelligence you draw on to recall previously learned history facts.",
+     "A child uses accumulated language knowledge. What kind of intelligence is this an example of?"
+    ],
+    [
+     "Name the intelligence that reflects knowledge and skills accumulated over time.",
+     "A person uses knowledge gained through learning and experience. What kind of intelligence is this?"
+    ],
+    [
+     "Name the intelligence mainly tested by knowing the meanings of words.",
+     "A child recalls history facts learned earlier. What intelligence does the child draw on?"
+    ],
+    [
+     "Name the intelligence shown by using accumulated language knowledge.",
+     "Skills and knowledge pile up over time. Which intelligence reflects this?"
+    ],
+    [
+     "Learning and experience give us knowledge. Which intelligence draws on that knowledge?",
+     "You know what many words mean. Which intelligence is mainly tested?"
+    ],
+    [
+     "Recalling history facts that were learned before uses which kind of intelligence?",
+     "Using language knowledge you have accumulated is an example of which intelligence?"
+    ],
+    [
+     "What kind of intelligence shows the knowledge and skills you have gathered over time?",
+     "What is the intelligence that draws on what learning and experience have taught you?"
+    ],
+    [
+     "Knowing word meanings is mainly a test of which intelligence?",
+     "Knowledge and skills accumulated over time are reflected in which kind of intelligence?"
+    ]
+   ]
+  },
+  {
+   "id": "obsession",
+   "term": "obsession",
+   "forms": [
+    "obsession"
+   ],
+   "rivals": [
+    "compulsion"
+   ],
+   "meaning": "What is a recurring intrusive thought called?",
+   "statements": [
+    "What is a recurring intrusive thought called?",
+    "A recurring intrusive fear that a door is unlocked can be what?",
+    "An intrusive image repeatedly causes distress. What can it be?",
+    "A persistent unwanted thought about germs can be what?",
+    "A recurring unwanted idea about harm can be what?"
+   ],
+   "teach": [
+    [
+     "What is a recurring intrusive thought called?",
+     "An intrusive image keeps recurring. What is the name for it?",
+     "Tell me the word for a recurring intrusive thought, image or urge."
+    ],
+    [
+     "A recurring intrusive fear that a door is unlocked can be what?",
+     "The fear that a door is unlocked keeps intruding again and again. What can it be?",
+     "When a person has a recurring intrusive fear that a door is unlocked, what can we call that fear?"
+    ],
+    [
+     "An intrusive image repeatedly causes distress. What can it be?",
+     "An image intrudes and causes distress over and over. What is that called?",
+     "Tell me what an intrusive image can be when it repeatedly causes distress."
+    ],
+    [
+     "A persistent unwanted thought about germs can be what?",
+     "An unwanted thought about germs keeps staying in the mind. What can it be called?",
+     "Tell me the word for what a persistent unwanted thought about germs can be."
+    ],
+    [
+     "A recurring unwanted idea about harm can be what?",
+     "An unwanted idea about harm keeps coming back. What is that called?",
+     "When an unwanted idea about harm is recurring, what can we call that idea?"
+    ]
+   ],
+   "lessons": [],
+   "practice": [
+    "What do we call an intrusive thought that keeps recurring?",
+    "What can an unwanted idea about harm be when it keeps recurring?"
+   ],
+   "sealed": [
+    [
+     "Name the term for a recurring intrusive thought.",
+     "Someone keeps having an intrusive fear that the door is unlocked. What can that be?"
+    ],
+    [
+     "What can an intrusive image that causes distress repeatedly be called?",
+     "Germs are on a person's mind as a persistent unwanted thought. What can that be?"
+    ],
+    [
+     "Someone's unwanted idea about harm recurs many times. What can that be?",
+     "An intrusive urge keeps recurring. What is it called?"
+    ],
+    [
+     "The intrusive fear of an unlocked door keeps recurring. Name what it can be.",
+     "An image keeps intruding and causing distress. Name what it can be."
+    ],
+    [
+     "What can an unwanted thought about germs be when it is persistent?",
+     "An idea about harm is unwanted but it recurs. Name what it can be."
+    ],
+    [
+     "What is the word for an intrusive image that recurs?",
+     "What can a recurring, intrusive fear about a door being unlocked be called?"
+    ],
+    [
+     "A person is distressed repeatedly by an intrusive image. What can the image be?",
+     "A thought about germs is unwanted and persistent. Name what it can be."
+    ],
+    [
+     "What can a recurring idea about harm be called when it is unwanted?",
+     "A thought intrudes again and again. What is this recurring thought called?"
+    ],
+    [
+     "Again and again a fear intrudes: the door is unlocked. What can this fear be?",
+     "Thinking about germs persists even though the thought is unwanted. What can the thought be?"
+    ]
+   ]
+  },
+  {
+   "id": "compulsion",
+   "term": "compulsion",
+   "forms": [
+    "compulsion"
+   ],
+   "rivals": [
+    "obsession"
+   ],
+   "meaning": "What is a repeated action a person feels driven to perform called?",
+   "statements": [
+    "What is a repeated action a person feels driven to perform called?",
+    "Repeatedly checking a lock to relieve anxiety can be what?",
+    "A ritual is performed to reduce distress. What can it be?",
+    "Washing repeatedly to ease a fear of germs can be what?",
+    "A counting ritual is performed to prevent feared harm. What can it be?"
+   ],
+   "teach": [
+    [
+     "What is a repeated action a person feels driven to perform called?",
+     "Again and again, a person feels driven to do the same action. What is it called?",
+     "Tell me the word for a repeated action or mental act that a person feels driven to perform."
+    ],
+    [
+     "Repeatedly checking a lock to relieve anxiety can be what?",
+     "A person checks a lock again and again to relieve anxiety. What can that be?",
+     "When a person repeatedly checks a lock to relieve anxiety, what can we call that checking?"
+    ],
+    [
+     "A ritual is performed to reduce distress. What can it be?",
+     "A person performs a ritual so distress goes down. What is that called?",
+     "Tell me what a ritual can be when it is performed to reduce distress."
+    ],
+    [
+     "Washing repeatedly to ease a fear of germs can be what?",
+     "A person washes over and over to ease a fear of germs. What can it be called?",
+     "Tell me the word for what washing repeatedly to ease a fear of germs can be."
+    ],
+    [
+     "A counting ritual is performed to prevent feared harm. What can it be?",
+     "A person counts in a ritual to prevent harm they fear. What is that called?",
+     "When a counting ritual is performed to prevent feared harm, what can we call that ritual?"
+    ]
+   ],
+   "lessons": [],
+   "practice": [
+    "A person feels driven to repeat an action. What is that repeated action called?",
+    "What can washing again and again to ease a fear of germs be?"
+   ],
+   "sealed": [
+    [
+     "Name the term for a repeated action that a person feels driven to perform.",
+     "A person keeps checking a lock to relieve anxiety. What can that be?"
+    ],
+    [
+     "What can a ritual performed to reduce distress be called?",
+     "A person washes repeatedly to ease a fear of germs. What can that be?"
+    ],
+    [
+     "A person performs a counting ritual to prevent feared harm. What can that be?",
+     "A person feels driven to perform a mental act repeatedly. What is it called?"
+    ],
+    [
+     "Checking the lock repeatedly relieves a person's anxiety. Name what the checking can be.",
+     "A person does a ritual to reduce distress. Name what it can be."
+    ],
+    [
+     "What can repeated washing be when it is done to ease a fear of germs?",
+     "To prevent feared harm, someone does a ritual of counting. Name what it can be."
+    ],
+    [
+     "What is the word for an act a person feels driven to perform over and over?",
+     "What can checking a lock again and again to relieve anxiety be called?"
+    ],
+    [
+     "Distress is reduced by performing a ritual. What can the ritual be?",
+     "Fear of germs is eased by washing repeatedly. Name what the washing can be."
+    ],
+    [
+     "Counting as a ritual is meant to prevent feared harm. What can this ritual be called?",
+     "Someone feels driven to perform the same action repeatedly. What is this action called?"
+    ],
+    [
+     "To relieve anxiety, someone checks the same lock repeatedly. What can this checking be?",
+     "Someone afraid of germs washes many times to ease the fear. What can the washing be?"
+    ]
+   ]
+  },
+  {
+   "id": "stimulus-generalization",
+   "term": "stimulus generalization",
+   "forms": [
+    "stimulus generalization",
+    "generalization"
+   ],
+   "rivals": [
+    "stimulus discrimination",
+    "discrimination"
+   ],
+   "meaning": "What occurs when similar cues produce a learned response?",
+   "statements": [
+    "What occurs when similar cues produce a learned response?",
+    "A learner responds to both the trained bell and a similar bell. What does that show?",
+    "A learned fear spreads to a similar toy. What does that show?",
+    "What can make several similar tones evoke one response?",
+    "A bird is trained with red, then pecks a similar light. What does that show?"
+   ],
+   "teach": [
+    [
+     "What occurs when similar cues produce a learned response?",
+     "Similar cues bring out the same learned response. What is this called?",
+     "Name the process in which similar cues produce a learned response."
+    ],
+    [
+     "A learner responds to both the trained bell and a similar bell. What does that show?",
+     "Responding to the trained bell and also to a similar bell is an example of what?",
+     "Tell me the name for responding to both the trained bell and a similar bell."
+    ],
+    [
+     "A learned fear spreads to a similar toy. What does that show?",
+     "A child's learned fear moves on to a toy that is similar. What is this called?",
+     "When a learned fear spreads to a similar toy, which process is at work?"
+    ],
+    [
+     "What can make several similar tones evoke one response?",
+     "Several similar tones all evoke one response. What is that called?",
+     "If several similar tones evoke one response, which process can be the cause?"
+    ],
+    [
+     "A bird is trained with red, then pecks a similar light. What does that show?",
+     "After training with red, pecking a similar light is an example of what?",
+     "Tell me the name for pecking a similar light after training with red."
+    ]
+   ],
+   "lessons": [],
+   "practice": [
+    "What do we call it when similar cues produce the same learned response?",
+    "A learned fear spreads from one thing to a similar toy. What is the name for this?"
+   ],
+   "sealed": [
+    [
+     "Similar cues each produce a learned response. Name what is happening.",
+     "A learner responds to the trained bell and to a similar bell too. What is that?"
+    ],
+    [
+     "A learned fear spreading to a similar toy is an example of what?",
+     "One response is evoked by several similar tones. Name the process that can do this."
+    ],
+    [
+     "After red training, a bird pecks a light that is similar. What is that called?",
+     "A learned response is produced by cues that are similar. What is this called?"
+    ],
+    [
+     "Both the trained bell and a similar bell get a response. Name this process.",
+     "Fear was learned, and now it spreads to a similar toy. Which process is this?"
+    ],
+    [
+     "Which process can make several similar tones evoke a single response?",
+     "Pecking a similar light after training with red is which process?"
+    ],
+    [
+     "What is the term for a learned response being produced by similar cues?",
+     "What is it called when a learner responds to a similar bell as well as the trained bell?"
+    ],
+    [
+     "What is it called when a learned fear spreads to a toy that is similar?",
+     "Several tones are similar, and each one evokes the same response. What is that called?"
+    ],
+    [
+     "Training used red, and then a similar light gets pecked too. Name this process.",
+     "Cues that are alike produce a learned response. Which process is that?"
+    ],
+    [
+     "The trained bell gets a response, and so does a similar bell. What is this an example of?",
+     "What is it called when training with red leads to pecking a similar light?"
+    ]
+   ]
+  },
+  {
+   "id": "stimulus-discrimination",
+   "term": "stimulus discrimination",
+   "forms": [
+    "stimulus discrimination",
+    "discrimination"
+   ],
+   "rivals": [
+    "stimulus generalization",
+    "generalization"
+   ],
+   "meaning": "What occurs when a learner responds differently to distinct cues?",
+   "statements": [
+    "What occurs when a learner responds differently to distinct cues?",
+    "A learner learns to respond only to the trained bell. What does that show?",
+    "A child learns to distinguish the feared rabbit from a harmless toy. What does that show?",
+    "What can restrict a response to the tone that predicts the outcome?",
+    "A bird learns to peck red but ignore pink. What does that show?"
+   ],
+   "teach": [
+    [
+     "What occurs when a learner responds differently to distinct cues?",
+     "A learner responds in different ways to distinct cues. What is this called?",
+     "Name the process in which a learner responds differently to distinct cues."
+    ],
+    [
+     "A learner learns to respond only to the trained bell. What does that show?",
+     "Learning to respond to the trained bell only is an example of what?",
+     "Tell me the name for learning to respond only to the trained bell."
+    ],
+    [
+     "A child learns to distinguish the feared rabbit from a harmless toy. What does that show?",
+     "Learning to tell the feared rabbit apart from a harmless toy is called what?",
+     "When a child learns to distinguish the feared rabbit from a harmless toy, which process is at work?"
+    ],
+    [
+     "What can restrict a response to the tone that predicts the outcome?",
+     "A response is restricted to the one tone that predicts the outcome. What is that called?",
+     "If a response is restricted to the tone that predicts the outcome, which process can be the cause?"
+    ],
+    [
+     "A bird learns to peck red but ignore pink. What does that show?",
+     "Learning to peck red but ignore pink is an example of what?",
+     "Tell me the name for learning to peck red but ignore pink."
+    ]
+   ],
+   "lessons": [],
+   "practice": [
+    "What do we call it when a learner responds differently to distinct cues?",
+    "A learner comes to respond only to the trained bell. What is the name for this?"
+   ],
+   "sealed": [
+    [
+     "To distinct cues, a learner responds differently. Name what is happening.",
+     "A learner responds to the trained bell only. What is that?"
+    ],
+    [
+     "Learning to distinguish the feared rabbit from a harmless toy is an example of what?",
+     "A response is kept to the tone that predicts the outcome. Name the process that can do this."
+    ],
+    [
+     "A bird pecks red but learns to ignore pink. What is that called?",
+     "Distinct cues get different responses from a learner. What is this called?"
+    ],
+    [
+     "Only the trained bell gets a response after learning. Name this process.",
+     "The rabbit is feared, the toy is harmless, and a child learns to distinguish them. Which process is this?"
+    ],
+    [
+     "Which process can limit a response to just the tone that predicts the outcome?",
+     "Pecking red while ignoring pink is learned. Which process is that?"
+    ],
+    [
+     "What is the term for responding differently to cues that are distinct?",
+     "What is it called when a learner learns to respond only to the trained bell?"
+    ],
+    [
+     "What is it called when a learner can distinguish a feared rabbit from a harmless toy?",
+     "Only the tone that predicts the outcome gets the response. What is that called?"
+    ],
+    [
+     "Red gets pecked and pink gets ignored after learning. Name this process.",
+     "Cues are distinct, and the learner responds differently to each. Which process is that?"
+    ],
+    [
+     "After learning, the response comes only for the trained bell. What is this an example of?",
+     "What is it called when a bird learns to peck red and to ignore pink?"
+    ]
+   ]
+  },
+  {
+   "id": "intrinsic-motivation",
+   "term": "intrinsic motivation",
+   "forms": [
+    "intrinsic motivation",
+    "intrinsic"
+   ],
+   "rivals": [
+    "extrinsic motivation",
+    "extrinsic"
+   ],
+   "meaning": "Enjoyment of an activity is the source of what kind of motivation?",
+   "statements": [
+    "Enjoyment of an activity is the source of what kind of motivation?",
+    "Reading for the pleasure of the story illustrates what kind of motivation?",
+    "Practicing music for the enjoyment of playing reflects what kind of motivation?",
+    "Solving a puzzle because it feels satisfying is an example of what kind of motivation?",
+    "Drawing simply for the love of it shows what kind of motivation?"
+   ],
+   "teach": [
+    [
+     "Enjoyment of an activity is the source of what kind of motivation?",
+     "An activity provides interest. Which kind of motivation comes from that?",
+     "The enjoyment or interest an activity provides gives rise to one kind of motivation. Tell me its name."
+    ],
+    [
+     "Reading for the pleasure of the story illustrates what kind of motivation?",
+     "You read because the story gives you pleasure. Which kind of motivation is that?",
+     "Tell me the kind of motivation a person shows by reading for the pleasure of the story."
+    ],
+    [
+     "Practicing music for the enjoyment of playing reflects what kind of motivation?",
+     "You practice music because you enjoy playing. Which kind of motivation is that?",
+     "Name the kind of motivation at work when a person practices music for the enjoyment of playing."
+    ],
+    [
+     "Solving a puzzle because it feels satisfying is an example of what kind of motivation?",
+     "You solve a puzzle because doing it feels satisfying. Which kind of motivation is that?",
+     "Name the kind of motivation at work when a person solves a puzzle because it feels satisfying."
+    ],
+    [
+     "Drawing simply for the love of it shows what kind of motivation?",
+     "You draw just because you love drawing. Which kind of motivation is that?",
+     "Tell me the kind of motivation a person shows by drawing simply for the love of it."
+    ]
+   ],
+   "lessons": [],
+   "practice": [
+    "Which kind of motivation comes from enjoying an activity?",
+    "What kind of motivation makes a child draw simply for the love of it?"
+   ],
+   "sealed": [
+    [
+     "Name the kind of motivation that comes from the enjoyment an activity provides.",
+     "A child reads for the pleasure of the story. What motivation does that illustrate?"
+    ],
+    [
+     "A child practices music for the enjoyment of playing. What motivation does that reflect?",
+     "A child solves a puzzle because it feels satisfying. What motivation is that an example of?"
+    ],
+    [
+     "A child draws simply for the love of it. What motivation does that show?",
+     "Motivation can come from the interest an activity provides. What kind is that?"
+    ],
+    [
+     "Name the motivation shown by reading for the pleasure of the story.",
+     "Name the motivation behind practicing music for the enjoyment of playing."
+    ],
+    [
+     "Name the motivation shown by solving a puzzle because it feels satisfying.",
+     "Name the motivation shown by drawing for the love of it."
+    ],
+    [
+     "A child does an activity for the enjoyment it provides. What motivation is this?",
+     "The pleasure of the story is why a child reads. Which motivation is this?"
+    ],
+    [
+     "The enjoyment of playing is why someone practices music. Which motivation is this?",
+     "Solving the puzzle feels satisfying, and that is the reason to do it. Which motivation is this?"
+    ],
+    [
+     "Love of drawing is the only reason a child draws. Which motivation is this?",
+     "What do we call motivation that comes from the interest an activity gives you?"
+    ],
+    [
+     "What motivation is at work when someone reads just for the story's pleasure?",
+     "What motivation is at work when someone draws purely for the love of it?"
+    ]
+   ]
+  },
+  {
+   "id": "extrinsic-motivation",
+   "term": "extrinsic motivation",
+   "forms": [
+    "extrinsic motivation",
+    "extrinsic"
+   ],
+   "rivals": [
+    "intrinsic motivation",
+    "intrinsic"
+   ],
+   "meaning": "What kind of motivation comes from a separate outcome such as a reward?",
+   "statements": [
+    "What kind of motivation comes from a separate outcome such as a reward?",
+    "Reading to win a prize illustrates what kind of motivation?",
+    "Practicing music for a paycheck reflects what kind of motivation?",
+    "Solving a puzzle to earn extra credit is an example of what kind of motivation?",
+    "Drawing to earn an award shows what kind of motivation?"
+   ],
+   "teach": [
+    [
+     "What kind of motivation comes from a separate outcome such as a reward?",
+     "A reward is a separate outcome. Which kind of motivation comes from an outcome like that?",
+     "A separate outcome such as a reward gives rise to one kind of motivation. Tell me its name."
+    ],
+    [
+     "Reading to win a prize illustrates what kind of motivation?",
+     "You read because you want to win a prize. Which kind of motivation is that?",
+     "Tell me the kind of motivation a person shows by reading to win a prize."
+    ],
+    [
+     "Practicing music for a paycheck reflects what kind of motivation?",
+     "You practice music because you get a paycheck. Which kind of motivation is that?",
+     "Name the kind of motivation at work when a person practices music for a paycheck."
+    ],
+    [
+     "Solving a puzzle to earn extra credit is an example of what kind of motivation?",
+     "You solve a puzzle because it earns extra credit. Which kind of motivation is that?",
+     "Name the kind of motivation at work when a person solves a puzzle to earn extra credit."
+    ],
+    [
+     "Drawing to earn an award shows what kind of motivation?",
+     "You draw just because you want to earn an award. Which kind of motivation is that?",
+     "Tell me the kind of motivation a person shows by drawing to earn an award."
+    ]
+   ],
+   "lessons": [],
+   "practice": [
+    "Which kind of motivation comes from getting a reward?",
+    "What kind of motivation makes a child draw to earn an award?"
+   ],
+   "sealed": [
+    [
+     "One kind of motivation comes from a separate outcome, like a reward. Name it.",
+     "A child reads to win a prize. What motivation does that illustrate?"
+    ],
+    [
+     "A musician practices music for a paycheck. What motivation does that reflect?",
+     "A child solves a puzzle to earn extra credit. What motivation is that an example of?"
+    ],
+    [
+     "A child draws to earn an award. What motivation does that show?",
+     "Motivation can come from a separate outcome such as a reward. What kind is that?"
+    ],
+    [
+     "Name the motivation shown by reading to win a prize.",
+     "Name the motivation behind practicing music for a paycheck."
+    ],
+    [
+     "Name the motivation shown by solving a puzzle to earn extra credit.",
+     "Name the motivation shown by drawing to earn an award."
+    ],
+    [
+     "A child does an activity for a reward, a separate outcome. What motivation is this?",
+     "Winning a prize is why a child reads. Which motivation is this?"
+    ],
+    [
+     "A paycheck is why someone practices music. Which motivation is this?",
+     "Extra credit is earned by solving the puzzle, and that is the reason to do it. Which motivation is this?"
+    ],
+    [
+     "Earning an award is the only reason a child draws. Which motivation is this?",
+     "What do we call motivation that comes from a separate outcome, for example a reward?"
+    ],
+    [
+     "What motivation is at work when someone reads just to win a prize?",
+     "What motivation is at work when someone draws purely to earn an award?"
+    ]
+   ]
+  },
+  {
+   "id": "monocular-cue",
+   "term": "monocular cue",
+   "forms": [
+    "monocular cue",
+    "monocular"
+   ],
+   "rivals": [
+    "binocular cue",
+    "binocular"
+   ],
+   "meaning": "What kind of cue can tell us about depth when we use only one eye?",
+   "statements": [
+    "What kind of cue can tell us about depth when we use only one eye?",
+    "There are two groups of cues. One group is binocular cues. What is the other group?"
+   ],
+   "teach": [
+    [
+     "What kind of cue can tell us about depth when we use only one eye?",
+     "We use only one eye and can still learn about depth. What kind of cue does that?",
+     "When we use only one eye, one kind of cue can still tell us about depth. Name it."
+    ],
+    [
+     "There are two groups of cues. One group is binocular cues. What is the other group?",
+     "Binocular cues are one of the two groups. Name the other group of cues.",
+     "Tell me the group of cues that, together with binocular cues, makes up the two groups."
+    ]
+   ],
+   "lessons": [],
+   "practice": [
+    "Which kind of cue tells us about depth with only one eye?",
+    "What do we call a cue that works for depth when only one eye is used?"
+   ],
+   "sealed": [
+    [
+     "Name the kind of cue that tells us about depth using just one eye.",
+     "Cues come in two groups. Which group goes along with binocular cues?"
+    ],
+    [
+     "You close one eye and still get depth information. What kind of cue gives it?",
+     "The two groups of cues are binocular cues and what else?"
+    ],
+    [
+     "A cue for depth needs only one eye. What is this kind of cue called?",
+     "One of the two cue groups is called binocular. What is the other group called?"
+    ],
+    [
+     "With only one eye open, which kind of cue can tell us about depth?",
+     "Two groups of cues exist. Binocular cues are one of them. What is the other?"
+    ],
+    [
+     "What is the name for a depth cue that one eye alone can use?",
+     "Which group of cues is paired with binocular cues to make the two groups?"
+    ],
+    [
+     "Only one eye is used, and a cue still tells us about depth. Name that kind of cue.",
+     "Besides binocular cues, what is the other of the two groups of cues?"
+    ],
+    [
+     "Which cue about depth works when we look with a single eye?",
+     "One eye is enough for this kind of depth cue. What is it called?"
+    ],
+    [
+     "What type of cue lets a person with one eye covered learn about depth?",
+     "Depth can be told from a cue that uses one eye only. What kind of cue is it?"
+    ],
+    [
+     "A person uses just one eye to judge depth. What kind of cue is the person using?",
+     "Tell me the kind of cue we can use for depth with only one eye."
+    ]
+   ]
+  },
+  {
+   "id": "binocular-cue",
+   "term": "binocular cue",
+   "forms": [
+    "binocular cue",
+    "binocular"
+   ],
+   "rivals": [
+    "monocular cue",
+    "monocular"
+   ],
+   "meaning": "What kind of cue uses both eyes together?",
+   "statements": [
+    "What kind of cue uses both eyes together?",
+    "Cues are in two groups, and monocular cues are one group. What is the second group?"
+   ],
+   "teach": [
+    [
+     "What kind of cue uses both eyes together?",
+     "Both eyes are used together for this cue. What kind of cue is it?",
+     "When a cue uses both eyes together, tell me what kind of cue it is."
+    ],
+    [
+     "Cues are in two groups, and monocular cues are one group. What is the second group?",
+     "Name the group of cues that stands beside monocular cues as one of the two groups.",
+     "Tell me the group of cues that, together with monocular cues, makes up the two groups."
+    ]
+   ],
+   "lessons": [],
+   "practice": [
+    "Which kind of cue needs both eyes working together?",
+    "What do we call a cue that uses our two eyes together?"
+   ],
+   "sealed": [
+    [
+     "One kind of cue uses both eyes together. Name it.",
+     "Monocular cues are one group. What is the other group of cues?"
+    ],
+    [
+     "A cue uses the left eye and the right eye together. What kind of cue is it?",
+     "There are monocular cues and one more group. What is that group called?"
+    ],
+    [
+     "Two eyes work together to use this cue. What is this kind of cue called?",
+     "Two groups: one is monocular cues. Name the second group."
+    ],
+    [
+     "With both eyes used together, which kind of cue are we using?",
+     "What group of cues joins monocular cues to make two groups?"
+    ],
+    [
+     "What is the name for a cue that both eyes use together?",
+     "The two groups of cues include monocular cues. What is the group that goes with them?"
+    ],
+    [
+     "Both eyes are used together. Name that kind of cue.",
+     "Along with monocular cues, which group completes the two groups of cues?"
+    ],
+    [
+     "Which cue works by using the two eyes together?",
+     "This kind of cue uses both of our eyes together. What is it called?"
+    ],
+    [
+     "What type of cue uses a pair of eyes together?",
+     "A cue that uses both eyes together is what kind of cue?"
+    ],
+    [
+     "A person uses both eyes together to use a cue. What kind of cue is the person using?",
+     "Some cues use both eyes together. What kind of cue are they?"
+    ]
+   ]
+  },
+  {
+   "id": "retinal-disparity",
+   "term": "retinal disparity",
+   "forms": [
+    "retinal disparity",
+    "disparity"
+   ],
+   "rivals": [
+    "convergence"
+   ],
+   "meaning": "What is the small difference between the views reaching our two retinas called?",
+   "statements": [
+    "What is the small difference between the views reaching our two retinas called?",
+    "The views reaching our two retinas have a small difference. Name that difference."
+   ],
+   "teach": [
+    [
+     "What is the small difference between the views reaching our two retinas called?",
+     "Our two retinas get views that differ a little. What is that small difference called?",
+     "The views reaching our two retinas are not quite the same. Tell me the name for that small difference."
+    ],
+    [
+     "The views reaching our two retinas have a small difference. Name that difference.",
+     "What do we call the small difference between what our two retinas receive?",
+     "Between the views reaching our two retinas there is a small difference. Which term do we use for it?"
+    ]
+   ],
+   "lessons": [],
+   "practice": [
+    "The views that reach our two retinas are slightly different. What is this difference called?",
+    "What is the name for the small difference between the two retinas' views?"
+   ],
+   "sealed": [
+    [
+     "Each retina gets its own view, and the views differ a little. What is that difference called?",
+     "Name the small difference between the views that reach the two retinas."
+    ],
+    [
+     "Two retinas, two views, one small difference. What is the difference called?",
+     "The view reaching one retina is a bit different from the view reaching the other. What is this called?"
+    ],
+    [
+     "What term means the small difference between the views on our two retinas?",
+     "The left retina and the right retina get slightly different views. Name this small difference."
+    ],
+    [
+     "Which term names the small difference between the views of our two retinas?",
+     "A small difference exists between the views reaching our two retinas. What is its name?"
+    ],
+    [
+     "The views reaching our retinas differ by a small amount. What do we call that?",
+     "What is the difference between the views reaching the two retinas known as?"
+    ],
+    [
+     "Two views reach our two retinas, and they are a little different. Name the difference.",
+     "When the views reaching our two retinas differ slightly, what is that difference called?"
+    ],
+    [
+     "Tell me the name of the small difference between our two retinas' views.",
+     "There is a small difference between what one retina gets and what the other gets. What is it called?"
+    ],
+    [
+     "The small difference between the views at our two retinas has a name. What is it?",
+     "How do we name the slight difference between the views reaching our two retinas?"
+    ],
+    [
+     "Views reach both retinas, and they differ a little. What is the word for that difference?",
+     "What is the slight difference in the views that our two retinas receive called?"
+    ]
+   ]
+  },
+  {
+   "id": "convergence",
+   "term": "convergence",
+   "forms": [
+    "convergence"
+   ],
+   "rivals": [
+    "retinal disparity",
+    "disparity"
+   ],
+   "meaning": "What is the inward turning of our eyes to look at something close called?",
+   "statements": [
+    "What is the inward turning of our eyes to look at something close called?",
+    "To look at something close, our eyes turn inward. Name that inward turning."
+   ],
+   "teach": [
+    [
+     "What is the inward turning of our eyes to look at something close called?",
+     "Our eyes turn inward to look at something close. What is that turning called?",
+     "If you look at something close, your eyes do an inward turning. Tell me the word for it."
+    ],
+    [
+     "To look at something close, our eyes turn inward. Name that inward turning.",
+     "What do we call it when our eyes turn inward to see a close thing?",
+     "Give the term for our eyes turning inward so they can look at something close."
+    ]
+   ],
+   "lessons": [],
+   "practice": [
+    "When we look at something close, our eyes turn inward. What is this called?",
+    "What is the name for the eyes turning inward to look at a close object?"
+   ],
+   "sealed": [
+    [
+     "Name the inward turning of the eyes when we look at something close.",
+     "You look at something close and your eyes turn inward. What is that called?"
+    ],
+    [
+     "Both eyes turn inward for a close object. What is the name of this turning?",
+     "What term means the inward turning of our eyes for something close?"
+    ],
+    [
+     "Something is close, so our eyes turn inward to look at it. Name this.",
+     "Which word names the eyes turning inward to look at a nearby thing?"
+    ],
+    [
+     "Our eyes make an inward turn to look at something close. What is its name?",
+     "Looking at something close makes our eyes turn inward. What do we call that?"
+    ],
+    [
+     "What is the turning inward of our eyes to view something close known as?",
+     "A close object makes the eyes turn inward to look at it. Name the turning."
+    ],
+    [
+     "When our eyes turn inward to look at a close thing, what is that turning called?",
+     "Tell me the name of the inward turning our eyes do for something close."
+    ],
+    [
+     "Hold a finger close and look at it: your eyes turn inward. What is this called?",
+     "The inward turning of our eyes to look at something close has a name. What is it?"
+    ],
+    [
+     "How do we name the eyes' inward turning when they look at something close?",
+     "Eyes turn inward to look at what is close. What is the word for that?"
+    ],
+    [
+     "What is the inward turn the eyes make to look at something close called?",
+     "To see something close, the eyes turn inward. What is this eye movement called?"
+    ]
+   ]
+  },
+  {
+   "id": "linear-perspective",
+   "term": "linear perspective",
+   "forms": [
+    "linear perspective",
+    "perspective"
+   ],
+   "rivals": [
+    "interposition"
+   ],
+   "meaning": "What is it called when parallel lines look closer together in the distance?",
+   "statements": [
+    "What is it called when parallel lines look closer together in the distance?",
+    "Far away, parallel lines seem to come closer together. Name this."
+   ],
+   "teach": [
+    [
+     "What is it called when parallel lines look closer together in the distance?",
+     "Parallel lines look closer together as they get far away. What is that called?",
+     "Give the term for the way parallel lines look closer together in the distance."
+    ],
+    [
+     "Far away, parallel lines seem to come closer together. Name this.",
+     "What do we call parallel lines looking closer together when they are far away?",
+     "As parallel lines go into the distance, they look closer together. Which term do we use for this?"
+    ]
+   ],
+   "lessons": [],
+   "practice": [
+    "Parallel lines seem closer together in the distance. What is the name for this?",
+    "What is the name for parallel lines appearing closer together in the distance?"
+   ],
+   "sealed": [
+    [
+     "Far off in the distance, parallel lines look closer together. Name what is happening.",
+     "Two parallel lines look closer together the farther away they go. What is that called?"
+    ],
+    [
+     "Railroad tracks are parallel lines, and they look closer together in the distance. What is this called?",
+     "What term means that parallel lines look closer together in the distance?"
+    ],
+    [
+     "In the distance, parallel lines look closer together. Name this.",
+     "Which term names parallel lines looking closer together as they go into the distance?"
+    ],
+    [
+     "Parallel lines look closer together when we see them in the distance. What is its name?",
+     "The edges of a straight road are parallel lines that look closer together far away. What do we call that?"
+    ],
+    [
+     "What is the look of parallel lines drawing closer together in the distance known as?",
+     "Lines that are parallel appear closer together in the distance. Name this."
+    ],
+    [
+     "When parallel lines look closer together far off, what is that called?",
+     "Tell me the name for parallel lines looking closer together in the distance."
+    ],
+    [
+     "Look down two parallel lines: they seem closer together in the distance. What is this called?",
+     "Parallel lines that look closer together in the distance show something with a name. What is it?"
+    ],
+    [
+     "How do we name parallel lines looking closer together at a distance?",
+     "Parallel lines seem to move closer together far away. What is the word for that?"
+    ],
+    [
+     "What is it called when lines that are parallel seem closer together far away?",
+     "In the distance two parallel lines appear nearer to each other. What is this called?"
+    ]
+   ]
+  },
+  {
+   "id": "interposition",
+   "term": "interposition",
+   "forms": [
+    "interposition"
+   ],
+   "rivals": [
+    "linear perspective",
+    "perspective"
+   ],
+   "meaning": "What is it called when a nearer object hides part of a more distant one?",
+   "statements": [
+    "What is it called when a nearer object hides part of a more distant one?",
+    "Part of a distant object is hidden by a nearer object. Name this."
+   ],
+   "teach": [
+    [
+     "What is it called when a nearer object hides part of a more distant one?",
+     "An object close to us hides part of an object farther off. What is that called?",
+     "If a nearer object hides part of a more distant one, which term do we use for that?"
+    ],
+    [
+     "Part of a distant object is hidden by a nearer object. Name this.",
+     "What do we call a near object hiding part of an object that is farther away?",
+     "A more distant object has part of it hidden by a nearer object. Give the term for this."
+    ]
+   ],
+   "lessons": [],
+   "practice": [
+    "A near object blocks part of a farther object. What is the name for this?",
+    "What is the name for a nearer object covering part of a more distant one?"
+   ],
+   "sealed": [
+    [
+     "Name what is happening when a nearer object hides part of a more distant object.",
+     "A nearer tree hides part of a more distant house. What is that called?"
+    ],
+    [
+     "One object is nearer and hides part of another that is farther. What is this called?",
+     "What term means that a nearer object hides part of a more distant one?"
+    ],
+    [
+     "Part of a more distant object is hidden behind a nearer one. Name this.",
+     "Which term names a nearer thing hiding part of a thing farther away?"
+    ],
+    [
+     "A nearer object hides part of one more distant. What is its name?",
+     "A nearer cup hides part of a more distant plate. What do we call that?"
+    ],
+    [
+     "What is the hiding of part of a distant object by a nearer object known as?",
+     "An object that is nearer hides part of an object that is more distant. Name this."
+    ],
+    [
+     "When a nearer object hides part of a farther one, what is that called?",
+     "Tell me the name for a nearer object hiding part of a more distant one."
+    ],
+    [
+     "A nearer person stands so that part of a more distant car is hidden. What is this called?",
+     "A nearer object hiding part of a more distant one has a name. What is it?"
+    ],
+    [
+     "How do we name a nearer object hiding part of a distant object?",
+     "Something nearer hides part of something more distant. What is the word for that?"
+    ],
+    [
+     "What is it called when part of a far object is hidden by a nearer object?",
+     "A nearer ball hides part of a more distant box. What is this called?"
+    ]
+   ]
+  }
+ ]
+}

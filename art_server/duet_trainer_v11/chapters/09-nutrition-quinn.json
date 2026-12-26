@@ -1,0 +1,1611 @@
+{
+ "title": "MMLU 9: Nutrition",
+ "level": "second grade",
+ "concepts": [
+  {
+   "id": "carbohydrate",
+   "term": "carbohydrate",
+   "forms": [
+    "carbohydrate",
+    "carb"
+   ],
+   "rivals": [
+    "protein",
+    "fat",
+    "vitamin",
+    "mineral"
+   ],
+   "meaning": "Sugars, starches and dietary fiber all belong to which nutrient group?",
+   "statements": [
+    "Sugars, starches and dietary fiber all belong to which nutrient group?",
+    "Digestion breaks much of what nutrient in bread and rice into glucose?",
+    "About four calories come from each gram of which digestible nutrient?"
+   ],
+   "teach": [
+    [
+     "Sugars, starches and dietary fiber all belong to which nutrient group?",
+     "What is the nutrient group that holds sugars, starches and dietary fiber?",
+     "Name the nutrient group made up of sugars, starches and dietary fiber."
+    ],
+    [
+     "Digestion breaks much of what nutrient in bread and rice into glucose?",
+     "Bread and rice hold a nutrient that digestion mostly turns into glucose. Which nutrient?",
+     "Much of which nutrient in bread and rice is broken into glucose by digestion?"
+    ],
+    [
+     "About four calories come from each gram of which digestible nutrient?",
+     "Which nutrient supplies about four calories in each digestible gram?",
+     "A digestible gram of what nutrient gives the body about four calories?"
+    ]
+   ],
+   "lessons": [
+    [
+     "Bread, rice and pasta mostly give us which nutrient group?",
+     "Which nutrient group is the main thing in a bowl of noodles?",
+     "Pasta and rice are mostly made of which kind of nutrient?"
+    ],
+    [
+     "Sugars, starches and fiber all belong to which nutrient group?",
+     "Which nutrient group holds sugar, starch and fiber together?",
+     "Starch and sugar are both part of which big nutrient group?"
+    ],
+    [
+     "Which nutrient group is the body's main source of energy?",
+     "A runner eats pasta the night before a race for energy. Which nutrient group is pasta rich in?",
+     "Which nutrient group gives your body most of its energy?"
+    ],
+    [
+     "Eggs give us protein. Bread and potatoes mostly give us which nutrient group?",
+     "Butter is mostly fat. A slice of bread is mostly which nutrient group?",
+     "Meat is rich in protein. Crackers and cereal are rich in which nutrient group?"
+    ]
+   ],
+   "practice": [
+    "Which nutrient group includes sugars, starches and dietary fiber?",
+    "Each digestible gram of which nutrient group supplies about four calories?"
+   ],
+   "sealed": [
+    [
+     "Sugars are in one nutrient group with starches and dietary fiber. What is that group called?",
+     "Glucose comes from digesting much of what nutrient in bread and rice?"
+    ],
+    [
+     "Name the nutrient whose digestible grams each supply about four calories.",
+     "What do we call the nutrient group that sugars, starches and dietary fiber are part of?"
+    ],
+    [
+     "In bread and rice, which nutrient does digestion break into glucose?",
+     "One digestible gram supplies about four calories. Which nutrient group is this true for?"
+    ],
+    [
+     "Starches, sugars and dietary fiber are three members of what nutrient group?",
+     "When you digest bread and rice, much of which nutrient becomes glucose?"
+    ],
+    [
+     "What nutrient gives about four calories for every gram that can be digested?",
+     "One nutrient group covers sugars, starches and dietary fiber. Name it."
+    ],
+    [
+     "Name the nutrient in bread and rice that digestion breaks down into glucose.",
+     "Each gram you can digest supplies about four calories. What nutrient is that?"
+    ],
+    [
+     "Dietary fiber, starches and sugars are all kinds of what nutrient?",
+     "Your body digests rice and bread. What nutrient in them is mostly broken into glucose?"
+    ],
+    [
+     "About four calories per digestible gram is the energy in which nutrient?",
+     "Which word names the nutrient group for sugars, starches and dietary fiber?"
+    ],
+    [
+     "What is the nutrient in bread and rice that digestion changes to glucose?",
+     "Which nutrient group has about four calories in each of its digestible grams?"
+    ]
+   ]
+  },
+  {
+   "id": "protein",
+   "term": "protein",
+   "forms": [
+    "protein"
+   ],
+   "rivals": [
+    "carbohydrate",
+    "fat",
+    "starch",
+    "glycogen"
+   ],
+   "meaning": "One or more chains of amino acids make up what kind of molecule?",
+   "statements": [
+    "One or more chains of amino acids make up what kind of molecule?",
+    "The body uses amino acids from food to make what for growth and tissue repair?",
+    "Which nutrient do egg whites, beans and fish all give you?"
+   ],
+   "teach": [
+    [
+     "One or more chains of amino acids make up what kind of molecule?",
+     "Amino acids join in chains to build which nutrient?",
+     "Which nutrient is built from chains of amino acids?"
+    ],
+    [
+     "The body uses amino acids from food to make what for growth and tissue repair?",
+     "For growth and tissue repair, the body makes what from amino acids in food?",
+     "Amino acids from food help the body build what it needs to grow and repair tissue. What is built?"
+    ],
+    [
+     "Which nutrient do egg whites, beans and fish all give you?",
+     "Fish, beans and egg whites are all sources of what nutrient?",
+     "What nutrient can you get from egg whites, beans and fish?"
+    ]
+   ],
+   "lessons": [
+    [
+     "Eggs, beans and fish are rich in which nutrient?",
+     "Which nutrient do you get a lot of from a chicken breast?",
+     "Which nutrient is in meat, fish, eggs and beans?"
+    ],
+    [
+     "Which nutrient is built from amino acids?",
+     "Amino acids link together to make which nutrient?",
+     "Which nutrient is made of chains of amino acids?"
+    ],
+    [
+     "A kid lifts weights to grow stronger muscles. Which nutrient helps build the muscle?",
+     "Which nutrient helps your muscles grow and repair after soccer practice?",
+     "Which nutrient does your body use to build and fix muscles?"
+    ],
+    [
+     "Bread mostly gives carbohydrate. A hard-boiled egg mostly gives which nutrient?",
+     "Rice is mostly carbohydrate. Beans add a lot of which muscle-building nutrient?",
+     "Butter is mostly fat. Fish is mostly which nutrient?"
+    ]
+   ],
+   "practice": [
+    "What is made of one or more chains of amino acids?",
+    "Egg whites, beans and fish all supply which nutrient?"
+   ],
+   "sealed": [
+    [
+     "Chains of amino acids make what nutrient?",
+     "What does the body make out of amino acids from food so it can grow?"
+    ],
+    [
+     "Name the nutrient that egg whites, beans and fish all supply.",
+     "Name the nutrient made of one or more amino acid chains."
+    ],
+    [
+     "To repair tissue, the body turns amino acids from food into what?",
+     "Beans, fish and egg whites each supply the same nutrient. What is it?"
+    ],
+    [
+     "Amino acids link into one or more chains. What do those chains form?",
+     "Your body takes amino acids from food. What does it make with them for growth and repair?"
+    ],
+    [
+     "You eat egg whites, beans and fish. Which nutrient do all three supply?",
+     "What do we call a molecule made from chains of amino acids?"
+    ],
+    [
+     "Growth and tissue repair need something the body makes from amino acids. What is it?",
+     "What nutrient is supplied by egg whites, beans and fish alike?"
+    ],
+    [
+     "A molecule has one or more chains of amino acids. What is it called?",
+     "Name what the body makes from food's amino acids for growth and tissue repair."
+    ],
+    [
+     "Egg whites supply it. So do beans and fish. What nutrient is it?",
+     "Which word names something made of amino acid chains?"
+    ],
+    [
+     "Amino acids from your food are used to make what for growing and fixing tissue?",
+     "Which nutrient comes from foods like fish, beans and egg whites?"
+    ]
+   ]
+  },
+  {
+   "id": "fat",
+   "term": "fat",
+   "forms": [
+    "fat",
+    "lipid"
+   ],
+   "rivals": [
+    "carbohydrate",
+    "protein",
+    "starch",
+    "dietary fiber"
+   ],
+   "meaning": "About nine calories come from each gram of which nutrient?",
+   "statements": [
+    "About nine calories come from each gram of which nutrient?",
+    "Triglycerides make up most of which nutrient in food?",
+    "Which nutrient in a meal helps the body absorb vitamins A, D, E and K?"
+   ],
+   "teach": [
+    [
+     "About nine calories come from each gram of which nutrient?",
+     "One gram of what nutrient supplies about nine calories?",
+     "What nutrient gives about nine calories in every gram?"
+    ],
+    [
+     "Triglycerides make up most of which nutrient in food?",
+     "Most of what nutrient in food consists of triglycerides?",
+     "In food, which nutrient is mostly triglycerides?"
+    ],
+    [
+     "Which nutrient in a meal helps the body absorb vitamins A, D, E and K?",
+     "The body absorbs vitamins A, D, E and K with help from what nutrient in the meal?",
+     "To absorb vitamins A, D, E and K, the body gets help from what nutrient in a meal?"
+    ]
+   ],
+   "lessons": [
+    [
+     "Oil, butter and nuts are rich in which nutrient?",
+     "Which nutrient is the main thing in a stick of butter?",
+     "Cooking oil is almost all which nutrient?"
+    ],
+    [
+     "Which nutrient gives about 9 calories per gram?",
+     "Which nutrient has about 9 calories in every gram?",
+     "Which nutrient holds the most calories per gram, about 9?"
+    ],
+    [
+     "Carbohydrate and protein give about 4 calories per gram. Which nutrient gives about 9?",
+     "Which nutrient has more than twice the calories per gram of sugar?",
+     "Nuts have lots of calories mostly because of which nutrient?"
+    ],
+    [
+     "When you fry food in a pan, the oil adds which nutrient?",
+     "Which nutrient makes a greasy spot on a paper bag of french fries?",
+     "Avocados and olive oil are full of which nutrient?"
+    ]
+   ],
+   "practice": [
+    "Which nutrient supplies about nine calories per gram?",
+    "What in a meal helps the body absorb vitamins A, D, E and K?"
+   ],
+   "sealed": [
+    [
+     "Name the nutrient that supplies about nine calories per gram.",
+     "Name the nutrient in food that is mostly made of triglycerides."
+    ],
+    [
+     "Name the nutrient in a meal that helps you absorb vitamins A, D, E and K.",
+     "Each gram supplies about nine calories. Which nutrient is this?"
+    ],
+    [
+     "Food has a nutrient that consists mostly of triglycerides. What is it?",
+     "Vitamins A, D, E and K are absorbed with help from which nutrient in a meal?"
+    ],
+    [
+     "A gram of this nutrient holds about nine calories. What is it?",
+     "Triglycerides are the main form of what nutrient in food?"
+    ],
+    [
+     "A meal has a nutrient that helps the body take in vitamins A, D, E and K. Which one?",
+     "Nine calories per gram is about the energy in what nutrient?"
+    ],
+    [
+     "What nutrient in your food is made mostly of triglycerides?",
+     "What nutrient helps your body soak up vitamins A, D, E and K from a meal?"
+    ],
+    [
+     "Which nutrient packs about nine calories into one gram?",
+     "Most of it in food is triglycerides. Which nutrient is it?"
+    ],
+    [
+     "Four vitamins, A, D, E and K, need which nutrient in a meal to help the body absorb them?",
+     "What is the nutrient with about nine calories for each gram?"
+    ],
+    [
+     "Which nutrient found in food consists mainly of triglycerides?",
+     "Which part of a meal helps the body absorb vitamins A, D, E and K?"
+    ]
+   ]
+  },
+  {
+   "id": "fiber",
+   "term": "dietary fiber",
+   "forms": [
+    "dietary fiber",
+    "fiber",
+    "fibre",
+    "roughage"
+   ],
+   "rivals": [
+    "starch",
+    "glycogen",
+    "protein",
+    "fat"
+   ],
+   "meaning": "Plant carbohydrates that human digestive enzymes cannot break down are called what?",
+   "statements": [
+    "Plant carbohydrates that human digestive enzymes cannot break down are called what?",
+    "Which part of plant foods comes in soluble and insoluble forms?",
+    "What do bran, beans and fruit skins supply that adds bulk to stool?"
+   ],
+   "teach": [
+    [
+     "Plant carbohydrates that human digestive enzymes cannot break down are called what?",
+     "What do we call plant carbohydrates that our digestive enzymes cannot break down?",
+     "Human digestive enzymes cannot break down some plant carbohydrates. What are those called?"
+    ],
+    [
+     "Which part of plant foods comes in soluble and insoluble forms?",
+     "Soluble and insoluble are the two forms of what?",
+     "Which nutrient has a soluble form and an insoluble form?"
+    ],
+    [
+     "What do bran, beans and fruit skins supply that adds bulk to stool?",
+     "Bran, beans and fruit skins are sources of what bulk-adding food part?",
+     "Which part of food from bran, beans and fruit skins can add bulk to stool?"
+    ]
+   ],
+   "lessons": [
+    [
+     "Which plant carbohydrate can our enzymes not break down?",
+     "Which part of plant food passes through us because our enzymes cannot digest it?",
+     "Which carbohydrate in plants does our body not break down?"
+    ],
+    [
+     "Whole grains, beans and vegetables are rich in which part that helps digestion?",
+     "What do brown rice and beans have plenty of that helps you poop regularly?",
+     "Which part of plant foods keeps your digestion moving?"
+    ],
+    [
+     "Starch is a plant carbohydrate we can digest. Which plant carbohydrate can we not digest?",
+     "White bread has little of it, but whole wheat bread has a lot. What is this part that helps digestion?",
+     "Apple peels and bran cereal give which part of plants that we cannot digest?"
+    ],
+    [
+     "Mom adds beans and broccoli to dinner to help everyone's digestion. What do those foods give?",
+     "A kid whose tummy feels stuck is told to eat more vegetables and whole grains. What do they need more of?",
+     "Which part of plant food helps food move through your gut?"
+    ]
+   ],
+   "practice": [
+    "Which plant carbohydrates can human digestive enzymes not break down?",
+    "Bran, beans and fruit skins supply what that can add bulk to stool?"
+   ],
+   "sealed": [
+    [
+     "Name the plant carbohydrates that human digestive enzymes cannot break down.",
+     "Name the food part that comes in soluble and insoluble forms."
+    ],
+    [
+     "Name what bran, beans and fruit skins supply to add bulk to stool.",
+     "Some plant carbohydrates resist human digestive enzymes. What is their name?"
+    ],
+    [
+     "One form is soluble and one is insoluble. What plant food part is this?",
+     "What can add bulk to stool and comes from bran, beans and fruit skins?"
+    ],
+    [
+     "Our digestive enzymes cannot break down certain plant carbohydrates. What group are they in?",
+     "What in plant foods can be either soluble or insoluble?"
+    ],
+    [
+     "Fruit skins, beans and bran all give you what that bulks up stool?",
+     "What is the name for plant carbohydrates the body's digestive enzymes cannot break apart?"
+    ],
+    [
+     "It comes in two forms, soluble and insoluble. What is it?",
+     "Something in bran, beans and fruit skins can add bulk to stool. What is it?"
+    ],
+    [
+     "Which part of plant food is made of carbohydrates our enzymes cannot digest?",
+     "Soluble and insoluble forms both belong to which part of our food?"
+    ],
+    [
+     "Stool gets added bulk from what in bran, beans and fruit skins?",
+     "Human enzymes cannot digest these plant carbohydrates. What are they called?"
+    ],
+    [
+     "Which carbohydrate group is found in soluble and insoluble forms?",
+     "You eat bran, beans and fruit skins. What do they supply that adds bulk to stool?"
+    ]
+   ]
+  },
+  {
+   "id": "vitamin-a",
+   "term": "vitamin A",
+   "forms": [
+    "vitamin a"
+   ],
+   "rivals": [
+    "vitamin c",
+    "vitamin d",
+    "vitamin k",
+    "vitamin e"
+   ],
+   "meaning": "The eyes see in dim light with help from which vitamin?",
+   "statements": [
+    "The eyes see in dim light with help from which vitamin?",
+    "The body can convert beta carotene from carrots and sweet potatoes into which vitamin?",
+    "Which vitamin do egg yolks and liver supply in a form the body can use directly?"
+   ],
+   "teach": [
+    [
+     "The eyes see in dim light with help from which vitamin?",
+     "What vitamin helps your eyes see when the light is dim?",
+     "Seeing in dim light is helped by what vitamin?"
+    ],
+    [
+     "The body can convert beta carotene from carrots and sweet potatoes into which vitamin?",
+     "Beta carotene from carrots and sweet potatoes can be turned into what vitamin by the body?",
+     "Which vitamin can the body make from the beta carotene in carrots and sweet potatoes?"
+    ],
+    [
+     "Which vitamin do egg yolks and liver supply in a form the body can use directly?",
+     "Egg yolks and liver give the body what vitamin in a ready-to-use form?",
+     "The body can directly use which vitamin from egg yolks and liver?"
+    ]
+   ],
+   "lessons": [
+    [
+     "Carrots are famous for which vitamin?",
+     "Which vitamin do carrots and sweet potatoes give you?",
+     "Orange vegetables like carrots are rich in which vitamin?"
+    ],
+    [
+     "Which vitamin helps your eyes see in dim light?",
+     "Which vitamin helps you see at night?",
+     "To see well when the lights are low, your eyes need which vitamin?"
+    ],
+    [
+     "A kid has carrot sticks in their lunchbox. Which vitamin are they getting for their eyes?",
+     "Grandma serves sweet potatoes and says they help your eyes. Which vitamin does she mean?",
+     "Which vitamin from a carrot helps you find your way in a dark room?"
+    ],
+    [
+     "Vitamin C helps your gums. Which vitamin helps your eyes in dim light?",
+     "Oranges give vitamin C. Carrots give which vitamin?",
+     "Vitamin D helps bones. Which vitamin helps night vision?"
+    ]
+   ],
+   "practice": [
+    "Which vitamin helps the eyes see in dim light?",
+    "Egg yolks and liver supply which vitamin in a form the body can use directly?"
+   ],
+   "sealed": [
+    [
+     "Name the vitamin that helps the eyes see in dim light.",
+     "Carrots and sweet potatoes have beta carotene. The body can change it into which vitamin?"
+    ],
+    [
+     "Name the vitamin that egg yolks and liver supply in a directly usable form.",
+     "In dim light, which vitamin helps your eyes see?"
+    ],
+    [
+     "What vitamin does the body make out of beta carotene?",
+     "Liver and egg yolks supply a vitamin the body can use directly. Which one?"
+    ],
+    [
+     "Your eyes need help to see in dim light. Which vitamin gives it?",
+     "Name the vitamin the body can make from beta carotene in carrots."
+    ],
+    [
+     "What vitamin comes from egg yolks and liver in a form the body uses directly?",
+     "What is the vitamin that helps eyes see in dim light?"
+    ],
+    [
+     "Beta carotene in sweet potatoes can become which vitamin inside the body?",
+     "From liver and egg yolks, the body gets what vitamin in a form it can use directly?"
+    ],
+    [
+     "Which vitamin do the eyes use to help them see in dim light?",
+     "Into what vitamin can your body convert beta carotene?"
+    ],
+    [
+     "A vitamin in egg yolks and liver can be used by the body directly. What is it?",
+     "A vitamin helps the eyes see when light is dim. Name it."
+    ],
+    [
+     "The beta carotene in carrots and sweet potatoes can be converted to what vitamin?",
+     "Which vitamin is supplied by egg yolks and liver, ready for the body to use directly?"
+    ]
+   ]
+  },
+  {
+   "id": "vitamin-c",
+   "term": "vitamin C",
+   "forms": [
+    "vitamin c",
+    "ascorbic acid"
+   ],
+   "rivals": [
+    "vitamin a",
+    "vitamin d",
+    "vitamin k",
+    "vitamin e"
+   ],
+   "meaning": "The body makes collagen with help from which vitamin?",
+   "statements": [
+    "The body makes collagen with help from which vitamin?",
+    "Which vitamin helps the body absorb iron from plant foods?",
+    "Which vitamin are citrus fruits, strawberries and bell peppers rich in?"
+   ],
+   "teach": [
+    [
+     "The body makes collagen with help from which vitamin?",
+     "What vitamin helps your body make collagen, a protein in skin?",
+     "Collagen is a protein in skin and other tissues. Which vitamin helps the body make it?"
+    ],
+    [
+     "Which vitamin helps the body absorb iron from plant foods?",
+     "The body absorbs iron from plant foods with help from what vitamin?",
+     "What vitamin helps you take in iron from plant foods?"
+    ],
+    [
+     "Which vitamin are citrus fruits, strawberries and bell peppers rich in?",
+     "Bell peppers, strawberries and citrus fruits are rich sources of what vitamin?",
+     "What vitamin do you get plenty of from citrus fruits, strawberries and bell peppers?"
+    ]
+   ],
+   "lessons": [
+    [
+     "Oranges and peppers are rich in which vitamin?",
+     "Which vitamin do you get from a glass of orange juice?",
+     "A red bell pepper has lots of which vitamin?"
+    ],
+    [
+     "Which vitamin helps your body make collagen for skin and gums?",
+     "Your skin and gums need collagen. Which vitamin helps make it?",
+     "Which vitamin keeps gums healthy by helping make collagen?"
+    ],
+    [
+     "Long ago, sailors with no fresh fruit got scurvy. Which vitamin were they missing?",
+     "A lack of which vitamin causes scurvy?",
+     "Bleeding gums from scurvy come from too little of which vitamin?"
+    ],
+    [
+     "Eating an orange with beans helps you absorb nonheme iron. Which vitamin helps?",
+     "Which vitamin helps your body take in iron from plant foods?",
+     "Spinach has nonheme iron. Which vitamin from strawberries helps you absorb it?"
+    ]
+   ],
+   "practice": [
+    "Which vitamin helps the body make collagen?",
+    "Citrus fruits, strawberries and bell peppers are rich sources of which vitamin?"
+   ],
+   "sealed": [
+    [
+     "Name the vitamin that helps the body make collagen.",
+     "Name the vitamin that helps the body absorb iron from plant foods."
+    ],
+    [
+     "Name the vitamin that citrus fruits, strawberries and bell peppers are rich in.",
+     "To make collagen for skin and other tissues, the body needs help from what vitamin?"
+    ],
+    [
+     "Iron from plant foods is absorbed with help from which vitamin?",
+     "Strawberries, citrus fruits and bell peppers all hold a lot of which vitamin?"
+    ],
+    [
+     "Making collagen is helped by which vitamin?",
+     "Plant foods have iron. What vitamin helps the body absorb it?"
+    ],
+    [
+     "You eat citrus fruits, strawberries and bell peppers. Which vitamin are they rich sources of?",
+     "Skin has a protein called collagen. What vitamin helps the body make it?"
+    ],
+    [
+     "To absorb the iron in plant foods, the body is helped by which vitamin?",
+     "What is the vitamin found richly in citrus fruits, strawberries and bell peppers?"
+    ],
+    [
+     "What is the vitamin that helps the body build collagen?",
+     "What is the vitamin that helps iron from plant foods get absorbed?"
+    ],
+    [
+     "Citrus fruits are a rich source of a vitamin. So are strawberries and bell peppers. Which vitamin?",
+     "A vitamin helps the body make the collagen in skin. Which vitamin?"
+    ],
+    [
+     "A vitamin helps your body absorb iron from plant foods. Name it.",
+     "A vitamin is plentiful in citrus fruits, strawberries and bell peppers. Name it."
+    ]
+   ]
+  },
+  {
+   "id": "vitamin-d",
+   "term": "vitamin D",
+   "forms": [
+    "vitamin d"
+   ],
+   "rivals": [
+    "vitamin a",
+    "vitamin c",
+    "vitamin k",
+    "vitamin e"
+   ],
+   "meaning": "Skin can make which vitamin when ultraviolet B rays from sunlight reach it?",
+   "statements": [
+    "Skin can make which vitamin when ultraviolet B rays from sunlight reach it?",
+    "Which vitamin helps the intestine absorb calcium from food?",
+    "Which vitamin do oily fish and some fortified milks supply?"
+   ],
+   "teach": [
+    [
+     "Skin can make which vitamin when ultraviolet B rays from sunlight reach it?",
+     "When ultraviolet B rays from sunlight reach the skin, what vitamin can it make?",
+     "What vitamin does skin make with ultraviolet B rays from sunlight?"
+    ],
+    [
+     "Which vitamin helps the intestine absorb calcium from food?",
+     "The intestine absorbs calcium from food with help from what vitamin?",
+     "What vitamin helps your intestine take in calcium from food?"
+    ],
+    [
+     "Which vitamin do oily fish and some fortified milks supply?",
+     "Some fortified milks and oily fish are sources of what vitamin?",
+     "What vitamin can you get from oily fish and some fortified milks?"
+    ]
+   ],
+   "lessons": [
+    [
+     "Your skin makes which vitamin when sunlight hits it?",
+     "Playing outside in the sun helps your body make which vitamin?",
+     "Which vitamin is called the sunshine vitamin?"
+    ],
+    [
+     "Which vitamin helps your body absorb calcium?",
+     "Calcium from milk needs which vitamin to get into your body?",
+     "To soak up calcium for strong bones, you need which vitamin?"
+    ],
+    [
+     "Skin uses UVB light to make which vitamin?",
+     "UVB rays from the sun help skin make which vitamin?",
+     "In winter with little sun, kids may run low on which vitamin that skin makes?"
+    ],
+    [
+     "Calcium builds bones. Which vitamin helps you absorb it?",
+     "Vitamin A comes from carrots. Which vitamin comes from sunlight on skin?",
+     "Vitamin K helps blood clot. Which vitamin helps calcium get into your body?"
+    ]
+   ],
+   "practice": [
+    "Which vitamin can skin make when ultraviolet B rays from sunlight reach it?",
+    "Oily fish and some fortified milks supply which vitamin?"
+   ],
+   "sealed": [
+    [
+     "Name the vitamin skin can make when sunlight's ultraviolet B rays reach it.",
+     "Name the vitamin that helps the intestine absorb calcium from food."
+    ],
+    [
+     "Name the vitamin supplied by oily fish and some fortified milks.",
+     "Ultraviolet B rays from sunlight reach your skin. Which vitamin can the skin then make?"
+    ],
+    [
+     "Calcium from food is absorbed in the intestine with help from which vitamin?",
+     "You eat oily fish and drink some fortified milk. Which vitamin do both supply?"
+    ],
+    [
+     "Sunlight's ultraviolet B rays let skin make what vitamin?",
+     "Food has calcium. What vitamin helps the intestine absorb it?"
+    ],
+    [
+     "Oily fish supply it. Some fortified milks do too. What vitamin is it?",
+     "What is the vitamin that skin can make in sunlight?"
+    ],
+    [
+     "To absorb calcium from food, the intestine is helped by which vitamin?",
+     "What is the vitamin found in oily fish and some fortified milks?"
+    ],
+    [
+     "A vitamin can be made by skin when ultraviolet B rays reach it. Which vitamin?",
+     "What is the vitamin that helps calcium from food get absorbed by the intestine?"
+    ],
+    [
+     "A vitamin comes from oily fish and some fortified milks. Which one?",
+     "Which vitamin is made in skin reached by ultraviolet B rays from the sun?"
+    ],
+    [
+     "A vitamin helps the intestine absorb calcium. Name it.",
+     "From oily fish and some fortified milks, the body gets what vitamin?"
+    ]
+   ]
+  },
+  {
+   "id": "vitamin-k",
+   "term": "vitamin K",
+   "forms": [
+    "vitamin k"
+   ],
+   "rivals": [
+    "vitamin a",
+    "vitamin c",
+    "vitamin d",
+    "vitamin e"
+   ],
+   "meaning": "Proteins that make blood clot are activated with help from which vitamin?",
+   "statements": [
+    "Proteins that make blood clot are activated with help from which vitamin?",
+    "Leafy green vegetables such as spinach and kale are rich in which vitamin?",
+    "Certain proteins in bone are activated with help from which vitamin?"
+   ],
+   "teach": [
+    [
+     "Proteins that make blood clot are activated with help from which vitamin?",
+     "What vitamin helps turn on the proteins that make blood clot?",
+     "Blood clots with help from proteins. Which vitamin helps activate them?"
+    ],
+    [
+     "Leafy green vegetables such as spinach and kale are rich in which vitamin?",
+     "Which vitamin are spinach, kale and other leafy green vegetables rich in?",
+     "What vitamin do you get plenty of from leafy greens like spinach and kale?"
+    ],
+    [
+     "Certain proteins in bone are activated with help from which vitamin?",
+     "What vitamin helps turn on certain proteins in bone?",
+     "Bone has certain proteins that need activating. Which vitamin helps?"
+    ]
+   ],
+   "lessons": [
+    [
+     "Which vitamin helps your blood clot when you get a cut?",
+     "A scraped knee stops bleeding with help from which vitamin?",
+     "Which vitamin turns on the proteins that make blood clot?"
+    ],
+    [
+     "Leafy greens like spinach and kale are rich in which vitamin for clotting?",
+     "Which clotting vitamin is in kale and lettuce?",
+     "A big green salad gives you which vitamin that helps blood clot?"
+    ],
+    [
+     "Which vitamin activates proteins in bone and in blood clotting?",
+     "Some proteins in your bones need which vitamin to switch on?",
+     "Which vitamin activates special proteins for clotting and for bone?"
+    ],
+    [
+     "Vitamin C helps make collagen. Which vitamin helps blood clot?",
+     "Vitamin A helps eyes. Which vitamin helps stop bleeding?",
+     "Carrots give vitamin A. Which vitamin from spinach helps blood clot?"
+    ]
+   ],
+   "practice": [
+    "Which vitamin helps activate proteins that make blood clot?",
+    "Which vitamin helps activate certain proteins in bone?"
+   ],
+   "sealed": [
+    [
+     "Name the vitamin that helps activate the proteins for blood clotting.",
+     "Name the vitamin that leafy green vegetables such as spinach and kale are rich in."
+    ],
+    [
+     "Name the vitamin that helps activate certain proteins in bone.",
+     "To make blood clot, certain proteins must be activated. What vitamin helps?"
+    ],
+    [
+     "Spinach and kale are leafy green vegetables. Which vitamin are they rich in?",
+     "In bone, certain proteins are activated with help from what vitamin?"
+    ],
+    [
+     "Which vitamin helps blood clot by activating proteins?",
+     "Kale and spinach hold a lot of what vitamin?"
+    ],
+    [
+     "Which vitamin helps bone by activating certain proteins there?",
+     "What is the vitamin that helps activate the proteins for clotting blood?"
+    ],
+    [
+     "What is the vitamin found richly in leafy green vegetables like kale and spinach?",
+     "What is the vitamin that helps activate some of the proteins in bone?"
+    ],
+    [
+     "A vitamin helps activate proteins that make blood clot. Name it.",
+     "A vitamin is plentiful in spinach, kale and other leafy greens. Which one?"
+    ],
+    [
+     "A vitamin helps activate certain bone proteins. Name it.",
+     "The proteins that make blood clot need which vitamin to help activate them?"
+    ],
+    [
+     "Leafy greens such as kale and spinach give you plenty of which vitamin?",
+     "Some proteins in bone need which vitamin to help activate them?"
+    ]
+   ]
+  },
+  {
+   "id": "calcium",
+   "term": "calcium",
+   "forms": [
+    "calcium"
+   ],
+   "rivals": [
+    "iron",
+    "potassium",
+    "sodium",
+    "phosphorus"
+   ],
+   "meaning": "Which mineral is the most abundant in the human body?",
+   "statements": [
+    "Which mineral is the most abundant in the human body?",
+    "Which mineral combines with phosphate to form hard crystals in bones and teeth?",
+    "Which mineral do milk, yogurt and cheese commonly supply?"
+   ],
+   "teach": [
+    [
+     "Which mineral is the most abundant in the human body?",
+     "The human body has more of which mineral than any other?",
+     "Name the most abundant mineral in the human body."
+    ],
+    [
+     "Which mineral combines with phosphate to form hard crystals in bones and teeth?",
+     "Nearly all of which mineral in the body is in bones and teeth?",
+     "In bones and teeth, phosphate joins with what mineral to form hard crystals?"
+    ],
+    [
+     "Which mineral do milk, yogurt and cheese commonly supply?",
+     "Cheese, yogurt and milk are common sources of what mineral?",
+     "What mineral can you get from milk, yogurt and cheese?"
+    ]
+   ],
+   "lessons": [
+    [
+     "Milk is famous for which mineral that builds bones?",
+     "Which mineral in cheese and yogurt makes bones strong?",
+     "A glass of milk gives you which bone-building mineral?"
+    ],
+    [
+     "Bones and teeth are built mostly with which mineral?",
+     "Which mineral makes your teeth hard?",
+     "Which mineral is stored in your bones?"
+    ],
+    [
+     "Which is the most abundant mineral in the body?",
+     "Which mineral does your body hold more of than any other?",
+     "The body has more of which mineral than any other mineral?"
+    ],
+    [
+     "Iron is in red blood cells. Which mineral is in bones?",
+     "Vitamin D helps you absorb which bone mineral?",
+     "Sodium is in salt. Which mineral is in milk and bones?"
+    ]
+   ],
+   "practice": [
+    "What is the most abundant mineral in the human body?",
+    "Milk, yogurt and cheese are common sources of which mineral?"
+   ],
+   "sealed": [
+    [
+     "Of all the minerals in the human body, which is the most abundant?",
+     "Hard crystals in bones and teeth form when phosphate combines with what mineral?"
+    ],
+    [
+     "Name the mineral that milk, yogurt and cheese are common sources of.",
+     "The most abundant mineral in your body is what?"
+    ],
+    [
+     "Bones and teeth hold nearly all of the body's supply of which mineral?",
+     "You have milk, yogurt and cheese. Which mineral are they common sources of?"
+    ],
+    [
+     "What mineral does the human body hold the most of?",
+     "Name the mineral that is nearly all stored in bones and teeth."
+    ],
+    [
+     "Milk is a common source of it. So are yogurt and cheese. What mineral is it?",
+     "One mineral is more abundant in the human body than all others. Which?"
+    ],
+    [
+     "What mineral teams up with phosphate to make the hard crystals of bones and teeth?",
+     "What is the mineral commonly found in milk, yogurt and cheese?"
+    ],
+    [
+     "Which mineral is found in the largest amount in the human body?",
+     "Nearly all of it sits in bones and teeth. Which mineral is it?"
+    ],
+    [
+     "A mineral is common in milk, yogurt and cheese. Which one?",
+     "In the human body, what mineral is the most abundant one?"
+    ],
+    [
+     "The hard crystals in teeth and bones are made of phosphate and which mineral?",
+     "From milk, yogurt and cheese, the body commonly gets what mineral?"
+    ]
+   ]
+  },
+  {
+   "id": "iron",
+   "term": "iron",
+   "forms": [
+    "iron"
+   ],
+   "rivals": [
+    "calcium",
+    "iodine",
+    "potassium",
+    "sodium"
+   ],
+   "meaning": "In red blood cells, oxygen is bound by what mineral in hemoglobin?",
+   "statements": [
+    "In red blood cells, oxygen is bound by what mineral in hemoglobin?",
+    "Meat supplies the heme kind of which mineral?",
+    "Which mineral, in its nonheme kind, does vitamin C help the body absorb?"
+   ],
+   "teach": [
+    [
+     "In red blood cells, oxygen is bound by what mineral in hemoglobin?",
+     "Hemoglobin holds a mineral that binds oxygen. Which mineral is it?",
+     "Oxygen in red blood cells binds to what mineral inside hemoglobin?"
+    ],
+    [
+     "Meat supplies the heme kind of which mineral?",
+     "Beans and lentils supply the nonheme kind of what mineral?",
+     "Which mineral comes in a heme kind from meat and a nonheme kind from beans?"
+    ],
+    [
+     "Which mineral, in its nonheme kind, does vitamin C help the body absorb?",
+     "Vitamin C helps your body take in the nonheme kind of what mineral?",
+     "The body absorbs the nonheme kind of which mineral with help from vitamin C?"
+    ]
+   ],
+   "lessons": [
+    [
+     "Hemoglobin in red blood cells holds which mineral?",
+     "Which mineral in red blood cells grabs oxygen?",
+     "Which mineral sits in hemoglobin and binds oxygen?"
+    ],
+    [
+     "Heme and nonheme are two kinds of which mineral?",
+     "Meat has the heme kind and beans have the nonheme kind of which mineral?",
+     "Which mineral comes in heme and nonheme forms?"
+    ],
+    [
+     "A tired kid with pale skin might need more of which mineral for their blood?",
+     "Which mineral helps your blood carry oxygen to your muscles when you run?",
+     "Red meat and spinach give which mineral for your blood?"
+    ],
+    [
+     "Calcium is in bones. Which mineral is in red blood cells?",
+     "Vitamin C helps you absorb which mineral from beans?",
+     "Iodine helps the thyroid. Which mineral helps blood carry oxygen?"
+    ]
+   ],
+   "practice": [
+    "What mineral lets hemoglobin bind oxygen in red blood cells?",
+    "Vitamin C helps the body absorb the nonheme kind of which mineral?"
+   ],
+   "sealed": [
+    [
+     "Name the mineral in hemoglobin that binds oxygen.",
+     "Heme and nonheme are two kinds of what mineral?"
+    ],
+    [
+     "Name the mineral whose nonheme kind vitamin C helps the body absorb.",
+     "Red blood cells carry hemoglobin. What mineral in it binds oxygen?"
+    ],
+    [
+     "Name the mineral that meat supplies in its heme kind.",
+     "With help from vitamin C, the body absorbs the nonheme kind of what mineral?"
+    ],
+    [
+     "The oxygen-binding mineral in hemoglobin is what?",
+     "Lentils and beans give you the nonheme kind of which mineral?"
+    ],
+    [
+     "Vitamin C is a helper for absorbing what nonheme mineral?",
+     "What is the mineral in hemoglobin that grabs oxygen in red blood cells?"
+    ],
+    [
+     "What mineral has a heme kind in meat and a nonheme kind in lentils?",
+     "What nonheme mineral is absorbed with help from vitamin C?"
+    ],
+    [
+     "A mineral in hemoglobin binds oxygen in red blood cells. Name it.",
+     "Meat has the heme kind. Beans and lentils have the nonheme kind. Which mineral is this?"
+    ],
+    [
+     "A nonheme mineral gets absorbed with the help of vitamin C. Which mineral?",
+     "Hemoglobin in red blood cells uses which mineral to bind oxygen?"
+    ],
+    [
+     "The nonheme kind of a mineral comes from beans and lentils. What mineral?",
+     "Thanks to vitamin C, the body can absorb which nonheme mineral?"
+    ]
+   ]
+  },
+  {
+   "id": "iodine",
+   "term": "iodine",
+   "forms": [
+    "iodine",
+    "iodide"
+   ],
+   "rivals": [
+    "iron",
+    "sodium",
+    "calcium",
+    "potassium"
+   ],
+   "meaning": "Which mineral does the thyroid gland use to make its hormones?",
+   "statements": [
+    "Which mineral does the thyroid gland use to make its hormones?",
+    "Which trace mineral is found in seaweed and many kinds of seafood?",
+    "Which mineral is added to some table salt?"
+   ],
+   "teach": [
+    [
+     "Which mineral does the thyroid gland use to make its hormones?",
+     "Thyroid hormones are made by the thyroid gland using what mineral?",
+     "To make thyroid hormones, the thyroid gland needs what mineral?"
+    ],
+    [
+     "Which trace mineral is found in seaweed and many kinds of seafood?",
+     "Seaweed and many kinds of seafood contain what trace mineral?",
+     "What trace mineral can you find in seaweed and in many kinds of seafood?"
+    ],
+    [
+     "Which mineral is added to some table salt?",
+     "Some table salt has what mineral added to it?",
+     "What mineral do makers add to some table salt?"
+    ]
+   ],
+   "lessons": [
+    [
+     "The thyroid uses which mineral to make hormones?",
+     "Which mineral does your thyroid need to make its hormones?",
+     "Thyroid hormones are made with which mineral?"
+    ],
+    [
+     "Some table salt at the grocery store has a mineral added for the thyroid. Which mineral?",
+     "Which mineral is added to some table salt to help the thyroid?",
+     "Salt labeled iodized has extra of which mineral?"
+    ],
+    [
+     "Seafood and seaweed give which mineral for the thyroid?",
+     "Which mineral from the sea helps your thyroid gland?",
+     "Fish and seaweed are good sources of which thyroid mineral?"
+    ],
+    [
+     "Iron helps blood carry oxygen. Which mineral helps the thyroid?",
+     "Calcium builds bones. Which mineral does the thyroid use?",
+     "Sodium is the main part of salt. Which mineral is added to salt for the thyroid?"
+    ]
+   ],
+   "practice": [
+    "The thyroid gland uses which mineral to make thyroid hormones?",
+    "Some table salt contains which added mineral?"
+   ],
+   "sealed": [
+    [
+     "Name the mineral the thyroid gland uses to make thyroid hormones.",
+     "Name the trace mineral found in seaweed and many kinds of seafood."
+    ],
+    [
+     "Name the mineral that is added to some table salt.",
+     "What mineral goes into the hormones made by the thyroid gland?"
+    ],
+    [
+     "Many kinds of seafood, and seaweed too, hold which trace mineral?",
+     "A mineral is added to some table salt. Which one?"
+    ],
+    [
+     "The thyroid gland makes hormones. Which mineral does it use to make them?",
+     "A trace mineral is found in seaweed and lots of seafood. What is it?"
+    ],
+    [
+     "Some table salt holds an added mineral. What is that mineral?",
+     "Making thyroid hormones takes which mineral?"
+    ],
+    [
+     "What is the trace mineral in seaweed and many seafoods?",
+     "What is the mineral that some table salt has added in?"
+    ],
+    [
+     "What is the mineral used by the thyroid gland for making thyroid hormones?",
+     "Seaweed has a trace mineral that many kinds of seafood also have. Which one?"
+    ],
+    [
+     "Added to some table salt is what mineral?",
+     "A gland called the thyroid uses a mineral to make hormones. Which mineral?"
+    ],
+    [
+     "From seaweed and many kinds of seafood, the body gets what trace mineral?",
+     "Which added mineral can be found in some table salt?"
+    ]
+   ]
+  },
+  {
+   "id": "sodium",
+   "term": "sodium",
+   "forms": [
+    "sodium"
+   ],
+   "rivals": [
+    "potassium",
+    "chloride",
+    "calcium",
+    "iodine"
+   ],
+   "meaning": "Chloride is one of the two parts of ordinary table salt. What is the other part?",
+   "statements": [
+    "Chloride is one of the two parts of ordinary table salt. What is the other part?",
+    "What is the main positively charged mineral in the fluid outside cells?",
+    "A gram of table salt contains about 400 milligrams of which mineral?"
+   ],
+   "teach": [
+    [
+     "Chloride is one of the two parts of ordinary table salt. What is the other part?",
+     "Which mineral joins with chloride to make ordinary table salt?",
+     "Ordinary table salt is made of chloride and what else?"
+    ],
+    [
+     "What is the main positively charged mineral in the fluid outside cells?",
+     "In the fluid outside cells, which positively charged mineral is the main one?",
+     "The fluid outside cells has a main positively charged mineral. What is it?"
+    ],
+    [
+     "A gram of table salt contains about 400 milligrams of which mineral?",
+     "About 400 milligrams of what mineral are in one gram of table salt?",
+     "Which mineral makes up about 400 milligrams of each gram of table salt?"
+    ]
+   ],
+   "lessons": [
+    [
+     "Table salt is made of chloride and which other mineral?",
+     "Which mineral joins chloride to make table salt?",
+     "Salt is chloride plus which mineral?"
+    ],
+    [
+     "One gram of salt has about 400 mg of which mineral?",
+     "About 400 milligrams of which mineral are in each gram of salt?",
+     "Which mineral makes up about 400 mg of every gram of table salt?"
+    ],
+    [
+     "Potato chips and pickles are high in which mineral from salt?",
+     "Which mineral from salt makes salty snacks taste salty?",
+     "Canned soup can have lots of which mineral from salt?"
+    ],
+    [
+     "Potassium is the main positive mineral inside cells. Which mineral joins chloride in salt?",
+     "Bananas give potassium. Salty pretzels give which mineral?",
+     "Iodine is added to salt. Which mineral is salt mostly made of, with chloride?"
+    ]
+   ],
+   "practice": [
+    "Ordinary table salt has two parts. One is chloride. What is the other?",
+    "What does a gram of table salt hold about 400 milligrams of?"
+   ],
+   "sealed": [
+    [
+     "Name the part of ordinary table salt that is paired with chloride.",
+     "Name the main positively charged mineral in the fluid outside cells."
+    ],
+    [
+     "Name the mineral that a gram of table salt has about 400 milligrams of.",
+     "Table salt has just two parts. What is the one that is not chloride?"
+    ],
+    [
+     "Outside cells, the fluid's main positively charged mineral is what?",
+     "In a gram of table salt, about 400 milligrams is what mineral?"
+    ],
+    [
+     "Besides chloride, what is the second part of ordinary table salt?",
+     "Which mineral is the main positively charged one in fluid outside the cells?"
+    ],
+    [
+     "Table salt has about 400 milligrams of what mineral in every gram?",
+     "What goes with chloride to form ordinary table salt?"
+    ],
+    [
+     "Fluid outside your cells holds mostly which positively charged mineral?",
+     "What mineral is found at about 400 milligrams per gram of table salt?"
+    ],
+    [
+     "The two parts of ordinary table salt are chloride and which mineral?",
+     "What do we call the main positively charged mineral found outside cells in body fluid?"
+    ],
+    [
+     "Each gram of table salt gives you about 400 milligrams of which mineral?",
+     "Chloride and one other part make up ordinary table salt. Name the other part."
+    ],
+    [
+     "A positively charged mineral is the main one in fluid outside cells. Which mineral?",
+     "About 400 milligrams out of a gram of table salt is which mineral?"
+    ]
+   ]
+  },
+  {
+   "id": "potassium",
+   "term": "potassium",
+   "forms": [
+    "potassium"
+   ],
+   "rivals": [
+    "sodium",
+    "calcium",
+    "iron",
+    "chloride"
+   ],
+   "meaning": "Which positively charged mineral is the main one inside body cells?",
+   "statements": [
+    "Which positively charged mineral is the main one inside body cells?",
+    "Which mineral works with sodium to help nerves send signals?",
+    "Which mineral do bananas, potatoes and beans commonly supply?"
+   ],
+   "teach": [
+    [
+     "Which positively charged mineral is the main one inside body cells?",
+     "Inside body cells, the main positively charged mineral is what?",
+     "Body cells have a main positively charged mineral inside them. What is it?"
+    ],
+    [
+     "Which mineral works with sodium to help nerves send signals?",
+     "Sodium has a partner mineral that helps nerves send signals. What is it?",
+     "Nerves send signals with help from sodium and what other mineral?"
+    ],
+    [
+     "Which mineral do bananas, potatoes and beans commonly supply?",
+     "Beans, potatoes and bananas are common sources of what mineral?",
+     "What mineral can you get from bananas, potatoes and beans?"
+    ]
+   ],
+   "lessons": [
+    [
+     "Bananas are famous for which mineral?",
+     "Which mineral do bananas and potatoes give you?",
+     "A baked potato is rich in which mineral, the same one bananas have?"
+    ],
+    [
+     "Which mineral is the main positive mineral inside your cells?",
+     "Inside your cells, which positive mineral is most common?",
+     "Which mineral is the main plus-charged one inside cells?"
+    ],
+    [
+     "A soccer player eats a banana at halftime. Which mineral does it give?",
+     "Which mineral in bananas helps your muscles and cells?",
+     "Kids at a sports game snack on bananas for which mineral?"
+    ],
+    [
+     "Sodium is mostly outside cells. Which mineral is mostly inside cells?",
+     "Pretzels give sodium. Bananas give which mineral?",
+     "Salt has sodium. Potatoes have lots of which other mineral?"
+    ]
+   ],
+   "practice": [
+    "What is the main positively charged mineral inside body cells?",
+    "Bananas, potatoes and beans are common sources of which mineral?"
+   ],
+   "sealed": [
+    [
+     "Name the main positively charged mineral inside body cells.",
+     "Name the mineral that works with sodium to help nerves send signals."
+    ],
+    [
+     "Name the mineral that bananas, potatoes and beans are common sources of.",
+     "The inside of a body cell holds mostly which positively charged mineral?"
+    ],
+    [
+     "What mineral teams up with sodium so nerves can send signals?",
+     "You eat bananas, potatoes and beans. Which mineral are they common sources of?"
+    ],
+    [
+     "Which mineral is the main positively charged one within body cells?",
+     "To help nerves send signals, sodium works with which mineral?"
+    ],
+    [
+     "Bananas are a common source of it. So are potatoes and beans. What mineral is it?",
+     "What do we call the main positively charged mineral found inside the cells of the body?"
+    ],
+    [
+     "Sodium and one other mineral help nerves send signals. Which is the other?",
+     "What is the mineral commonly found in bananas, potatoes and beans?"
+    ],
+    [
+     "A positively charged mineral is the main one inside body cells. Which mineral?",
+     "Nerve signals get help from sodium working with what mineral?"
+    ],
+    [
+     "A mineral is common in bananas, potatoes and beans. Which one?",
+     "Inside your body's cells, what is the chief positively charged mineral?"
+    ],
+    [
+     "What is the mineral that helps nerves send signals alongside sodium?",
+     "From bananas, potatoes and beans, the body commonly gets what mineral?"
+    ]
+   ]
+  },
+  {
+   "id": "starch",
+   "term": "starch",
+   "forms": [
+    "starch"
+   ],
+   "rivals": [
+    "glycogen",
+    "cellulose",
+    "lactose",
+    "fiber"
+   ],
+   "meaning": "In what form do plants store glucose in seeds, roots and tubers?",
+   "statements": [
+    "In what form do plants store glucose in seeds, roots and tubers?",
+    "What consists of long chains of glucose and is plentiful in rice, wheat and potatoes?",
+    "What has granules that swell in hot water and can thicken a sauce?"
+   ],
+   "teach": [
+    [
+     "In what form do plants store glucose in seeds, roots and tubers?",
+     "Seeds, roots and tubers hold glucose that plants have stored as what?",
+     "What do plants turn glucose into for storage in seeds, roots and tubers?"
+    ],
+    [
+     "What consists of long chains of glucose and is plentiful in rice, wheat and potatoes?",
+     "Rice, wheat and potatoes are full of which long-chain carbohydrate?",
+     "Long chains of glucose make up what carbohydrate that is plentiful in rice?"
+    ],
+    [
+     "What has granules that swell in hot water and can thicken a sauce?",
+     "A sauce can be thickened by granules that swell in hot water. Granules of what?",
+     "Which carbohydrate's granules swell in hot water and thicken a sauce?"
+    ]
+   ],
+   "lessons": [
+    [
+     "How do plants store glucose?",
+     "Plants keep their extra glucose packed as what?",
+     "In seeds, roots and tubers, glucose is stored as what?"
+    ],
+    [
+     "Rice, potatoes and bread are full of which storage carbohydrate?",
+     "What is the main carbohydrate in a potato?",
+     "Which storage carbohydrate is in a bowl of rice?"
+    ],
+    [
+     "When you cook rice, granules of which carbohydrate soak up hot water and swell?",
+     "When you cook pasta, granules of which carbohydrate soak up water and swell?",
+     "Which carbohydrate has granules that swell in hot water and make gravy thick?"
+    ],
+    [
+     "Animals store glucose as glycogen. What do plants store it as?",
+     "Glycogen is in muscles. Which glucose store is in a potato?",
+     "Our liver stores glycogen. What does a corn seed store glucose as?"
+    ]
+   ],
+   "practice": [
+    "Plants store glucose as what in seeds, roots and tubers?",
+    "Granules of what swell in hot water and can thicken a sauce?"
+   ],
+   "sealed": [
+    [
+     "Name the form in which plants store glucose in seeds, roots and tubers.",
+     "Name the carbohydrate plentiful in rice, wheat and potatoes."
+    ],
+    [
+     "Name the carbohydrate whose granules swell in hot water.",
+     "A plant stores glucose in its seeds, roots and tubers. As what?"
+    ],
+    [
+     "Which carbohydrate is made of long glucose chains and plentiful in wheat?",
+     "Hot water makes its granules swell, and it can thicken a sauce. What is it?"
+    ],
+    [
+     "Glucose is stored by plants in seeds, roots and tubers as what?",
+     "Potatoes, wheat and rice have plenty of what carbohydrate?"
+    ],
+    [
+     "To thicken a sauce, cooks can use the swelling granules of what?",
+     "What is the storage form of glucose in a plant's seeds, roots and tubers?"
+    ],
+    [
+     "It is long chains of glucose, and rice, wheat and potatoes have lots of it. What is it?",
+     "In hot water, granules of which carbohydrate swell up?"
+    ],
+    [
+     "Plants keep glucose in seeds, roots and tubers. What is the stored form called?",
+     "What is plentiful in rice, wheat and potatoes and built from long chains of glucose?"
+    ],
+    [
+     "What is the carbohydrate with granules that can thicken a sauce?",
+     "Which carbohydrate do plants use to store glucose in roots, seeds and tubers?"
+    ],
+    [
+     "Long glucose chains are plentiful in potatoes. What carbohydrate do those chains form?",
+     "Some granules swell in hot water and make a sauce thick. What are they made of?"
+    ]
+   ]
+  },
+  {
+   "id": "glycogen",
+   "term": "glycogen",
+   "forms": [
+    "glycogen"
+   ],
+   "rivals": [
+    "starch",
+    "lactose",
+    "fat",
+    "cellulose"
+   ],
+   "meaning": "Animals store glucose mainly as what?",
+   "statements": [
+    "Animals store glucose mainly as what?",
+    "Liver and muscle cells store what as highly branched chains of glucose?",
+    "Working muscles can break down their own store of what to supply energy?"
+   ],
+   "teach": [
+    [
+     "Animals store glucose mainly as what?",
+     "In what main form do animals store glucose?",
+     "Which carbohydrate is the main storage form of glucose in animals?"
+    ],
+    [
+     "Liver and muscle cells store what as highly branched chains of glucose?",
+     "Highly branched chains of glucose are stored in liver and muscle cells. What are they called?",
+     "What do liver and muscle cells store in highly branched glucose chains?"
+    ],
+    [
+     "Working muscles can break down their own store of what to supply energy?",
+     "To supply energy, working muscles break down which stored carbohydrate?",
+     "What do working muscles break down from their own stores for energy?"
+    ]
+   ],
+   "lessons": [
+    [
+     "Plants store glucose as starch. What do animals store it as?",
+     "Potatoes hold starch. Which glucose store do your muscles hold?",
+     "Starch is the plant store of glucose. What is the animal store?"
+    ],
+    [
+     "In your liver and muscles, glucose is stored as what?",
+     "What does your liver keep glucose packed as?",
+     "Your muscles store glucose as which substance?"
+    ],
+    [
+     "During a race, muscles break down which stored substance for energy?",
+     "When you sprint, your muscles break down what to get glucose?",
+     "A soccer player runs hard. Which glucose store in the muscles gets used up?"
+    ],
+    [
+     "What is the animal form of stored glucose?",
+     "How do animals and people store extra glucose?",
+     "After a big pasta dinner, extra glucose is packed into your liver as what?"
+    ]
+   ],
+   "practice": [
+    "What is the main form in which animals store glucose?",
+    "Working muscles can break down what stored carbohydrate to supply energy?"
+   ],
+   "sealed": [
+    [
+     "Name the main form in which animals store glucose.",
+     "Name what liver and muscle cells store as highly branched chains of glucose."
+    ],
+    [
+     "Name the stored carbohydrate that working muscles can break down to supply energy.",
+     "An animal stores glucose. What is the main form it is stored in?"
+    ],
+    [
+     "Which carbohydrate is stored in liver and muscle cells as highly branched chains of glucose?",
+     "Muscles at work get energy by breaking down their store of what?"
+    ],
+    [
+     "Glucose is stored by animals mainly in what form?",
+     "Muscle and liver cells hold highly branched chains of glucose. What is this stored form?"
+    ],
+    [
+     "A working muscle breaks down what it has stored to supply energy. What is that store?",
+     "What do animals mostly turn glucose into for storage?"
+    ],
+    [
+     "Highly branched glucose chains in liver and muscle cells make up what?",
+     "Energy for working muscles can come from breaking down which carbohydrate stored in them?"
+    ],
+    [
+     "The main storage form of glucose in animals is called what?",
+     "Inside liver and muscle cells, glucose is stored in highly branched chains called what?"
+    ],
+    [
+     "When muscles are working, which carbohydrate store can they break down for energy?",
+     "Animals keep glucose for later mainly as which carbohydrate?"
+    ],
+    [
+     "What is the highly branched glucose store in liver and muscle cells?",
+     "What is stored in muscles and broken down to supply energy when they work?"
+    ]
+   ]
+  },
+  {
+   "id": "lactose",
+   "term": "lactose",
+   "forms": [
+    "lactose",
+    "milk sugar"
+   ],
+   "rivals": [
+    "glucose",
+    "galactose",
+    "sucrose",
+    "starch",
+    "glycogen"
+   ],
+   "meaning": "Which sugar is the main one naturally present in milk?",
+   "statements": [
+    "Which sugar is the main one naturally present in milk?",
+    "Which sugar molecule contains one glucose unit and one galactose unit?",
+    "As milk turns into yogurt, bacteria make lactic acid from which sugar?"
+   ],
+   "teach": [
+    [
+     "Which sugar is the main one naturally present in milk?",
+     "Milk naturally has one main sugar. What is it called?",
+     "Name the main sugar that is naturally in milk."
+    ],
+    [
+     "Which sugar molecule contains one glucose unit and one galactose unit?",
+     "One glucose unit and one galactose unit make up each molecule of what sugar?",
+     "A sugar molecule has one glucose unit joined with one galactose unit. Which sugar is it?"
+    ],
+    [
+     "As milk turns into yogurt, bacteria make lactic acid from which sugar?",
+     "What sugar do bacteria use to make lactic acid when milk becomes yogurt?",
+     "Milk turns into yogurt as bacteria turn what sugar into lactic acid?"
+    ]
+   ],
+   "lessons": [
+    [
+     "What is the main natural sugar in milk?",
+     "Which sugar is naturally in a glass of milk?",
+     "Milk tastes a little sweet because of which sugar?"
+    ],
+    [
+     "Yogurt bacteria eat which sugar from milk and make lactic acid?"
+    ],
+    [
+     "Fruit has fruit sugar. What is the main sugar in milk?",
+     "Table sugar comes from sugar cane. Which sugar comes from milk?",
+     "Apples have fruit sugar. Milk and ice cream have which sugar?"
+    ],
+    [
+     "Some people get a tummy ache from milk because they can't digest which sugar?"
+    ]
+   ],
+   "practice": [
+    "What name is given to the main sugar naturally present in milk?",
+    "Bacteria use which sugar to make lactic acid as milk turns into yogurt?"
+   ],
+   "sealed": [
+    [
+     "The main sugar naturally found in milk is called what?",
+     "Name the sugar whose molecule has one glucose unit and one galactose unit."
+    ],
+    [
+     "Name the sugar bacteria use to make lactic acid in yogurt making.",
+     "Of the sugars naturally in milk, which is the main one?"
+    ],
+    [
+     "What sugar is made of one glucose unit and one galactose unit?",
+     "Lactic acid is made by bacteria from what sugar as milk turns into yogurt?"
+    ],
+    [
+     "What do we call the chief natural sugar in milk?",
+     "Each molecule of what sugar holds a glucose unit and a galactose unit?"
+    ],
+    [
+     "When milk becomes yogurt, which sugar do bacteria use up to make lactic acid?",
+     "A glass of milk naturally holds mainly which sugar?"
+    ],
+    [
+     "One unit of glucose plus one unit of galactose gives a molecule of which sugar?",
+     "Bacteria in milk make lactic acid as it turns to yogurt. Which sugar do they use?"
+    ],
+    [
+     "Which sugar does milk naturally contain the most of?",
+     "A glucose unit and a galactose unit together form what sugar?"
+    ],
+    [
+     "What is the sugar that bacteria change to lactic acid as milk turns to yogurt?",
+     "In milk, what is the main natural sugar?"
+    ],
+    [
+     "Which sugar has molecules built from one glucose unit and one galactose unit?",
+     "To make lactic acid while milk turns into yogurt, bacteria use what sugar?"
+    ]
+   ]
+  }
+ ]
+}

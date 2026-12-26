@@ -1,0 +1,1629 @@
+{
+ "title": "MMLU 53: Medical Genetics",
+ "level": "second grade",
+ "concepts": [
+  {
+   "id": "genetics",
+   "term": "genetics",
+   "forms": [
+    "genetics",
+    "genetic science"
+   ],
+   "rivals": [
+    "heredity",
+    "genome",
+    "dna"
+   ],
+   "meaning": "The study of how living things pass on traits is called what?",
+   "statements": [
+    "The study of how living things pass on traits is called what?",
+    "Which science helps explain why relatives look alike?",
+    "Scientists who study genes work in what field?"
+   ],
+   "teach": [
+    [
+     "The study of how living things pass on traits is called what?",
+     "What science studies how traits get passed on?",
+     "Name the study of passing traits from living thing to living thing."
+    ],
+    [
+     "Which science helps explain why relatives look alike?",
+     "Why do family members share features? Which study helps explain it?",
+     "Name the study that explains features shared by relatives."
+    ],
+    [
+     "Scientists who study genes work in what field?",
+     "What field of science studies genes?",
+     "Name the science in which people study genes."
+    ]
+   ],
+   "lessons": [
+    [
+     "A scientist studies why kids often look like their parents and how traits are passed down. What science is she studying?",
+     "The science of how traits pass from parents to children is called what?",
+     "What is the study of genes and how traits are passed down called?"
+    ],
+    [
+     "Long ago, Gregor Mendel grew pea plants to learn how flower color passes from parent plants to new plants. What science did he start?",
+     "Mendel's pea plant studies began which science about passing traits down?",
+     "Which science explains why children often look like their parents?"
+    ],
+    [
+     "A doctor tests a baby's DNA to see if a health problem runs in the family. What field of science is this doctor using?",
+     "Testing DNA to learn about family health problems is part of what science?",
+     "What branch of biology studies DNA, genes and heredity?"
+    ],
+    [
+     "Heredity is the passing of traits from parents to children. The science that studies this is called what?",
+     "Not the passing down itself, but the science that studies it. What is it called?",
+     "DNA is the code. The science of DNA, genes and how traits pass down is called what?"
+    ]
+   ],
+   "practice": [
+    "What is the science of how parents pass traits to their young?",
+    "A scientist studies genes all day. What field is this?"
+   ],
+   "sealed": [
+    [
+     "Which field studies how traits pass from one living thing to its young?",
+     "What science looks at genes?"
+    ],
+    [
+     "You look like your cousin. Which science helps explain why?",
+     "Name the study of how traits are passed on."
+    ],
+    [
+     "What field do gene scientists belong to?",
+     "Which study explains why relatives often share looks?"
+    ],
+    [
+     "What do we call the science of passing on traits?",
+     "Name the field where scientists study genes."
+    ],
+    [
+     "Shared family features are explained by what science?",
+     "What study is about how living things hand down traits?"
+    ],
+    [
+     "Name the science that studies genes and traits.",
+     "Brothers share the same nose. What field helps explain that?"
+    ],
+    [
+     "Which science asks how traits get from parents to children?",
+     "Gene research belongs to what field?"
+    ],
+    [
+     "What is the study of how traits are handed down?",
+     "Name the science that explains why relatives share features."
+    ],
+    [
+     "Which field of study is all about genes?",
+     "Living things pass on traits. What science studies this?"
+    ]
+   ]
+  },
+  {
+   "id": "heredity",
+   "term": "heredity",
+   "forms": [
+    "heredity",
+    "inheritance",
+    "inheriting",
+    "hereditary"
+   ],
+   "rivals": [
+    "genetics",
+    "trait",
+    "acquired trait"
+   ],
+   "meaning": "The passing of traits from parents to children is called what?",
+   "statements": [
+    "The passing of traits from parents to children is called what?",
+    "Genes carry information to the next generation in what process?",
+    "Traits that run in families show what?"
+   ],
+   "teach": [
+    [
+     "The passing of traits from parents to children is called what?",
+     "What do we call parents handing traits down to their kids?",
+     "Name the passing of traits from parents to their children."
+    ],
+    [
+     "Genes carry information to the next generation in what process?",
+     "Information moves from one generation to the next through genes. What is this called?",
+     "Name the handing down of gene information across generations."
+    ],
+    [
+     "Traits that run in families show what?",
+     "Why can shared traits run in families? Name the process.",
+     "Name what makes some traits run in families."
+    ]
+   ],
+   "lessons": [
+    [
+     "Lily has red hair just like her mom and grandma. Traits passing from parents to children is called what?",
+     "Red hair showing up in three generations of a family is an example of what?",
+     "What is the passing of traits from parents to their children called?"
+    ],
+    [
+     "Puppies from two spotted dogs often have spots too. What is this passing down of traits called?",
+     "Spots passing from parent dogs to their puppies is an example of what?",
+     "What do we call traits being handed down from one generation to the next?"
+    ],
+    [
+     "Dad and his son both have dimples, passed from parent to child through DNA. What is this called?",
+     "Dimples handed from a dad to his son through DNA show what?",
+     "What is the handing down of features from parent to child through DNA called?"
+    ],
+    [
+     "Genetics is the science. The actual passing of traits from parents to kids is called what?",
+     "An acquired trait is learned during life. The passing of traits from parents to kids through DNA is called what?",
+     "Not the study, but the handing down of traits itself. What is it called?"
+    ]
+   ],
+   "practice": [
+    "Why do kids often look like their parents? Name the process.",
+    "A family has many people with red hair. What does this show?"
+   ],
+   "sealed": [
+    [
+     "What is it called when parents pass traits to their kids?",
+     "Red hair runs in a family because of what?"
+    ],
+    [
+     "Genes take information to the next generation. Name this passing down.",
+     "Which word means traits going from parent to child?"
+    ],
+    [
+     "Shared features in a family come from what?",
+     "What carries traits through genes from grandparents to grandchildren?"
+    ],
+    [
+     "Name the passing of traits down a family line.",
+     "Children get traits from their parents through what?"
+    ],
+    [
+     "What is the handing down of traits from one generation to the next?",
+     "Freckles run in a family. What explains it?"
+    ],
+    [
+     "Which process sends information in genes from parents to children?",
+     "What do we call traits being passed to children?"
+    ],
+    [
+     "Traits running in families is a sign of what?",
+     "Name how traits move from parents to their young."
+    ],
+    [
+     "Through what do genes pass information to the next generation?",
+     "What word names the passing of traits in families?"
+    ],
+    [
+     "A child gets curly hair from a parent. What process is this?",
+     "Name the process that lets traits run in families."
+    ]
+   ]
+  },
+  {
+   "id": "trait",
+   "term": "trait",
+   "forms": [
+    "trait",
+    "traits",
+    "feature",
+    "characteristic"
+   ],
+   "rivals": [
+    "gene",
+    "phenotype",
+    "allele"
+   ],
+   "meaning": "A quality of a living thing, like its look, is called a what?",
+   "statements": [
+    "A quality of a living thing, like its look, is called a what?",
+    "Eye color is an example of a what?",
+    "Some come from genes and some from experience. What are they?"
+   ],
+   "teach": [
+    [
+     "A quality of a living thing, like its look, is called a what?",
+     "What is a quality that a living thing has?",
+     "Name a quality that belongs to a living thing."
+    ],
+    [
+     "Eye color is an example of a what?",
+     "Brown eyes and blue eyes are examples of what?",
+     "Name what the color of your eyes is."
+    ],
+    [
+     "Some come from genes and some from experience. What are they?",
+     "What can come from genes, and can also come from experience?",
+     "Name a quality that may come from genes, while others grow from experience."
+    ]
+   ],
+   "lessons": [
+    [
+     "Eye color, hair color and height are all things about a person. What is each one called?",
+     "Freckles, curly hair and tallness are each a what?",
+     "What is a quality, like eye color or height, that a living thing has?"
+    ],
+    [
+     "A cat can have stripes or spots or long fur. Each of these is called a what?",
+     "Stripes on a cat and long fur on a dog are each called a what?",
+     "What do we call a quality that a living thing has, like stripes or long fur?"
+    ],
+    [
+     "Being able to ride a bike and having brown eyes are both things about Sam. In science, what is each one called?",
+     "Brown eyes and bike riding skill are both qualities of a person. What is a quality like this called?",
+     "What is any quality a living thing has, either passed down or learned?"
+    ],
+    [
+     "A gene is a piece of DNA. A quality like hair color or height is called a what?",
+     "Not the DNA itself, but the quality you can notice, like curly hair. What is it called?",
+     "Heredity is passing things down. Each quality, like freckles, that can be passed down or learned is called a what?"
+    ]
+   ],
+   "practice": [
+    "Hair color is one example of what?",
+    "What do we call a quality like height that a living thing has?"
+   ],
+   "sealed": [
+    [
+     "What is any quality of a living thing called?",
+     "The color of a person's eyes is one what?"
+    ],
+    [
+     "Some come from genes, some from life experience. What are these qualities?",
+     "Name a quality of a plant, like its height."
+    ],
+    [
+     "Blue eyes are an example of a what?",
+     "What can develop through experience, like a skill?"
+    ],
+    [
+     "Which word names a quality that a living thing has?",
+     "Some of these come from genes. What are they?"
+    ],
+    [
+     "Green eyes count as one what?",
+     "Experience can shape some of these qualities. What are they?"
+    ],
+    [
+     "Name what we call a quality of a living thing.",
+     "Eye color is one kind of what?"
+    ],
+    [
+     "What do we call a quality that may come from genes?",
+     "A dog's fur color is one of its what?"
+    ],
+    [
+     "Name the qualities that can come from genes and from experience.",
+     "What is the general word for a quality of a living thing?"
+    ],
+    [
+     "The shade of your eyes is one what?",
+     "Some qualities grow from experience. What are those qualities called?"
+    ]
+   ]
+  },
+  {
+   "id": "inherited_trait",
+   "term": "inherited trait",
+   "forms": [
+    "inherited trait",
+    "inherited traits",
+    "inherited",
+    "inherited feature",
+    "hereditary trait"
+   ],
+   "rivals": [
+    "acquired trait",
+    "acquired",
+    "phenotype"
+   ],
+   "meaning": "A trait that comes from genes passed down by parents is called what?",
+   "statements": [
+    "A trait that comes from genes passed down by parents is called what?",
+    "A person's natural blood type is which kind of trait?",
+    "Children have features like their parents. What kind of traits are these?"
+   ],
+   "teach": [
+    [
+     "A trait that comes from genes passed down by parents is called what?",
+     "What kind of trait comes from parents through genes?",
+     "Name the kind of trait that comes from genes passed down."
+    ],
+    [
+     "A person's natural blood type is which kind of trait?",
+     "Blood type you are born with is an example of what kind of trait?",
+     "Name the kind of trait your natural blood type is."
+    ],
+    [
+     "Children have features like their parents. What kind of traits are these?",
+     "A child has her dad's chin. What kind of trait is that?",
+     "Name the kind of trait that makes kids look like their parents."
+    ]
+   ],
+   "lessons": [
+    [
+     "Lena has her dad's curly hair, which came from his genes. What kind of trait is curly hair?",
+     "A trait you get from your parents through your genes is called what kind of trait?",
+     "What is a trait passed from parents to children through DNA called?"
+    ],
+    [
+     "A puppy has the same brown spots as its mother because of its genes. What kind of trait are the spots?",
+     "Spots that came from a puppy's parents through genes are what kind of trait?",
+     "What do we call a trait you are born with because of your parents' genes?"
+    ],
+    [
+     "Natural eye color comes from genes you got from your parents. What kind of trait is eye color?",
+     "Eye color is passed down from parents, not learned. What kind of trait is it?",
+     "What kind of trait comes from genes, not from practice or life events?"
+    ],
+    [
+     "An acquired trait is learned or gained during life, like a scar. A trait that comes from your parents' genes is called what?",
+     "Riding a bike is learned. Natural hair color comes from your parents' genes. What kind of trait is natural hair color?",
+     "Not learned and not from an accident, but passed down in genes. What kind of trait is that?"
+    ]
+   ],
+   "practice": [
+    "What kind of trait do you get from your parents' genes?",
+    "Your natural hair color came from your parents. What kind of trait is it?"
+   ],
+   "sealed": [
+    [
+     "Which kind of trait is passed down by parents in genes?",
+     "Your blood type from birth is what kind of trait?"
+    ],
+    [
+     "A girl has her mom's nose. What kind of trait does she have?",
+     "Name a trait that comes from information in genes from parents."
+    ],
+    [
+     "What kind of trait is natural blood type?",
+     "Traits from gene information handed down by parents are called what?"
+    ],
+    [
+     "Kids can share features with their parents. What kind of traits are those?",
+     "Name the kind of trait that comes from parents' genes."
+    ],
+    [
+     "What kind of trait comes from genes your parents passed to you?",
+     "Natural blood type is one example of which kind of trait?"
+    ],
+    [
+     "A son has his father's eye color. What kind of trait is that?",
+     "Which trait comes from genes, not from practice?"
+    ],
+    [
+     "Name the kind of trait that blood type is.",
+     "What kind of traits make children resemble their parents?"
+    ],
+    [
+     "What do we call a trait that parents pass down through genes?",
+     "Freckles like a parent's are which kind of trait?"
+    ],
+    [
+     "Which kind of trait is shown by a person's natural blood type?",
+     "What kind of trait is a feature passed from parent to child in genes?"
+    ]
+   ]
+  },
+  {
+   "id": "acquired_trait",
+   "term": "acquired trait",
+   "forms": [
+    "acquired trait",
+    "acquired traits",
+    "acquired",
+    "learned trait"
+   ],
+   "rivals": [
+    "inherited trait",
+    "inherited",
+    "trait"
+   ],
+   "meaning": "A trait that develops during life is called what?",
+   "statements": [
+    "A trait that develops during life is called what?",
+    "A scar can be which kind of trait?",
+    "New skills from practice are which kind of trait?"
+   ],
+   "teach": [
+    [
+     "A trait that develops during life is called what?",
+     "What kind of trait develops as a person lives?",
+     "Name a trait that shows up during a person's life, not from genes."
+    ],
+    [
+     "A scar can be which kind of trait?",
+     "A scar from a fall is what kind of trait?",
+     "Name the kind of trait a scar can be."
+    ],
+    [
+     "New skills from practice are which kind of trait?",
+     "Learning to ride a bike through practice gives what kind of trait?",
+     "Name the kind of trait that a skill gained by practice is."
+    ]
+   ],
+   "lessons": [
+    [
+     "Mia learned to swim at summer camp. Swimming is not passed down in genes. What kind of trait is it?",
+     "A skill like swimming that you learn during your life is what kind of trait?",
+     "What is a trait you get during your life, not from your parents' genes?"
+    ],
+    [
+     "Grandpa has a scar on his knee from falling off a bike. What kind of trait is a scar?",
+     "A scar from an accident is not passed down in genes. What kind of trait is it?",
+     "What do we call a trait a living thing gets from its life and surroundings?"
+    ],
+    [
+     "A dog learns to sit when told. Puppies of that dog will not know how to sit unless they are taught. What kind of trait is sitting on command?",
+     "A trick a dog is taught cannot be passed to its puppies. What kind of trait is it?",
+     "What kind of trait comes from learning or experience, not from DNA?"
+    ],
+    [
+     "An inherited trait comes from your parents' genes. A trait you learn or gain during life is called what?",
+     "Natural eye color comes from genes. Reading is learned at school. What kind of trait is reading?",
+     "Not from genes, but from practice, learning or life events. What kind of trait is that?"
+    ]
+   ],
+   "practice": [
+    "What kind of trait is a skill like swimming that you learned?",
+    "Which kind of trait is not passed down but develops during life?"
+   ],
+   "sealed": [
+    [
+     "What kind of trait develops while a person is alive?",
+     "A scar on your knee is what kind of trait?"
+    ],
+    [
+     "Playing piano well after years of practice is what kind of trait?",
+     "Name the kind of trait you get during your life."
+    ],
+    [
+     "Which kind of trait could a scar be?",
+     "What kind of trait comes from practice, not genes?"
+    ],
+    [
+     "Traits that develop during life are called what?",
+     "Name the kind of trait that a new skill can be."
+    ],
+    [
+     "Reading well after lots of practice is which kind of trait?",
+     "What do we call a trait gained during life?"
+    ],
+    [
+     "A mark left from a cut is which kind of trait?",
+     "Which kind of trait is not from parents but from life?"
+    ],
+    [
+     "Name the trait type of a scar from an old cut.",
+     "Skills that come from practice are what kind of trait?"
+    ],
+    [
+     "What kind of trait can you gain by practicing?",
+     "Which kind of trait develops during a lifetime?"
+    ],
+    [
+     "Being able to juggle after practice is which kind of trait?",
+     "What kind of trait is a scar you got as a kid?"
+    ]
+   ]
+  },
+  {
+   "id": "dna",
+   "term": "DNA",
+   "forms": [
+    "dna",
+    "deoxyribonucleic acid"
+   ],
+   "rivals": [
+    "gene",
+    "chromosome",
+    "genome"
+   ],
+   "meaning": "What material stores genetic instructions?",
+   "statements": [
+    "What material stores genetic instructions?",
+    "What material has a shape like a twisted ladder?",
+    "Genes are sections of what material?"
+   ],
+   "teach": [
+    [
+     "What material stores genetic instructions?",
+     "Genetic instructions are stored in which material?",
+     "Name the material that holds the instructions for life."
+    ],
+    [
+     "What material has a shape like a twisted ladder?",
+     "Which material looks like a ladder that is twisted?",
+     "Name the material shaped like a twisted ladder."
+    ],
+    [
+     "Genes are sections of what material?",
+     "What material are genes made from as small sections?",
+     "Name the material that genes are pieces of."
+    ]
+   ],
+   "lessons": [
+    [
+     "Every cell in your body holds a long, twisted molecule with the instructions for building you. What is it called?",
+     "The twisted ladder molecule in your cells that carries your body's instructions is called what?",
+     "What is the molecule that carries the instructions for how a living thing grows and works?"
+    ],
+    [
+     "Police can use a tiny bit of hair or spit to identify a person by their special code. What is that code material called?",
+     "A tiny bit of spit holds a person's unique instruction molecule. What is it called?",
+     "What is the material in cells that carries a living thing's code?"
+    ],
+    [
+     "The molecule shaped like a twisted ladder, called a double helix, carries your genes. What is it called?",
+     "Genes are pieces of which twisted ladder molecule?",
+     "What molecule has a double helix shape and holds genes?"
+    ],
+    [
+     "A gene is one small section. The whole long instruction molecule that genes are made of is called what?",
+     "A chromosome is a tightly packed bundle. The long molecule packed inside it is called what?",
+     "Not the bundle and not one section, but the code molecule itself. What is it called?"
+    ]
+   ],
+   "practice": [
+    "What carries the genetic instructions in your cells?",
+    "What is the twisted ladder material inside cells?"
+   ],
+   "sealed": [
+    [
+     "Which material keeps the genetic instructions?",
+     "A twisted ladder is the shape of what?"
+    ],
+    [
+     "Each gene is a section of what material?",
+     "Where are the genetic instructions stored? Name the material."
+    ],
+    [
+     "What material looks like a twisted ladder?",
+     "What material holds the instructions that genes carry?"
+    ],
+    [
+     "Name the material made of many gene sections.",
+     "Which material stores the instructions for building a living thing?"
+    ],
+    [
+     "What has the twisted ladder shape inside cells?",
+     "Genes are small parts of which material?"
+    ],
+    [
+     "Name the material with genetic instructions in it.",
+     "What is shaped like a ladder with a twist?"
+    ],
+    [
+     "Which material is divided into sections called genes?",
+     "What material stores the code of life?"
+    ],
+    [
+     "What do we call the twisted ladder material?",
+     "Genetic instructions are kept in what?"
+    ],
+    [
+     "Name the material that genes are sections of.",
+     "Which material is built like a twisted ladder?"
+    ]
+   ]
+  },
+  {
+   "id": "gene",
+   "term": "gene",
+   "forms": [
+    "gene",
+    "genes"
+   ],
+   "rivals": [
+    "allele",
+    "chromosome",
+    "dna"
+   ],
+   "meaning": "A section of DNA with a job is called a what?",
+   "statements": [
+    "A section of DNA with a job is called a what?",
+    "Many of these DNA sections hold instructions for making proteins. What are they?",
+    "Different versions of what can affect a trait?"
+   ],
+   "teach": [
+    [
+     "A section of DNA with a job is called a what?",
+     "What is a working section of DNA?",
+     "Name a section of DNA that has a job."
+    ],
+    [
+     "Many of these DNA sections hold instructions for making proteins. What are they?",
+     "What part of DNA often holds the recipe for a protein?",
+     "Name the DNA sections that hold protein instructions."
+    ],
+    [
+     "Different versions of what can affect a trait?",
+     "A trait can change with the version of which DNA section?",
+     "Name the DNA section that comes in versions that affect traits."
+    ]
+   ],
+   "lessons": [
+    [
+     "A small section of DNA tells your body what color your eyes will be. What is that section called?",
+     "One piece of DNA that carries the instruction for one trait is called a what?",
+     "What is a section of DNA that holds the instructions for a trait called?"
+    ],
+    [
+     "Kids get half their DNA instructions from mom and half from dad, in small units. What are these units called?",
+     "The small units of DNA that you get from each parent are called what?",
+     "What do we call the basic units of heredity?"
+    ],
+    [
+     "A section of DNA holds the recipe for making one protein, like the one that helps blood clot. What is that section called?",
+     "A piece of DNA that holds the recipe for one protein is called a what?",
+     "What is the part of DNA that codes for a protein?"
+    ],
+    [
+     "DNA is the whole long molecule. One section of it that codes for a trait is called a what?",
+     "An allele is one version of it. The DNA section that holds instructions for a trait is called a what?",
+     "Not the whole chromosome, but one small section of DNA for one trait. What is it called?"
+    ]
+   ],
+   "practice": [
+    "What do we call a piece of DNA that does a job?",
+    "Which unit of DNA can tell a cell how to make a protein?"
+   ],
+   "sealed": [
+    [
+     "What is a piece of DNA with a job?",
+     "What DNA section has versions that can change a trait?"
+    ],
+    [
+     "Which DNA sections hold instructions for proteins?",
+     "Name a small section of DNA with a task."
+    ],
+    [
+     "Versions of this DNA section can affect eye color. What is it?",
+     "What is a stretch of DNA that has a job called?"
+    ],
+    [
+     "Name the DNA section that can hold a protein recipe.",
+     "A trait depends on which version of what DNA section you have?"
+    ],
+    [
+     "Which part of DNA does a job, like making a protein?",
+     "What comes in different versions that affect traits?"
+    ],
+    [
+     "Name the unit of DNA that has a job.",
+     "Protein-making instructions are often found in what?"
+    ],
+    [
+     "What do we call each section of DNA that does a job?",
+     "Which DNA unit has versions that can change how a trait looks?"
+    ],
+    [
+     "What holds the instructions a cell uses to make a protein?",
+     "Name the working pieces of DNA."
+    ],
+    [
+     "A job-doing section of DNA is called what?",
+     "Which DNA section can come in versions that shape a trait?"
+    ]
+   ]
+  },
+  {
+   "id": "chromosome",
+   "term": "chromosome",
+   "forms": [
+    "chromosome",
+    "chromosomes"
+   ],
+   "rivals": [
+    "gene",
+    "genome",
+    "dna"
+   ],
+   "meaning": "A package of DNA and proteins is called a what?",
+   "statements": [
+    "A package of DNA and proteins is called a what?",
+    "Which DNA package can hold many genes?",
+    "Most human body cells have 23 pairs of what?"
+   ],
+   "teach": [
+    [
+     "A package of DNA and proteins is called a what?",
+     "What is a bundle made of DNA and proteins?",
+     "Name the package that holds DNA and proteins."
+    ],
+    [
+     "Which DNA package can hold many genes?",
+     "Many genes are packed into one what?",
+     "Name the package that can carry many genes."
+    ],
+    [
+     "Most human body cells have 23 pairs of what?",
+     "What comes in 23 pairs in most human body cells?",
+     "Name the packages found as 23 pairs in most body cells."
+    ]
+   ],
+   "lessons": [
+    [
+     "Inside the center of a cell, DNA is wound up tight into thread-like bundles. What is each bundle called?",
+     "DNA wound tightly into a thread-like package is called a what?",
+     "What is a tightly packed bundle of DNA in a cell called?"
+    ],
+    [
+     "Most people have 46 of these thread-like bundles of DNA in each body cell, in 23 pairs. What are they called?",
+     "Humans usually have 23 pairs of these DNA bundles. What are they?",
+     "What are the 46 DNA packages in most human cells called?"
+    ],
+    [
+     "Down syndrome happens when a person has an extra copy of number 21 of these DNA bundles. What are the bundles called?",
+     "An extra copy of the 21st DNA bundle causes Down syndrome. What is that bundle called?",
+     "What do we call the numbered bundles of DNA in a cell, like number 21?"
+    ],
+    [
+     "A gene is one small section of DNA. A whole tightly packed bundle holding many genes is called a what?",
+     "The genome is all of the DNA. One thread-like package of it is called a what?",
+     "Not one gene, but a long package holding many genes. What is it called?"
+    ]
+   ],
+   "practice": [
+    "What do we call a bundle of DNA wrapped with proteins?",
+    "Your body cells hold 46 of these packages. What are they?"
+   ],
+   "sealed": [
+    [
+     "What is a package of DNA plus proteins?",
+     "Human body cells usually have 23 pairs of which packages?"
+    ],
+    [
+     "Name a DNA package that holds many genes.",
+     "What bundle is made of DNA and protein?"
+    ],
+    [
+     "Most of your body cells have 23 pairs of these. What are they?",
+     "What one package can carry lots of genes?"
+    ],
+    [
+     "Which package contains DNA and proteins?",
+     "Twenty-three pairs of what are in most human body cells?"
+    ],
+    [
+     "What can hold many genes in a single package?",
+     "Name the DNA and protein packages in a cell."
+    ],
+    [
+     "Body cells in people mostly have 23 pairs of what?",
+     "What is DNA packed with proteins called?"
+    ],
+    [
+     "Name a package that holds a lot of genes.",
+     "What do we call the bundles that come in 23 pairs in human body cells?"
+    ],
+    [
+     "Which package wraps DNA up with proteins?",
+     "Many genes sit on one what?"
+    ],
+    [
+     "Name the packages that come in 23 pairs in most of your cells.",
+     "What do we call one package of DNA and proteins?"
+    ]
+   ]
+  },
+  {
+   "id": "genome",
+   "term": "genome",
+   "forms": [
+    "genome",
+    "genomes"
+   ],
+   "rivals": [
+    "chromosome",
+    "gene",
+    "dna"
+   ],
+   "meaning": "A complete set of genetic material is called a what?",
+   "statements": [
+    "A complete set of genetic material is called a what?",
+    "What includes all the genes in a set of genetic material?",
+    "Which full set also includes the DNA between genes?"
+   ],
+   "teach": [
+    [
+     "A complete set of genetic material is called a what?",
+     "What is the full set of genetic material?",
+     "Name the complete set of genetic material."
+    ],
+    [
+     "What includes all the genes in a set of genetic material?",
+     "All the genes in the set are part of what?",
+     "Name the full set that includes every gene."
+    ],
+    [
+     "Which full set also includes the DNA between genes?",
+     "The DNA between genes is part of what complete set?",
+     "Name the set of genetic material that includes DNA between genes."
+    ]
+   ],
+   "lessons": [
+    [
+     "Scientists finished reading all of the DNA instructions of a human in 2003. What is the full set of DNA called?",
+     "All the DNA instructions of a person, put together, are called their what?",
+     "What is the complete set of DNA in a living thing called?"
+    ],
+    [
+     "Every living thing, from a mouse to a tree, has its full set of DNA. What is that whole set called?",
+     "A mouse's complete DNA instruction set is called its what?",
+     "What do we call all the genes and DNA of a living thing together?"
+    ],
+    [
+     "A doctor reads a patient's whole DNA set to look for a rare disease. What is that whole set called?",
+     "Reading a person's entire DNA set means reading their what?",
+     "What is the whole instruction book of DNA for a living thing?"
+    ],
+    [
+     "A chromosome is one bundle of DNA. All of a living thing's DNA together is called its what?",
+     "A gene is one section. The complete collection of all DNA is called the what?",
+     "Not one gene or one bundle, but the full set of DNA. What is it called?"
+    ]
+   ],
+   "practice": [
+    "What do we call all of a living thing's genetic material together?",
+    "Every gene and all the DNA in between make up what?"
+   ],
+   "sealed": [
+    [
+     "What is all of an organism's genetic material called?",
+     "Which complete set holds every gene?"
+    ],
+    [
+     "DNA found between genes belongs to the what?",
+     "Name the whole set of genetic material."
+    ],
+    [
+     "What includes all the genes of a living thing?",
+     "The complete set of genetic material is called what?"
+    ],
+    [
+     "Name the full set that also has DNA between genes.",
+     "What is every bit of genetic material together?"
+    ],
+    [
+     "What set includes every gene and the DNA between them?",
+     "Which word names a complete set of genetic material?"
+    ],
+    [
+     "All genes in the set are included in what?",
+     "What contains the DNA lying between genes?"
+    ],
+    [
+     "What do we call the entire set of genetic material?",
+     "Name the set that includes all the genes."
+    ],
+    [
+     "Besides genes, the DNA between them is part of what?",
+     "What is the total set of genetic material in a living thing?"
+    ],
+    [
+     "Name the complete genetic set, genes and all.",
+     "Which complete set counts both genes and the DNA between them?"
+    ]
+   ]
+  },
+  {
+   "id": "allele",
+   "term": "allele",
+   "forms": [
+    "allele",
+    "alleles",
+    "gene version",
+    "gene versions"
+   ],
+   "rivals": [
+    "gene",
+    "genotype",
+    "chromosome"
+   ],
+   "meaning": "A version of a gene is called a what?",
+   "statements": [
+    "A version of a gene is called a what?",
+    "Different versions of a gene can affect the same trait. What is each version called?",
+    "Each parent can hand down a different version of the same gene. What is each version called?"
+   ],
+   "teach": [
+    [
+     "A version of a gene is called a what?",
+     "What is one version of a gene?",
+     "Name one version of a gene."
+    ],
+    [
+     "Different versions of a gene can affect the same trait. What is each version called?",
+     "Each version of a gene can affect the same trait differently. What is a version called?",
+     "Name the versions of a gene that change one trait."
+    ],
+    [
+     "Each parent can hand down a different version of the same gene. What is each version called?",
+     "Mom gives one version of a gene and dad another. What is each one called?",
+     "Name what each parent passes on as a version of a gene."
+    ]
+   ],
+   "lessons": [
+    [
+     "The gene for pea flower color comes in two versions: one for purple and one for white. What is each version called?",
+     "Purple and white are two different versions of the pea flower color gene. What is each version called?",
+     "What is one form or version of a gene called?"
+    ],
+    [
+     "A person gets one version of each gene from mom and one from dad. The two versions may be different. What is each version called?",
+     "One version of a gene from mom and one from dad. What is each one called?",
+     "What do we call the different versions of the same gene?"
+    ],
+    [
+     "One version of a gene makes a pea plant tall, and another version makes it short. What is each version called?",
+     "Tall and short versions of the same pea plant gene are each called a what?",
+     "What is a different form of the same gene that can give a different trait?"
+    ],
+    [
+     "A gene is the DNA section for a trait. One version of that gene, like purple or white, is called a what?",
+     "Not the whole gene, but one of its versions. What is it called?",
+     "A trait is the quality. A version of the gene that shapes that quality is called a what?"
+    ]
+   ],
+   "practice": [
+    "What is a different form of the same gene called?",
+    "One version of a gene gives blue eyes. What is that version called?"
+   ],
+   "sealed": [
+    [
+     "What do we call a version of a gene?",
+     "Your mom and dad may each give you a different version of a gene. What is each called?"
+    ],
+    [
+     "Different forms of one gene are called what?",
+     "Name a version of a gene that affects a trait."
+    ],
+    [
+     "Which word means one form of a gene?",
+     "Each parent passes on a version of the same gene. What is it called?"
+    ],
+    [
+     "Name a single version of a gene.",
+     "Two versions of one gene can affect the same trait. What are they called?"
+    ],
+    [
+     "What is a gene's version called?",
+     "One parent gave a version for brown eyes. What is that version?"
+    ],
+    [
+     "Which word names the versions of one gene?",
+     "Versions of a gene that affect one trait are called what?"
+    ],
+    [
+     "What are the forms of a gene that parents pass down?",
+     "Name one form of a gene."
+    ],
+    [
+     "A gene can come in versions. What is each version?",
+     "What is passed down from each parent as a version of a gene?"
+    ],
+    [
+     "What do scientists call each version of a gene?",
+     "Name the versions that can change the same trait in different ways."
+    ]
+   ]
+  },
+  {
+   "id": "genotype",
+   "term": "genotype",
+   "forms": [
+    "genotype",
+    "genotypes"
+   ],
+   "rivals": [
+    "phenotype",
+    "allele",
+    "genome"
+   ],
+   "meaning": "What describes which gene versions a living thing has?",
+   "statements": [
+    "What describes which gene versions a living thing has?",
+    "A pair of alleles can be called a what?",
+    "One visible trait can come from more than one allele pair. What is each pair called?"
+   ],
+   "teach": [
+    [
+     "What describes which gene versions a living thing has?",
+     "The list of gene versions a living thing has is called its what?",
+     "Name the description of which gene versions something has."
+    ],
+    [
+     "A pair of alleles can be called a what?",
+     "What word can mean the pair of alleles for a trait?",
+     "Name the word for a living thing's pair of alleles."
+    ],
+    [
+     "One visible trait can come from more than one allele pair. What is each pair called?",
+     "Two plants look alike but have different allele pairs. What differs?",
+     "Name what can differ even when the visible trait is the same."
+    ]
+   ],
+   "lessons": [
+    [
+     "A pea plant has one purple version and one white version of the flower color gene, written Pp. What are these gene letters called?",
+     "Writing Pp to show which gene versions a plant has shows its what?",
+     "What is the set of gene versions a living thing has called?"
+    ],
+    [
+     "Two pea plants both have purple flowers. One has PP and the other has Pp. What is different between them?",
+     "PP and Pp are two different what, even if both plants look purple?",
+     "What do we call the gene makeup of a living thing, written with letters?"
+    ],
+    [
+     "In a Punnett square, the letters like Tt or tt stand for the plant's gene versions. What are those letters showing?",
+     "Tt and tt in a Punnett square show each plant's what?",
+     "What is the gene combination of a living thing called?"
+    ],
+    [
+     "Phenotype is what you can see, like purple flowers. The gene letters, like Pp, are called the what?",
+     "Not the look of the plant, but the gene versions written as letters. What is that called?",
+     "An allele is one version. The pair of versions a living thing has, like Pp, is called its what?"
+    ]
+   ],
+   "practice": [
+    "What tells which alleles a living thing carries?",
+    "Tt and TT are examples of what?"
+   ],
+   "sealed": [
+    [
+     "What is a description of the gene versions an organism has?",
+     "Two pea plants look the same but carry different allele pairs. What is different?"
+    ],
+    [
+     "Which word can name a pair of alleles?",
+     "Name what describes which gene versions you have."
+    ],
+    [
+     "Different allele pairs can give the same look. What do the pairs show?",
+     "What tells which versions of genes a living thing has?"
+    ],
+    [
+     "Name the pair of alleles a living thing carries.",
+     "What can differ between two animals that look the same?"
+    ],
+    [
+     "What word means which gene versions an organism has?",
+     "A pair like Bb is called a what?"
+    ],
+    [
+     "Two dogs look the same but have different allele pairs. What differs?",
+     "Name the term for the alleles something carries."
+    ],
+    [
+     "What do we call the gene versions a living thing has?",
+     "An allele pair for one trait can be called what?"
+    ],
+    [
+     "Name what can be different even when a trait looks the same.",
+     "Which word describes the gene versions inside a living thing?"
+    ],
+    [
+     "What is the set of alleles for a trait called?",
+     "Same look, different allele pairs. What is not the same?"
+    ]
+   ]
+  },
+  {
+   "id": "phenotype",
+   "term": "phenotype",
+   "forms": [
+    "phenotype",
+    "phenotypes"
+   ],
+   "rivals": [
+    "genotype",
+    "trait",
+    "allele"
+   ],
+   "meaning": "The traits we can observe and measure are called what?",
+   "statements": [
+    "The traits we can observe and measure are called what?",
+    "Flower color is part of a plant's what?",
+    "Genes and surroundings both shape what?"
+   ],
+   "teach": [
+    [
+     "The traits we can observe and measure are called what?",
+     "What word means the traits you can see and measure?",
+     "Name the traits that can be observed and measured."
+    ],
+    [
+     "Flower color is part of a plant's what?",
+     "A plant's red flowers are part of its what?",
+     "Name what a flower's color is part of."
+    ],
+    [
+     "Genes and surroundings both shape what?",
+     "How traits appear depends on genes and surroundings. What is this look called?",
+     "Name the observed traits that genes and surroundings both affect."
+    ]
+   ],
+   "lessons": [
+    [
+     "A pea plant has purple flowers. The trait you can see, the purple color, is called its what?",
+     "The color of a pea flower that you can see is called the plant's what?",
+     "What is the trait you can see or measure in a living thing called?"
+    ],
+    [
+     "A pea plant with Pp gene letters has purple flowers. The purple look is called its what?",
+     "Pp is the gene makeup. The purple flowers you see are called what?",
+     "What do we call the way a living thing looks or acts because of its genes?"
+    ],
+    [
+     "A cat has orange fur you can see. In genetics, what is the visible trait called?",
+     "Orange fur you can see on a cat is its what?",
+     "What is the observable trait of a living thing called in genetics?"
+    ],
+    [
+     "Genotype is the gene letters, like Tt. What the plant actually looks like, such as tall, is called the what?",
+     "Not the hidden gene letters, but the trait you can see. What is it called?",
+     "An allele is a gene version. The visible result, like purple flowers, is called the what?"
+    ]
+   ],
+   "practice": [
+    "What do we call how a living thing looks and acts?",
+    "A plant's height is part of its what?"
+   ],
+   "sealed": [
+    [
+     "What are the observable traits of a living thing?",
+     "The color of a flower belongs to the plant's what?"
+    ],
+    [
+     "Genes and the environment together affect what?",
+     "Name the traits you can measure in a living thing."
+    ],
+    [
+     "A plant's purple flowers are part of what?",
+     "What word names traits that can be seen?"
+    ],
+    [
+     "Which word means the traits we can observe?",
+     "Sunlight and genes both shape a plant's what?"
+    ],
+    [
+     "What part of a plant includes its flower color?",
+     "Name the measurable traits of an organism."
+    ],
+    [
+     "What is shaped by both genes and surroundings?",
+     "What do we call the traits that show on the outside?"
+    ],
+    [
+     "Name what flower color is a piece of.",
+     "Which word means the observable traits?"
+    ],
+    [
+     "What do surroundings and genes both affect?",
+     "The visible traits of a living thing are its what?"
+    ],
+    [
+     "Measured height is part of a plant's what?",
+     "Name the traits that come from genes plus surroundings."
+    ]
+   ]
+  },
+  {
+   "id": "dominant_allele",
+   "term": "dominant allele",
+   "forms": [
+    "dominant allele",
+    "dominant alleles",
+    "dominant",
+    "dominant gene",
+    "dominant version"
+   ],
+   "rivals": [
+    "recessive allele",
+    "recessive",
+    "allele"
+   ],
+   "meaning": "Which allele shows its effect with just one copy?",
+   "statements": [
+    "Which allele shows its effect with just one copy?",
+    "What allele can mask a recessive one in a simple pair?",
+    "A capital letter stands for which allele in school diagrams?"
+   ],
+   "teach": [
+    [
+     "Which allele shows its effect with just one copy?",
+     "One copy is enough for this allele to show. What is it?",
+     "Name the allele that shows its effect with a single copy."
+    ],
+    [
+     "What allele can mask a recessive one in a simple pair?",
+     "In a simple pair, a recessive allele is hidden by which allele?",
+     "Name the allele that covers up a recessive version."
+    ],
+    [
+     "A capital letter stands for which allele in school diagrams?",
+     "In a school diagram, B with a capital letter shows which allele?",
+     "Name the allele usually written as a capital letter."
+    ]
+   ],
+   "lessons": [
+    [
+     "A pea plant with one purple version and one white version of the gene still has purple flowers. Which kind of gene version is purple?",
+     "The purple flower version shows even when only one copy is there. What is this kind of gene version called?",
+     "What is a gene version that shows its trait even with just one copy called?"
+    ],
+    [
+     "In pea plants, tall wins over short. One tall copy is enough to make the plant tall. What is the tall version called?",
+     "A gene version that wins over the other version is called what?",
+     "What do we call the gene version that covers up the other one?"
+    ],
+    [
+     "In a Punnett square, this kind of gene version is written with a capital letter, like P. What is it called?",
+     "A gene version written with a capital letter, like T, is called what?",
+     "What kind of gene version is shown with a capital letter because it shows with one copy?"
+    ],
+    [
+     "A recessive allele only shows with two copies. A gene version that shows with just one copy is called what?",
+     "Not the hidden version, but the one that wins and shows with one copy. What is it called?",
+     "Lowercase p is the white version that hides. Capital P, the purple version that shows with one copy, is called what?"
+    ]
+   ],
+   "practice": [
+    "Which kind of allele wins out over a recessive one?",
+    "Brown eyes show with only one copy of this allele. What is it?"
+   ],
+   "sealed": [
+    [
+     "What allele needs only one copy to show its effect?",
+     "School diagrams use a capital letter for what kind of allele?"
+    ],
+    [
+     "Name the allele that hides a recessive allele.",
+     "Which allele shows up even when only one copy is there?"
+    ],
+    [
+     "A big letter like T stands for which allele?",
+     "What kind of allele masks the recessive one in a pair?"
+    ],
+    [
+     "Name the allele whose effect shows with a single copy.",
+     "In a Punnett square, a capital letter means which allele?"
+    ],
+    [
+     "What allele covers a recessive allele in a simple pair?",
+     "Which allele only needs one copy to show?"
+    ],
+    [
+     "A capital letter in a school diagram marks what allele?",
+     "Name the allele that can mask another version."
+    ],
+    [
+     "Which allele's trait shows when just one copy is present?",
+     "Big letters in gene diagrams stand for what kind of allele?"
+    ],
+    [
+     "What allele keeps a recessive one from showing?",
+     "Name the allele shown with an uppercase letter."
+    ],
+    [
+     "One copy, and its trait shows. What kind of allele is it?",
+     "In a simple pair, which allele hides the other?"
+    ]
+   ]
+  },
+  {
+   "id": "recessive_allele",
+   "term": "recessive allele",
+   "forms": [
+    "recessive allele",
+    "recessive alleles",
+    "recessive",
+    "recessive gene",
+    "recessive version"
+   ],
+   "rivals": [
+    "dominant allele",
+    "dominant",
+    "allele"
+   ],
+   "meaning": "Which allele can be hidden by a dominant version?",
+   "statements": [
+    "Which allele can be hidden by a dominant version?",
+    "In a simple pair, which allele's trait shows only with two copies?",
+    "A small letter stands for which allele in school diagrams?"
+   ],
+   "teach": [
+    [
+     "Which allele can be hidden by a dominant version?",
+     "A dominant allele can hide which kind of allele?",
+     "Name the allele that a dominant one can hide."
+    ],
+    [
+     "In a simple pair, which allele's trait shows only with two copies?",
+     "Both copies must be this kind for its trait to show. What kind of allele?",
+     "Name the allele that needs both copies to show its trait."
+    ],
+    [
+     "A small letter stands for which allele in school diagrams?",
+     "In a school diagram, a lowercase b shows which allele?",
+     "Name the allele usually written as a small letter."
+    ]
+   ],
+   "lessons": [
+    [
+     "A pea plant only has white flowers if it has two white versions of the gene, pp. What kind of gene version is white?",
+     "The white flower version only shows when there are two copies. What is this kind of gene version called?",
+     "What is a gene version that only shows its trait when there are two copies called?"
+    ],
+    [
+     "Two purple-flowered pea plants can have a white-flowered baby plant. The white version was hidden in both parents. What is it called?",
+     "A gene version that can hide in parents and show up in their young is called what?",
+     "What do we call a gene version that is covered up when the other version is there?"
+    ],
+    [
+     "Science books write the short-plant version of the pea gene as lowercase t, since it stays hidden. What kind of gene version is t?",
+     "A gene version written with a lowercase letter is called what?",
+     "What kind of gene version is shown with a lowercase letter because it needs two copies to show?"
+    ],
+    [
+     "A dominant allele shows with one copy. A gene version that needs two copies to show is called what?",
+     "Not the version that wins, but the one that stays hidden unless there are two copies. What is it called?",
+     "Capital T is tall and shows with one copy. Lowercase t, short, needs two copies to show. What is t called?"
+    ]
+   ],
+   "practice": [
+    "Which kind of allele stays hidden when a dominant one is there?",
+    "Blue eyes need two copies of this allele. What is it?"
+   ],
+   "sealed": [
+    [
+     "What allele gets hidden by a dominant allele?",
+     "School diagrams use a small letter for what kind of allele?"
+    ],
+    [
+     "Name the allele whose trait shows only when both copies match it.",
+     "Which allele can stay hidden by a dominant one?"
+    ],
+    [
+     "A little letter like t stands for which allele?",
+     "What kind of allele needs two copies to show in a simple pair?"
+    ],
+    [
+     "Name the allele a dominant version can mask.",
+     "In a Punnett square, a small letter means which allele?"
+    ],
+    [
+     "Which allele shows its trait only in a pair of two of the same kind?",
+     "What allele is covered up by a dominant allele?"
+    ],
+    [
+     "A lowercase letter in a school diagram marks what allele?",
+     "Name the allele that needs two copies for its trait to show."
+    ],
+    [
+     "Which allele is hidden when a dominant one is present?",
+     "Small letters in gene diagrams stand for what kind of allele?"
+    ],
+    [
+     "What allele shows its trait when both copies are that kind?",
+     "Name the allele shown with a lowercase letter."
+    ],
+    [
+     "Two copies needed for its trait to show. What kind of allele is it?",
+     "In a simple pair, which allele is the one that gets hidden?"
+    ]
+   ]
+  },
+  {
+   "id": "identical_twins",
+   "term": "identical twins",
+   "forms": [
+    "identical twins",
+    "identical twin",
+    "identical",
+    "monozygotic twins",
+    "monozygotic"
+   ],
+   "rivals": [
+    "fraternal twins",
+    "fraternal",
+    "siblings"
+   ],
+   "meaning": "Twins that start from one fertilized egg are called what?",
+   "statements": [
+    "Twins that start from one fertilized egg are called what?",
+    "One egg splits early into two babies. What twins form?",
+    "Which twins share nearly all their DNA?"
+   ],
+   "teach": [
+    [
+     "Twins that start from one fertilized egg are called what?",
+     "Which twins come from a single fertilized egg?",
+     "Name the twins that begin as one fertilized egg."
+    ],
+    [
+     "One egg splits early into two babies. What twins form?",
+     "Which twins come from an egg that splits in two?",
+     "Name the twins made when one egg splits early."
+    ],
+    [
+     "Which twins share nearly all their DNA?",
+     "Twins with almost the same DNA are called what?",
+     "Name the twins who share nearly all their DNA."
+    ]
+   ],
+   "lessons": [
+    [
+     "Emma and Ella came from one egg that split in two. They have the same DNA and look almost exactly alike. What kind of twins are they?",
+     "Twins who came from one egg that split, with the same DNA, are called what?",
+     "What are twins who come from one fertilized egg called?"
+    ],
+    [
+     "Two brothers look so alike that even their teacher mixes them up. They share the same DNA. What kind of twins are they?",
+     "Twins with the same DNA who look almost exactly alike are called what?",
+     "What do we call twins who share all their DNA?"
+    ],
+    [
+     "These twins are always the same sex, both boys or both girls, because they came from one egg. What kind of twins are they?",
+     "Twins from one split egg are always both boys or both girls. What are they called?",
+     "What kind of twins come from one egg and have matching DNA?"
+    ],
+    [
+     "Fraternal twins come from two eggs. Twins who come from one egg that split are called what?",
+     "Not twins from two eggs, but twins from one egg with the same DNA. What are they called?",
+     "Some twins can be a boy and a girl. Twins from one egg, with matching DNA, are called what?"
+    ]
+   ],
+   "practice": [
+    "What kind of twins look almost exactly alike?",
+    "What kind of twins form from just one egg?"
+   ],
+   "sealed": [
+    [
+     "What kind of twins grow from one egg that split?",
+     "Which twins have nearly the same DNA?"
+    ],
+    [
+     "Name the twins that come from one fertilized egg.",
+     "An early split of one egg makes what kind of twins?"
+    ],
+    [
+     "Which twins share almost all of their DNA?",
+     "What twins begin from a single egg?"
+    ],
+    [
+     "What kind of twins come from an egg splitting into two babies?",
+     "Name the twins with nearly matching DNA."
+    ],
+    [
+     "One fertilized egg can give which twins?",
+     "Which twins usually have almost all the same DNA?"
+    ],
+    [
+     "Name the twins formed from one egg that divides early.",
+     "What kind of twins share the same egg?"
+    ],
+    [
+     "Which twins start out as just one egg?",
+     "Twins with DNA that is nearly all the same are what kind?"
+    ],
+    [
+     "What twins come from a single egg that splits early on?",
+     "Name the twins that usually share nearly all DNA."
+    ],
+    [
+     "Which twins grow from one fertilized egg?",
+     "When one egg becomes two babies, what twins are they?"
+    ]
+   ]
+  },
+  {
+   "id": "fraternal_twins",
+   "term": "fraternal twins",
+   "forms": [
+    "fraternal twins",
+    "fraternal twin",
+    "fraternal",
+    "dizygotic twins",
+    "dizygotic"
+   ],
+   "rivals": [
+    "identical twins",
+    "identical",
+    "siblings"
+   ],
+   "meaning": "Twins that start from two separate eggs are called what?",
+   "statements": [
+    "Twins that start from two separate eggs are called what?",
+    "Each egg is fertilized on its own. What twins result?",
+    "Which twins share about as much DNA as other brothers and sisters?"
+   ],
+   "teach": [
+    [
+     "Twins that start from two separate eggs are called what?",
+     "Which twins come from two different eggs?",
+     "Name the twins that begin as two separate eggs."
+    ],
+    [
+     "Each egg is fertilized on its own. What twins result?",
+     "Which twins come from two eggs fertilized separately?",
+     "Name the twins whose eggs were each fertilized separately."
+    ],
+    [
+     "Which twins share about as much DNA as other brothers and sisters?",
+     "Twins who are like regular siblings in DNA are called what?",
+     "Name the twins who share DNA like ordinary siblings do."
+    ]
+   ],
+   "lessons": [
+    [
+     "Max and Mia were born on the same day, but Max is a boy and Mia is a girl. They came from two different eggs. What kind of twins are they?",
+     "A boy and a girl born as twins came from two eggs. What kind of twins are they?",
+     "What are twins who come from two different eggs called?"
+    ],
+    [
+     "Two sisters are twins, but one has red hair and one has brown hair. They are no more alike than regular sisters. What kind of twins are they?",
+     "Twins who share about half their DNA, like regular siblings, are called what?",
+     "What do we call twins who are not genetically the same?"
+    ],
+    [
+     "Two eggs were fertilized at the same time, and two babies were born together. What kind of twins are they?",
+     "Twins that grow from two separate eggs are called what?",
+     "Two babies born together grew from separate eggs and look like regular siblings. What twins are they?"
+    ],
+    [
+     "Identical twins come from one egg that split. Twins who come from two separate eggs are called what?",
+     "Not twins with the same DNA, but twins from two eggs who share about half their DNA. What are they called?",
+     "Twins from one egg are always the same sex. Twins from two eggs can be a boy and a girl. What are twins from two eggs called?"
+    ]
+   ],
+   "practice": [
+    "What kind of twins can be a boy and a girl?",
+    "Which twins are no more alike than other siblings?"
+   ],
+   "sealed": [
+    [
+     "What kind of twins come from two eggs?",
+     "Which twins share DNA like normal brothers and sisters?"
+    ],
+    [
+     "Name the twins from two separately fertilized eggs.",
+     "Two eggs, each fertilized on its own, give what kind of twins?"
+    ],
+    [
+     "Which twins are about as alike in DNA as full siblings?",
+     "What twins begin from two separate eggs?"
+    ],
+    [
+     "What kind of twins come from two eggs that are each fertilized?",
+     "Name the twins whose DNA match is like other siblings."
+    ],
+    [
+     "Two separate eggs can give which twins?",
+     "Which twins, on average, share as much DNA as any full siblings?"
+    ],
+    [
+     "Name the twins formed from two different eggs.",
+     "What kind of twins do not come from the same egg?"
+    ],
+    [
+     "Which twins start out as two eggs?",
+     "Twins with DNA as similar as normal siblings are what kind?"
+    ],
+    [
+     "What twins come from two eggs fertilized one by one?",
+     "Name the twins that share about half their DNA like other siblings."
+    ],
+    [
+     "Which twins grow from two separate fertilized eggs?",
+     "When two eggs become two babies, what twins are they?"
+    ]
+   ]
+  }
+ ]
+}

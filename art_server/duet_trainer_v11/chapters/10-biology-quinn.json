@@ -1,0 +1,1615 @@
+{
+ "title": "MMLU 10: Biology",
+ "level": "second grade",
+ "concepts": [
+  {
+   "id": "producer",
+   "term": "producer",
+   "forms": [
+    "producer",
+    "autotroph"
+   ],
+   "rivals": [
+    "primary consumer",
+    "secondary consumer",
+    "decomposer",
+    "consumer"
+   ],
+   "meaning": "A living thing makes its own food from carbon dioxide and other simple substances. What is it called?",
+   "statements": [
+    "A living thing makes its own food from carbon dioxide and other simple substances. What is it called?",
+    "Many of which organisms use energy from sunlight to make sugars?",
+    "The first feeding level in a food chain is formed by what?"
+   ],
+   "teach": [
+    [
+     "A living thing makes its own food from carbon dioxide and other simple substances. What is it called?",
+     "Which kind of organism makes its own food from simple substances like carbon dioxide?",
+     "Making its own food from carbon dioxide and other simple substances is the job of what?"
+    ],
+    [
+     "Many of which organisms use energy from sunlight to make sugars?",
+     "Organisms that use sunlight's energy to make sugars belong to what feeding group?",
+     "Energy from sunlight is used to make sugars by many of what?"
+    ],
+    [
+     "The first feeding level in a food chain is formed by what?",
+     "What do we call the organisms at the first feeding level of a food chain?",
+     "In a food chain, which group makes up the first feeding level?"
+    ]
+   ],
+   "lessons": [
+    [
+     "A sunflower in the backyard makes its own food from sunlight. What is the sunflower called in a food chain?",
+     "In the backyard, a sunflower uses sunlight to make its own food. What role does the sunflower have in a food chain?",
+     "A sunflower does not eat anything. It makes food from sunlight. What do we call a living thing like the sunflower?"
+    ],
+    [
+     "Green algae in a pond make food from sunlight. What are the algae called in a food chain?",
+     "Tiny green algae float in the pond and make their own food with sunlight. What is their role in a food chain?",
+     "Pond algae use the sun to make food for themselves. What kind of living thing are they in a food chain?"
+    ],
+    [
+     "A rabbit is a consumer because it eats clover. The clover makes its own food from sunlight. What is the clover called?",
+     "Clover makes its own food from sunlight, and a rabbit, a consumer, eats the clover. What role does the clover have?",
+     "The rabbit is the consumer. The clover it eats makes food from the sun. What is the clover in the food chain?"
+    ],
+    [
+     "A bean plant on the kitchen windowsill makes its own food from sunlight. What is the bean plant called in a food chain?",
+     "The bean plant by the kitchen window uses sunlight, water, and air to make its food. What role does it have in a food chain?",
+     "A bean plant on the windowsill never eats. It makes food from sunlight. What do we call it in a food chain?"
+    ]
+   ],
+   "practice": [
+    "What do we call a living thing that makes its own food from carbon dioxide and other simple substances?",
+    "Which organisms form the first feeding level in a food chain?"
+   ],
+   "sealed": [
+    [
+     "Name the kind of organism that makes its own food from carbon dioxide and other simple substances.",
+     "Name the group of organisms in which many use sunlight's energy to make sugars."
+    ],
+    [
+     "Name the organisms that form the first feeding level in a food chain.",
+     "An organism builds its own food out of carbon dioxide and other simple substances. What kind is it?"
+    ],
+    [
+     "What kind of organism often uses energy from sunlight to make sugars?",
+     "A food chain has a first feeding level. Who forms it?"
+    ],
+    [
+     "What is an organism called if it makes its own food from simple substances?",
+     "Many of them make sugars with energy from sunlight. What are they called?"
+    ],
+    [
+     "What kind of organism sits at the first feeding level of a food chain?",
+     "Carbon dioxide and other simple substances become food inside what kind of organism?"
+    ],
+    [
+     "Sunlight gives many of these organisms the energy to make sugars. What are they?",
+     "The first feeding level of a food chain belongs to which organisms?"
+    ],
+    [
+     "Which word names an organism that makes its own food?",
+     "Which organisms in a food chain can make sugars using energy from sunlight?"
+    ],
+    [
+     "At the very first feeding level in a food chain, you find what?",
+     "It makes its own food from carbon dioxide and other simple substances. What kind of organism is it?"
+    ],
+    [
+     "An organism uses energy from sunlight to make sugars. What is its role called?",
+     "Which feeding group starts a food chain as its first level?"
+    ]
+   ]
+  },
+  {
+   "id": "primary-consumer",
+   "term": "primary consumer",
+   "forms": [
+    "primary consumer",
+    "herbivore"
+   ],
+   "rivals": [
+    "secondary consumer",
+    "producer",
+    "decomposer"
+   ],
+   "meaning": "An organism feeds directly on a producer. What is it called?",
+   "statements": [
+    "An organism feeds directly on a producer. What is it called?",
+    "Which consumers occupy the second feeding level of a food chain?",
+    "When a caterpillar eats a leaf, it acts as what kind of consumer?"
+   ],
+   "teach": [
+    [
+     "An organism feeds directly on a producer. What is it called?",
+     "Which kind of consumer feeds directly on producers?",
+     "Feeding directly on a producer makes an organism what kind of consumer?"
+    ],
+    [
+     "Which consumers occupy the second feeding level of a food chain?",
+     "The second feeding level of a food chain is occupied by what?",
+     "What do we call the organisms at the second feeding level of a food chain?"
+    ],
+    [
+     "When a caterpillar eats a leaf, it acts as what kind of consumer?",
+     "A caterpillar that eats a leaf is acting as a what?",
+     "What feeding role does a caterpillar have when it eats a leaf?"
+    ]
+   ],
+   "lessons": [
+    [
+     "A rabbit in the backyard eats grass. What is the rabbit called in a food chain?",
+     "Grass grows in the backyard, and a rabbit eats it. What role does the rabbit have in the food chain?",
+     "A rabbit eats only plants like grass. What do we call an animal like the rabbit that eats producers?"
+    ],
+    [
+     "A caterpillar chews leaves in the garden. What is the caterpillar called in a food chain?",
+     "Garden leaves are food for a caterpillar. What role does the caterpillar have in the food chain?",
+     "A caterpillar eats only plant leaves. What do we call an animal like the caterpillar that eats producers?"
+    ],
+    [
+     "A mouse eats seeds. A fox eats the mouse, so the fox is the secondary consumer. What is the mouse called?",
+     "Seeds feed a mouse, and the fox that eats the mouse is a secondary consumer. What role does the mouse have?",
+     "The fox is the secondary consumer. The mouse it eats feeds on seeds. What is the mouse in the food chain?"
+    ],
+    [
+     "In the pond, a tadpole eats green algae. What is the tadpole called in the food chain?",
+     "Green algae make food from sunlight, and a tadpole eats the algae. What role does the tadpole have?",
+     "A tadpole nibbles algae in the pond and eats nothing else. What do we call an animal that eats producers?"
+    ]
+   ],
+   "practice": [
+    "What do we call an organism that feeds directly on a producer?",
+    "A caterpillar eats a leaf. What kind of consumer is it acting as?"
+   ],
+   "sealed": [
+    [
+     "Name the kind of consumer that feeds directly on a producer.",
+     "Name the consumers that occupy the second feeding level of a food chain."
+    ],
+    [
+     "Name the kind of consumer a caterpillar is when it eats a leaf.",
+     "A producer is eaten directly by what kind of consumer?"
+    ],
+    [
+     "A food chain has a second feeding level. Who occupies it?",
+     "Eating a leaf makes a caterpillar what kind of consumer?"
+    ],
+    [
+     "What is the name for an animal that feeds straight on producers?",
+     "What kind of consumer sits at the second feeding level of a food chain?"
+    ],
+    [
+     "A leaf is being eaten by a caterpillar. What is the caterpillar's feeding role called?",
+     "It feeds directly on a producer. What feeding role does it have?"
+    ],
+    [
+     "The second feeding level in a food chain belongs to which consumers?",
+     "What do we call a caterpillar's role in a food chain when it eats a leaf?"
+    ],
+    [
+     "Which feeding role belongs to an organism that eats producers directly?",
+     "At the second feeding level of a food chain, you find what kind of consumer?"
+    ],
+    [
+     "The caterpillar eats the leaf. Which kind of consumer does that make it?",
+     "When an organism feeds directly on a producer, what do we call it?"
+    ],
+    [
+     "Which feeding group fills the second level of a food chain?",
+     "By eating a leaf, a caterpillar acts as which kind of consumer?"
+    ]
+   ]
+  },
+  {
+   "id": "secondary-consumer",
+   "term": "secondary consumer",
+   "forms": [
+    "secondary consumer"
+   ],
+   "rivals": [
+    "primary consumer",
+    "producer",
+    "decomposer",
+    "herbivore"
+   ],
+   "meaning": "An animal eats a primary consumer. What is it called?",
+   "statements": [
+    "An animal eats a primary consumer. What is it called?",
+    "Which consumers occupy the third feeding level of a food chain?",
+    "When a bird eats a leaf-eating caterpillar, it acts as what kind of consumer?"
+   ],
+   "teach": [
+    [
+     "An animal eats a primary consumer. What is it called?",
+     "Which kind of consumer eats primary consumers?",
+     "Eating a primary consumer makes an animal what kind of consumer?"
+    ],
+    [
+     "Which consumers occupy the third feeding level of a food chain?",
+     "The third feeding level of a food chain is occupied by what?",
+     "What do we call the organisms at the third feeding level of a food chain?"
+    ],
+    [
+     "When a bird eats a leaf-eating caterpillar, it acts as what kind of consumer?",
+     "A bird that eats a leaf-eating caterpillar is acting as a what?",
+     "What feeding role does a bird have when it eats a leaf-eating caterpillar?"
+    ]
+   ],
+   "lessons": [
+    [
+     "A rabbit eats grass, so the rabbit is a primary consumer. A fox eats the rabbit. What is the fox called?",
+     "Grass feeds a rabbit, the primary consumer. Then a fox eats the rabbit. What role does the fox have?",
+     "The rabbit is the primary consumer. The fox hunts and eats the rabbit. What is the fox in the food chain?"
+    ],
+    [
+     "Flies eat plants, and a frog at the pond eats the flies. What is the frog called in the food chain?",
+     "A frog sits by the pond and catches flies that ate plants. What role does the frog have?",
+     "A frog eats insects, and those insects eat plants. What do we call the frog in the food chain?"
+    ],
+    [
+     "A caterpillar eats leaves, and a robin in the backyard eats the caterpillar. What is the robin called?",
+     "In the backyard, a robin catches a caterpillar that was eating leaves. What role does the robin have?",
+     "A robin eats a caterpillar, and the caterpillar eats plants. What is the robin in the food chain?"
+    ],
+    [
+     "A mouse eats seeds in the field, and a snake eats the mouse. What is the snake called in the food chain?",
+     "A snake catches a mouse that was eating seeds. What role does the snake have in the food chain?",
+     "Seeds feed a mouse, and the mouse feeds a snake. What do we call the snake?"
+    ]
+   ],
+   "practice": [
+    "What do we call an animal that eats a primary consumer?",
+    "A bird eats a leaf-eating caterpillar. What kind of consumer is the bird acting as?"
+   ],
+   "sealed": [
+    [
+     "Name the kind of consumer that eats a primary consumer.",
+     "Name the consumers that occupy the third feeding level of a food chain."
+    ],
+    [
+     "Name the kind of consumer a bird is when it eats a leaf-eating caterpillar.",
+     "A primary consumer is eaten by what kind of consumer?"
+    ],
+    [
+     "A food chain has a third feeding level. Who occupies it?",
+     "Eating a leaf-eating caterpillar makes a bird what kind of consumer?"
+    ],
+    [
+     "What is the name for an organism that feeds on primary consumers?",
+     "What kind of consumer sits at the third feeding level of a food chain?"
+    ],
+    [
+     "A leaf-eating caterpillar is eaten by a bird. What is the bird's feeding role called?",
+     "It eats a primary consumer. What feeding role does it have?"
+    ],
+    [
+     "The third feeding level in a food chain belongs to which consumers?",
+     "What do we call a bird's role in a food chain when it eats a leaf-eating caterpillar?"
+    ],
+    [
+     "Which feeding role belongs to an organism that eats a primary consumer?",
+     "At the third feeding level of a food chain, you find what kind of consumer?"
+    ],
+    [
+     "The bird eats a caterpillar that ate a leaf. Which kind of consumer does that make the bird?",
+     "When an animal eats a primary consumer, what do we call it?"
+    ],
+    [
+     "Which feeding group fills the third level of a food chain?",
+     "By eating a leaf-eating caterpillar, a bird acts as which kind of consumer?"
+    ]
+   ]
+  },
+  {
+   "id": "decomposer",
+   "term": "decomposer",
+   "forms": [
+    "decomposer"
+   ],
+   "rivals": [
+    "producer",
+    "primary consumer",
+    "secondary consumer",
+    "scavenger"
+   ],
+   "meaning": "Dead organisms and wastes are broken down into simpler substances by what?",
+   "statements": [
+    "Dead organisms and wastes are broken down into simpler substances by what?",
+    "Many fungi and bacteria act as what?",
+    "Nutrients that plants can take up again are released by what?"
+   ],
+   "teach": [
+    [
+     "Dead organisms and wastes are broken down into simpler substances by what?",
+     "Which kind of organism breaks down dead organisms and wastes into simpler substances?",
+     "An organism breaks dead things and wastes down into simpler substances. What is it called?"
+    ],
+    [
+     "Many fungi and bacteria act as what?",
+     "What role do many fungi and bacteria play in nature?",
+     "Fungi and bacteria often act as which kind of organism?"
+    ],
+    [
+     "Nutrients that plants can take up again are released by what?",
+     "What kind of organism releases nutrients for plants to take up again?",
+     "Plants can take up nutrients again after which organisms release them?"
+    ]
+   ],
+   "lessons": [
+    [
+     "A mushroom grows on a dead log in the park and breaks the log down. What is the mushroom called?",
+     "In the park, a mushroom slowly breaks down a fallen dead log. What role does the mushroom have?",
+     "A dead log rots away because a mushroom breaks it down. What do we call a living thing like the mushroom?"
+    ],
+    [
+     "Worms in the garden compost break down old leaves and food scraps. What are the worms called?",
+     "Old leaves and scraps in the compost pile are broken down by worms. What role do the worms have?",
+     "Worms turn dead leaves into soil in the garden. What do we call living things like these worms?"
+    ],
+    [
+     "Tiny bacteria break down a rotten apple in the kitchen trash. What are the bacteria called?",
+     "A rotten apple in the trash is slowly broken down by bacteria. What role do the bacteria have?",
+     "Bacteria too small to see break down an old apple. What do we call living things that break down dead things?"
+    ],
+    [
+     "A rabbit is a consumer that eats living grass. A worm breaks down dead leaves in the soil. What is the worm called?",
+     "The rabbit eats living plants, so it is a consumer. The worm breaks down dead plants. What role does the worm have?",
+     "A consumer like a rabbit eats living things. A worm breaks down dead things. What is the worm?"
+    ]
+   ],
+   "practice": [
+    "What breaks down dead organisms and wastes into simpler substances?",
+    "Which organisms release nutrients that plants can take up again?"
+   ],
+   "sealed": [
+    [
+     "Name the kind of organism that breaks down dead organisms and wastes.",
+     "Name the role that many fungi and bacteria act in."
+    ],
+    [
+     "Name the organisms that release nutrients plants can take up again.",
+     "What do we call an organism that turns dead organisms and wastes into simpler substances?"
+    ],
+    [
+     "Many bacteria and fungi do the work of what?",
+     "Plants take up nutrients again. What kind of organism released those nutrients?"
+    ],
+    [
+     "Breaking down dead organisms and wastes into simpler substances is the job of what?",
+     "A lot of fungi and bacteria act in one feeding role. What is it called?"
+    ],
+    [
+     "Who releases nutrients so that plants can take them up again?",
+     "Wastes and dead organisms get broken into simpler substances. What kind of organism does this?"
+    ],
+    [
+     "What are many fungi and bacteria acting as in an ecosystem?",
+     "The nutrients plants take up again come from the work of what?"
+    ],
+    [
+     "Which feeding role belongs to an organism that breaks down dead organisms and wastes?",
+     "Which feeding role do many fungi and bacteria fill?"
+    ],
+    [
+     "What do we call organisms that release nutrients back for plants to use again?",
+     "It breaks down dead organisms and wastes into simpler substances. What is it?"
+    ],
+    [
+     "Bacteria and fungi are often examples of what kind of organism?",
+     "They release nutrients, and plants can take those up again. What are they?"
+    ]
+   ]
+  },
+  {
+   "id": "population",
+   "term": "population",
+   "forms": [
+    "population"
+   ],
+   "rivals": [
+    "community",
+    "ecosystem",
+    "habitat",
+    "biome"
+   ],
+   "meaning": "All members of one species living in an area at the same time make up a what?",
+   "statements": [
+    "All members of one species living in an area at the same time make up a what?",
+    "Births and arrivals add individuals to a what?",
+    "The same pond can be home to several what of different species?"
+   ],
+   "teach": [
+    [
+     "All members of one species living in an area at the same time make up a what?",
+     "What includes every member of one species living in an area at the same time?",
+     "One species has many members living in an area at the same time. What is that group called?"
+    ],
+    [
+     "Births and arrivals add individuals to a what?",
+     "What gains individuals through births and arrivals?",
+     "Individuals are added by births and arrivals to which kind of group?"
+    ],
+    [
+     "The same pond can be home to several what of different species?",
+     "Different species can each have their own what living in the same pond?",
+     "Several of these, each from a different species, can live in one pond. What are they?"
+    ]
+   ],
+   "lessons": [
+    [
+     "All the ducks living in one pond are one group of one kind. What is that group called?",
+     "We count every duck in the pond. Ducks are all one species. What do we call all of these ducks together?",
+     "One pond has many ducks, all the same kind. What is the group of all those ducks called?"
+    ],
+    [
+     "All the oak trees in one park are one kind of tree. What is the group of all those oak trees called?",
+     "Every oak tree in the city park belongs to one species. What do we call that group of oak trees?",
+     "The park has lots of oak trees of the same kind. What is that group called?"
+    ],
+    [
+     "All the ants of one kind in the backyard live in the same area. What is that group called?",
+     "A kid counts every ant of one species in the backyard. What do we call all those ants together?",
+     "The backyard is full of ants, all the same kind. What is the group of those ants called?"
+    ],
+    [
+     "The frogs, fish, and ducks in a pond together make a community. Only the frogs in that pond, all one kind, make what?",
+     "A community is all the kinds of living things in a pond. Just the frogs of one kind in that pond are called what?",
+     "Many kinds of animals in the pond make a community. What do we call all the frogs of one kind there?"
+    ]
+   ],
+   "practice": [
+    "What do we call all members of one species living in an area at the same time?",
+    "Several what, each of a different species, can live in the same pond?"
+   ],
+   "sealed": [
+    [
+     "Name the group that includes all members of one species living in an area at one time.",
+     "Name the group that births and arrivals add individuals to."
+    ],
+    [
+     "One pond can hold several groups, each a different species. What is each group called?",
+     "All the members of a single species in one area at the same time form what?"
+    ],
+    [
+     "Births add individuals to it. Arrivals do too. What is it?",
+     "What can a single pond hold several of, with each one a different species?"
+    ],
+    [
+     "What is the word for all of one species living in the same area at the same time?",
+     "What kind of group gets new individuals from births and arrivals?"
+    ],
+    [
+     "In the same pond live several groups of different species. Name what each group is.",
+     "Every member of one species in an area, at the same time, belongs to what group?"
+    ],
+    [
+     "New individuals join through births and arrivals. What do they join?",
+     "Each species in a pond forms its own group. What is such a group called?"
+    ],
+    [
+     "Which word means all members of one species living together in an area at one time?",
+     "Arrivals and births both add individuals to what?"
+    ],
+    [
+     "Several groups of different species share the same pond. What is the word for one such group?",
+     "In an area, all members of one species living there at the same time are called what?"
+    ],
+    [
+     "When births and arrivals add individuals, what are they being added to?",
+     "A pond has several single-species groups living in it. What do we call each one?"
+    ]
+   ]
+  },
+  {
+   "id": "community",
+   "term": "community",
+   "forms": [
+    "community",
+    "communities"
+   ],
+   "rivals": [
+    "population",
+    "ecosystem",
+    "habitat",
+    "biome"
+   ],
+   "meaning": "Populations of different species living together in an area make up a what?",
+   "statements": [
+    "Populations of different species living together in an area make up a what?",
+    "Which group of living things in an area includes tiny microbes as well as larger organisms?",
+    "Feeding and competition connect members of what kind of group?"
+   ],
+   "teach": [
+    [
+     "Populations of different species living together in an area make up a what?",
+     "What do we call all the populations of different species living together in an area?",
+     "Different species have populations that live together in an area. What do they form?"
+    ],
+    [
+     "Which group of living things in an area includes tiny microbes as well as larger organisms?",
+     "Tiny microbes and larger organisms are both part of a what?",
+     "A group of species living together includes tiny microbes as well as larger organisms. What is the group?"
+    ],
+    [
+     "Feeding and competition connect members of what kind of group?",
+     "Members of what are connected by feeding and competition?",
+     "What has members that are connected through feeding and competition?"
+    ]
+   ],
+   "lessons": [
+    [
+     "Frogs, fish, ducks, and cattails all live together in one pond. What are all these different groups called together?",
+     "In one pond there are frogs, fish, ducks, and plants living side by side. What do we call all of them together?",
+     "A pond has many kinds of living things: frogs, fish, ducks, and cattails. What is that whole group of living things called?"
+    ],
+    [
+     "In the park, squirrels, birds, trees, and grass all live together. What are all these groups called together?",
+     "A park has squirrels, birds, trees, and grass sharing one area. What do we call all those living groups together?",
+     "Many kinds of living things share the park: squirrels, birds, trees, and grass. What is that called?"
+    ],
+    [
+     "Ants, worms, robins, and grass all live in the same backyard. What are all these groups called together?",
+     "A backyard holds ants, worms, robins, and grass living together. What do we call all of these living groups?",
+     "The backyard has many kinds of living things sharing it. What is that group of different populations called?"
+    ],
+    [
+     "All the squirrels in a park are a population. All the squirrels, birds, trees, and bugs in the park together make what?",
+     "One population is just the squirrels. What do we call every kind of living thing in the park together?",
+     "The squirrels are one population. Put them with the birds, trees, and bugs in the park. What is the whole group called?"
+    ]
+   ],
+   "practice": [
+    "What consists of the populations of different species living together in an area?",
+    "Feeding and competition connect the members of a what?"
+   ],
+   "sealed": [
+    [
+     "Name what the populations of different species living together in an area make up.",
+     "Name the group of species in an area that includes tiny microbes as well as larger organisms."
+    ],
+    [
+     "Name the group whose members are connected by feeding and competition.",
+     "The populations of different species that live together in one area form what?"
+    ],
+    [
+     "Tiny microbes belong to it just as larger organisms do. What is this group of species called?",
+     "Feeding connects its members. Competition does too. What is it?"
+    ],
+    [
+     "What is the word for populations of different species living together in an area?",
+     "What group of species living together counts tiny microbes along with larger organisms?"
+    ],
+    [
+     "The members of which group of species are linked by feeding and competition?",
+     "Many populations of different species live together in an area. What is that whole group called?"
+    ],
+    [
+     "Larger organisms and tiny microbes are all members of what living group in an area?",
+     "Feeding and competition tie together the members of what?"
+    ],
+    [
+     "Which word means the populations of different species living together in one area?",
+     "It includes tiny microbes as well as larger organisms living together. What is it?"
+    ],
+    [
+     "What kind of group has its members connected by competition and feeding?",
+     "In an area, populations of different species living together are called what?"
+    ],
+    [
+     "Both tiny microbes and larger organisms are included in what group of species?",
+     "Competition and feeding connect the members of which living group?"
+    ]
+   ]
+  },
+  {
+   "id": "ecosystem",
+   "term": "ecosystem",
+   "forms": [
+    "ecosystem"
+   ],
+   "rivals": [
+    "community",
+    "biome",
+    "habitat",
+    "population"
+   ],
+   "meaning": "A community of organisms plus its nonliving surroundings make up a what?",
+   "statements": [
+    "A community of organisms plus its nonliving surroundings make up a what?",
+    "Energy flows through a what as organisms feed?",
+    "What has living and nonliving parts that nutrients cycle between?"
+   ],
+   "teach": [
+    [
+     "A community of organisms plus its nonliving surroundings make up a what?",
+     "What do we call a community of organisms together with the nonliving surroundings they interact with?",
+     "Organisms in a community interact with nonliving surroundings. What includes both?"
+    ],
+    [
+     "Energy flows through a what as organisms feed?",
+     "As organisms feed, energy flows through what?",
+     "What does energy flow through when organisms feed?"
+    ],
+    [
+     "What has living and nonliving parts that nutrients cycle between?",
+     "The living and nonliving parts of what have nutrients cycling between them?",
+     "Where do nutrients cycle between living parts and nonliving parts?"
+    ]
+   ],
+   "lessons": [
+    [
+     "A pond has frogs, fish, and plants, plus water, mud, and sunlight. What is all of that together called?",
+     "The living things in a pond and the water, mud, and air around them work together. What do we call all of it?",
+     "Frogs, fish, plants, water, mud, and sunlight all make up one pond system. What is that called?"
+    ],
+    [
+     "A forest has trees and animals, plus soil, air, and rain. What is all of that together called?",
+     "In the forest, living things and the soil, air, and rain around them work as one. What do we call this?",
+     "Trees, deer, soil, air, and rain all together in a forest make what?"
+    ],
+    [
+     "A school fish tank has fish, plants, water, gravel, and light. What is all of that together called?",
+     "In the classroom tank, the fish and plants live with water, gravel, and light. What do we call the whole thing?",
+     "Living fish and plants plus the nonliving water and gravel in a fish tank make what?"
+    ],
+    [
+     "A community is only the living things in a pond. The frogs, fish, and plants plus the water, mud, and air make what?",
+     "The pond's living things are its community. What do we call those living things together with the water, mud, and air?",
+     "Add the nonliving water, mud, and air to the pond's community of living things. What is the whole thing called?"
+    ]
+   ],
+   "practice": [
+    "What includes a community of organisms and the nonliving surroundings they interact with?",
+    "Nutrients cycle between the living and nonliving parts of a what?"
+   ],
+   "sealed": [
+    [
+     "Name what includes a community of organisms and their nonliving surroundings.",
+     "Name what energy flows through as organisms feed."
+    ],
+    [
+     "Name what has living and nonliving parts with nutrients cycling between them.",
+     "Take a community of organisms and add the nonliving surroundings they interact with. What do you have?"
+    ],
+    [
+     "Organisms feed, and energy flows through the whole what?",
+     "Nutrients move in a cycle between its living and nonliving parts. What is it?"
+    ],
+    [
+     "What is the word for a community and the nonliving surroundings it interacts with?",
+     "Feeding by organisms makes energy flow through what?"
+    ],
+    [
+     "Living parts and nonliving parts trade nutrients in a cycle. What are they parts of?",
+     "A community of organisms and its nonliving surroundings together form what?"
+    ],
+    [
+     "Through what does energy flow as living things feed?",
+     "Nutrients keep cycling from the living parts to the nonliving parts and back. Parts of what?"
+    ],
+    [
+     "Which word means a community of organisms along with their nonliving surroundings?",
+     "When organisms feed, energy moves through what?"
+    ],
+    [
+     "In what do nutrients cycle between the living and the nonliving parts?",
+     "The nonliving surroundings and the community of organisms that interact with them are called what?"
+    ],
+    [
+     "Energy flows through it as organisms feed. What is it?",
+     "Its living and nonliving parts pass nutrients around in a cycle. Name it."
+    ]
+   ]
+  },
+  {
+   "id": "biome",
+   "term": "biome",
+   "forms": [
+    "biome"
+   ],
+   "rivals": [
+    "ecosystem",
+    "habitat",
+    "community",
+    "niche"
+   ],
+   "meaning": "A broad ecological region with characteristic forms of life is a what?",
+   "statements": [
+    "A broad ecological region with characteristic forms of life is a what?",
+    "Temperature and rainfall help determine which land what occurs in a region?",
+    "Many local ecosystems can be included in a single what?"
+   ],
+   "teach": [
+    [
+     "A broad ecological region with characteristic forms of life is a what?",
+     "What do we call a broad ecological region that has its own characteristic forms of life?",
+     "Which word names a broad ecological region with characteristic forms of life?"
+    ],
+    [
+     "Temperature and rainfall help determine which land what occurs in a region?",
+     "A region's temperature and rainfall help determine its land what?",
+     "What broad kind of land region do temperature and rainfall help determine?"
+    ],
+    [
+     "Many local ecosystems can be included in a single what?",
+     "What broad region can include many local ecosystems?",
+     "One of these can hold many local ecosystems inside it. What is it?"
+    ]
+   ],
+   "lessons": [
+    [
+     "A desert is a huge hot, dry region with cactus and lizards. What is a large region like this called?",
+     "The desert covers a big area with its own dry climate and its own plants and animals. What do we call it?",
+     "A very large dry region with cactus and lizards is one kind of what?"
+    ],
+    [
+     "The tundra is a huge cold region with frozen ground, moss, and caribou. What is a large region like this called?",
+     "A big cold area with frozen ground and its own plants and animals is called what?",
+     "The tundra has its own cold climate and life across a huge region. What kind of region is it?"
+    ],
+    [
+     "A rainforest is a huge hot, wet region full of tall trees, monkeys, and parrots. What is a large region like this called?",
+     "The rainforest covers a big area with its own wet climate and life. What do we call it?",
+     "A very large warm, rainy region with its own plants and animals is one kind of what?"
+    ],
+    [
+     "A habitat is the small place where one animal lives. A huge region like a whole desert, with its own climate and life, is called what?",
+     "A lizard's habitat is under one rock. The whole giant desert region with its own climate is called what?",
+     "One rock is a habitat. What do we call the large desert region with its own climate, plants, and animals?"
+    ]
+   ],
+   "practice": [
+    "What is a broad ecological region with characteristic forms of life called?",
+    "A single what can include many local ecosystems?"
+   ],
+   "sealed": [
+    [
+     "Name a broad ecological region with characteristic forms of life.",
+     "Name the broad kind of land region that temperature and rainfall help determine."
+    ],
+    [
+     "Name the broad region that can include many local ecosystems.",
+     "A broad ecological region has characteristic forms of life. What is such a region called?"
+    ],
+    [
+     "Rainfall and temperature help decide which what occurs on the land in a region?",
+     "Many local ecosystems can all be part of one what?"
+    ],
+    [
+     "What is the word for a broad ecological region known by its characteristic life forms?",
+     "Temperature helps determine it for a land region. Rainfall does too. What is it?"
+    ],
+    [
+     "What is the word for one broad region that can include many local ecosystems?",
+     "Characteristic forms of life mark a broad ecological region. What is that region called?"
+    ],
+    [
+     "Which land what occurs in a region is partly decided by temperature and rainfall?",
+     "Local ecosystems, many of them, can sit inside a single what?"
+    ],
+    [
+     "Which term means a broad ecological region with its characteristic kinds of life?",
+     "Knowing a region's temperature and rainfall helps tell which land what occurs there?"
+    ],
+    [
+     "Which kind of region can take in many local ecosystems at once?",
+     "It is a broad ecological region, and it has characteristic forms of life. What is it?"
+    ],
+    [
+     "On land, the kind of what in a region is determined with help from temperature and rainfall?",
+     "It can include many local ecosystems. What kind of broad region is it?"
+    ]
+   ]
+  },
+  {
+   "id": "habitat",
+   "term": "habitat",
+   "forms": [
+    "habitat"
+   ],
+   "rivals": [
+    "niche",
+    "ecosystem",
+    "biome",
+    "community"
+   ],
+   "meaning": "The place where an organism lives is its what?",
+   "statements": [
+    "The place where an organism lives is its what?",
+    "Which living place can be as small as a patch of moss on a rock?",
+    "While using different resources, different species can share one what?"
+   ],
+   "teach": [
+    [
+     "The place where an organism lives is its what?",
+     "What do we call the place where an organism lives?",
+     "An organism lives in a certain place. What is that place called?"
+    ],
+    [
+     "Which living place can be as small as a patch of moss on a rock?",
+     "A patch of moss on a rock can be a very small what?",
+     "Even a patch of moss on a rock can be one. One what?"
+    ],
+    [
+     "While using different resources, different species can share one what?",
+     "What can different species share even though they use different resources?",
+     "Species that use different resources can still share what?"
+    ]
+   ],
+   "lessons": [
+    [
+     "A frog lives in the pond. What is the pond to the frog?",
+     "The pond is where the frog lives and finds food and shelter. What do we call the pond for the frog?",
+     "The frog's home is the pond. What is the place where an animal lives called?"
+    ],
+    [
+     "A squirrel lives in the trees of the park. What are the park trees to the squirrel?",
+     "The park trees are where the squirrel lives. What do we call that place for the squirrel?",
+     "The squirrel's home is up in the park trees. What is an animal's home place called?"
+    ],
+    [
+     "A worm lives in the soil of the backyard. What is the soil to the worm?",
+     "The backyard soil is where the worm lives. What do we call that place for the worm?",
+     "The worm's home is the dirt in the backyard. What is the place where a living thing lives called?"
+    ],
+    [
+     "A frog's niche is its job of eating insects. The pond where the frog lives is its what?",
+     "The frog's job is its niche. What do we call the place where the frog lives, the pond?",
+     "Its niche is what the frog does. The pond is where it lives. What is the pond called?"
+    ]
+   ],
+   "practice": [
+    "What is the place where an organism lives called?",
+    "Different species can share a what while using different resources?"
+   ],
+   "sealed": [
+    [
+     "Name the place where an organism lives.",
+     "Name the living place that can be as small as a patch of moss on a rock."
+    ],
+    [
+     "Name what different species can share while using different resources.",
+     "Which word means the place where an organism lives?"
+    ],
+    [
+     "As small as a patch of moss on a rock: that can be the size of a what?",
+     "Two species use different resources but live in the same place. What are they sharing?"
+    ],
+    [
+     "Where an organism lives is known as its what?",
+     "A patch of moss on a rock is small, yet it can be an organism's what?"
+    ],
+    [
+     "Using different resources lets different species share a what?",
+     "An organism's living place has a name. What is it?"
+    ],
+    [
+     "How small can one be? As small as a patch of moss on a rock. What is it?",
+     "Different species use different resources there, yet they share it. What is it?"
+    ],
+    [
+     "What is the word for the place an organism lives in?",
+     "What kind of place for living can be only a patch of moss on a rock?"
+    ],
+    [
+     "What is shared by different species that use different resources in the same place?",
+     "Every organism lives in some place. What term names that place?"
+    ],
+    [
+     "It need not be big. A patch of moss on a rock can be one. What is it?",
+     "Different species can live in one shared what and use different resources?"
+    ]
+   ]
+  },
+  {
+   "id": "niche",
+   "term": "niche",
+   "forms": [
+    "niche"
+   ],
+   "rivals": [
+    "habitat",
+    "biome",
+    "community",
+    "ecosystem"
+   ],
+   "meaning": "How a species lives, uses resources and interacts with its surroundings is its what?",
+   "statements": [
+    "How a species lives, uses resources and interacts with its surroundings is its what?",
+    "The conditions a species can tolerate help define its what?",
+    "By feeding in different parts of the same tree, birds can occupy different what?"
+   ],
+   "teach": [
+    [
+     "How a species lives, uses resources and interacts with its surroundings is its what?",
+     "What do we call the way a species lives, uses resources and interacts with its surroundings?",
+     "Which word describes how a species lives and uses resources?"
+    ],
+    [
+     "The conditions a species can tolerate help define its what?",
+     "What is partly defined by the conditions a species can tolerate?",
+     "A species can tolerate certain conditions. What do those conditions help define?"
+    ],
+    [
+     "By feeding in different parts of the same tree, birds can occupy different what?",
+     "Birds in one tree can occupy different what by feeding in different parts of the tree?",
+     "Two birds share a tree but feed in different parts. Each bird has its own what?"
+    ]
+   ],
+   "lessons": [
+    [
+     "A worm's job is breaking down dead leaves and mixing the soil. What is this job called?",
+     "In the backyard, the worm's role is to break down dead leaves. What do we call an organism's role in its ecosystem?",
+     "The worm breaks down dead leaves and keeps the soil healthy. What is that role called?"
+    ],
+    [
+     "A bee's job is carrying pollen from flower to flower. What is this job called?",
+     "In the garden, the bee's role is to move pollen between flowers. What do we call that role?",
+     "Bees help flowers by carrying pollen. What is an organism's job in its ecosystem called?"
+    ],
+    [
+     "A frog's job in the pond is eating insects. What is this job called?",
+     "In the pond, the frog's role is catching and eating insects. What do we call that role?",
+     "The frog keeps insects in check at the pond. What is a living thing's job in its ecosystem called?"
+    ],
+    [
+     "An owl's habitat is the forest. Its job of hunting mice at night is its what?",
+     "The forest is the owl's habitat. What do we call the owl's role of hunting mice at night?",
+     "The owl lives in the forest, its habitat. Its job is hunting mice. What is that job called?"
+    ]
+   ],
+   "practice": [
+    "What describes how a species lives, uses resources and interacts with its surroundings?",
+    "Birds in the same tree feed in different parts of it. They occupy different what?"
+   ],
+   "sealed": [
+    [
+     "Name what describes how a species lives, uses resources and interacts with its surroundings.",
+     "Name what the conditions a species can tolerate help define."
+    ],
+    [
+     "Birds feed in different parts of the same tree. Name what each bird then occupies.",
+     "A species lives a certain way, uses resources and interacts with its surroundings. What describes all that?"
+    ],
+    [
+     "Conditions that a species can tolerate help to define what about it?",
+     "Feeding in different parts of one tree lets birds occupy different what?"
+    ],
+    [
+     "The way a species lives and interacts with its surroundings is called its what?",
+     "What do the conditions a species is able to tolerate help define?"
+    ],
+    [
+     "Birds share a tree. Each feeds in a different part. What does each bird occupy?",
+     "What is the word for how a species lives and uses its resources?"
+    ],
+    [
+     "Which term is defined partly by the conditions a species can tolerate?",
+     "For birds in the same tree, feeding in different parts gives each a different what?"
+    ],
+    [
+     "Which term covers how a species uses resources and interacts with its surroundings?",
+     "The conditions a species can put up with help set its what?"
+    ],
+    [
+     "Different parts of the same tree are where the birds feed. So the birds occupy different what?",
+     "How a species lives and what resources it uses make up its what?"
+    ],
+    [
+     "A species has conditions it can tolerate, and they help define its what?",
+     "When birds in one tree feed in different parts, what do we say they occupy?"
+    ]
+   ]
+  },
+  {
+   "id": "mutualism",
+   "term": "mutualism",
+   "forms": [
+    "mutualism",
+    "mutualistic"
+   ],
+   "rivals": [
+    "commensalism",
+    "parasitism",
+    "competition",
+    "predation"
+   ],
+   "meaning": "Two species interact and both benefit. What is this interaction called?",
+   "statements": [
+    "Two species interact and both benefit. What is this interaction called?",
+    "Each partner supplies a nutrient the other needs. What kind of interaction can this be?",
+    "A bee getting nectar while it pollinates a flower is an example of what?"
+   ],
+   "teach": [
+    [
+     "Two species interact and both benefit. What is this interaction called?",
+     "Which kind of interaction between species benefits both of them?",
+     "Both species benefit from the interaction. What kind of interaction is it?"
+    ],
+    [
+     "Each partner supplies a nutrient the other needs. What kind of interaction can this be?",
+     "In some cases of what interaction does each partner supply a nutrient the other needs?",
+     "Two partners each give the other a nutrient it needs. Which interaction is that a case of?"
+    ],
+    [
+     "A bee getting nectar while it pollinates a flower is an example of what?",
+     "What kind of interaction is a bee getting nectar while pollinating a flower?",
+     "The bee gets nectar and the flower gets pollinated. Which interaction is this an example of?"
+    ]
+   ],
+   "lessons": [
+    [
+     "A bee drinks nectar from a flower and helps the flower make seeds. Both win. What is this called?",
+     "The flower feeds the bee, and the bee helps the flower make seeds. What do we call it when both are helped?",
+     "A bee and a flower help each other in the garden. What is this kind of relationship called?"
+    ],
+    [
+     "A bird eats berries from a bush and drops the seeds far away so new bushes grow. Both are helped. What is this called?",
+     "The bush feeds the bird, and the bird spreads the bush's seeds. What do we call it when both win?",
+     "A bird and a berry bush help each other. What is this relationship called?"
+    ],
+    [
+     "In a fish tank, a clownfish hides in a sea anemone and keeps it clean. Both are helped. What is this called?",
+     "The anemone keeps the clownfish safe, and the clownfish cleans the anemone. What do we call it when both win?",
+     "A clownfish and a sea anemone help each other. What is this relationship called?"
+    ],
+    [
+     "A tick biting a dog is parasitism. A bee gets nectar and helps the flower make seeds, so both win. What is that called?",
+     "In parasitism, one is harmed. When a bee and a flower both gain, what do we call it?",
+     "A tick hurts a dog, which is parasitism. A bee and a flower both help each other. What is that?"
+    ]
+   ],
+   "practice": [
+    "What do we call an interaction between species that benefits both?",
+    "A bee gets nectar while pollinating a flower. What is this an example of?"
+   ],
+   "sealed": [
+    [
+     "Name the interaction between species that benefits both.",
+     "Name the interaction in which each partner may supply a nutrient the other needs."
+    ],
+    [
+     "Name the interaction shown by a bee getting nectar while pollinating a flower.",
+     "When an interaction helps both species, what is it called?"
+    ],
+    [
+     "Each partner supplying a needed nutrient to the other is a case of what?",
+     "A flower is pollinated by a bee that gets nectar. What interaction does this show?"
+    ],
+    [
+     "Which word means an interaction between species where both benefit?",
+     "One partner supplies a nutrient the other needs, and gets one back. What is this interaction called?"
+    ],
+    [
+     "What is a bee taking nectar and pollinating a flower an example of?",
+     "Two species each benefit from the other. What is that kind of interaction?"
+    ],
+    [
+     "What kind of interaction has partners that each supply a nutrient the other needs?",
+     "Which interaction is at work when a bee gets nectar and pollinates the flower?"
+    ],
+    [
+     "What is the term for species interacting in a way that benefits both?",
+     "The partners trade nutrients that each one needs. Which kind of interaction is this?"
+    ],
+    [
+     "Nectar for the bee, pollination for the flower. What is this kind of interaction called?",
+     "Both sides gain when two species interact this way. Name the interaction."
+    ],
+    [
+     "When each partner gives a nutrient the other needs, what interaction is happening?",
+     "When a bee gets nectar while pollinating a flower, what interaction do we see?"
+    ]
+   ]
+  },
+  {
+   "id": "commensalism",
+   "term": "commensalism",
+   "forms": [
+    "commensalism",
+    "commensal"
+   ],
+   "rivals": [
+    "mutualism",
+    "parasitism",
+    "competition",
+    "predation"
+   ],
+   "meaning": "One species benefits and the other is unaffected. What is this relationship called?",
+   "statements": [
+    "One species benefits and the other is unaffected. What is this relationship called?",
+    "In which relationship may one species gain a place to live on another that is unaffected?",
+    "A small animal rides on a larger animal, and the larger one is unaffected. What is this an example of?"
+   ],
+   "teach": [
+    [
+     "One species benefits and the other is unaffected. What is this relationship called?",
+     "Which kind of relationship helps one species and leaves the other unaffected?",
+     "In what relationship does one species benefit while the other is unaffected?"
+    ],
+    [
+     "In which relationship may one species gain a place to live on another that is unaffected?",
+     "One species gains a place to live on another, and the other is unaffected. What is this called?",
+     "A species may gain a place to live on another species without affecting it. Which relationship is this?"
+    ],
+    [
+     "A small animal rides on a larger animal, and the larger one is unaffected. What is this an example of?",
+     "If the larger animal is unaffected, a ride on it can be an example of what relationship?",
+     "What relationship can a ride on a larger animal show when the larger animal is unaffected?"
+    ]
+   ],
+   "lessons": [
+    [
+     "Barnacles ride on a whale and get food. The whale is not helped or hurt. What is this called?",
+     "Barnacles get a free ride on a whale, and the whale does not care. What do we call it when one wins and the other is not affected?",
+     "Barnacles are helped by living on a whale, and the whale is neither helped nor harmed. What is this relationship called?"
+    ],
+    [
+     "A bird builds a nest in a tree in the park. The bird gets a home, and the tree is not helped or hurt. What is this called?",
+     "The tree gives a bird a safe place for its nest, and the tree is not affected. What do we call that?",
+     "A bird is helped by nesting in a tree, and the tree is neither helped nor harmed. What is this relationship?"
+    ],
+    [
+     "A spider builds a web on a big bush in the backyard. The spider gets a home, and the bush is not helped or hurt. What is this called?",
+     "The bush holds the spider's web, and the bush is not affected. What do we call it when only one is helped?",
+     "A spider gains a place to live on a bush, and the bush stays the same. What is this relationship called?"
+    ],
+    [
+     "A bee and a flower both win, which is mutualism. A bird nests in a tree, and the tree is not helped or hurt. What is that called?",
+     "In mutualism both are helped. When only the bird is helped and the tree is not affected, what is it called?",
+     "The bee and flower show mutualism. A bird's nest in a tree helps the bird and does not affect the tree. What is that?"
+    ]
+   ],
+   "practice": [
+    "What do we call a relationship in which one species benefits and the other is unaffected?",
+    "A ride on a larger animal that is unaffected can be an example of what?"
+   ],
+   "sealed": [
+    [
+     "Name the relationship in which one species benefits and the other is unaffected.",
+     "Name the relationship in which one species may gain a place to live on an unaffected other."
+    ],
+    [
+     "Name the relationship a ride on an unaffected larger animal can be an example of.",
+     "When one species gains and the other is unaffected, what is the relationship called?"
+    ],
+    [
+     "Gaining a place to live on another species, which stays unaffected, is a case of what?",
+     "Getting a ride on a larger animal, with that animal unaffected, shows what relationship?"
+    ],
+    [
+     "Which word means a relationship where one species benefits and the other is unaffected?",
+     "What relationship lets one species get a living place on another that is unaffected?"
+    ],
+    [
+     "The larger animal gives a ride and is unaffected. Which relationship can this be?",
+     "A relationship benefits one species. The other is unaffected. What kind is it?"
+    ],
+    [
+     "One species lives on another and gains a home there. The other is unaffected. Name the relationship.",
+     "What is a ride on a larger, unaffected animal an example of?"
+    ],
+    [
+     "What is the term for one species benefiting while the other is unaffected?",
+     "A place to live on another species is the gain, and the other is unaffected. What relationship?"
+    ],
+    [
+     "An animal rides on a larger one that is unaffected by it. What kind of relationship is that?",
+     "Only one species benefits, and the other is unaffected. Name the relationship."
+    ],
+    [
+     "Which relationship is it when a species gains a place to live on an unaffected partner?",
+     "When a ride on a larger animal leaves that animal unaffected, what can we call the relationship?"
+    ]
+   ]
+  },
+  {
+   "id": "parasitism",
+   "term": "parasitism",
+   "forms": [
+    "parasitism",
+    "parasitic",
+    "parasite"
+   ],
+   "rivals": [
+    "mutualism",
+    "commensalism",
+    "competition",
+    "predation"
+   ],
+   "meaning": "One organism lives on or in a host and benefits at the host's expense. What is this relationship called?",
+   "statements": [
+    "One organism lives on or in a host and benefits at the host's expense. What is this relationship called?",
+    "Which relationship can reduce a host's growth or its ability to reproduce?",
+    "A tick feeds on a deer. What relationship is this an example of?"
+   ],
+   "teach": [
+    [
+     "One organism lives on or in a host and benefits at the host's expense. What is this relationship called?",
+     "Which relationship lets an organism benefit at the expense of the host it lives on?",
+     "In what relationship does an organism live in a host and gain at the host's expense?"
+    ],
+    [
+     "Which relationship can reduce a host's growth or its ability to reproduce?",
+     "A host's growth or its ability to reproduce can be reduced by what relationship?",
+     "What kind of relationship can make a host grow less or reproduce less?"
+    ],
+    [
+     "A tick feeds on a deer. What relationship is this an example of?",
+     "What kind of relationship is a tick feeding on a deer?",
+     "Which relationship do we see when a tick feeds on a deer?"
+    ]
+   ],
+   "lessons": [
+    [
+     "A tick lives on a dog and drinks its blood. The tick is helped and the dog is harmed. What is this called?",
+     "The tick gets food from the dog, and the dog gets hurt. What do we call it when one wins and the other is harmed?",
+     "A tick feeds on a dog and makes the dog itchy and sick. What is this relationship called?"
+    ],
+    [
+     "A flea lives on a cat and bites it for food. The flea is helped and the cat is harmed. What is this called?",
+     "The flea eats from the cat, and the cat gets itchy and hurt. What do we call that?",
+     "A flea takes blood from a cat. One gains and one is harmed. What is this relationship?"
+    ],
+    [
+     "Head lice live on a kid's head and drink tiny bits of blood. The lice are helped and the kid is harmed. What is this called?",
+     "Lice get food from a kid's head, and the kid gets itchy. What do we call it when one gains and one is harmed?",
+     "Lice feed on a person and make them itchy. What is this relationship called?"
+    ],
+    [
+     "A bird nesting in a tree is commensalism because the tree is not hurt. A tick drinks a dog's blood and harms the dog. What is that called?",
+     "In commensalism, nobody is harmed. When a tick helps itself and hurts a dog, what is it called?",
+     "The bird's nest is commensalism. A tick feeding on a dog harms the dog. What is that relationship?"
+    ]
+   ],
+   "practice": [
+    "What do we call a relationship in which one organism lives on a host and benefits at the host's expense?",
+    "A tick feeding on a deer is an example of what?"
+   ],
+   "sealed": [
+    [
+     "Name the relationship in which an organism lives on or in a host and benefits at its expense.",
+     "Name the relationship that can reduce a host's growth."
+    ],
+    [
+     "Name the relationship shown by a tick feeding on a deer.",
+     "An organism benefits at the expense of the host it lives in. What is the relationship called?"
+    ],
+    [
+     "A host may grow less because of what relationship?",
+     "A deer has a tick feeding on it. What relationship does this show?"
+    ],
+    [
+     "Which word means living on a host and benefiting at the host's expense?",
+     "What relationship can lower a host's ability to reproduce?"
+    ],
+    [
+     "Ticks feed on deer. What do we call that kind of relationship?",
+     "A host pays the cost while the organism living on it benefits. What kind of relationship is it?"
+    ],
+    [
+     "The host's growth can be reduced. So can its ability to reproduce. Which relationship does this?",
+     "The tick on a deer feeds on it. This is an example of which relationship?"
+    ],
+    [
+     "What is the term for one organism benefiting at the expense of a host it lives on?",
+     "Reduced growth in a host can be a result of what relationship?"
+    ],
+    [
+     "What is the term for the relationship between a feeding tick and a deer?",
+     "It lives on or in a host and gains at the host's expense. Name this relationship."
+    ],
+    [
+     "Which relationship can cut a host's ability to reproduce?",
+     "When a tick feeds on a deer, what relationship are the two in?"
+    ]
+   ]
+  },
+  {
+   "id": "competition",
+   "term": "competition",
+   "forms": [
+    "competition",
+    "compete",
+    "competing"
+   ],
+   "rivals": [
+    "mutualism",
+    "commensalism",
+    "parasitism",
+    "predation"
+   ],
+   "meaning": "Organisms use the same limited resource and reduce its availability to one another. What is this called?",
+   "statements": [
+    "Organisms use the same limited resource and reduce its availability to one another. What is this called?",
+    "Which interaction over a limited resource can occur within a species or between different species?",
+    "For light, water and space, plants can face what?"
+   ],
+   "teach": [
+    [
+     "Organisms use the same limited resource and reduce its availability to one another. What is this called?",
+     "Which interaction happens when organisms use the same limited resource?",
+     "When organisms use one limited resource and leave less for each other, what is occurring?"
+    ],
+    [
+     "Which interaction over a limited resource can occur within a species or between different species?",
+     "Within one species or between different species, what can occur over a limited resource?",
+     "Members of one species can do it, and so can different species. What interaction over resources is it?"
+    ],
+    [
+     "For light, water and space, plants can face what?",
+     "What can plants face when they need the same light, water and space?",
+     "Light, water and space are things plants can face what for?"
+    ]
+   ],
+   "lessons": [
+    [
+     "Two squirrels in the park both want the same small pile of acorns. What is this struggle called?",
+     "There are only a few acorns, and two squirrels both try to get them. What do we call it?",
+     "Two squirrels fight over the same acorns because there are not enough. What is that called?"
+    ],
+    [
+     "Weeds and tomato plants in a garden both need the same water and sunlight. What is this struggle called?",
+     "There is only so much water and sun, and weeds and tomatoes both try to get it. What do we call this?",
+     "Weeds and tomato plants struggle for the same limited water and light. What is that called?"
+    ],
+    [
+     "Many birds crowd around one small bird feeder for the same seeds. What is this struggle called?",
+     "There are few seeds, and lots of birds try to get them at the feeder. What do we call it?",
+     "Birds push and fight for the same seeds at one feeder. What is that called?"
+    ],
+    [
+     "In mutualism, two species help each other. A hawk and an owl both hunt the same few mice in a field. What is that struggle called?",
+     "Mutualism means both help each other. When a hawk and an owl struggle for the same few mice, what is it called?",
+     "A bee and flower show mutualism. A hawk and an owl both need the same small number of mice. What is that?"
+    ]
+   ],
+   "practice": [
+    "What occurs when organisms use the same limited resource and reduce its availability to one another?",
+    "Plants can face what for light, water and space?"
+   ],
+   "sealed": [
+    [
+     "Name what occurs when organisms use the same limited resource and reduce its availability to each other.",
+     "Name the interaction over resources that can occur within a species or between different species."
+    ],
+    [
+     "Name what plants can face for light, water and space.",
+     "The same limited resource is used by several organisms, so each gets less. What is this interaction?"
+    ],
+    [
+     "It can occur inside one species. It can occur between different species. What interaction over resources is this?",
+     "Plants need light, water and space. What can they face from each other for these?"
+    ],
+    [
+     "Which word means organisms using the same limited resource and reducing it for one another?",
+     "What interaction over a limited resource happens between different species and also within one species?"
+    ],
+    [
+     "What interaction can plants be in over light, water and space?",
+     "Organisms share a limited resource and make less of it available to each other. What occurs?"
+    ],
+    [
+     "Two members of one species can be in it, and so can two different species. Which resource interaction?",
+     "Light, water and space are limited. What can plants face for them?"
+    ],
+    [
+     "What is the term for organisms reducing a limited resource for one another by using it?",
+     "Between different species or within one, organisms may use the same limited resource. What is occurring?"
+    ],
+    [
+     "Among plants, what can occur over light, water and space?",
+     "Using the same limited resource, organisms reduce what is left for one another. Name this."
+    ],
+    [
+     "Which interaction over shared resources is found both within a species and between species?",
+     "Plants may have to struggle for light, water and space. What is this struggle called?"
+    ]
+   ]
+  },
+  {
+   "id": "carrying-capacity",
+   "term": "carrying capacity",
+   "forms": [
+    "carrying capacity"
+   ],
+   "rivals": [
+    "niche",
+    "habitat",
+    "limiting factor",
+    "population density"
+   ],
+   "meaning": "The largest population of a species that an environment can support over time is its what?",
+   "statements": [
+    "The largest population of a species that an environment can support over time is its what?",
+    "The amounts of food, water and space can limit an environment's what?",
+    "A long drought can lower a grassland's what for grazing animals?"
+   ],
+   "teach": [
+    [
+     "The largest population of a species that an environment can support over time is its what?",
+     "What do we call the largest population an environment can support over time?",
+     "An environment can support only so large a population of a species over time. What is that largest size called?"
+    ],
+    [
+     "The amounts of food, water and space can limit an environment's what?",
+     "Food, water and space can limit how many of a species an environment supports. What is that number called?",
+     "An environment's what can be limited by food, water and space?"
+    ],
+    [
+     "A long drought can lower a grassland's what for grazing animals?",
+     "For grazing animals, what can a long drought lower in a grassland?",
+     "What measure of a grassland for grazing animals can be lowered by a long drought?"
+    ]
+   ],
+   "lessons": [
+    [
+     "A small pond has enough food for only 20 ducks. What is the largest number of ducks the pond can support called?",
+     "The pond can feed 20 ducks but no more. What do we call this biggest number the pond can hold?",
+     "If more than 20 ducks come, the pond runs out of food. What is the most the pond can support called?"
+    ],
+    [
+     "A school fish tank has room and food for only 10 fish. What is that largest number called?",
+     "The classroom tank can keep 10 fish healthy, but not more. What do we call the most it can support?",
+     "Adding an 11th fish would be too many for the tank. What is the biggest number of fish the tank can support called?"
+    ],
+    [
+     "A park has enough grass and water for only 30 deer. What is the largest number of deer the park can support called?",
+     "The park can feed 30 deer but no more. What do we call that biggest number?",
+     "If too many deer live in the park, there is not enough food. What is the most the park can hold called?"
+    ],
+    [
+     "A population is all the rabbits in a field. The most rabbits the field can feed and support is called what?",
+     "The rabbits in the field are a population. What do we call the biggest number of rabbits the field can support?",
+     "A field has a rabbit population. What is the largest population that field can hold called?"
+    ]
+   ],
+   "practice": [
+    "What is the largest population of a species that an environment can support over time called?",
+    "A long drought can lower what for grazing animals in a grassland?"
+   ],
+   "sealed": [
+    [
+     "Name the largest population of a species that an environment can support over time.",
+     "Name what food, water and space can limit in an environment."
+    ],
+    [
+     "Name what a long drought can lower in a grassland for grazing animals.",
+     "Which term means the largest population an environment can support over time?"
+    ],
+    [
+     "Food can limit it. So can water and space. It is the largest population an environment supports. What is it?",
+     "After a long drought, a grassland may support fewer grazing animals. What has been lowered?"
+    ],
+    [
+     "Over time, an environment can support a largest population of a species. What is this called?",
+     "Which limit on population size is set partly by food, water and space?"
+    ],
+    [
+     "A grassland's what for grazing animals can go down in a long drought?",
+     "What is the term for the biggest population of a species an environment can keep supporting?"
+    ],
+    [
+     "How large a population an environment can support is limited by food, water and space. Name this measure.",
+     "Grazing animals live on a grassland. What can a long drought lower for them?"
+    ],
+    [
+     "The most individuals of a species that an environment can support over time is called what?",
+     "Supplies of food, water and space can limit an environment's what for a species?"
+    ],
+    [
+     "What does a long drought lower when a grassland can support fewer grazing animals?",
+     "An environment supports a species up to a largest population over time. Name that limit."
+    ],
+    [
+     "Food, water and space can each limit what measure of an environment?",
+     "A long drought hits a grassland. What measure for its grazing animals can drop?"
+    ]
+   ]
+  },
+  {
+   "id": "succession",
+   "term": "ecological succession",
+   "forms": [
+    "ecological succession",
+    "succession"
+   ],
+   "rivals": [
+    "evolution",
+    "adaptation",
+    "migration",
+    "competition"
+   ],
+   "meaning": "The mix of species in a community changes gradually over time. What is this change called?",
+   "statements": [
+    "The mix of species in a community changes gradually over time. What is this change called?",
+    "The primary kind of what can begin on bare rock where there is no soil?",
+    "After a disturbance that leaves soil in place, the secondary kind of what can follow?"
+   ],
+   "teach": [
+    [
+     "The mix of species in a community changes gradually over time. What is this change called?",
+     "Which process is the gradual change in a community's mix of species over time?",
+     "Over time, a community's mix of species gradually changes. Name this process."
+    ],
+    [
+     "The primary kind of what can begin on bare rock where there is no soil?",
+     "On bare rock with no soil, the primary kind of which process can begin?",
+     "Which process has a primary kind that can begin on bare rock without soil?"
+    ],
+    [
+     "After a disturbance that leaves soil in place, the secondary kind of what can follow?",
+     "Which process has a secondary kind that can follow a disturbance that leaves soil in place?",
+     "A disturbance leaves the soil in place. The secondary kind of which process can follow?"
+    ]
+   ],
+   "lessons": [
+    [
+     "Bare rock gets moss, then grass, then bushes, and after many years a forest. What is this slow change called?",
+     "Over many years, moss, then grass, then trees grow where there was only bare rock. What do we call this change?",
+     "Bare rock slowly turns into a forest over a very long time. What is that called?"
+    ],
+    [
+     "After a fire burns a field, weeds grow back, then shrubs, then young trees. What is this slow change called?",
+     "A burned field slowly fills with plants again over many years. What do we call this change?",
+     "After a fire, the field changes step by step from weeds to trees. What is that called?"
+    ],
+    [
+     "A pond slowly fills with mud and plants until it becomes a meadow. What is this slow change called?",
+     "Over many years, a pond turns into a grassy meadow. What do we call this change in the community?",
+     "Plants and mud fill in a pond little by little until it is dry land. What is that called?"
+    ],
+    [
+     "Competition is a struggle for food right now. The slow change of a field from weeds to shrubs to trees over many years is called what?",
+     "Competition happens today. What do we call the slow change of a community over many years?",
+     "Two squirrels fighting is competition. A field turning slowly into a forest over years is called what?"
+    ]
+   ],
+   "practice": [
+    "What do we call the gradual change in the mix of species in a community over time?",
+    "The secondary kind of what can follow a disturbance that leaves soil in place?"
+   ],
+   "sealed": [
+    [
+     "Name the gradual change in the mix of species in a community over time.",
+     "Name the process whose primary kind can begin on bare rock where there is no soil."
+    ],
+    [
+     "Name the process whose secondary kind can follow a disturbance that leaves soil in place.",
+     "A community slowly gets a different mix of species over time. What is this called?"
+    ],
+    [
+     "Bare rock has no soil. The primary kind of what process can begin there?",
+     "Soil stays in place after a disturbance. The secondary kind of what process can follow?"
+    ],
+    [
+     "Which term means a community's mix of species changing gradually over time?",
+     "What process, in its primary kind, can start on bare rock with no soil?"
+    ],
+    [
+     "What process, in its secondary kind, can follow a disturbance that leaves soil behind?",
+     "What is the term for the slow change in which species make up a community?"
+    ],
+    [
+     "Where there is no soil, only bare rock, the primary kind of what can begin?",
+     "When a disturbance leaves soil in place, the secondary kind of what can come next?"
+    ],
+    [
+     "Gradually, over time, the mix of species in a community changes. What process is that?",
+     "The primary kind begins on bare rock where there is no soil. The primary kind of what?"
+    ],
+    [
+     "The secondary kind follows a disturbance that leaves soil in place. The secondary kind of what?",
+     "The species mix of a community shifts bit by bit over time. Name the process."
+    ],
+    [
+     "Starting on bare rock with no soil is the primary kind of which process?",
+     "Following a disturbance that leaves soil in place is the secondary kind of which process?"
+    ]
+   ]
+  }
+ ]
+}

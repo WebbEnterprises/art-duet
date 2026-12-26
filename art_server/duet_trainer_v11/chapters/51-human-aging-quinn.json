@@ -1,0 +1,1633 @@
+{
+ "title": "MMLU 51: Human Aging",
+ "level": "second grade",
+ "concepts": [
+  {
+   "id": "aging",
+   "term": "aging",
+   "forms": [
+    "aging",
+    "ageing",
+    "getting older",
+    "growing older",
+    "growing old"
+   ],
+   "rivals": [
+    "life span",
+    "chronological age",
+    "wrinkles"
+   ],
+   "meaning": "What means becoming older as time goes by?",
+   "statements": [
+    "What means becoming older as time goes by?",
+    "What happens all through life, from start to end?",
+    "People show its signs at different times. What process is it?"
+   ],
+   "teach": [
+    [
+     "What means becoming older as time goes by?",
+     "Which process adds years to us as time passes?",
+     "Name the process of becoming older over time."
+    ],
+    [
+     "What happens all through life, from start to end?",
+     "Which process goes on during our whole life?",
+     "Name the process that never stops during life."
+    ],
+    [
+     "People show its signs at different times. What process is it?",
+     "Which process shows up sooner in some people than in others?",
+     "Name the process whose signs appear at different times for different people."
+    ]
+   ],
+   "lessons": [
+    [
+     "Grandpa's hair turned gray and his skin got thinner over many years. What is this slow change of the body over time called?",
+     "Over the years, Grandpa's hair went gray and his skin changed. What do we call these slow changes as the years go by?",
+     "What is the slow change of a body as the years pass called?"
+    ],
+    [
+     "A puppy becomes a gray-faced old dog after many years. What is this slow change with time called?",
+     "The family dog was a puppy once, and now its face is gray and it walks slower. What is this change over the years called?",
+     "What is it called when a living thing slowly changes as it lives more and more years?"
+    ],
+    [
+     "Mom notices she needs reading glasses now, but she did not at age 30. Body changes like this that come with the years are part of what?",
+     "Needing reading glasses after many years of life is one sign of what process?",
+     "What process brings changes like gray hair and needing reading glasses as the years add up?"
+    ],
+    [
+     "A centenarian is a person who has lived 100 years. The slow body change that happens to everyone as years pass is called what?",
+     "Retirement is when a person stops working. The slow change of the body as the years go by is called what?",
+     "Wrinkles are one sign. The whole slow process of changing as years pass is called what?"
+    ]
+   ],
+   "practice": [
+    "What do we call becoming older as time passes?",
+    "Grandpa's hair turned gray over many years. What process caused this?"
+   ],
+   "sealed": [
+    [
+     "Gray hair and slower steps can be signs of what?",
+     "What process goes on from the day you are born?"
+    ],
+    [
+     "Which process makes some people look older sooner than others?",
+     "Every day, everyone becomes a little older. What is this process?"
+    ],
+    [
+     "What process never pauses during life?",
+     "One friend gets gray hair at 30 and another at 60. What process shows at different times?"
+    ],
+    [
+     "Which word names becoming older as years pass?",
+     "What process is happening to babies and grandparents alike?"
+    ],
+    [
+     "Signs of this come at different times for different people. What is it?",
+     "What do we call the process of adding years over time?"
+    ],
+    [
+     "Which process happens all through a person's life?",
+     "Some people get skin lines early and some late. Which process is this?"
+    ],
+    [
+     "What is the name for becoming old over time?",
+     "Which process goes on from birth to the end of life?"
+    ],
+    [
+     "Different people show its signs at different ages. What is it?",
+     "What process slowly changes our bodies as years go by?"
+    ],
+    [
+     "Which process is happening to you right now as you read?",
+     "Signs like gray hair appear at different times in this process. Name it."
+    ]
+   ]
+  },
+  {
+   "id": "chronological_age",
+   "term": "chronological age",
+   "forms": [
+    "chronological age",
+    "age in years",
+    "calendar age",
+    "age"
+   ],
+   "rivals": [
+    "life span",
+    "life expectancy",
+    "aging"
+   ],
+   "meaning": "What counts the time since a person was born?",
+   "statements": [
+    "What counts the time since a person was born?",
+    "Each birthday adds one full year to what?",
+    "A birth date helps us find which number?"
+   ],
+   "teach": [
+    [
+     "What counts the time since a person was born?",
+     "Which number counts the years since your birth?",
+     "Name the count of time since birth."
+    ],
+    [
+     "Each birthday adds one full year to what?",
+     "Which number goes up by one on every birthday?",
+     "Name the number that grows a full year at each birthday."
+    ],
+    [
+     "A birth date helps us find which number?",
+     "Which number can you work out from someone's birth date?",
+     "Name the number we find using a person's birth date."
+    ]
+   ],
+   "lessons": [
+    [
+     "Mia just had her eighth birthday. The number of years she has been alive is called her what?",
+     "Mia has had eight birthdays. What do we call the count of years since she was born?",
+     "What is the number of years since a person was born called?"
+    ],
+    [
+     "A form at the doctor asks, How many years old are you? A boy writes 9. What is that number called?",
+     "The nurse asks how many years old a girl is, and she says 7. What is that number of years called?",
+     "On a form, the number of years you have been alive is called your what?"
+    ],
+    [
+     "Two cousins were born on the same day in the same year. They have the same count of years since birth. What is that count called?",
+     "Born the same day and year, two cousins have the same number of years lived. What is that number called?",
+     "What do we call how old someone is, counted in years from the day they were born?"
+    ],
+    [
+     "Life span is the longest a kind of living thing can live. The number of years you have lived so far is called your what?",
+     "Life expectancy is how many years people live on average. How many years you yourself have lived so far is called your what?",
+     "Not the most years you could live, but the years you have lived already. What is that called?"
+    ]
+   ],
+   "practice": [
+    "What do we call the count of years since you were born?",
+    "Mia was born eight years ago. Eight is her what?"
+   ],
+   "sealed": [
+    [
+     "You turn nine on your birthday. What number just went up?",
+     "Which number tells how many years since you were born?"
+    ],
+    [
+     "If you know a birth date, what number can you figure out?",
+     "What counts years from birth, one birthday at a time?"
+    ],
+    [
+     "A form asks how many years old you are. What is it asking for?",
+     "Which number goes up every birthday?"
+    ],
+    [
+     "Born in 2018, a child in 2026 is eight. What is eight?",
+     "What number is the time since birth?"
+    ],
+    [
+     "Which count uses the calendar and the day you were born?",
+     "Candles on a cake often show what number?"
+    ],
+    [
+     "What number tells how old you are in years?",
+     "A birth certificate can prove what number?"
+    ],
+    [
+     "Which number marks full years lived since birth?",
+     "What goes up by one each time you have a birthday?"
+    ],
+    [
+     "How many years you have been alive is called what?",
+     "Which number do we get by counting from the birth date?"
+    ],
+    [
+     "Seventy years since Grandma's birth is her what?",
+     "What do you tell people when they ask how old you are?"
+    ]
+   ]
+  },
+  {
+   "id": "life_span",
+   "term": "life span",
+   "forms": [
+    "life span",
+    "lifespan",
+    "length of life"
+   ],
+   "rivals": [
+    "life expectancy",
+    "chronological age",
+    "aging"
+   ],
+   "meaning": "What is the length of one life?",
+   "statements": [
+    "What is the length of one life?",
+    "What covers the time from birth until death?",
+    "Different people live different lengths of time. What differs?"
+   ],
+   "teach": [
+    [
+     "What is the length of one life?",
+     "Which word names how long one life lasts?",
+     "Name how long a single life lasts."
+    ],
+    [
+     "What covers the time from birth until death?",
+     "Which span runs from being born to dying?",
+     "Name the time from birth to death."
+    ],
+    [
+     "Different people live different lengths of time. What differs?",
+     "Which length is not the same for every person?",
+     "Name the length of time a person lives, which differs from person to person."
+    ]
+   ],
+   "lessons": [
+    [
+     "Mice usually live only about two years at most. The longest time a kind of animal can live is called its what?",
+     "A mouse can live about two years, and a tortoise can live over 100. What do we call the most years a kind of animal can live?",
+     "What is the longest time a type of living thing can live called?"
+    ],
+    [
+     "The oldest person on record lived to about 122. That top number of years a human can live is called the human what?",
+     "About 122 years is the most any person is known to have lived. What is this longest possible life called?",
+     "What is the greatest number of years a human can live called?"
+    ],
+    [
+     "A pet goldfish can live many years if cared for. The full time from its birth to its death is called its what?",
+     "The whole time a goldfish lives, from hatching to the end, is called its what?",
+     "What do we call the whole time from birth to death of a living thing?"
+    ],
+    [
+     "Life expectancy is the average number of years people live. The most years a human can possibly live is called the human what?",
+     "Not the average years, but the longest a person can live. What is that called?",
+     "Average years lived is one idea. The upper limit of years a kind of living thing can live is called what?"
+    ]
+   ],
+   "practice": [
+    "What do we call the length of one life?",
+    "A dog lived from birth to death for 14 years. What was 14 years?"
+   ],
+   "sealed": [
+    [
+     "How long a person lives from birth to death is called what?",
+     "Which word means the full length of one life?"
+    ],
+    [
+     "One man lived 70 years and his sister lived 90. What was different?",
+     "A turtle can live over 100 years. That long time is its what?"
+    ],
+    [
+     "What runs from the day of birth to the day of death?",
+     "Which length of time differs from person to person?"
+    ],
+    [
+     "Name the whole time a person is alive.",
+     "What do we call the years between birth and death?"
+    ],
+    [
+     "A mouse lives about two years. That is its what?",
+     "Which measure tells how long one life lasted?"
+    ],
+    [
+     "From first breath to last, what is that time called?",
+     "Some people live long, some live short. What is different?"
+    ],
+    [
+     "What is the length of time one living thing is alive?",
+     "Which span covers a whole life?"
+    ],
+    [
+     "How long did a person live, start to finish? Name it.",
+     "What word names the time a life covers?"
+    ],
+    [
+     "Each person's full time alive is called what?",
+     "What is measured from birth until death?"
+    ]
+   ]
+  },
+  {
+   "id": "life_expectancy",
+   "term": "life expectancy",
+   "forms": [
+    "life expectancy",
+    "average life span",
+    "average lifespan"
+   ],
+   "rivals": [
+    "life span",
+    "chronological age",
+    "centenarian"
+   ],
+   "meaning": "What is the average number of years people are expected to live?",
+   "statements": [
+    "What is the average number of years people are expected to live?",
+    "It is a guess made for a group. What is it?",
+    "It cannot tell when one person will die. What is it?"
+   ],
+   "teach": [
+    [
+     "What is the average number of years people are expected to live?",
+     "Which average tells how many years people can expect to live?",
+     "Name the average number of years people are expected to live."
+    ],
+    [
+     "It is a guess made for a group. What is it?",
+     "Which estimate is made for a whole group of people?",
+     "Name the group estimate of years people will live."
+    ],
+    [
+     "It cannot tell when one person will die. What is it?",
+     "Which group number cannot say when a single person will die?",
+     "Name the average that cannot predict one person's death."
+    ]
+   ],
+   "lessons": [
+    [
+     "In many countries, people live about 75 to 80 years on average. What is this average number of years called?",
+     "A report says people in a country live about 78 years on average. What is that number called?",
+     "What is the average number of years people in a place are expected to live called?"
+    ],
+    [
+     "Because of clean water and vaccines, people now live longer on average than 100 years ago. What number went up?",
+     "Clean water and good doctors raised the average years people live. What is that average called?",
+     "What do we call the number of years people can expect to live, on average?"
+    ],
+    [
+     "A newspaper says babies born this year are expected to live about 79 years on average. What is that number called?",
+     "The expected average years of life for babies born this year is called what?",
+     "What is the expected average length of a life for people in a group called?"
+    ],
+    [
+     "Life span is the most years a human can live, about 122. The typical average number of years people live is called what?",
+     "Not the longest possible life, but the average years people live. What is that called?",
+     "Chronological age is how old you are now. The average years people in a country live is called what?"
+    ]
+   ],
+   "practice": [
+    "What do we call the average years people are expected to live?",
+    "In one country, people live about 80 years on average. What is that number?"
+   ],
+   "sealed": [
+    [
+     "What number tells how long people in a group live on average?",
+     "Which estimate is for a whole country, not one person?"
+    ],
+    [
+     "Which average cannot say when your own life will end?",
+     "Better doctors raise this average. What is it?"
+    ],
+    [
+     "What group estimate counts years people can expect to live?",
+     "Which number is an average for many people, not a guess for one?"
+    ],
+    [
+     "In one town, people live about 75 years on average. What is 75?",
+     "What estimate tells the expected years of life for a group?"
+    ],
+    [
+     "Which number about living is an average, not a promise?",
+     "Clean water helps raise what group average?"
+    ],
+    [
+     "What average helps compare health in two countries?",
+     "Which estimate says nothing sure about one person?"
+    ],
+    [
+     "How many years a group can expect to live is called what?",
+     "What number is figured by averaging how long many people live?"
+    ],
+    [
+     "Which group number goes up when fewer babies get sick?",
+     "An average of 82 years for a country is its what?"
+    ],
+    [
+     "What estimate cannot tell when one grandpa will die?",
+     "Which number is an expected average of years lived?"
+    ]
+   ]
+  },
+  {
+   "id": "childhood",
+   "term": "childhood",
+   "forms": [
+    "childhood",
+    "being a child"
+   ],
+   "rivals": [
+    "adolescence",
+    "adulthood",
+    "middle age"
+   ],
+   "meaning": "What is the early part of human life?",
+   "statements": [
+    "What is the early part of human life?",
+    "Much of this stage comes before the teen years. What is it?",
+    "Children often learn to read in this stage. What is it?"
+   ],
+   "teach": [
+    [
+     "What is the early part of human life?",
+     "Which stage comes early in a person's life?",
+     "Name the early stage of human life."
+    ],
+    [
+     "Much of this stage comes before the teen years. What is it?",
+     "Which stage mostly happens before you become a teen?",
+     "Name the stage that comes mostly before the teen years."
+    ],
+    [
+     "Children often learn to read in this stage. What is it?",
+     "During which stage do kids usually learn to read?",
+     "Name the stage when most kids learn to read."
+    ]
+   ],
+   "lessons": [
+    [
+     "Sam is seven. Sam plays, learns to read and loses baby teeth. What time of life is Sam in?",
+     "A seven-year-old loses baby teeth and learns to read in second grade. What stage of life is this?",
+     "What is the time of life between being a baby and the teen years called?"
+    ],
+    [
+     "Kids in third grade learn, play tag and grow taller. What part of life are they in?",
+     "Third graders are in the years after babyhood and before the teen years. What is that time called?",
+     "What do we call the years when a person is a kid?"
+    ],
+    [
+     "Grandma tells stories about when she was a little girl climbing trees. What time of her life is she talking about?",
+     "When Grandma was a little girl, many years ago, she was in what time of life?",
+     "What is the time of life when someone is a young kid, before the teen years, called?"
+    ],
+    [
+     "Adolescence is the teen years. The years before that, when you are a young kid, are called what?",
+     "Adulthood comes after the teen years. The kid years at the start of life are called what?",
+     "Not the teen years and not grown-up years, but the young kid years. What are they called?"
+    ]
+   ],
+   "practice": [
+    "What do we call the early part of a person's life?",
+    "A seven-year-old is learning to read and losing baby teeth. What stage is this?"
+   ],
+   "sealed": [
+    [
+     "Which stage comes before the teen years?",
+     "What life stage is a first grader in?"
+    ],
+    [
+     "Learning to read usually happens in which stage?",
+     "What stage comes right after being a baby and before being a teen?"
+    ],
+    [
+     "Which part of life is the early part?",
+     "Most kids learn their ABCs in which stage?"
+    ],
+    [
+     "What stage are you in at age six?",
+     "Which stage of life comes first, before the teens?"
+    ],
+    [
+     "Playing at recess and learning to read are part of which stage?",
+     "What do we call the early years of human life?"
+    ],
+    [
+     "Which stage happens mostly before age thirteen?",
+     "A second grader reading picture books is in what stage?"
+    ],
+    [
+     "What is the stage of being young, before the teens?",
+     "Which life stage comes at the start of life?"
+    ],
+    [
+     "Kids usually start school in which stage?",
+     "What stage includes ages five to ten?"
+    ],
+    [
+     "Which stage comes before adolescence?",
+     "What stage of life is a time to grow and learn to read?"
+    ]
+   ]
+  },
+  {
+   "id": "adolescence",
+   "term": "adolescence",
+   "forms": [
+    "adolescence",
+    "adolescent",
+    "teen years",
+    "teenage years",
+    "teenager"
+   ],
+   "rivals": [
+    "childhood",
+    "adulthood",
+    "independence"
+   ],
+   "meaning": "What stage comes between childhood and adulthood?",
+   "statements": [
+    "What stage comes between childhood and adulthood?",
+    "This stage includes the early teens. What is it?",
+    "Young people often gain more freedom to act alone in this stage. What is it?"
+   ],
+   "teach": [
+    [
+     "What stage comes between childhood and adulthood?",
+     "Which stage sits between being a child and being a grown-up?",
+     "Name the stage between childhood and adulthood."
+    ],
+    [
+     "This stage includes the early teens. What is it?",
+     "Which stage covers ages thirteen and fourteen?",
+     "Name the stage that includes being thirteen."
+    ],
+    [
+     "Young people often gain more freedom to act alone in this stage. What is it?",
+     "During which stage do young people often get more freedom?",
+     "Name the stage when young people often gain more independence."
+    ]
+   ],
+   "lessons": [
+    [
+     "Jordan is 14. Jordan is growing fast, going through puberty and heading to high school. What stage of life is this?",
+     "A 14-year-old is changing from a kid into a grown-up. What is this time of life called?",
+     "What is the stage of life between childhood and adulthood called?"
+    ],
+    [
+     "Big brother is 16. He is learning to drive and his voice got deeper. What stage of life is he in?",
+     "A 16-year-old learning to drive is in which stage, between kid and grown-up?",
+     "What do we call the years from about 13 to 19?"
+    ],
+    [
+     "Puberty starts, kids grow taller fast, and they start middle school. This begins what stage of life?",
+     "The time when puberty happens and a kid slowly becomes a grown-up is called what?",
+     "What is the stage of life when a young person goes through puberty called?"
+    ],
+    [
+     "Childhood is the young kid years. The stage after that, from about 13 to 19, is called what?",
+     "Adulthood is being grown up. The stage just before it, the years from 13 to 19, is called what?",
+     "Not the kid years and not the grown-up years, but the years in between. What is that stage called?"
+    ]
+   ],
+   "practice": [
+    "What do we call the stage between childhood and adulthood?",
+    "A fourteen-year-old gets to ride the bus alone for the first time. What stage is she in?"
+   ],
+   "sealed": [
+    [
+     "A thirteen-year-old is in what stage?",
+     "Which stage comes after childhood and before adulthood?"
+    ],
+    [
+     "What stage is when kids start doing more on their own?",
+     "Which stage includes the early teens?"
+    ],
+    [
+     "What stage comes right after childhood?",
+     "A young person starts making more choices alone. What stage is this?"
+    ],
+    [
+     "Which stage is the bridge from child to adult?",
+     "What stage has the body change from a kid's to a grown-up's?"
+    ],
+    [
+     "Which stage begins around age twelve or thirteen?",
+     "Middle school and high school years fall in which stage?"
+    ],
+    [
+     "What stage brings more freedom to young people?",
+     "Which stage is between being a kid and being a grown-up?"
+    ],
+    [
+     "What stage is a fifteen-year-old in?",
+     "Which stage often brings a first babysitting job and more freedom?"
+    ],
+    [
+     "What is the stage of the early teens called?",
+     "Which stage comes before adulthood?"
+    ],
+    [
+     "What stage is a young person in when learning to be more independent?",
+     "Which stage ends when adulthood begins?"
+    ]
+   ]
+  },
+  {
+   "id": "adulthood",
+   "term": "adulthood",
+   "forms": [
+    "adulthood",
+    "being an adult",
+    "adult years"
+   ],
+   "rivals": [
+    "adolescence",
+    "middle age",
+    "childhood"
+   ],
+   "meaning": "What stage follows the teen years?",
+   "statements": [
+    "What stage follows the teen years?",
+    "Which stage covers much of a person's life?",
+    "People can keep learning in this stage. What is it?"
+   ],
+   "teach": [
+    [
+     "What stage follows the teen years?",
+     "Which stage comes after the teen years end?",
+     "Name the stage that comes after the teens."
+    ],
+    [
+     "Which stage covers much of a person's life?",
+     "What stage takes up most of a life?",
+     "Name the long stage that covers much of life."
+    ],
+    [
+     "People can keep learning in this stage. What is it?",
+     "In which grown-up stage can people still learn new things?",
+     "Name the stage of being grown up, when learning can go on."
+    ]
+   ],
+   "lessons": [
+    [
+     "Aunt Rosa is 30. She has a job, pays bills and lives in her own home. What stage of life is she in?",
+     "A 30-year-old who works and lives on their own is in which stage of life?",
+     "What is the stage of life when a person is fully grown up called?"
+    ],
+    [
+     "After the teen years end, a person is fully grown and can vote. What stage of life have they reached?",
+     "At about 18 to 20, a person becomes a grown-up. What stage of life starts then?",
+     "What do we call the grown-up stage of life?"
+    ],
+    [
+     "Mom and Dad are grown-ups who take care of the family and go to work. What stage of life are they in?",
+     "Parents who are fully grown and responsible for a home are in what stage of life?",
+     "What is the time of life after the teen years called?"
+    ],
+    [
+     "Adolescence is the teen years. The grown-up years that come after are called what?",
+     "Childhood is the kid years. The years when you are a grown-up are called what?",
+     "Not the teen years, but the long grown-up stage of life that follows. What is it called?"
+    ]
+   ],
+   "practice": [
+    "What do we call the stage after the teen years?",
+    "Mom is 35, works, and takes a cooking class. What stage is she in?"
+   ],
+   "sealed": [
+    [
+     "Which stage starts after the teens?",
+     "A 40-year-old is in what stage?"
+    ],
+    [
+     "What stage covers most of a person's years?",
+     "Going back to school at 50 happens in which stage?"
+    ],
+    [
+     "Which stage comes after adolescence?",
+     "What stage is the time of being grown up?"
+    ],
+    [
+     "Most people get jobs and raise families in which stage?",
+     "Which stage lasts longer than childhood and the teens put together?"
+    ],
+    [
+     "What stage is a 25-year-old in?",
+     "Which stage follows the teens?"
+    ],
+    [
+     "Learning to play guitar at 30 happens in which stage?",
+     "What is the grown-up stage of life called?"
+    ],
+    [
+     "Which stage covers the years after twenty?",
+     "Parents and teachers are usually in which stage?"
+    ],
+    [
+     "What stage can include learning a new language at 45?",
+     "Which stage is the longest part of many lives?"
+    ],
+    [
+     "What life stage begins when the teens are over?",
+     "Which stage includes young, middle, and older grown-ups?"
+    ]
+   ]
+  },
+  {
+   "id": "middle_age",
+   "term": "middle age",
+   "forms": [
+    "middle age",
+    "middle aged",
+    "middle-aged",
+    "midlife",
+    "middle years"
+   ],
+   "rivals": [
+    "adulthood",
+    "retirement",
+    "centenarian"
+   ],
+   "meaning": "What stage falls between young and older adulthood?",
+   "statements": [
+    "What stage falls between young and older adulthood?",
+    "Many people in their fifties are in which stage?",
+    "The exact start of this stage varies. What stage is it?"
+   ],
+   "teach": [
+    [
+     "What stage falls between young and older adulthood?",
+     "Which part of adulthood comes between young and older?",
+     "Name the stage between young and older adulthood."
+    ],
+    [
+     "Many people in their fifties are in which stage?",
+     "Which stage are lots of 55-year-olds in?",
+     "Name the stage many people reach in their fifties."
+    ],
+    [
+     "The exact start of this stage varies. What stage is it?",
+     "Which stage begins at different times for different people?",
+     "Name the stage of adulthood with no set starting year."
+    ]
+   ],
+   "lessons": [
+    [
+     "Uncle Joe is 50. He is not young and not elderly. What time of life is he in?",
+     "A 50-year-old is somewhere between young grown-up and old. What is that time of life called?",
+     "What is the time of life from about 40 to 65 called?"
+    ],
+    [
+     "Dad turned 45. He has a few gray hairs and needs reading glasses. What time of life is this?",
+     "At 45, Dad is halfway through grown-up life. What do we call this stretch of life?",
+     "What is the stretch of grown-up life between young adulthood and old age called?"
+    ],
+    [
+     "People who are about 40 to 65 years old are in what stage of life?",
+     "Someone who is 55 is in which time of grown-up life, between young and old?",
+     "What do we call the years in the middle of grown-up life?"
+    ],
+    [
+     "Adolescence is the teen years. The part of grown-up life from about 40 to 65 is called what?",
+     "Retirement often starts around 65. The grown-up years before that, from about 40, are called what?",
+     "Not young adulthood and not old age, but the years in between. What is that called?"
+    ]
+   ],
+   "practice": [
+    "What do we call the stage between young and older adulthood?",
+    "Uncle Joe is 52. What stage of adulthood is he in?"
+   ],
+   "sealed": [
+    [
+     "A 50-year-old is often in which stage?",
+     "Which stage comes after young adulthood?"
+    ],
+    [
+     "No one agrees on the exact year this stage starts. What is it?",
+     "What stage comes before older adulthood?"
+    ],
+    [
+     "Which stage are many people in at 55?",
+     "What is the stage in the middle of adulthood?"
+    ],
+    [
+     "Which stage sits between young grown-ups and old grown-ups?",
+     "What stage might start at 40 for one person and 45 for another?"
+    ],
+    [
+     "Lots of people around 53 are in what stage?",
+     "Which stage of adulthood has a start that varies?"
+    ],
+    [
+     "Parents of grown kids are often in which stage?",
+     "What stage is in between young and older adulthood?"
+    ],
+    [
+     "Which stage of life is the halfway part of being a grown-up?",
+     "A 58-year-old grandma who still works is in what stage?"
+    ],
+    [
+     "What stage has no exact starting point in years?",
+     "Which stage comes before the older years?"
+    ],
+    [
+     "Turning 50 often puts people in which stage?",
+     "Which stage covers many people from 50 to 59?"
+    ]
+   ]
+  },
+  {
+   "id": "centenarian",
+   "term": "centenarian",
+   "forms": [
+    "centenarian",
+    "centenarians"
+   ],
+   "rivals": [
+    "retirement",
+    "middle age",
+    "life expectancy"
+   ],
+   "meaning": "What do we call a person who has lived at least a hundred years?",
+   "statements": [
+    "What do we call a person who has lived at least a hundred years?",
+    "Someone turns one hundred. What do they become?",
+    "Some of these people live past their hundredth birthday. What are they?"
+   ],
+   "teach": [
+    [
+     "What do we call a person who has lived at least a hundred years?",
+     "Which word names someone at least 100 years old?",
+     "Name a person who has lived for 100 years or more."
+    ],
+    [
+     "Someone turns one hundred. What do they become?",
+     "What does a person become on their 100th birthday?",
+     "Name what a person becomes when they turn 100."
+    ],
+    [
+     "Some of these people live past their hundredth birthday. What are they?",
+     "Which people may go on living after turning 100?",
+     "Name the kind of person who can live past 100."
+    ]
+   ],
+   "lessons": [
+    [
+     "Great-grandma just turned 100. The whole family came to the party. What is a person who is 100 or older called?",
+     "Great-grandma has lived 100 years. What is the special word for a person that old?",
+     "What is a person who has lived 100 years or more called?"
+    ],
+    [
+     "The news shows a man celebrating his 102nd birthday. What is a person 100 or older called?",
+     "A man is 102 years old. What do we call someone who has reached 100 years?",
+     "What word means a person who is at least 100 years old?"
+    ],
+    [
+     "In Japan, many people live to 100 years or more. What are these very old people called?",
+     "People who reach 100 years of life are called what?",
+     "What do we call someone who has lived a full century?"
+    ],
+    [
+     "Middle age is about 40 to 65. A person who has lived 100 years or more is called what?",
+     "A retiree has stopped working. A person who has reached 100 years old is called what?",
+     "Not just an older person, but one who has reached 100 years. What are they called?"
+    ]
+   ],
+   "practice": [
+    "What do we call someone who has lived at least 100 years?",
+    "Great-grandma just had her 100th birthday party. What is she now?"
+   ],
+   "sealed": [
+    [
+     "A man who is 101 years old is called what?",
+     "What word names a person who has reached 100?"
+    ],
+    [
+     "Turning one hundred makes you a what?",
+     "Which word is for someone who has lived a full century?"
+    ],
+    [
+     "A woman is 104. What is she?",
+     "What do you become on your hundredth birthday?"
+    ],
+    [
+     "Which word names people who live past 100?",
+     "A person has lived at least a hundred years. What are they called?"
+    ],
+    [
+     "What is a 100-year-old person called?",
+     "Which word fits someone who has had 100 birthdays?"
+    ],
+    [
+     "What do we call a person who has lived for one hundred years?",
+     "Which word names a person who is 100 years old and up?"
+    ],
+    [
+     "Some of these people reach 110. What are they?",
+     "A town throws a party for a lady turning 100. What is she now?"
+    ],
+    [
+     "What word is for someone who lived through a whole century?",
+     "Which word describes a person at least one hundred years old?"
+    ],
+    [
+     "A grandpa just turned one hundred. What is he?",
+     "What do we call the people who live past their hundredth year?"
+    ]
+   ]
+  },
+  {
+   "id": "retirement",
+   "term": "retirement",
+   "forms": [
+    "retirement",
+    "retire",
+    "retired",
+    "retiring",
+    "retires",
+    "retiree"
+   ],
+   "rivals": [
+    "pension",
+    "middle age",
+    "independence"
+   ],
+   "meaning": "What means leaving a regular job after many working years?",
+   "statements": [
+    "What means leaving a regular job after many working years?",
+    "People do this at different ages. What is it?",
+    "Some people start new hobbies after this. What is it?"
+   ],
+   "teach": [
+    [
+     "What means leaving a regular job after many working years?",
+     "Which word names stopping a regular job after working many years?",
+     "Name the time when someone leaves their regular job after a long career."
+    ],
+    [
+     "People do this at different ages. What is it?",
+     "Which step, stopping work for good, comes at different ages for different people?",
+     "Name the end of a working life, which comes at different ages."
+    ],
+    [
+     "Some people start new hobbies after this. What is it?",
+     "After which life change do some people take up painting?",
+     "Name the change after which some people find new hobbies."
+    ]
+   ],
+   "lessons": [
+    [
+     "Grandpa worked as a teacher for 40 years. At 65, he stopped working for good. What is this time called?",
+     "Grandpa stopped going to work for good after many years. What is this stage of life called?",
+     "What is it called when a person stops working at a job for good, often when older?"
+    ],
+    [
+     "Grandma had her last day at the bank after 35 years. Now she gardens and travels. What did she start?",
+     "After her last day at work, Grandma will not go back to a job. What is this new time of life called?",
+     "What do we call the time in life after a person stops working for good?"
+    ],
+    [
+     "Workers often get a party when they leave their job for good after many years. What is this leaving called?",
+     "A party for a worker who is stopping work for good celebrates what?",
+     "What is leaving work for good, usually in later life, called?"
+    ],
+    [
+     "A pension is money paid after you stop working. The stopping of work for good itself is called what?",
+     "Not the money paid each month, but the time of life after you stop working for good. What is it called?",
+     "Adulthood is the grown-up stage. Stopping your job for good in later life is called what?"
+    ]
+   ],
+   "practice": [
+    "What do we call leaving a regular job after many working years?",
+    "Grandpa stopped working at the factory after 40 years. What did he begin?"
+   ],
+   "sealed": [
+    [
+     "After 35 years of teaching, Mrs. Lee stopped working. What did she enter?",
+     "Which life change means you no longer go to a regular job?"
+    ],
+    [
+     "Some people stop working at 60 and some at 70. What is this step?",
+     "After leaving work, Grandma took up gardening. What came first?"
+    ],
+    [
+     "What is the time after a long career ends?",
+     "Which step ends many years of working?"
+    ],
+    [
+     "A worker gets a party on their last day after 30 years. What starts?",
+     "What time of life often brings new hobbies?"
+    ],
+    [
+     "Which change happens when people leave their jobs for good after many years?",
+     "What do we call stopping work at the end of a career?"
+    ],
+    [
+     "Which step can happen at 55 for one person and 70 for another?",
+     "A farmer stops farming after 50 years. What has he begun?"
+    ],
+    [
+     "What stage lets people stop working and start fishing every day?",
+     "Which change follows many working years?"
+    ],
+    [
+     "What life change often leaves more time for hobbies?",
+     "Leaving your job for good when you are older is called what?"
+    ],
+    [
+     "Which change in life has no single right age?",
+     "What do people enter when their working years end?"
+    ]
+   ]
+  },
+  {
+   "id": "pension",
+   "term": "pension",
+   "forms": [
+    "pension",
+    "pensions"
+   ],
+   "rivals": [
+    "retirement",
+    "caregiver",
+    "independence"
+   ],
+   "meaning": "What can give money after a career ends?",
+   "statements": [
+    "What can give money after a career ends?",
+    "Many of these pay a set amount each month. What are they?",
+    "Some come from a former employer. What payments are these?"
+   ],
+   "teach": [
+    [
+     "What can give money after a career ends?",
+     "Which payment gives people money once their working years end?",
+     "Name the money source after a career ends."
+    ],
+    [
+     "Many of these pay a set amount each month. What are they?",
+     "Which payment often comes in the same amount every month after work ends?",
+     "Name the payment that often comes monthly after a career."
+    ],
+    [
+     "Some come from a former employer. What payments are these?",
+     "Which money after work can come from an old boss's company?",
+     "Name the payment a former employer may give after a career."
+    ]
+   ],
+   "lessons": [
+    [
+     "Grandpa stopped working, but money comes to him every month from his old job's plan. What is that money called?",
+     "Each month a check comes to Grandpa from his old company because he worked there for years. What is that money called?",
+     "What is regular money paid to a person after they stop working called?"
+    ],
+    [
+     "A firefighter worked 30 years. Now the city pays her money each month. What is that money called?",
+     "Monthly money paid to a worker after a long career is over is called what?",
+     "What do we call money a person gets regularly in old age because of the work they did?"
+    ],
+    [
+     "While working, Mom puts a little money into a plan so she will get money each month when she is older and done working. What is she saving for?",
+     "Money saved from work now that pays you each month after you stop working is called what?",
+     "What is a plan that pays a person each month after they finish working called?"
+    ],
+    [
+     "Retirement is the time after you stop working. The monthly money a person gets then from a work plan is called what?",
+     "Not the stopping of work, but the money paid each month afterward. What is that called?",
+     "A paycheck comes while you work. The regular money after you stop working is called what?"
+    ]
+   ],
+   "practice": [
+    "What do we call money paid to someone after their career ends?",
+    "A retired firefighter gets a check from the city every month. What is that check?"
+   ],
+   "sealed": [
+    [
+     "Grandpa gets money each month from his old company. What is it?",
+     "Which payment helps people who no longer work?"
+    ],
+    [
+     "What gives a steady monthly amount after a career?",
+     "A former boss's company sends money to a retired worker. What is that?"
+    ],
+    [
+     "Which money source starts when a career ends?",
+     "What payment do many retired people get every month?"
+    ],
+    [
+     "A teacher worked 30 years and now gets money each month. What is it?",
+     "Which payment can come from a past employer?"
+    ],
+    [
+     "What do we call money paid after the working years end?",
+     "Which plan pays a regular amount to people who stopped working?"
+    ],
+    [
+     "A retired soldier gets a check each month. What is it?",
+     "What helps retired people pay bills without a job?"
+    ],
+    [
+     "Which payment is the same amount month after month after work?",
+     "What money can come from the place you used to work?"
+    ],
+    [
+     "Which payment helps a person live after their job ends?",
+     "Money paid to a retired worker on a schedule is called what?"
+    ],
+    [
+     "What can an old employer pay you after you stop working?",
+     "Which monthly money comes after a long career?"
+    ]
+   ]
+  },
+  {
+   "id": "caregiver",
+   "term": "caregiver",
+   "forms": [
+    "caregiver",
+    "caregivers",
+    "care giver",
+    "carer"
+   ],
+   "rivals": [
+    "pension",
+    "independence",
+    "retirement"
+   ],
+   "meaning": "Who helps someone with their daily needs?",
+   "statements": [
+    "Who helps someone with their daily needs?",
+    "A family member can be this helper. What is it?",
+    "Some of these helpers are paid for their work. What are they?"
+   ],
+   "teach": [
+    [
+     "Who helps someone with their daily needs?",
+     "Which helper assists a person with everyday needs?",
+     "Name a person who helps someone with daily needs."
+    ],
+    [
+     "A family member can be this helper. What is it?",
+     "Which helper might be a daughter looking after her mom?",
+     "Name the helper role that a family member can fill."
+    ],
+    [
+     "Some of these helpers are paid for their work. What are they?",
+     "Which helpers can earn pay for helping with daily needs?",
+     "Name the helper who may be paid to help someone daily."
+    ]
+   ],
+   "lessons": [
+    [
+     "Aunt Lily helps Grandma bathe, cook and take her medicine every day. What is Aunt Lily called?",
+     "A person who helps an older family member with daily needs like meals and medicine is called what?",
+     "What is a person who looks after someone who needs help every day called?"
+    ],
+    [
+     "A nurse's helper visits Grandpa at home to help him get dressed and eat. What is this helper called?",
+     "Someone who comes to a home to help an older person with daily tasks is called what?",
+     "What do we call a person whose job or role is looking after someone who is sick, old or disabled?"
+    ],
+    [
+     "Dad takes care of Grandpa, who cannot walk well. He drives him to the doctor and helps him shower. What is Dad's role?",
+     "Dad looks after Grandpa's daily needs. What is someone in this role called?",
+     "What is the name for a person who gives daily help to someone who cannot fully care for themselves?"
+    ],
+    [
+     "A centenarian is someone 100 or older. The person who helps an older person with daily needs is called what?",
+     "Independence is doing things by yourself. A person who helps someone who cannot do things alone is called what?",
+     "Not the person who needs help, but the one who gives it every day. What are they called?"
+    ]
+   ],
+   "practice": [
+    "What do we call a person who helps someone with daily needs?",
+    "Aunt May helps Grandpa eat, dress, and take his pills. What is she?"
+   ],
+   "sealed": [
+    [
+     "A nurse who comes to the home to help each day is a what?",
+     "Who helps a sick person bathe and dress?"
+    ],
+    [
+     "A son takes care of his father's daily needs. What is he?",
+     "Which helper might be paid to look after an older person?"
+    ],
+    [
+     "What do we call a person who helps with meals and medicine every day?",
+     "A grandchild helps Grandma get around and eat. What role is that?"
+    ],
+    [
+     "Who assists someone who cannot do daily tasks alone?",
+     "Which helper can be family or hired?"
+    ],
+    [
+     "A paid worker helps an older man shop and cook. What is the worker?",
+     "What role does a wife have when she helps her husband after surgery each day?"
+    ],
+    [
+     "Who looks after another person's everyday needs?",
+     "Which helper makes sure someone eats, dresses, and is safe?"
+    ],
+    [
+     "What is a paid helper for daily needs called?",
+     "A daughter helps her mother every day. What is the daughter?"
+    ],
+    [
+     "Who gives daily help to someone who needs it?",
+     "Which role can be done by a family member at home?"
+    ],
+    [
+     "Someone is paid to help a person with daily care. What are they?",
+     "What do we call the person who cares for someone every day?"
+    ]
+   ]
+  },
+  {
+   "id": "independence",
+   "term": "independence",
+   "forms": [
+    "independence",
+    "independent",
+    "independently",
+    "self-reliance"
+   ],
+   "rivals": [
+    "mobility",
+    "caregiver",
+    "retirement"
+   ],
+   "meaning": "What means doing things on your own?",
+   "statements": [
+    "What means doing things on your own?",
+    "Choosing how to spend your day can show what?",
+    "Tools help someone do daily tasks without help. What do the tools support?"
+   ],
+   "teach": [
+    [
+     "What means doing things on your own?",
+     "Which word means doing things by yourself?",
+     "Name the ability to do things on your own."
+    ],
+    [
+     "Choosing how to spend your day can show what?",
+     "Which quality is shown when you pick what to do with your day?",
+     "Name the quality shown by deciding how to spend your own day."
+    ],
+    [
+     "Tools help someone do daily tasks without help. What do the tools support?",
+     "A grabber tool lets someone reach things alone. What does it help keep?",
+     "Name what tools support when they let someone do daily tasks alone."
+    ]
+   ],
+   "lessons": [
+    [
+     "Grandma still lives alone, cooks, shops and drives by herself. What is it called when you can do things on your own?",
+     "Grandma does not need help with her daily life. What do we call being able to take care of yourself?",
+     "What is it called when a person can do daily things without help?"
+    ],
+    [
+     "Grandpa wants to keep doing his own shopping and banking. He likes doing things by himself. What does he want to keep?",
+     "Older people often want to keep living on their own terms without help. What is that called?",
+     "What do we call being able to rely on yourself?"
+    ],
+    [
+     "A walker lets Grandma move around her home without needing someone to hold her arm. What does the walker help her keep?",
+     "With a walker, Grandma can still get around without help from others. What does that help her keep?",
+     "What is the freedom of doing things for yourself called?"
+    ],
+    [
+     "A caregiver helps someone with daily tasks. Being able to do those tasks by yourself is called what?",
+     "Mobility is being able to move around. Being able to live and do things on your own is called what?",
+     "Not needing a helper for daily life is called what?"
+    ]
+   ],
+   "practice": [
+    "What do we call doing things on your own?",
+    "Grandma still cooks, shops, and drives by herself. What does she have?"
+   ],
+   "sealed": [
+    [
+     "Tying your own shoes without help shows what?",
+     "Which quality means you don't need others for daily tasks?"
+    ],
+    [
+     "Picking your own plans for Saturday shows what?",
+     "A cane lets an older man walk to the store alone. What does it help him keep?"
+    ],
+    [
+     "What does a person have when they can live on their own?",
+     "Which quality is about doing things by yourself?"
+    ],
+    [
+     "Deciding what to eat and when shows what?",
+     "A jar opener lets Grandma open jars alone. What does it help?"
+    ],
+    [
+     "What is it called when you can take care of yourself?",
+     "Which quality grows as kids learn to do chores alone?"
+    ],
+    [
+     "Choosing your own clothes and schedule shows what?",
+     "What do special tools help older people keep?"
+    ],
+    [
+     "Which quality means making your own choices about your day?",
+     "Getting dressed with no help shows what?"
+    ],
+    [
+     "What quality lets someone run their own life?",
+     "A shower chair helps a woman bathe by herself. What does it protect?"
+    ],
+    [
+     "Which quality is lost when someone needs help with everything?",
+     "Living alone and paying your own bills shows what?"
+    ]
+   ]
+  },
+  {
+   "id": "mobility",
+   "term": "mobility",
+   "forms": [
+    "mobility",
+    "mobile"
+   ],
+   "rivals": [
+    "balance",
+    "independence",
+    "caregiver"
+   ],
+   "meaning": "What is the ability to move around?",
+   "statements": [
+    "What is the ability to move around?",
+    "Walking is one form of what?",
+    "A wheelchair helps someone move from place to place. What does it help with?"
+   ],
+   "teach": [
+    [
+     "What is the ability to move around?",
+     "Which word means being able to move about?",
+     "Name the ability to get around and move."
+    ],
+    [
+     "Walking is one form of what?",
+     "Which ability includes walking?",
+     "Name the ability that walking is one kind of."
+    ],
+    [
+     "A wheelchair helps someone move from place to place. What does it help with?",
+     "Which ability does a wheelchair give back to someone?",
+     "Name the ability a wheelchair supports."
+    ]
+   ],
+   "lessons": [
+    [
+     "Grandpa can walk, climb stairs and get in and out of the car easily. What is this ability to move around called?",
+     "Being able to move your body from place to place easily is called what?",
+     "What is the ability to move around called?"
+    ],
+    [
+     "After her hip surgery, Grandma uses a walker to help her get around. What does the walker help with?",
+     "A walker or a cane helps an older person move around better. What do these tools help?",
+     "What do we call how well a person can move and get around?"
+    ],
+    [
+     "Exercise like walking every day helps older people keep moving easily. What does exercise help them keep?",
+     "Daily walks help Grandpa keep his ability to get around. What is that ability called?",
+     "What is the word for being able to move freely and easily?"
+    ],
+    [
+     "Balance is keeping steady so you do not fall. Being able to move around from place to place is called what?",
+     "Not standing steady, but being able to get around and move. What is that called?",
+     "Independence is doing things by yourself. Being able to walk and move around easily is called what?"
+    ]
+   ],
+   "practice": [
+    "What do we call the ability to move around?",
+    "After a hip operation, Grandpa can walk again. What did he get back?"
+   ],
+   "sealed": [
+    [
+     "Being able to walk to the kitchen shows what?",
+     "Which ability lets you get from room to room?"
+    ],
+    [
+     "A walker helps an older woman move around. What does it help?",
+     "What ability do running, walking, and crawling show?"
+    ],
+    [
+     "Which ability can a broken leg take away for a while?",
+     "A wheelchair helps a girl get to class. What does it give her?"
+    ],
+    [
+     "What is the word for being able to move about?",
+     "Which ability includes walking and climbing stairs?"
+    ],
+    [
+     "Stiff joints can make what harder?",
+     "What ability lets you move from place to place?"
+    ],
+    [
+     "Which ability does physical therapy often help after an injury?",
+     "A scooter helps a man get around the store. What does it support?"
+    ],
+    [
+     "What ability do crutches help with?",
+     "Which ability lets a person get out and about?"
+    ],
+    [
+     "Walking every day helps keep what?",
+     "What ability is about moving your body from one spot to another?"
+    ],
+    [
+     "Which ability might a ramp help a wheelchair user keep?",
+     "Getting in and out of bed easily shows good what?"
+    ]
+   ]
+  },
+  {
+   "id": "balance",
+   "term": "balance",
+   "forms": [
+    "balance",
+    "balances",
+    "balanced",
+    "balancing",
+    "steadiness"
+   ],
+   "rivals": [
+    "mobility",
+    "independence",
+    "aging"
+   ],
+   "meaning": "What helps the body stay steady?",
+   "statements": [
+    "What helps the body stay steady?",
+    "We use this when we stand on one foot. What is it?",
+    "The inner ear helps us keep this. What is it?"
+   ],
+   "teach": [
+    [
+     "What helps the body stay steady?",
+     "Which sense keeps your body steady?",
+     "Name what keeps the body steady."
+    ],
+    [
+     "We use this when we stand on one foot. What is it?",
+     "Which ability do you need to stand on one leg?",
+     "Name what you use to stand on one foot."
+    ],
+    [
+     "The inner ear helps us keep this. What is it?",
+     "Which ability does the inner ear help with?",
+     "Name the ability the inner ear helps us keep."
+    ]
+   ],
+   "lessons": [
+    [
+     "Grandma stands on one foot in her exercise class without falling over. What is she good at?",
+     "Standing on one foot without tipping over shows good what?",
+     "What is the ability to stay steady and not fall over called?"
+    ],
+    [
+     "Older people sometimes fall because it gets harder to stay steady. What gets weaker?",
+     "When it is harder to stay upright and steady, a person might fall. What ability is that?",
+     "What do we call keeping your body steady and upright?"
+    ],
+    [
+     "Grandpa holds the railing on the stairs so he will not tip over. What is he trying to keep?",
+     "Holding a railing helps a person stay steady on their feet. What does it help keep?",
+     "What is staying steady and not tipping over called?"
+    ],
+    [
+     "Mobility is being able to move around. Staying steady so you do not fall is called what?",
+     "Not getting from place to place, but staying upright without tipping. What is that called?",
+     "Strength helps you lift things. Keeping steady on your feet is called what?"
+    ]
+   ],
+   "practice": [
+    "What do we call what keeps the body steady?",
+    "Kai walks along a curb without falling off. What is he using?"
+   ],
+   "sealed": [
+    [
+     "Riding a bike without falling needs what?",
+     "Which ability helps you not tip over?"
+    ],
+    [
+     "Standing on one leg like a flamingo takes what?",
+     "What does the inner ear help control?"
+    ],
+    [
+     "A tightrope walker needs very good what?",
+     "Which ability keeps an older person from falling?"
+    ],
+    [
+     "What helps you stay steady on a moving bus?",
+     "Spinning fast can upset this. What is it?"
+    ],
+    [
+     "Which ability do you use walking on a narrow beam?",
+     "An ear problem can make you dizzy and hurt what?"
+    ],
+    [
+     "Which ability lets you hop on one foot?",
+     "What keeps the body upright and steady?"
+    ],
+    [
+     "Yoga poses on one foot test what?",
+     "Which ability keeps a skater from falling?"
+    ],
+    [
+     "What does a person lose when they feel dizzy and wobble?",
+     "Which ability helps the body stay steady as we walk?"
+    ],
+    [
+     "Standing on one foot with eyes closed is hard. What does it test?",
+     "What do the inner ear and muscles work together to keep?"
+    ]
+   ]
+  },
+  {
+   "id": "wrinkles",
+   "term": "wrinkles",
+   "forms": [
+    "wrinkles",
+    "wrinkle",
+    "wrinkled",
+    "wrinkly"
+   ],
+   "rivals": [
+    "aging",
+    "balance",
+    "mobility"
+   ],
+   "meaning": "What are lines and folds in skin?",
+   "statements": [
+    "What are lines and folds in skin?",
+    "These can appear around the eyes. What are they?",
+    "Many people notice more of these as they grow old. What are they?"
+   ],
+   "teach": [
+    [
+     "What are lines and folds in skin?",
+     "Which word names folds and lines in the skin?",
+     "Name the lines and folds that form in skin."
+    ],
+    [
+     "These can appear around the eyes. What are they?",
+     "Which skin lines often show up near the eyes?",
+     "Name the skin lines that can form around the eyes."
+    ],
+    [
+     "Many people notice more of these as they grow old. What are they?",
+     "Which skin lines become more common with age?",
+     "Name the skin lines people see more of as years pass."
+    ]
+   ],
+   "lessons": [
+    [
+     "Grandma has small lines and folds on her face and hands. What are these lines in the skin called?",
+     "As people get older, little lines and creases show up on their skin. What are they called?",
+     "What are the small lines and folds that form in skin over time called?"
+    ],
+    [
+     "Too much sun over many years can cause lines and creases in the skin. What are these called?",
+     "Sunscreen helps protect skin so it gets fewer lines and creases later. What are those lines called?",
+     "What do we call creases in the skin that come with getting older?"
+    ],
+    [
+     "Grandpa has lines at the corners of his eyes from smiling a lot over the years. What are those lines called?",
+     "Lines around the eyes from years of smiling are a kind of what?",
+     "What is the name for folds and lines in older skin?"
+    ],
+    [
+     "Gray hair is one sign of getting older. Lines and folds in the skin are called what?",
+     "Not gray hair, but the small creases in skin that come with the years. What are they called?",
+     "Balance can get weaker with the years. Lines that form in older skin are called what?"
+    ]
+   ],
+   "practice": [
+    "What do we call lines and folds in skin?",
+    "Grandma has little lines next to her eyes when she smiles. What are they?"
+   ],
+   "sealed": [
+    [
+     "Lines on an older person's forehead are called what?",
+     "What folds in the skin come with age?"
+    ],
+    [
+     "Which skin lines often show near the eyes?",
+     "After a long bath, your fingers get little folds. What are they?"
+    ],
+    [
+     "What do many people see more of on their skin as they age?",
+     "Which lines appear on the face over the years?"
+    ],
+    [
+     "Smile lines by the eyes are a kind of what?",
+     "What are the creases in old skin called?"
+    ],
+    [
+     "Which folds in skin are a common sign of growing old?",
+     "Sun and years can cause what on the skin?"
+    ],
+    [
+     "What appears around the eyes of many older people?",
+     "Which lines and folds form in skin over time?"
+    ],
+    [
+     "A crumpled shirt has these, and so does old skin. What are they?",
+     "What skin lines does Grandpa have on his cheeks?"
+    ],
+    [
+     "Which skin folds become more common with age?",
+     "Lines across the brow are called what?"
+    ],
+    [
+     "What do creams claim to smooth out on the face?",
+     "Which skin lines show up more as people get old?"
+    ]
+   ]
+  }
+ ]
+}

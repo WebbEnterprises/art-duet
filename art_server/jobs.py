@@ -1,6 +1,6 @@
 """The one shared queue. It starts each lesson as its own process and never runs more at once than ART_WORKERS allows.
 
-A lesson made by a trainer folder (run.json says engine "duet_trainer_v9", or a later "duet_trainer_v10", ...) is run by that folder's
+A lesson made by a trainer folder (run.json says engine "duet_trainer_v9", or a later "duet_trainer_v10", "duet_trainer_v11", ...) is run by that folder's
 own worker: python -m art_server.<engine>.worker <run folder>. A run with no engine is the original loop in art_server/worker.py.
 Several copies of the site may be running; only the one holding the leader lock starts lessons."""
 import os, re, sys, subprocess, threading, time, contextlib

@@ -1,0 +1,1636 @@
+{
+ "title": "MMLU 45: Professional Psychology",
+ "level": "second grade",
+ "concepts": [
+  {
+   "id": "confidentiality",
+   "term": "confidentiality",
+   "forms": [
+    "confidentiality",
+    "confidential",
+    "privacy",
+    "secrecy",
+    "keeping secrets"
+   ],
+   "rivals": [
+    "informed consent",
+    "rapport",
+    "empathy"
+   ],
+   "meaning": "What rule makes a counselor keep personal stories to themselves?",
+   "statements": [
+    "What rule makes a counselor keep personal stories to themselves?",
+    "Safety rules may limit what stays hidden. Which promise do they limit?",
+    "A counselor tells who may see the notes. Which rule is being explained?"
+   ],
+   "teach": [
+    [
+     "What rule makes a counselor keep personal stories to themselves?",
+     "Which word names a counselor keeping a client's stories private?",
+     "Name the rule that a counselor keeps personal stories from others."
+    ],
+    [
+     "Safety rules may limit what stays hidden. Which promise do they limit?",
+     "Some safety rules can limit which promise of a counselor?",
+     "Name the promise to keep things hidden that safety rules may limit."
+    ],
+    [
+     "A counselor tells who may see the notes. Which rule is being explained?",
+     "Which rule does a counselor explain by saying who may read the notes?",
+     "Name the rule a counselor explains when telling who can see the notes."
+    ]
+   ],
+   "lessons": [
+    [
+     "A boy tells the school counselor he is sad. The counselor does not tell his classmates. What is this rule of keeping what clients say to yourself called?",
+     "A counselor keeps what a child says just between them. What is that rule called?",
+     "What is the rule that a helper keeps what a client tells them from others?"
+    ],
+    [
+     "A girl tells her therapist about a bad dream. The therapist does not tell anyone at the shop or at home. What rule is the therapist following?",
+     "The therapist does not share what the girl said with other people. What rule is that?",
+     "What is the duty of a therapist not to share what a client says called?"
+    ],
+    [
+     "A psychologist locks a client's notes in a drawer so no one else can read them. What duty is the psychologist keeping?",
+     "Locking up a client's notes so others cannot read them protects what?",
+     "In psychology, what is the promise to protect a client's information called?"
+    ],
+    [
+     "Informed consent means saying yes after learning the facts. Keeping a client's words from others is called what?",
+     "Empathy is feeling with someone. Not telling others what a client said is called what?",
+     "Not informed consent, but keeping what a client says safe from others, is called what?"
+    ]
+   ],
+   "practice": [
+    "What rule keeps what you tell a counselor private?",
+    "A counselor promises not to share your stories. What is that promise?"
+   ],
+   "sealed": [
+    [
+     "What do we call keeping a client's stories private?",
+     "A counselor does not tell others what a child said. What rule is this?"
+    ],
+    [
+     "Which word names keeping private stories from being shared?",
+     "What can safety rules limit in counseling?"
+    ],
+    [
+     "Name the rule about who may see a counselor's notes.",
+     "A counselor says only some people can read the notes. What rule is this about?"
+    ],
+    [
+     "Which rule keeps personal stories between client and counselor?",
+     "What promise lets clients share without fear of gossip?"
+    ],
+    [
+     "Name the rule that keeps a client's words private.",
+     "What do counselors protect by not sharing stories?"
+    ],
+    [
+     "Which word means keeping things private in counseling?",
+     "Danger to someone can limit this promise to keep things hidden. What is it?"
+    ],
+    [
+     "Name the promise a counselor makes about private stories.",
+     "What rule decides who may look at a client's notes?"
+    ],
+    [
+     "Which word names a counselor's duty to keep things private?",
+     "A counselor keeps a client's words hidden unless someone is in danger. What rule is that?"
+    ],
+    [
+     "Name the rule of keeping a client's information private.",
+     "What do we call the promise not to share what a client says?"
+    ]
+   ]
+  },
+  {
+   "id": "informed_consent",
+   "term": "informed consent",
+   "forms": [
+    "informed consent",
+    "consent",
+    "consenting"
+   ],
+   "rivals": [
+    "confidentiality",
+    "interview",
+    "questionnaire"
+   ],
+   "meaning": "A person learns what a study involves before agreeing. What is this called?",
+   "statements": [
+    "A person learns what a study involves before agreeing. What is this called?",
+    "Researchers explain risks in plain words first. What are they getting?",
+    "A person asks questions and then chooses freely to join. What is given?"
+   ],
+   "teach": [
+    [
+     "A person learns what a study involves before agreeing. What is this called?",
+     "What do we call agreeing to join a study after learning what it involves?",
+     "Name the agreement given after learning what a study involves."
+    ],
+    [
+     "Researchers explain risks in plain words first. What are they getting?",
+     "What are researchers seeking when they explain risks in words people understand?",
+     "Name the agreement researchers get after explaining risks in plain words."
+    ],
+    [
+     "A person asks questions and then chooses freely to join. What is given?",
+     "What does a person give after asking questions and choosing freely?",
+     "Name the free choice to join that follows asking questions."
+    ]
+   ],
+   "lessons": [
+    [
+     "Before a study starts, a helper explains what will happen to a mom. Then the mom says yes and signs. What is this called?",
+     "A person learns what will happen and then agrees to take part. What is that called?",
+     "What is it called when a person agrees to take part after being told what will happen?"
+    ],
+    [
+     "A therapist tells a new client how sessions work and the risks, and the client agrees to start. What did the client give?",
+     "The client hears how therapy works and the risks, then agrees. What is this agreement called?",
+     "What is agreement given after a person understands the facts and risks?"
+    ],
+    [
+     "A kid's parents read a page about a school study and sign it to say yes. What are they giving?",
+     "Parents read about a study and sign to say yes. What is that called in psychology?",
+     "In research, what do we call a yes given after learning what the study involves?"
+    ],
+    [
+     "Confidentiality is keeping secrets safe. Agreeing after you learn what will happen is called what?",
+     "A questionnaire is a list of questions. Saying yes to a study after it is explained is called what?",
+     "Not confidentiality, but agreeing after learning the facts, is called what?"
+    ]
+   ],
+   "practice": [
+    "What must people give before joining a study, after they learn about it?",
+    "A researcher explains a study and asks if you agree. What is the researcher asking for?"
+   ],
+   "sealed": [
+    [
+     "What is agreeing to a study after being told all about it?",
+     "Before a study, people learn the risks and say yes. What is that yes called?"
+    ],
+    [
+     "Which term names a free yes after learning the facts?",
+     "What do researchers need before someone joins a study?"
+    ],
+    [
+     "Name the agreement given after the risks are explained.",
+     "A child's parent reads about a study and signs to agree. What is that?"
+    ],
+    [
+     "Which term means choosing freely to join after learning about it?",
+     "What do people give when they understand a study and agree?"
+    ],
+    [
+     "Name the yes a person gives after asking questions about a study.",
+     "What is the term for agreeing with full knowledge?"
+    ],
+    [
+     "Which term names agreeing to join after hearing the risks?",
+     "Researchers explain everything, then ask for a yes. What is that yes?"
+    ],
+    [
+     "Name the agreement a person freely gives to join a study.",
+     "What do we call saying yes after learning what will happen?"
+    ],
+    [
+     "Which term names the free choice to join a study?",
+     "A volunteer learns the plan and then agrees. What has the volunteer given?"
+    ],
+    [
+     "Name the agreement that comes after understanding a study.",
+     "What must a person give before a study can include them?"
+    ]
+   ]
+  },
+  {
+   "id": "empathy",
+   "term": "empathy",
+   "forms": [
+    "empathy",
+    "empathic",
+    "empathetic",
+    "empathize",
+    "empathizing"
+   ],
+   "rivals": [
+    "active listening",
+    "rapport",
+    "feedback"
+   ],
+   "meaning": "What is trying to understand another person's feelings?",
+   "statements": [
+    "What is trying to understand another person's feelings?",
+    "What helps a listener see things from someone else's side?",
+    "You understand a friend's feeling but do not agree with the choice. What are you showing?"
+   ],
+   "teach": [
+    [
+     "What is trying to understand another person's feelings?",
+     "Which word names trying to understand how someone else feels?",
+     "Name the effort to understand another person's feelings."
+    ],
+    [
+     "What helps a listener see things from someone else's side?",
+     "Which word names seeing things from another person's side?",
+     "Name what helps a listener see from another's side."
+    ],
+    [
+     "You understand a friend's feeling but do not agree with the choice. What are you showing?",
+     "Which word names understanding a feeling without agreeing with the choice?",
+     "Name understanding someone's feeling even when you disagree with their choice."
+    ]
+   ],
+   "lessons": [
+    [
+     "Mia's friend lost her dog. Mia feels sad with her and understands how she feels. What is Mia showing?",
+     "Feeling and understanding what another person feels is called what?",
+     "What do we call understanding and sharing another person's feelings?"
+    ],
+    [
+     "A counselor says, \"That sounds really scary for you,\" and truly feels what the child feels. What is the counselor showing?",
+     "The counselor understands the child's fear as if feeling it too. What is that called?",
+     "What is the skill of putting yourself in someone else's shoes called?"
+    ],
+    [
+     "A boy sees a new kid crying on the first day and remembers how hard his own first day was. He understands the feeling. What is that?",
+     "The boy understands the new kid's feeling from the inside. What is this called?",
+     "What is the ability to feel what another person is going through?"
+    ],
+    [
+     "Rapport is a good bond. Feeling what the other person feels is called what?",
+     "Active listening is paying close attention. Truly feeling what someone else feels is called what?",
+     "Not rapport, but sharing and understanding another person's feelings, is called what?"
+    ]
+   ],
+   "practice": [
+    "Your friend is sad, and you try to feel what they feel. What is that?",
+    "What do we call understanding how someone else feels?"
+   ],
+   "sealed": [
+    [
+     "What is it called to understand the feelings of others?",
+     "A child imagines how a lonely classmate feels. What is the child showing?"
+    ],
+    [
+     "Which word means seeing from another person's side?",
+     "What lets you understand a feeling even if you disagree?"
+    ],
+    [
+     "Name the skill of understanding someone's feelings.",
+     "What do we call trying to feel what another person feels?"
+    ],
+    [
+     "Which word names caring to understand someone's feelings?",
+     "A counselor tries to understand a client's worry. What is the counselor using?"
+    ],
+    [
+     "Name the skill that helps a listener see another side.",
+     "What is the word for understanding someone else's feelings?"
+    ],
+    [
+     "Which word names putting yourself in someone's shoes?",
+     "What helps you understand why a friend is upset?"
+    ],
+    [
+     "Name the act of trying to understand how others feel.",
+     "You understand your brother is angry, though you disagree with him. What is this?"
+    ],
+    [
+     "Which word means understanding feelings that are not your own?",
+     "What helps a listener see the world from another side?"
+    ],
+    [
+     "Name the skill of sharing in another's feelings.",
+     "What lets a listener grasp a friend's feelings?"
+    ]
+   ]
+  },
+  {
+   "id": "active_listening",
+   "term": "active listening",
+   "forms": [
+    "active listening",
+    "active listener",
+    "listening actively"
+   ],
+   "rivals": [
+    "empathy",
+    "rapport",
+    "open-ended question",
+    "feedback"
+   ],
+   "meaning": "What gives the speaker full attention?",
+   "statements": [
+    "What gives the speaker full attention?",
+    "A listener says the speaker's idea in new words. What skill is that?",
+    "Checking what a speaker meant clears up confusion. What skill is that part of?"
+   ],
+   "teach": [
+    [
+     "What gives the speaker full attention?",
+     "Which skill means giving a speaker your full attention?",
+     "Name the skill of giving a speaker full attention."
+    ],
+    [
+     "A listener says the speaker's idea in new words. What skill is that?",
+     "Which skill has a listener put the speaker's idea in new words?",
+     "Name the skill where a listener repeats the speaker's idea in new words."
+    ],
+    [
+     "Checking what a speaker meant clears up confusion. What skill is that part of?",
+     "Which skill uses checking what was meant to clear up confusion?",
+     "Name the skill that clears up confusion by checking what was meant."
+    ]
+   ],
+   "lessons": [
+    [
+     "A counselor looks at the child, nods, and says back, \"So you felt left out.\" What way of listening is this?",
+     "Nodding, looking at the speaker, and saying back what they said is called what?",
+     "What is it called to listen closely and show you understand by repeating back?"
+    ],
+    [
+     "Dad puts down his phone, looks at his son, and asks questions about his day. What is Dad doing?",
+     "Putting down the phone and paying full attention while asking about what was said is called what?",
+     "What is the skill of giving full attention and responding to what a speaker says?"
+    ],
+    [
+     "A teacher listens to a student and then says, \"You mean the test felt too long?\" What skill is the teacher using?",
+     "Repeating a student's words to check you understood is part of what skill?",
+     "What is listening with full focus and checking that you understood called?"
+    ],
+    [
+     "Empathy is feeling with someone. Nodding and saying back what they said is called what?",
+     "Feedback is telling someone how they did. Closely listening and repeating back is called what?",
+     "Not empathy, but the skill of focused listening with nods and summaries, is called what?"
+    ]
+   ],
+   "practice": [
+    "You look at your friend, nod, and repeat what they said. What are you doing?",
+    "What do we call listening with full attention?"
+   ],
+   "sealed": [
+    [
+     "What skill means giving all your attention to a speaker?",
+     "A counselor nods and says, so you feel left out. What skill is that?"
+    ],
+    [
+     "Which skill has a listener check what the speaker meant?",
+     "What do we call putting a speaker's words in your own words?"
+    ],
+    [
+     "Name the skill of paying full attention to the person talking.",
+     "What skill helps clear up confusion when someone talks?"
+    ],
+    [
+     "Which skill gives a speaker full focus?",
+     "A teacher repeats a student's idea back in new words. What is the teacher doing?"
+    ],
+    [
+     "Name the skill of checking what a speaker meant.",
+     "What is the skill of listening with care and full focus?"
+    ],
+    [
+     "Which skill has you restate what a person said?",
+     "What do we call giving a speaker your complete attention?"
+    ],
+    [
+     "Name the skill where you ask, did you mean this?",
+     "What skill shows a speaker you truly hear them?"
+    ],
+    [
+     "Which skill clears up mix-ups by checking meaning?",
+     "You put down your phone and give your friend full attention. What are you doing?"
+    ],
+    [
+     "Name the skill of saying a speaker's idea in new words.",
+     "What do we call careful listening that checks meaning?"
+    ]
+   ]
+  },
+  {
+   "id": "rapport",
+   "term": "rapport",
+   "forms": [
+    "rapport",
+    "good rapport"
+   ],
+   "rivals": [
+    "empathy",
+    "active listening",
+    "confidentiality"
+   ],
+   "meaning": "What is a comfortable connection between people called?",
+   "statements": [
+    "What is a comfortable connection between people called?",
+    "Trust helps a counselor and client build what bond?",
+    "People feel at ease together and speak freely. What do they have?"
+   ],
+   "teach": [
+    [
+     "What is a comfortable connection between people called?",
+     "Which word names a comfortable connection between two people?",
+     "Name a comfortable connection between people."
+    ],
+    [
+     "Trust helps a counselor and client build what bond?",
+     "Which bond can trust help a counselor and client build?",
+     "Name the bond that trust helps a counselor and client build."
+    ],
+    [
+     "People feel at ease together and speak freely. What do they have?",
+     "What connection lets people speak more freely because they feel at ease?",
+     "Name the connection that helps people talk freely at ease."
+    ]
+   ],
+   "lessons": [
+    [
+     "On the first visit, a counselor smiles and talks about the kid's favorite game. Soon they feel at ease together. What did they build?",
+     "A friendly, trusting bond between a helper and a client is called what?",
+     "What is the warm, trusting connection between a therapist and a client called?"
+    ],
+    [
+     "A new coach chats and jokes with the team, and the kids start to feel comfortable with the coach. What has the coach built?",
+     "The kids feel comfortable and connected with the new coach. What is that bond called?",
+     "What is a good working relationship of trust and comfort called?"
+    ],
+    [
+     "After a few weeks, a client looks forward to talking with the therapist and feels understood. What do they have?",
+     "The client and therapist get along and trust each other. What is this called?",
+     "In psychology, what is the sense of trust and connection between two people?"
+    ],
+    [
+     "Empathy is a feeling inside one person. The friendly bond between two people is called what?",
+     "Informed consent is agreeing to start. The trusting connection that grows between client and helper is called what?",
+     "Not empathy, but the good bond between helper and client, is called what?"
+    ]
+   ],
+   "practice": [
+    "A client feels comfortable with the counselor. What do they share?",
+    "What do we call a warm, easy connection between people?"
+   ],
+   "sealed": [
+    [
+     "What is a warm connection between a counselor and client?",
+     "Two people feel at ease and talk freely. What have they built?"
+    ],
+    [
+     "Which word names a comfortable bond between people?",
+     "What does trust help a counselor and client build?"
+    ],
+    [
+     "Name the easy connection that helps people talk.",
+     "A new student and a teacher become comfortable together. What did they build?"
+    ],
+    [
+     "Which word means a good, comfortable connection?",
+     "What do we call a bond that helps people speak freely?"
+    ],
+    [
+     "Name the comfortable bond between client and counselor.",
+     "What is it called when people feel easy with each other?"
+    ],
+    [
+     "Which word names a bond built on trust and comfort?",
+     "A coach and player feel at ease talking. What do they have?"
+    ],
+    [
+     "Name a connection where people feel comfortable.",
+     "What helps a client open up to a counselor?"
+    ],
+    [
+     "Which word names feeling at ease together?",
+     "What bond grows when people trust each other?"
+    ],
+    [
+     "Name the comfort between two people that lets them talk.",
+     "What do we call the friendly connection a counselor builds?"
+    ]
+   ]
+  },
+  {
+   "id": "open_ended_question",
+   "term": "open-ended question",
+   "forms": [
+    "open-ended question",
+    "open-ended questions",
+    "open question",
+    "open questions",
+    "open-ended"
+   ],
+   "rivals": [
+    "questionnaire",
+    "interview",
+    "active listening"
+   ],
+   "meaning": "What kind of question leaves room for a full reply?",
+   "statements": [
+    "What kind of question leaves room for a full reply?",
+    "What kind of question lets a speaker use their own words?",
+    "Asking how a trip went can bring out a story. What kind of question is that?"
+   ],
+   "teach": [
+    [
+     "What kind of question leaves room for a full reply?",
+     "Which kind of question leaves space for a long, full answer?",
+     "Name the kind of question that leaves room for a full reply."
+    ],
+    [
+     "What kind of question lets a speaker use their own words?",
+     "Which question type lets people answer in their own words?",
+     "Name the kind of question that lets the speaker use their own words."
+    ],
+    [
+     "Asking how a trip went can bring out a story. What kind of question is that?",
+     "How did your outing go? What kind of question is this?",
+     "Name the kind of question, like how a day went, that brings out a story."
+    ]
+   ],
+   "lessons": [
+    [
+     "A counselor asks, \"What was your day like?\" The child can answer in many words. What kind of question is it?",
+     "A question that cannot be answered with just yes or no is called what?",
+     "What is a question that invites a long, free answer called?"
+    ],
+    [
+     "Mom asks, \"How did you feel at the party?\" instead of \"Was it fun?\" What kind of question did Mom ask?",
+     "\"How did you feel at the party?\" lets a child say a lot. What type of question is it?",
+     "What do we call a question that starts with how or what and needs more than one word?"
+    ],
+    [
+     "A teacher asks, \"Tell me about your weekend.\" What kind of question invites a full story like this?",
+     "\"Tell me about your weekend\" asks for a full story. What kind of question is this?",
+     "In interviews, what is a question with no set answer choices called?"
+    ],
+    [
+     "\"Do you like school?\" is a yes-or-no question. \"What do you like about school?\" is called what kind of question?",
+     "A closed question gets yes or no. A question that gets a full answer is called what?",
+     "Not a yes-or-no question, but one that lets a person answer freely, is called what?"
+    ]
+   ],
+   "practice": [
+    "What kind of question cannot be answered with just yes or no?",
+    "Tell me about your day. What kind of question is that?"
+   ],
+   "sealed": [
+    [
+     "What kind of question needs more than a one-word answer?",
+     "What was your favorite part of the trip? What type of question is that?"
+    ],
+    [
+     "Which kind of question invites a full story?",
+     "What kind of question lets people answer their own way?"
+    ],
+    [
+     "Name a question type that leaves room to say more.",
+     "A counselor asks, how are things at home? What kind of question is this?"
+    ],
+    [
+     "Which question type gets a long reply instead of a yes?",
+     "What do we call a question with room for a full answer?"
+    ],
+    [
+     "Name the kind of question that brings out a story.",
+     "What kind of question lets the speaker choose the words?"
+    ],
+    [
+     "Which type of question often begins with how or why?",
+     "What is a question that leaves space for many answers called?"
+    ],
+    [
+     "Name the question type a counselor uses to get a full reply.",
+     "How did you feel at the party? What kind of question is that?"
+    ],
+    [
+     "Which kind of question cannot be answered with one word?",
+     "What kind of question lets a child tell the whole story?"
+    ],
+    [
+     "Name a question that gives room for a long answer.",
+     "What type of question asks for more than yes?"
+    ]
+   ]
+  },
+  {
+   "id": "case_study",
+   "term": "case study",
+   "forms": [
+    "case study",
+    "case studies"
+   ],
+   "rivals": [
+    "observation",
+    "interview",
+    "questionnaire",
+    "self-report"
+   ],
+   "meaning": "What looks closely at one person or group?",
+   "statements": [
+    "What looks closely at one person or group?",
+    "A study draws on notes, interviews and records about one person. What is it?",
+    "Which study tells one detailed story that may not fit everyone?"
+   ],
+   "teach": [
+    [
+     "What looks closely at one person or group?",
+     "Which kind of study looks closely at just one person or group?",
+     "Name the study that looks closely at one person or group."
+    ],
+    [
+     "A study draws on notes, interviews and records about one person. What is it?",
+     "Which study may use notes, interviews and records about one case?",
+     "Name the study that can draw on notes, interviews and records."
+    ],
+    [
+     "Which study tells one detailed story that may not fit everyone?",
+     "Name the study whose one detailed story may not apply to all people.",
+     "A detailed story about one child may not fit all children. What kind of study is it?"
+    ]
+   ],
+   "lessons": [
+    [
+     "A psychologist spends a year studying one boy who can remember every day of his life. What is this deep look at one person called?",
+     "Studying one person in great detail over a long time is called what?",
+     "What is a research method that looks deeply at one person or one group?"
+    ],
+    [
+     "A researcher writes a long report about one family and how they changed after a move. What kind of study is it?",
+     "A long, detailed report on one family is what kind of study?",
+     "What do we call an in-depth study of a single person, family, or event?"
+    ],
+    [
+     "A scientist studies one girl with a rare brain injury very closely, using tests and talks. What method is this?",
+     "Closely studying one girl with many tests and talks is called what?",
+     "What is a detailed study of one special case called?"
+    ],
+    [
+     "A questionnaire asks many people a few questions. A deep study of only one person is called what?",
+     "Observation is watching. A long, detailed study of one person using many tools is called what?",
+     "Not a survey of many people, but a deep study of one person, is called what?"
+    ]
+   ],
+   "practice": [
+    "A researcher studies one child in great detail. What kind of study is it?",
+    "What study looks deeply at a single family?"
+   ],
+   "sealed": [
+    [
+     "What study looks in depth at a single person?",
+     "A scientist spends a year learning all about one boy. What kind of study is this?"
+    ],
+    [
+     "Which study looks closely at one group?",
+     "What kind of study uses records, notes and talks about one person?"
+    ],
+    [
+     "Name a deep study of one person.",
+     "What study gives one detailed story?"
+    ],
+    [
+     "Which kind of study might not fit everyone because it looks at just one?",
+     "A researcher reads a woman's records and talks to her family. What study is this?"
+    ],
+    [
+     "Name the study that focuses on one group in detail.",
+     "What do we call a close look at one person's life?"
+    ],
+    [
+     "Which study gathers many kinds of records about one person?",
+     "What kind of study looks at one school class very closely?"
+    ],
+    [
+     "Name the study that tells one person's detailed story.",
+     "What study may not apply to all people because it looks at one?"
+    ],
+    [
+     "Which kind of study zooms in on one person?",
+     "What do we call a detailed study of a single group?"
+    ],
+    [
+     "Name the study built from notes and records about one person.",
+     "What research looks closely at a single example?"
+    ]
+   ]
+  },
+  {
+   "id": "observation",
+   "term": "observation",
+   "forms": [
+    "observation",
+    "observations",
+    "observing",
+    "observe",
+    "naturalistic observation"
+   ],
+   "rivals": [
+    "interview",
+    "case study",
+    "questionnaire"
+   ],
+   "meaning": "What gathers information by watching what happens?",
+   "statements": [
+    "What gathers information by watching what happens?",
+    "A researcher counts actions as they happen. What method is this?",
+    "Notes record what children do during play. What method is used?"
+   ],
+   "teach": [
+    [
+     "What gathers information by watching what happens?",
+     "Which method collects information by watching events?",
+     "Name the method of gathering information by watching what happens."
+    ],
+    [
+     "A researcher counts actions as they happen. What method is this?",
+     "Which method has a researcher count actions as they occur?",
+     "Name the method in which a researcher counts actions as they happen."
+    ],
+    [
+     "Notes record what children do during play. What method is used?",
+     "Which method records in notes what people do as they play?",
+     "Name the method of writing notes on what people do during play."
+    ]
+   ],
+   "lessons": [
+    [
+     "A researcher sits quietly at a playground and writes down how kids take turns on the slide. What method is she using?",
+     "Watching people and writing down what they do is called what?",
+     "What is the research method of watching and recording behavior called?"
+    ],
+    [
+     "A student watches birds at a feeder each morning and counts how many come. What is the student doing?",
+     "Watching and counting birds at a feeder each morning is called what?",
+     "What do we call carefully watching something to learn about it?"
+    ],
+    [
+     "A psychologist watches through a window as a baby plays with toys, and takes notes. What research method is this?",
+     "Watching a baby play and taking notes is which research method?",
+     "In psychology, what is gathering facts by watching called?"
+    ],
+    [
+     "An interview asks a person questions. Just watching what people do is called what?",
+     "A questionnaire is filled in on paper. Watching people in action is called what?",
+     "Not asking questions, but watching what people do, is called what?"
+    ]
+   ],
+   "practice": [
+    "A scientist watches kids at recess and takes notes. What method is that?",
+    "What do we call learning by watching what happens?"
+   ],
+   "sealed": [
+    [
+     "What method means watching and recording what happens?",
+     "A researcher counts how often kids share toys. What method is this?"
+    ],
+    [
+     "Which method learns by watching people?",
+     "What do we call gathering facts by looking at what people do?"
+    ],
+    [
+     "Name the method of watching behavior as it happens.",
+     "A scientist sits in a park and notes what dogs do. What method is this?"
+    ],
+    [
+     "Which method uses notes about what people do at play?",
+     "What method counts actions while they happen?"
+    ],
+    [
+     "Name a way to gather information just by watching.",
+     "What is the method of watching and taking notes?"
+    ],
+    [
+     "Which method watches what happens without asking questions?",
+     "A teacher tallies how many times a child raises a hand. What method is used?"
+    ],
+    [
+     "Name the method of recording what people do.",
+     "What do we call watching people to learn about them?"
+    ],
+    [
+     "Which method gathers information with your eyes?",
+     "What method records actions during playtime?"
+    ],
+    [
+     "Name the method where researchers watch and count.",
+     "What is gathering information by watching called?"
+    ]
+   ]
+  },
+  {
+   "id": "interview",
+   "term": "interview",
+   "forms": [
+    "interview",
+    "interviews",
+    "interviewing",
+    "interviewed"
+   ],
+   "rivals": [
+    "questionnaire",
+    "observation",
+    "case study",
+    "self-report"
+   ],
+   "meaning": "What gathers information through a conversation?",
+   "statements": [
+    "What gathers information through a conversation?",
+    "A researcher asks questions and listens to the replies. What method is this?",
+    "A new question follows what the speaker just said. What method allows this?"
+   ],
+   "teach": [
+    [
+     "What gathers information through a conversation?",
+     "Which method collects information by talking with someone?",
+     "Name the method that gathers information in a conversation."
+    ],
+    [
+     "A researcher asks questions and listens to the replies. What method is this?",
+     "Which method has a researcher ask questions and listen to answers?",
+     "Name the method of asking questions and listening to replies."
+    ],
+    [
+     "A new question follows what the speaker just said. What method allows this?",
+     "In which method can a new question follow what someone just said?",
+     "Name the method where the next question can follow the speaker's last words."
+    ]
+   ],
+   "lessons": [
+    [
+     "A psychologist sits with a mom and asks her questions face to face about her child's sleep. What method is this?",
+     "Asking a person questions and talking with them face to face is called what?",
+     "What is a research method where someone asks another person questions out loud?"
+    ],
+    [
+     "A reporter talks to the school principal and asks her questions for the school news. What is this talk called?",
+     "A reporter asking the principal questions out loud is called what?",
+     "What do we call a talk where one person asks questions and the other answers?"
+    ],
+    [
+     "A job helper meets a teen and asks about their skills and goals. What kind of meeting is this?",
+     "A meeting where someone asks a teen about skills and goals is called what?",
+     "What is a question-and-answer talk between two people called?"
+    ],
+    [
+     "A questionnaire is written questions on paper. Asking questions out loud, face to face, is called what?",
+     "Observation is just watching. Talking and asking a person questions is called what?",
+     "Not a written survey, but a spoken question-and-answer talk, is called what?"
+    ]
+   ],
+   "practice": [
+    "A researcher sits down and talks with a parent to learn about a child. What method is this?",
+    "What do we call a talk where one person asks questions to learn?"
+   ],
+   "sealed": [
+    [
+     "What method collects facts by talking with people?",
+     "A researcher chats with a teacher and asks about the class. What is this?"
+    ],
+    [
+     "Which method uses questions and answers spoken aloud?",
+     "What do we call a conversation used to gather information?"
+    ],
+    [
+     "Name the method of learning by talking to someone.",
+     "A reporter asks a coach questions face to face. What is this?"
+    ],
+    [
+     "Which method lets the asker follow up on an answer?",
+     "What method has someone ask and listen in a conversation?"
+    ],
+    [
+     "Name a talk that gathers information.",
+     "What is the word for a question-and-answer conversation for research?"
+    ],
+    [
+     "Which method gathers answers by speaking with a person?",
+     "What do we call it when a researcher asks a person questions in a talk?"
+    ],
+    [
+     "Name the method where the next question depends on the last answer.",
+     "What method uses a spoken talk to learn about someone?"
+    ],
+    [
+     "Which method collects information by talking face to face?",
+     "A scientist talks with a farmer to learn about crops. What method is this?"
+    ],
+    [
+     "Name the method of asking questions in conversation.",
+     "What do we call a meeting where questions are asked and answered?"
+    ]
+   ]
+  },
+  {
+   "id": "questionnaire",
+   "term": "questionnaire",
+   "forms": [
+    "questionnaire",
+    "questionnaires",
+    "survey",
+    "surveys"
+   ],
+   "rivals": [
+    "interview",
+    "observation",
+    "self-report",
+    "open-ended question"
+   ],
+   "meaning": "What is a set of written questions called?",
+   "statements": [
+    "What is a set of written questions called?",
+    "Many people fill out the same form of questions. What is the form?",
+    "A form leaves blank lines for longer answers. What is the form?"
+   ],
+   "teach": [
+    [
+     "What is a set of written questions called?",
+     "Which word names a set of questions written down?",
+     "Name a set of written questions."
+    ],
+    [
+     "Many people fill out the same form of questions. What is the form?",
+     "What written form can many people fill out the same way?",
+     "Name the form that many people can fill out alike."
+    ],
+    [
+     "A form leaves blank lines for longer answers. What is the form?",
+     "Which written form may leave blank lines for long answers?",
+     "Name the written form that can have blank lines for longer answers."
+    ]
+   ],
+   "lessons": [
+    [
+     "The school sends home a paper with ten questions about how kids sleep. Parents check boxes and send it back. What is the paper?",
+     "A written list of questions that many people fill in is called what?",
+     "What is a set of written questions used to gather answers from many people?"
+    ],
+    [
+     "At the doctor, a dad fills in a form that asks about his child's eating and play. What is the form with many questions called?",
+     "A form with many written questions to fill in is called what?",
+     "In research, what is a printed or online list of questions called?"
+    ],
+    [
+     "A researcher emails 500 people a list of questions to answer about their pets. What tool is she using?",
+     "Emailing a list of questions to many people uses what tool?",
+     "What tool lets researchers ask many people the same written questions?"
+    ],
+    [
+     "An interview is spoken questions. A list of written questions people fill in is called what?",
+     "A case study looks at one person. A written list of questions for many people is called what?",
+     "Not an interview, but a written form of questions, is called what?"
+    ]
+   ],
+   "practice": [
+    "A class fills out a paper with questions about lunch. What is the paper?",
+    "What do we call a written list of questions people answer?"
+   ],
+   "sealed": [
+    [
+     "What is a written list of questions?",
+     "Every parent gets the same paper of questions to fill out. What is it?"
+    ],
+    [
+     "Which word names written questions on a form?",
+     "What can hundreds of people fill out the same way?"
+    ],
+    [
+     "Name a form with written questions.",
+     "A store hands out a paper asking how you liked shopping. What is it?"
+    ],
+    [
+     "Which word names a form of written questions with blank lines?",
+     "What do we call a paper of questions to fill out?"
+    ],
+    [
+     "Name the written tool many people can answer.",
+     "What is a form of printed questions called?"
+    ],
+    [
+     "Which word names a set of questions on paper?",
+     "A school sends home written questions about bus rides. What did it send?"
+    ],
+    [
+     "Name a written set of questions for many people.",
+     "What do we call a form with written questions and lines for answers?"
+    ],
+    [
+     "Which written form asks the same questions of many people?",
+     "What has written questions and spaces to answer?"
+    ],
+    [
+     "Name the paper form full of questions.",
+     "What is the written way to ask many people the same questions?"
+    ]
+   ]
+  },
+  {
+   "id": "reliability",
+   "term": "reliability",
+   "forms": [
+    "reliability",
+    "reliable",
+    "consistency",
+    "consistent"
+   ],
+   "rivals": [
+    "validity",
+    "observation",
+    "feedback"
+   ],
+   "meaning": "What is it called when a measure gives steady results in the same conditions?",
+   "statements": [
+    "What is it called when a measure gives steady results in the same conditions?",
+    "Repeating a test checks how steady its scores are. What is being checked?",
+    "A measure can have this and still miss the right answer. What is it?"
+   ],
+   "teach": [
+    [
+     "What is it called when a measure gives steady results in the same conditions?",
+     "Which word names a measure giving steady results under the same conditions?",
+     "Name a measure's quality of giving steady results under the same conditions."
+    ],
+    [
+     "Repeating a test checks how steady its scores are. What is being checked?",
+     "What does repeating a test help check?",
+     "Name what you check by giving a test again to see if scores stay steady."
+    ],
+    [
+     "A measure can have this and still miss the right answer. What is it?",
+     "Which quality of steady scores does not promise the right answer?",
+     "Name the steadiness a measure can have while still missing the right answer."
+    ]
+   ],
+   "lessons": [
+    [
+     "A bathroom scale shows the same weight every time a boy steps on it. What good quality does the scale have?",
+     "A test that gives the same result each time you use it has what quality?",
+     "What is it called when a measure gives the same results again and again?"
+    ],
+    [
+     "A child takes a memory test on Monday and again on Friday and gets almost the same score. What quality does the test show?",
+     "Getting nearly the same test score on two days shows what quality of the test?",
+     "In psychology, what is the steadiness of a test's results called?"
+    ],
+    [
+     "Two teachers grade the same drawing and give it the same score. What quality does the grading have?",
+     "Two graders give the same score to the same work. What quality is that?",
+     "What is the word for a measure that gives steady, repeatable results?"
+    ],
+    [
+     "Validity means a test measures what it should. Giving the same results each time is called what?",
+     "A test can measure the right thing, or it can just give the same result each time. What is the second one called?",
+     "Not validity, but sameness of results over and over, is called what?"
+    ]
+   ],
+   "practice": [
+    "A scale shows the same weight every time you step on. What quality does it have?",
+    "What do we call a test giving the same scores again and again?"
+   ],
+   "sealed": [
+    [
+     "What is a measure's steadiness called?",
+     "A ruler gives the same length each time. What does it have?"
+    ],
+    [
+     "Which word means giving the same results again?",
+     "What do researchers check by repeating a test?"
+    ],
+    [
+     "Name the quality of steady test scores.",
+     "A thermometer reads the same in the same room each day. What quality is this?"
+    ],
+    [
+     "Which word names results that stay steady under the same conditions?",
+     "A clock is always five minutes fast. What does it have, even though it is wrong?"
+    ],
+    [
+     "Name the quality that steady scores show.",
+     "What is the word for a measure that does not jump around?"
+    ],
+    [
+     "Which word names scores that stay the same when retested?",
+     "What do we call steady results from the same measure?"
+    ],
+    [
+     "Name what a retest helps to check.",
+     "A quiz gives a child the same score twice in a row. What does the quiz show?"
+    ],
+    [
+     "Which quality can a measure have even if it gives the wrong answer?",
+     "What does a steady, repeatable measure have?"
+    ],
+    [
+     "Name the quality of a measure that gives the same result each time.",
+     "What is steadiness in test scores called?"
+    ]
+   ]
+  },
+  {
+   "id": "validity",
+   "term": "validity",
+   "forms": [
+    "validity",
+    "valid"
+   ],
+   "rivals": [
+    "reliability",
+    "self-report",
+    "feedback"
+   ],
+   "meaning": "What asks whether a score supports what we say it means?",
+   "statements": [
+    "What asks whether a score supports what we say it means?",
+    "A reading test must test reading skill. What quality does that show?",
+    "Steady scores alone cannot show the right skill was tested. What else is needed?"
+   ],
+   "teach": [
+    [
+     "What asks whether a score supports what we say it means?",
+     "Which word names whether a score backs up what we say it means?",
+     "Name the question of whether a score supports what we claim it means."
+    ],
+    [
+     "A reading test must test reading skill. What quality does that show?",
+     "Which quality means a reading test truly measures reading?",
+     "Name the quality a reading test has when it really tests reading."
+    ],
+    [
+     "Steady scores alone cannot show the right skill was tested. What else is needed?",
+     "What shows the right skill was tested, beyond steady scores?",
+     "Name what steady scores alone cannot prove about a test."
+    ]
+   ],
+   "lessons": [
+    [
+     "A test that says it checks reading but only asks math questions does not really measure reading. What quality is missing?",
+     "A test that truly measures what it says it measures has what quality?",
+     "What is it called when a test measures what it is supposed to measure?"
+    ],
+    [
+     "A ruler measures length well, but using it to measure how happy someone is makes no sense. What quality is missing?",
+     "Using the right tool for the thing you want to measure gives a test what quality?",
+     "In psychology, what is the accuracy of a test in measuring the right thing called?"
+    ],
+    [
+     "A spelling test that really shows how well kids can spell has what quality?",
+     "A spelling test that truly shows spelling skill has what quality?",
+     "What do we call how well a test measures the skill it is meant to measure?"
+    ],
+    [
+     "Reliability means the same results each time. Measuring the right thing is called what?",
+     "A broken clock is wrong each day in the same way. Being right about what you measure is called what?",
+     "Not reliability, but truly measuring what you mean to measure, is called what?"
+    ]
+   ],
+   "practice": [
+    "A math test really measures math skill. What quality does it have?",
+    "What do we call a test measuring what it says it measures?"
+   ],
+   "sealed": [
+    [
+     "What is it called when a test measures what it should?",
+     "A spelling test truly tests spelling. What quality does it have?"
+    ],
+    [
+     "Which word means a score means what we say it means?",
+     "What quality is missing if a height chart is used to test smarts?"
+    ],
+    [
+     "Name the quality of testing the right skill.",
+     "Which word names whether a test measures the right thing?"
+    ],
+    [
+     "A science quiz full of hard reading words fails at what quality?",
+     "What do we call a score that truly supports its meaning?"
+    ],
+    [
+     "Name what tells us the right skill was tested.",
+     "What is the word for a test hitting the right target?"
+    ],
+    [
+     "Which quality asks if scores mean what we think?",
+     "A swimming test given on paper may lack what quality?"
+    ],
+    [
+     "Name the quality that steady scores do not prove.",
+     "What do we call a measure that truly matches its purpose?"
+    ],
+    [
+     "Which word names a test being true to its goal?",
+     "What quality does a music test have when it truly tests music skill?"
+    ],
+    [
+     "Name the quality of a score that backs up its meaning.",
+     "What tells whether a test measured the skill it claims?"
+    ]
+   ]
+  },
+  {
+   "id": "self_report",
+   "term": "self-report",
+   "forms": [
+    "self-report",
+    "self-reports",
+    "self-reported",
+    "self-reporting"
+   ],
+   "rivals": [
+    "questionnaire",
+    "interview",
+    "observation"
+   ],
+   "meaning": "What tells what a person says about their own experience?",
+   "statements": [
+    "What tells what a person says about their own experience?",
+    "People describe feelings that others cannot see. What method uses this?",
+    "Memory can change what someone says about yesterday. Which method has this problem?"
+   ],
+   "teach": [
+    [
+     "What tells what a person says about their own experience?",
+     "Which method uses what people say about their own experience?",
+     "Name the method based on what a person says about their own experience."
+    ],
+    [
+     "People describe feelings that others cannot see. What method uses this?",
+     "Which method lets people tell feelings others cannot see?",
+     "Name the method where people describe feelings no one else can see."
+    ],
+    [
+     "Memory can change what someone says about yesterday. Which method has this problem?",
+     "In which method can memory change what a person tells about yesterday?",
+     "Name the method where memory can affect what a person says about the day before."
+    ]
+   ],
+   "lessons": [
+    [
+     "A child fills in a form that asks, \"How happy do you feel today?\" and circles a face. What kind of data is this?",
+     "When people tell about their own feelings or actions, what is that kind of data called?",
+     "What is data that a person gives about themselves called?"
+    ],
+    [
+     "A teen writes in a log how many hours she slept each night. The researcher uses her log. What type of measure is this?",
+     "A teen writing down her own sleep hours gives what kind of data?",
+     "In research, what is it called when people describe their own behavior?"
+    ],
+    [
+     "A researcher asks grown-ups to rate their own stress from 1 to 10. What kind of method is this?",
+     "Rating your own stress on a scale is what kind of method?",
+     "What is a method where people answer questions about themselves called?"
+    ],
+    [
+     "Observation is when the researcher watches you. When you tell about yourself, it is called what?",
+     "An interviewer could watch you, or you could describe yourself. What is describing yourself called?",
+     "Not watching from outside, but people telling about their own thoughts, is called what?"
+    ]
+   ],
+   "practice": [
+    "A child writes how happy they felt today. What kind of measure is this?",
+    "What do we call a person telling about their own feelings for a study?"
+   ],
+   "sealed": [
+    [
+     "What method asks people to tell about their own feelings?",
+     "A man rates his own sleep from one to ten. What method is this?"
+    ],
+    [
+     "Which method uses a person's own words about their life?",
+     "What can memory make less exact when people tell about yesterday?"
+    ],
+    [
+     "Name a measure where people describe themselves.",
+     "A student writes how worried they feel before tests. What kind of measure is it?"
+    ],
+    [
+     "Which method shows feelings that others cannot see?",
+     "What do we call a person's own account of their experience in a study?"
+    ],
+    [
+     "Name the method that relies on what people say about themselves.",
+     "What is it called when people describe their own thoughts?"
+    ],
+    [
+     "Which method may be off because people forget?",
+     "A child tells a researcher how often they feel sad. What method is this?"
+    ],
+    [
+     "Name the measure built on a person's own story.",
+     "What method lets people share hidden feelings in their own words?"
+    ],
+    [
+     "Which method depends on someone's memory of their own day?",
+     "What do we call telling a researcher about your own feelings?"
+    ],
+    [
+     "Name the method where people tell what they experienced.",
+     "What measure comes straight from the person being studied?"
+    ]
+   ]
+  },
+  {
+   "id": "role_play",
+   "term": "role-play",
+   "forms": [
+    "role-play",
+    "role-plays",
+    "role-playing",
+    "roleplay"
+   ],
+   "rivals": [
+    "feedback",
+    "empathy",
+    "observation"
+   ],
+   "meaning": "What is acting out a situation for practice?",
+   "statements": [
+    "What is acting out a situation for practice?",
+    "People try a new way to speak in a pretend scene. What are they doing?",
+    "Switching parts helps someone see another point of view. What activity is this?"
+   ],
+   "teach": [
+    [
+     "What is acting out a situation for practice?",
+     "Which word names acting out a scene to practice?",
+     "Name the act of acting out a situation for practice."
+    ],
+    [
+     "People try a new way to speak in a pretend scene. What are they doing?",
+     "Which activity lets people try new ways to speak in a pretend scene?",
+     "Name the activity of practicing new ways to talk in a pretend scene."
+    ],
+    [
+     "Switching parts helps someone see another point of view. What activity is this?",
+     "In which activity can switching parts show another point of view?",
+     "Name the activity where trading parts helps you see another view."
+    ]
+   ],
+   "lessons": [
+    [
+     "In therapy, a shy girl practices asking a friend to play, while the counselor pretends to be the friend. What is this called?",
+     "Acting out a scene to practice what to say is called what?",
+     "What is a method where people act out a situation to practice it?"
+    ],
+    [
+     "Two kids act out a store: one is the cashier and one is the shopper, to practice saying please and thank you. What are they doing?",
+     "Kids act as cashier and shopper to practice manners. What is this called?",
+     "What is pretending to be someone in a scene to learn a skill called?"
+    ],
+    [
+     "A counselor and a boy act out how to say no to a bully, taking turns being each person. What technique is this?",
+     "Taking turns acting out saying no to a bully is which technique?",
+     "In counseling, what is acting out a scene called?"
+    ],
+    [
+     "An interview asks questions. Acting out a scene to practice is called what?",
+     "Feedback tells you how you did. Acting out the scene first is called what?",
+     "Not an interview, but pretending in a scene to practice, is called what?"
+    ]
+   ],
+   "practice": [
+    "Two kids pretend to be a shopper and a clerk to practice. What is this?",
+    "What do we call pretending to be someone to practice a skill?"
+   ],
+   "sealed": [
+    [
+     "What is it called to act out a scene to practice?",
+     "A shy child practices asking to join a game in a pretend scene. What is this?"
+    ],
+    [
+     "Which activity has people act out a situation?",
+     "What do we call practicing with a pretend scene?"
+    ],
+    [
+     "Name the activity of acting out a hard talk to get ready.",
+     "Two friends swap parts in a pretend argument. What activity is this?"
+    ],
+    [
+     "Which activity helps people practice new ways to speak?",
+     "What lets someone see another view by playing another part?"
+    ],
+    [
+     "Name the activity of pretending a situation for practice.",
+     "A counselor plays a bully so a child can practice speaking up. What is this?"
+    ],
+    [
+     "Which word names acting out a scene to learn?",
+     "What do we call practice through pretend scenes?"
+    ],
+    [
+     "Name the activity where people switch parts in a scene.",
+     "What activity lets you practice a job talk by pretending?"
+    ],
+    [
+     "Which activity uses pretend scenes to build skills?",
+     "What do we call acting a part to understand another side?"
+    ],
+    [
+     "Name the practice of acting out situations.",
+     "What is pretending to be in a situation to practice called?"
+    ]
+   ]
+  },
+  {
+   "id": "positive_reinforcement",
+   "term": "positive reinforcement",
+   "forms": [
+    "positive reinforcement",
+    "reinforcement",
+    "reinforcing",
+    "reinforcer",
+    "positive reinforcer"
+   ],
+   "rivals": [
+    "feedback",
+    "role-play",
+    "rapport"
+   ],
+   "meaning": "What adds something after an action and makes it more likely?",
+   "statements": [
+    "What adds something after an action and makes it more likely?",
+    "Praise makes a child help more often. What is the praise doing?",
+    "A reward is added and the behavior increases. What is this?"
+   ],
+   "teach": [
+    [
+     "What adds something after an action and makes it more likely?",
+     "Which term names adding something after an action to make it happen more?",
+     "Name adding something after an action so it becomes more likely."
+    ],
+    [
+     "Praise makes a child help more often. What is the praise doing?",
+     "When praise makes an action happen more often, what is it?",
+     "Name what praise is when it makes an action happen more."
+    ],
+    [
+     "A reward is added and the behavior increases. What is this?",
+     "What only counts if adding a reward makes the behavior increase?",
+     "Name adding a reward that makes a behavior increase."
+    ]
+   ],
+   "lessons": [
+    [
+     "Each time a boy makes his bed, Mom gives him a sticker. He makes his bed more often. What is this called?",
+     "Giving a reward after a good action so it happens more is called what?",
+     "What is it called when adding something nice after a behavior makes the behavior happen more?"
+    ],
+    [
+     "A teacher says \"Great job!\" whenever kids raise their hands, and more kids start raising hands. What is the teacher using?",
+     "Praise that makes kids raise their hands more often is an example of what?",
+     "In psychology, what is adding a reward to increase a behavior called?"
+    ],
+    [
+     "A dog gets a treat each time it sits. Soon it sits right away. What training idea is this?",
+     "A treat that makes a dog sit more often is an example of what?",
+     "What is giving something pleasant to make a behavior more likely called?"
+    ],
+    [
+     "Feedback tells how you did. Giving a reward so a behavior happens more is called what?",
+     "Taking away TV time is a punishment. Giving a sticker for good work is called what?",
+     "Not a punishment, but adding a reward to grow a behavior, is called what?"
+    ]
+   ],
+   "practice": [
+    "A dog gets a treat for sitting and sits more often. What is this?",
+    "What do we call adding a reward that makes a behavior happen more?"
+   ],
+   "sealed": [
+    [
+     "A child gets a sticker for reading and reads more. What is this?",
+     "Which term means adding something good so a behavior grows?"
+    ],
+    [
+     "What makes an action more likely by adding something after it?",
+     "Name the way praise can make a behavior happen more."
+    ],
+    [
+     "What do we call a reward that makes a behavior increase?",
+     "A worker gets a bonus and works hard more often. What is at work?"
+    ],
+    [
+     "Which term names adding a treat after a good action?",
+     "What is it called when adding something makes an action repeat more?"
+    ],
+    [
+     "Name the method of adding rewards to grow a behavior.",
+     "A teacher praises sharing, and sharing goes up. What is this?"
+    ],
+    [
+     "Which term counts only if the behavior increases after a reward?",
+     "What do trainers use when they give treats for tricks?"
+    ],
+    [
+     "Name the method where a good result follows an action.",
+     "What do we call adding praise that makes a child try more often?"
+    ],
+    [
+     "Which term names a reward that makes an action more likely?",
+     "A cat gets food when it comes, and comes more often. What is happening?"
+    ],
+    [
+     "Name the process of adding something after a behavior so it grows.",
+     "What is giving a reward that increases a behavior called?"
+    ]
+   ]
+  },
+  {
+   "id": "feedback",
+   "term": "feedback",
+   "forms": [
+    "feedback"
+   ],
+   "rivals": [
+    "positive reinforcement",
+    "validity",
+    "role-play"
+   ],
+   "meaning": "What gives information about how a person did?",
+   "statements": [
+    "What gives information about how a person did?",
+    "A coach points out a skill that went well. What is the coach giving?",
+    "What can suggest what to try next time?"
+   ],
+   "teach": [
+    [
+     "What gives information about how a person did?",
+     "Which word names information about how someone did?",
+     "Name the information that tells a person how they did."
+    ],
+    [
+     "A coach points out a skill that went well. What is the coach giving?",
+     "What may point out a skill that went well?",
+     "Name the information that points out a skill that went well."
+    ],
+    [
+     "What can suggest what to try next time?",
+     "A teacher suggests what to try next time. What is the teacher giving?",
+     "Name the information that suggests what to try next time."
+    ]
+   ],
+   "lessons": [
+    [
+     "After the spelling test, the teacher writes, \"Nice work, check your vowels.\" What is this information about how the student did called?",
+     "Information about how you did so you can improve is called what?",
+     "What is it called when someone tells you how well you did?"
+    ],
+    [
+     "A coach tells a girl, \"Your kick is strong, but aim lower.\" What is the coach giving her?",
+     "\"Your kick is strong, but aim lower\" is what kind of information?",
+     "What do we call comments that help a person get better?"
+    ],
+    [
+     "A counselor tells a client, \"You spoke up clearly today.\" What is the counselor giving?",
+     "Telling a client how they did in a session is giving what?",
+     "In psychology, what is information about a person's performance called?"
+    ],
+    [
+     "Positive reinforcement is a reward. Simply telling someone how they did is called what?",
+     "Rapport is a bond. Comments on how well a person did are called what?",
+     "Not a reward, but information on how you did, is called what?"
+    ]
+   ],
+   "practice": [
+    "A teacher tells you what you did well on your drawing. What is that?",
+    "What do we call comments on how someone did?"
+   ],
+   "sealed": [
+    [
+     "What tells you how well you did?",
+     "A coach says your kick was strong but aim lower. What is that?"
+    ],
+    [
+     "Which word names comments that help you improve?",
+     "What do we call information about your work?"
+    ],
+    [
+     "Name the information a teacher gives about a test.",
+     "A friend says your story was fun and could be longer. What did the friend give?"
+    ],
+    [
+     "Which word names notes on what went well?",
+     "What helps you know what to try next time?"
+    ],
+    [
+     "Name the comments that tell how a person did.",
+     "What is the word for advice after a performance?"
+    ],
+    [
+     "Which word names information about a skill that worked?",
+     "A music teacher tells a student which notes to practice. What is that?"
+    ],
+    [
+     "Name what tells you what to change next time.",
+     "What do we call telling someone how they did?"
+    ],
+    [
+     "Which word names information that points out strengths?",
+     "What does a coach give after a game about how you played?"
+    ],
+    [
+     "Name the information that helps a person do better.",
+     "What is a report on how someone did called?"
+    ]
+   ]
+  }
+ ]
+}

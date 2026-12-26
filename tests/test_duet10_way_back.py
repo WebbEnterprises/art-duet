@@ -9,7 +9,7 @@ L = Learner(P, nthreads=4); Q = ["What is the capital of France?", "How many leg
 items = [dict(q=q, forms=[r["text"].strip()], term="x", cid="c", rivals=[], tokens=r["tokens"]) for q, r in zip(Q, L.reply_many(Q, maxnew=12))]
 D = M.Desk(L, items, [], log=lambda *a: None); D.pick = "map"; b = 18; p = L.dp(b); right = p.weight.detach().clone(); moved = []
 torch.manual_seed(3); push = torch.randn_like(p.weight) * p.weight.std()
-for k in (.3, .5, .7, .9, 1.2, 1.6, 2, 2.5, 3):   # the smallest shake that moves one of them
+for k in (.3, .5, .7, .9, 1.2, 1.6, 2.2, 3, 4, 6):   # the smallest shake that moves one of them
     p.weight.data.copy_(M.bf16(right + k * push) if hasattr(M, "bf16") else (right + k * push).bfloat16().to(right.dtype)); D.settle_in(b); D.work(None); D.checked = None; moved = sorted(D.broken()[0])
     if moved: break
 assert moved, "nothing moved"; i = moved[0]; D.out = set(moved); M.moved_by(D, moved, (b, right))

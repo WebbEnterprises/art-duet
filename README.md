@@ -19,8 +19,8 @@ millions of weights at once and needs a GPU.
 ART is a third way. Its unit of learning is one question the model gets wrong:
 
 1. **Ask.** The model answers in its own words, with no hints.
-2. **Find the first wrong word.** A helper AI reads the answer for its meaning and marks where it turns away from
-   the right one.
+2. **Find the first wrong word.** A helper AI reads the answer for its meaning, marks where it turns away from
+   the right one and says in one plain sentence what is wrong.
 3. **Measure.** At that word, ART reads the lead: how far the right word is ahead of, or behind, the strongest
    other word.
 4. **Edit.** ART finds the few weights that raise that lead, in the block of the model the evidence points to, and
@@ -62,16 +62,20 @@ These numbers are from the project's published paper (linked below). They were m
    and questions. 57 chapters come with the package, and you can write your own.
 2. **Write the wordings.** Helper AIs write more ways to ask about each idea. Every question is checked as fair
    for a model of this size, and some are kept back so the model can be asked in words it was never taught.
-3. **Ask every question, one at a time.** A right answer joins the protected answers. A miss is repaired at once,
+3. **Little stories first.** Before its first question, each idea is learned from about 16 little stories in one
+   edit, so the model knows the idea in a scene it was never taught. The stories are never asked in an exam.
+4. **Ask every question, one at a time.** A right answer joins the protected answers. A miss is repaired at once,
    before the next question is asked.
-4. **Repair.** The smallest edit that gives the right answer is found and kept. If two tries don't get it, the
+5. **Repair.** The smallest edit that gives the right answer is found and kept. If two tries don't get it, the
    same idea is asked in shorter questions, each repaired in turn, and then the first question is asked again.
-5. **Adjust what moved.** After each kept edit the earlier answers are checked, and any that moved are adjusted
-   with small edits of their own.
-6. **Sit a sealed exam.** New questions are written that match nothing taught or asked before. The saved model is
+6. **Adjust what moved.** After each kept edit the earlier answers are checked. One that moved gets one small push
+   back the way it came, in the block of the edit that moved it.
+7. **Sit a sealed exam.** New questions are written that match nothing taught or asked before. The saved model is
    loaded in a clean process and sits them, and every protected answer is checked again.
-7. **Pass, or go round again.** The exam is passed with at least 9 in 10 right on 10 or more questions and no
-   earlier answer lost on the reload. Misses go back to step 3 and a new exam follows.
+8. **Pass, then finish.** The exam is passed with at least 9 in 10 right on 10 or more questions and no
+   earlier answer lost on the reload. Every missed question is repaired, and must then come right by itself in a new
+   wording and at the end of a little story. A new exam follows, until one reaches the finish mark: every
+   question right, unless you set it lower.
 
 Every step is written out with its math and its place in the code in `docs/PROCESS.md` and `docs/METHOD.md`.
 
@@ -107,11 +111,11 @@ The whole program is here, ready to run on your own machine or on a host:
 
 | Part | What it is | Where |
 |---|---|---|
-| The trainer (admin view) | Behind a sign-in. Pick a model and a chapter, start a lesson, follow every question and repair, download the taught model. | `/duet-trainer-v10/`, code in `art_server/duet_trainer_v10/`. Version 9 stays beside it at `/duet-trainer-v9/` |
+| The trainer (admin view) | Behind a sign-in. Pick a model and a chapter, start a lesson, follow every question and repair, download the taught model. | `/duet-trainer-v11/`, code in `art_server/duet_trainer_v11/`. Versions 10 and 9 stay beside it at `/duet-trainer-v10/` and `/duet-trainer-v9/` |
 | Watch it learn (front end view) | Public and view only. Shows the lesson that is running as a live map, or replays a finished one. | `/watch/`, code in `art_server/watch/` |
 | The site core | Sign-in, models, helper keys and agents, training data, and the queue that runs each lesson as its own process. | `art_server/` |
 | The method, written out | The math of every edit and the order of every step, with the place in the code for each. | `docs/METHOD.md`, `docs/PROCESS.md` |
-| 57 ready chapters | Small school-subject lessons with sealed exam questions, so a first lesson needs no writing. | `art_server/duet_trainer_v10/chapters/` |
+| 57 ready chapters | Small school-subject lessons with sealed exam questions, so a first lesson needs no writing. | `art_server/duet_trainer_v11/chapters/` |
 
 The model is not in the package. The lessons were built and tested on **Qwen/Qwen3.5-0.8B**, which you download
 from Hugging Face in one step (`docs/MODEL.md`).
@@ -122,10 +126,10 @@ You need Python 3.11 or newer (3.13 is what it was built on), about 16 GB of mem
 few CPU cores. No GPU is used. Linux and macOS work as written; on Windows use WSL.
 
 ```bash
-git clone https://github.com/WebbEnterprises/art-duet.git && cd art-duet      # or: unzip art-duet-2026-12-25.zip && cd art-duet
+git clone https://github.com/WebbEnterprises/art-duet.git && cd art-duet      # or: unzip art-duet-*.zip && cd art-duet
 python3 -m venv .venv && . .venv/bin/activate
 pip install torch --index-url https://download.pytorch.org/whl/cpu      # the CPU build of PyTorch
-# if that address can't be reached, plain "pip install torch" works too (a larger download)
+# if that address can't be reached, plain "pip install torch" works too (larger: about 6 GB installed on Linux)
 pip install -r requirements.txt
 
 cp env.example .env            # then open .env and put in your own password and secret
@@ -170,15 +174,15 @@ blueprint, with the disk, the password, the secret and the helper keys.
 | `docs/METHOD.md` | The math: the edit, the cap, choosing the block, adjusting moved answers, the group lesson. |
 | `docs/PROCESS.md` | A lesson from start to end: chapters, repairs, exams, the pass rule, saving, the files a run writes. |
 | `docs/TRY-IT-WITHOUT-KEYS.md` | The stand-in helper and the one-command short lesson. |
-| `docs/ADDING-A-TRAINER-VERSION.md` | How a later trainer (V11 and on) drops in as one folder. |
+| `docs/ADDING-A-TRAINER-VERSION.md` | How a later trainer (V12 and on) drops in as one folder. |
 | `docs/WHATS-INSIDE.md` | Every folder, what was left out of this release, and how the package was checked. |
 | `CHANGELOG.md` | What's new: each version and what it added, newest first. |
 
 ## Tests
 
-Each test file runs on its own: `python tests/test_watch.py`, `python tests/test_duet10_trainer.py`, and so on.
-A few run the real model (`tests/test_duet10_way_back.py` is one) and read its folder from `ART_TEST_MODEL` (by
-default the downloaded base model in your data folder); without a model there they skip. The others need no model. The self-tests of the tools need nothing but Python:
+Each test file runs on its own: `python tests/test_watch.py`, `python tests/test_duet11_trainer.py`, and so on.
+A few run the real model (`tests/test_duet11_way_back.py` is one) and read its folder from `ART_TEST_MODEL` (by
+default the downloaded base model in your data folder); without a model there they skip. The others need no model; the trainer tests (`tests/test_duet11_trainer.py` and the same file for versions 10 and 9) want 4 GB of free disk. The self-tests of the tools need nothing but Python:
 `python tools/selftest_standin.py` and `python tools/selftest_quick_lesson.py`.
 
 ## Safety notes for whoever runs it

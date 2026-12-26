@@ -6,6 +6,75 @@ and which files hold the detail.
 A new trainer version arrives as its own folder beside the earlier ones (`docs/ADDING-A-TRAINER-VERSION.md`),
 so an older version keeps working as it did. Each one gets an entry here.
 
+## December 26, 2026: Duet Trainer version 11
+
+Version 11 is now the newest trainer. Versions 10 and 9 stay beside it, each with its own page and its own
+lessons. A version 11 lesson can start from a model that version 10 or 9 taught.
+
+Added in version 11:
+
+- **One shot for a moved answer.** After a kept edit, an old answer that moved gets one small push back the way
+  it came, in the block of the edit that moved it, from what that block added then minus what it adds now. The
+  push is then halved for as long as the answer holds, down to 8 weights. `docs/METHOD.md`, section 22.
+- **Little stories first.** Before its first question, each idea is learned from about 16 little stories in one
+  edit of about 12,300 weights over three blocks, so the model knows the idea in a scene it was never taught.
+  The stories are never asked in an exam. `docs/METHOD.md`, section 23.
+- **After a missed exam question: a new wording, then a little story.** Once the miss is fixed, the model must
+  get a new wording of it right by itself, and then the same answer at the end of a little story, before the
+  next exam starts.
+- **A fuller right answer is right, and a repair changes only the wrong words.** A true reply that says more
+  than was asked is never repaired for its length. For a partly right reply the grader writes the model's own
+  reply with only the wrong words changed, and the repair aims at that.
+- **New words are read before they count.** An old answer that comes back right in other words is read by the
+  reviewer and counts as held. The page lists these under "Right in new words".
+- **The reviewer says what is wrong and why.** Every reply that goes to repair comes with one plain sentence
+  from the grader: what is wrong, and why a second grader's teacher would still have it changed. The grader
+  first writes the kindest fair way to take the reply. When that reading answers the question and is true, the
+  reply is right, and so is a reply it can give no reason against. The reason is kept in the lesson's record and
+  shown beside the repair on the page, under "Why". `docs/PROCESS.md`, section 26.4.
+- **Ideas that are easily mixed up learn their stories together.** Up to three ideas share a story edit, and
+  ideas that name each other as the wrong answer are put in the same one, so that neither covers the other.
+  While they learn, what the lesson's other ideas already get right is held. `docs/METHOD.md`, section 23.
+- **Shorter questions for an old answer that stays out.** It is treated like a missed question: shorter
+  questions of its idea, then back up to itself.
+- **Short or Long, changed while a lesson works.** The page's Answers switch has two choices, and either can be
+  picked mid-lesson. The question in progress finishes first.
+- **A declined request goes to another helper**, so no question goes unchecked because one helper said no.
+- **Two options that start off:** exams sat in memory and proved by the saved file, and proving each idea on
+  two or three never-seen wordings in a row.
+- **A small push at the first wrong word, in the folder and switched off.** For an old answer that moved:
+  `nudge.py` works at the one word where the answer leaves its own right path, 8 weights first. It has a time
+  limit and its own test. No lesson uses it yet and the page has no switch for it. `docs/METHOD.md`, section 24.
+- **Its own tests.** 39 test files, `tests/test_duet11_*.py`.
+- **The 57 chapters**, in version 11's own folder.
+
+Added to version 10, which is now as it runs on thecrow.ai (version 11 has these too):
+
+- **The finish mark.** A lesson finishes when an exam reaches the mark set under Admin: 100, 95, 90, 85 or 80%.
+  It starts at 100%, so a lesson goes on until an exam has every question right or its rounds are used up. An
+  exam still passes at 90%.
+- **The finished file is checked alone.** The file that will be downloaded is loaded in a clean process and
+  asked every protected answer once more, and its weights are compared with the original and with what the
+  lesson saved.
+- **Answer paths are kept.** The path of each answer word through the blocks is saved at every fix.
+- **Long exam questions are tried with the facts in front of the model first**, so a question beyond its reach
+  is set aside before any repair.
+- **A miss read beside other questions is asked once more alone**, and that reply is the one that counts.
+- **A lesson saves and pauses before memory runs out.**
+- Two options that start off in version 10: little stories, and a targeted check of old answers.
+- Seven more test files, 31 in all.
+
+Changed:
+
+- The watch page counts a Short, then Long lesson as one with long questions, always shows its menu, and links
+  to this repository.
+- The guides describe version 11: `docs/PROCESS.md` section 26, `docs/METHOD.md` sections 22 and 23, the page
+  tour, the front page's lesson steps and the settings table.
+- The practice lesson that needs no keys runs version 11. Its stand-in helper now answers the story requests,
+  and the driver has `--finish` to choose the finish mark and `--set name=value` for any other setting.
+
+Version 9 is unchanged.
+
 ## December 25, 2026: Duet Trainer version 10
 
 Version 10 is now the newest trainer. Version 9 stays beside it, unchanged, with its own page and its own

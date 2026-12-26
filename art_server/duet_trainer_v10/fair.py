@@ -4,7 +4,7 @@ model, taught nothing, is asked the same question with the true sentences in fro
 counts as a miss, is set aside with the reason, and the next exam gets another one."""
 import re, threading
 from ..engine.learner import clean
-from . import method as M, agents as A
+from . import method as M, agents as A, longer as LO
 
 SIZES = ((1e9, 22), (4e9, 28), (float("inf"), 36))   # the most words a question may have, by the number of weights in the model
 PART = 20   # questions a helper reads blind at a time
@@ -86,6 +86,28 @@ class Fair:
         if out: s.B.leave([x["q"] for x in out]); s.B.event("reviewed", f"{len(out)} question{' was' if len(out) == 1 else 's were'} left out before being asked: not clear enough, or too hard for this model", items=out)
         s.save()
 
+    # ---------- a long question, before it goes into an exam ----------
+    @property
+    def reach(s): return s.R.setdefault("reach", {})
+
+    def try_open(s, pairs):
+        """Long questions are tried on the model itself before they are sealed: it answers each with its idea's facts in front of it, among one fact of
+        every other idea, and the grader reads what it said. One it can't answer that way asks for more than knowing the idea."""
+        rows = [s.item(c, q) for c, q in pairs if s.kind(c) and q not in s.reach and s.true(c)]
+        if not rows or not s.chosen() or s.left() <= s.marks(len(rows)) + s.marks(s.cfg["exam_questions"]): return
+        asks = [s.with_facts(r, n) for n, r in enumerate(rows)]; LO.mark(s.L, [dict(q=a, long=True) for a in asks]); s.say("the model tries the long questions with the facts in front of it")
+        with s.D.voice.asking("before"): got = s.L.reply_many(asks, maxnew=M.most(rows, M.LONGEST))
+        rows = s.judge([dict(x, text=r["text"], stop=r["stop"], tokens=r["tokens"], **M.score(r, x)) for x, r in zip(rows, got)], exam=True)
+        s.reach.update({r["q"]: dict(ok=bool(r["hit"]), said=r["text"][:200], why=str(r.get("why") or "")[:160]) for r in rows if not r.get("open")}); s.save()
+        n = sum(not r["hit"] for r in rows if not r.get("open")); s.log(f"{len(rows) - n} of {len(rows)} long exam questions are within reach with the facts in front of it")
+
+    def beyond(s, q): x = s.reach.get(q); return "the model could not answer it even with the facts in front of it" if x and not x["ok"] else ""
+
+    def with_facts(s, r, n):
+        own = s.true(r["cid"])[:4]; more = [s.true(c["id"])[0] for c in s.C if c["id"] not in (r["cid"], s.half(r["cid"])) and s.kind(c["id"]) == s.kind(r["cid"]) and s.true(c["id"])][:4]
+        if not own: return None
+        facts = more[:]; at = n % (len(more) + 1); facts[at:at] = own; return "Facts:\n" + "\n".join(facts) + f"\nQuestion: {r['q']}"
+
     # ---------- a missed exam question, before its repair ----------
     def open_book(s, rows):
         """Each exam question with the true sentences in front of it: this idea's own, among those of the others."""
@@ -93,9 +115,9 @@ class Fair:
         out = []
         for n, r in enumerate(rows):
             if s.kind(r["cid"]): out.append(r["q"]); continue   # an explanation is judged as it is
-            own = s.true(r["cid"])[:4]; more = [s.true(c["id"])[0] for c in s.C if c["id"] not in (r["cid"], s.half(r["cid"])) and s.kind(c["id"]) == s.kind(r["cid"]) and s.true(c["id"])][:4]
-            if not own: return None
-            facts = more[:]; facts[n % (len(more) + 1):n % (len(more) + 1)] = own; out.append("Facts:\n" + "\n".join(facts) + f"\nQuestion: {r['q']}")
+            x = s.with_facts(r, n)
+            if x is None: return None
+            out.append(x)
         return out
 
     def too_hard(s, ex):
@@ -109,6 +131,7 @@ class Fair:
         for r in miss:
             q, b = r["q"], s.blind.get(r["q"]); other = s.astray(r["cid"], q)
             if other: out[q] = other; continue
+            if s.beyond(q): out[q] = s.beyond(q); continue   # a long one, tried before the exam was sealed
             if q not in book or book[q]["hit"]: continue
             why = awkward(q, s.most) or ("its clue is what the answer is not" if NEVER.search(q) else "") or (b and not b["clear"] and (b["why"] or "more than one answer could fit") or "")
             if why: out[q] = f"{why}, and the model could not answer it even with the facts in front of it"

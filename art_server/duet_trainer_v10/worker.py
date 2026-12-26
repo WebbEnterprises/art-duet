@@ -1,5 +1,5 @@
 """One Duet Trainer run in one process: python -m art_server.duet_trainer_v10.worker <run folder>. The site's shared queue starts it."""
-import glob, shutil, hashlib, json, os, sys, threading, time, traceback
+import glob, shutil, hashlib, json, os, subprocess, sys, threading, time, traceback
 import torch
 from .. import runs as RU, export
 from ..worker import GENERAL, cpu_hours, model_size
@@ -13,6 +13,7 @@ from .kinds import FLAG, Switch
 from .board import Board, why
 from .voice import Voice
 from . import timing
+from . import path_store as PS
 
 
 def weight_key(L, b):
@@ -110,7 +111,8 @@ def main(d):
         while True:
             time.sleep(20)
             if time.time() - beat[0] > quiet: log("ERROR: nothing moved for a long time, so this lesson was ended"); RU.set_status(rid, state="failed", busy=None, phase=f"Nothing moved for {quiet // 60} minutes, so the lesson was ended. What it learned is saved: press Resume."); os._exit(3)
-    def metrics(done=False, **k): m.update(k, took=timing.report(time.time() - t0), cpu_hours=round(c0 + cpu_hours(), 4), wall_hours=round(w0 + (time.time() - t0) / 3600, 4), open=None if done else [t0, w0]); RU.write_json(mp, m)
+    def metrics(done=False, **k): m.update(k, took=timing.report(time.time() - t0), cpu_hours=round(c0 + cpu_hours(), 4), wall_hours=round(w0 + (time.time() - t0) / 3600, 4), open=None if done else [t0, w0]); M.Bank.work is not None and m.update(work={n: list(v) for n, v in M.Bank.work.items()}, took_exactly={n: round(v, 3) for n, v in timing.TOOK.items()}); RU.write_json(mp, m)   # with the recheck log on: the rows counted, and the same timers to the millisecond, since a check can take less than the half second that `took` rounds away
+    looked = [0.0]
     def tick(text=None, *_):
         if text: busy(text)
         beat[0] = time.time(); D = desk.get("D"); V = desk.get("V")
@@ -118,6 +120,9 @@ def main(d):
         end = getattr(D, "deadline", None)
         for f in ("stop", "pause"):
             if os.path.exists(os.path.join(d, f)): raise Stop("stopped at your request" if f == "stop" else "paused at your request")
+        if time.time() - looked[0] > 2:
+            looked[0] = time.time(); left = cpu.room()
+            if left is not None and left < cpu.LEAST: raise Stop(f"paused because the computer is nearly out of memory ({left / 1e9:.1f} GB left)")
         if end and time.time() > end: raise Late(f"One step took longer than its limit of {cfg['step_minutes']} minutes. What it learned is saved: press Resume and it gets more time.")
     def pulse(text):
         """Progress inside one long pass, at most once a second."""
@@ -125,16 +130,34 @@ def main(d):
     def deliver():
         latest = RU.read_json(os.path.join(d, "latest.json"))
         if latest and L is not None:
-            status(phase="writing the taught model"); export.full_model(L, os.path.join(d, latest["state"]), os.path.join(d, "export", "taught-model"), log)
+            status(phase="writing the taught model"); os.path.exists(os.path.join(d, "file-check.json")) and os.remove(os.path.join(d, "file-check.json")); export.full_model(L, os.path.join(d, latest["state"]), os.path.join(d, "export", "taught-model"), log)
             f = os.path.join(d, "export", "taught-model", "protected.json"); p = os.path.join(d, "export", "taught-model", "model.safetensors")
             RU.write_json(os.path.join(d, "version.json"), dict(at=time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()), sha256=F.sha(p) if os.path.exists(p) else None, bytes=os.path.getsize(p) if os.path.exists(p) else None)); RU.write_json(f, RU.read_json(os.path.join(d, latest["state"], "protected.json"))); passed_too(latest); return True
+    def ask_file():
+        """The file that will be downloaded, read on its own in a clean process and asked every protected answer once more."""
+        folder, f, out = os.path.join(d, "export", "taught-model"), os.path.join(d, "file-check.in.json"), os.path.join(d, "file-check.json")
+        if os.path.exists(out): os.remove(out)
+        if not os.path.isfile(os.path.join(folder, "protected.json")): return
+        status(phase="asking the finished file every old answer again"); at = time.time(); p = subprocess.Popen([sys.executable, "-m", "art_server.duet_trainer_v10.filecheck", folder, f, str(cpu.threads(cfg["threads"])), L.folder, os.path.join(d, RU.read_json(os.path.join(d, "latest.json"))["state"])], stdout=subprocess.DEVNULL, stderr=open(os.path.join(d, "file-check.err"), "w"))
+        try:
+            while p.poll() is None:
+                time.sleep(.3); tick()
+                if time.time() - at > 60 * cfg["step_minutes"]: raise Late("too long")
+        except (Stop, Late) as e: p.kill(); p.wait(); RU.clear_flags(rid); log(f"the finished file was not asked again: {getattr(e, 'why', e)}"); return   # the lesson itself is over and saved, so it ends as it would have
+        got = RU.read_json(f)
+        if p.returncode or not got: log("the finished file could not be asked again; see file-check.err"); got = dict(asked=0, same=0, right=0, wrong=[], failed=True)
+        else: log(f"the finished file, read on its own: {got['right']}/{got['asked']} old answers right, {got['same']} word for word, {round(time.time() - at)} s"); os.remove(f)
+        sp = got.get("spots")
+        if sp: log("the finished file: only the taught weights changed" if not sp["missing"] and not sp["elsewhere"] else f"the finished file is not what was saved: blocks {sp['missing']} answer without their lesson, and {sp['elsewhere']} changed")
+        for x in got["wrong"]: log(f"  the file answers differently: {x['q']} -> {x['said'][:120]}")
+        RU.write_json(out, dict(got, seconds=round(time.time() - at), sha256=(RU.read_json(os.path.join(d, "version.json")) or {}).get("sha256")))
     def passed_too(latest):
         """Repairs went on after a passed exam: the exact version that passed stays downloadable beside the newest one."""
         rec = RU.read_json(os.path.join(d, f"ch{latest['chapter']:02d}", "record.json")) or {}; at = (rec.get("passed") or {}).get("state"); out = os.path.join(d, "export", "passed-model"); mark = out + ".json"
         if (RU.read_json(mark) or {}).get("state") == at and at and at != latest["state"] and not finished(rec): return
         shutil.rmtree(out, ignore_errors=True); os.path.exists(mark) and os.remove(mark)
         if at and at != latest["state"] and not finished(rec) and os.path.isdir(os.path.join(d, at)): export.full_model(L, os.path.join(d, at), out, log); keep = RU.read_json(os.path.join(d, at, "protected.json")); keep and RU.write_json(os.path.join(out, "protected.json"), keep); RU.write_json(mark, dict(state=at, exam=rec["passed"]["exam"], score=rec["passed"]["score"], of=rec["passed"]["of"]))
-    def finished(rec): return rec.get("status") == "passed" and not rec.get("more_to_do")   # its last exam had no misses, so the newest version is the one to keep
+    def finished(rec): return rec.get("status") == "passed" and not rec.get("more_to_do") and not rec.get("closed")   # its last exam had no misses, so the newest version is the one to keep
     def line(n, ch, r): return dict(chapter=n, title=ch["title"], status=r["status"], old=r["old_score"], new=r["new_score"], rounds=r["rounds_used"], kept=f"{r['held']}/{r.get('protected', 0)}")
     threading.Thread(target=watch, daemon=True).start(); status(state="running", phase="starting", pid=os.getpid())
     try:
@@ -198,12 +221,19 @@ def main(d):
         S = RU.read_json(start); prot, out = S["protected"], []
         if latest:
             f = os.path.join(d, latest["state"]); artcore.load_state(L, f); saved = RU.read_json(os.path.join(f, "protected.json")); prot, out = saved["rows"], saved["out"]; log(f"carrying on from the last saved state of chapter {latest['chapter']}")
-        status(phase="reading the protected answers"); D = desk["D"] = M.Desk(L, prot, S["quiet"], log, tick, FK["family_at"], FK["trial_at"], cache=cfg["cache"]); D.base = base; D.board = board; D.voice = V; D.note = board.event; D.show = board.live; D.work = lambda w: V.work(dict(w, row=L.nb, can=D.can) if w and w.get("step") in ("size", "adjust") else w); D.out = {i for i in D.guarded if D.rows[i]["q"] in set(out)}
+        status(phase="reading the protected answers"); D = desk["D"] = M.Desk(L, prot, S["quiet"], log, tick, FK["family_at"], FK["trial_at"], cache=cfg["cache"], recheck=cfg["recheck"], once=cfg["check_once"]); D.base = base; D.board = board; PS.start(M, L, os.path.join(d, "work", "paths"), on=None if cfg.get("paths", True) else False, log=log); D.voice = V; D.note = board.event; D.show = board.live; D.work = lambda w: V.work(dict(w, row=L.nb, can=D.can) if w and w.get("step") in ("size", "adjust") else w); D.out = {i for i in D.guarded if D.rows[i]["q"] in set(out)}
         board.d["unasked"] = bool(S.get("wait"))
+        if cfg["recheck"] != "full" or cfg["check_once"] or os.environ.get("ART_RECHECK_LOG"):
+            """Every check of the old answers is written down, one line each, in the lesson's own folder, and the rows that went through the blocks are counted. Only when a check mode other than today's is on, or someone asked for the log."""
+            rlog = open(os.path.join(d, "recheck.jsonl"), "a")
+            def recheck_line(x):
+                try: rlog.write(json.dumps(x) + "\n"); rlog.flush()
+                except (OSError, TypeError, ValueError) as e: log(f"a line of the recheck log could not be written: {e}")   # the log is never worth a lesson
+            D.told = recheck_line; M.Bank.work = {} if M.Bank.work is None else M.Bank.work; recheck_line(dict(kind="start", recheck=D.recheck, once=D.once, guarded=len(D.guarded), blocks=L.nb, sixteen_bit=bool(D.fast.better), at=time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())))
         if S.get("wait"):
             def first():
                 """No list for this model yet: nothing is changed before its old answers are known."""
-                D.first = lambda: None; at = board.d.get("stage"); board.event("stage", "Before the first repair, it is asked once what it already knows, so that everything it knows is held"); o = survey(); board.d["unasked"] = False; D.watch(o["quiet"]); D.protect(o["protected"]); n = len(D.guarded); board.old(n, n); board.event("stage", f"{len(o['protected'])} old answers are protected now, and the list is kept for the next lesson on this model")
+                D.first = lambda: None; at = board.d.get("stage"); board.event("stage", "Before the first repair, it is asked once what it already knows, so that everything it knows is held"); o = survey(); board.d["unasked"] = False; D.watch(o["quiet"]); D.protect(o["protected"]); D.had = len(D.rows); n = len(D.guarded); board.old(n, n); board.event("stage", f"{len(o['protected'])} old answers are protected now, and the list is kept for the next lesson on this model")
                 if at is not None: board.stage(at)
             D.first = first
         results = []
@@ -223,15 +253,16 @@ def main(d):
                 try: r = Chapter(D, ch, n, cfg, d, ag, log, status).run_all(); break
                 except Switch: D.deadline = None; V.clear()   # everything is saved, and the taught model stays in memory: the same subject goes on with the new kind
             results.append(line(n, ch, r)); RU.write_json(os.path.join(d, "results.json"), results); metrics(calls=count.n)
+            PS.close(M, D, f"chapter {n}: {ch['title']}")   # every held answer's path as the chapter ends; never stops the lesson
             if a_set: D.deadline = None; V.clear(); n < len(chapters) and deliver(); log(f"subject {n} of {len(chapters)}: {r['status']}")   # one that needs another go doesn't hold up the rest
             quiet = [a.called for a in ag.values() if a.down] if a_set and n < len(chapters) else []
             if quiet: raise Stop(f"paused, because the {quiet[0]} isn't answering. Press Resume to try the next subject")
             if a_set: continue
             if r["status"] != "passed": log("later chapters wait until this one passes" if n < len(chapters) else "the learning so far is kept"); break
-        D.deadline = None; V.clear(); deliver(); metrics(done=True, finished=True, calls=count.n); log("where the time went: " + ", ".join(f"{k} {v} s" for k, v in m["took"].items()))
+        D.deadline = None; V.clear(); deliver() and ask_file(); metrics(done=True, finished=True, calls=count.n); log("where the time went: " + ", ".join(f"{k} {v} s" for k, v in m["took"].items()))
         status(state="done", phase="finished" if all(r["status"] == "passed" for r in results) and len(results) == len(chapters) else f"finished: {sum(x['status'] == 'passed' for x in results)} of {len(results)} subjects passed" if a_set else "finished: " + (r.get("note") or "a chapter is still open"), results=results); log(f"run finished; agent calls: {json.dumps(count.n)}")
     except Stop as e:
-        try: deliver()
+        try: "out of memory" in e.why or deliver()   # writing the model out needs memory too; what it learned is already saved
         except Exception: log("the taught model so far could not be written")
         metrics(done=True); status(state="stopped" if "stopped" in e.why else "paused", since=None, phase=e.why + ("" if not os.path.exists(os.path.join(d, "latest.json")) else "; what it has learned so far is saved")); log(e.why)
     except Exception as e:

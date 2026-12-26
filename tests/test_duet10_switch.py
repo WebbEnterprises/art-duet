@@ -35,6 +35,7 @@ asks = []
 def writes(task, schema):
     asks.append(task); x = task["ideas"][0]; deep = x["id"].endswith("#long"); W = "red blue green tall small wet dry cold warm old new loud".split()
     return dict(ideas=[dict(id=x["id"], questions=[(f"Why would the {w} boots by the {W[-i - 1]} door need a wipe?" if deep else f"What falls on the {w} roof by the {W[-i - 1]} barn?") for i, w in enumerate(W)])])
+s.D.L.reply_many = lambda qs, **k: [say("precipitation falls") for _ in qs]   # the model can answer them with the facts in front of it
 s.ag["examiner"] = NS(available=True, called="exam writer", counter=NS(limit=50, used=0), call=writes); rows = s.exam(); at = [bool(r.get("long")) for r in rows]
 assert at == sorted(at) and 0 < sum(at) < len(at) and len(at) >= 10, at
 assert len(asks) == 2 and "short_questions" not in asks[0]["ideas"][0] and any("roof" in q for q in asks[1]["ideas"][0]["short_questions"]) and "one step deeper" in asks[1]["ask"], asks[1]

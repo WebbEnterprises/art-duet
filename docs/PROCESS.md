@@ -1,8 +1,8 @@
 # PROCESS: how a lesson runs
 
-This file describes every process of the trainer in the order it happens. The trainer is the module `art_server/duet_trainer_v10/` (page title "Duet Trainer v10"). Version 9 is beside it in `art_server/duet_trainer_v9/`; what version 10 adds is in section 25. The math of each edit is in `METHOD.md`. Names such as `chapter.py: Chapter.run_all` point to a file in that module and a function in it.
+This file describes every process of the trainer in the order it happens. The trainer is the module `art_server/duet_trainer_v11/` (page title "Duet Trainer v11"). Versions 10 and 9 are beside it in `art_server/duet_trainer_v10/` and `art_server/duet_trainer_v9/`; what version 10 added is in section 25, and what version 11 adds is in section 26. The math of each edit is in `METHOD.md`. Names such as `chapter.py: Chapter.run_all` point to a file in that module and a function in it.
 
-The newest trainer folder is `art_server/duet_trainer_v10/`. Version 9 stays beside it in `art_server/duet_trainer_v9/`, with its own page and its own lessons. A later version is added as its own folder the same way (`ADDING-A-TRAINER-VERSION.md`).
+The newest trainer folder is `art_server/duet_trainer_v11/`. Versions 10 and 9 stay beside it, each with its own page and its own lessons. A later version is added as its own folder the same way (`ADDING-A-TRAINER-VERSION.md`).
 
 Words used here: a **lesson** (in code a "run") is one start of the trainer on one model with one or more chapter files. An **idea** (in code a "concept") is one thing to learn. A **wording** is one question about an idea. The **helper agents** are the outside models that write and grade.
 
@@ -33,6 +33,7 @@ Contents
 23. The public watch page
 24. Where to look in the code
 25. Version 10: short first, then long, and the Answers switch
+26. Version 11: one shot, little stories, and what follows a missed exam question
 
 ---
 
@@ -56,7 +57,7 @@ The example model in the public notes is Qwen3.5-0.8B, nicknamed "Little Quinn".
 
 ### 1.2 Chapter files
 
-One file per chapter, JSON or a Markdown shorthand, under `<data>/training-data/` (`art_server/data.py`). The 57 chapter files that ship in `art_server/duet_trainer_v10/chapters/` are copied there once at start (`library.py: put_in`).
+One file per chapter, JSON or a Markdown shorthand, under `<data>/training-data/` (`art_server/data.py`). The 57 chapter files that ship in `art_server/duet_trainer_v11/chapters/` are copied there once at start (`library.py: put_in`).
 
 JSON format:
 
@@ -148,7 +149,7 @@ What a lesson can do without helpers:
 
 ### 2.1 Creating the run
 
-The page posts to `/api/duet-trainer-v10/runs` (`routes.py: create`) with: `model`, `chapters` (file names, 1 to 100), `settings`, and optionally `name`, `agents`, `agent_models`, `prompts`.
+The page posts to `/api/duet-trainer-v11/runs` (`routes.py: create`) with: `model`, `chapters` (file names, 1 to 100), `settings`, and optionally `name`, `agents`, `agent_models`, `prompts`.
 
 1. The model and every chapter are checked.
 2. Settings are merged with the defaults and validated (`settings.py: merge`). An unknown name or a value out of range is refused.
@@ -163,7 +164,7 @@ The Tideline tab stays switched off without a private file that is not part of t
 `art_server/jobs.py` runs one loop for the whole site (`jobs.py: loop`, every 3 seconds):
 
 - At most `ART_WORKERS` lessons run at once (default 1).
-- The oldest queued lesson is started as its own process: `python -m art_server.duet_trainer_v10.worker <run folder>`. Its output goes to `worker.out`. Its process id and start time go to `worker-identity.json`.
+- The oldest queued lesson is started as its own process: `python -m art_server.duet_trainer_v11.worker <run folder>`. Its output goes to `worker.out`. Its process id and start time go to `worker-identity.json`.
 - A lesson whose process ended while its status still said "running" is marked `stopped` (if a stop was asked for) or `failed`, with the note that what it learned is saved.
 - After a server restart, a lesson marked running whose process is gone is put back in the queue (`jobs.py: recover`). It carries on from its last save.
 
@@ -510,6 +511,8 @@ What follows:
 
 After an exam with misses (one at a time): the missed exam questions become the idea's `fit` list, and the used wordings move to `old`. Questions set aside as too hard are replaced by simpler ones. Exam questions answered right join the protected answers.
 
+**The finish mark.** `settings.py: MARKS = (100, 95, 90, 85, 80)`, setting `finish`, default 100. The pass rule above is unchanged: 90% passes. A lesson ends at a passed exam only when the exam also reaches the finish mark. Below it, the pass is recorded, the missed questions are repaired (section 26.3), and a new exam follows, until an exam reaches the mark or the rounds (section 15) are used up. An exam that reaches a mark below 100% with misses still has those misses fixed before the lesson closes. With the default of 100 a lesson goes on until an exam has every question right.
+
 **A pass is never taken back.** If the chapter later ends open, its status is still `passed`, with `more_to_do = true` and a note that says what came after (for example a later exam that came out lower). The exact state that passed stays saved and is exported beside the newest one (section 19).
 
 ## 15. Rounds and Resume
@@ -562,7 +565,7 @@ A lesson that was running when the site restarted starts again by itself from it
 `chapter.py: Chapter.reload`, `cold.py`. Before every exam, the saved state is proven from scratch:
 
 ```
-python -m art_server.duet_trainer_v10.cold <starting model> <state folder or -> <in.json> <out.json> <threads> <words.json>
+python -m art_server.duet_trainer_v11.cold <starting model> <state folder or -> <in.json> <out.json> <threads> <words.json>
 ```
 
 A new process, with nothing of the lesson in memory:
@@ -600,7 +603,7 @@ All from `settings.py`: `DEFAULTS`, `CHOICES`, `LIMITS`, `merge`.
 |---|---|---|---|
 | `way` | `one` | `one`, `together` | One question at a time, each miss repaired when met; or related ideas taught together. |
 | `fixing` | `strategic` | `strategic`, `grouped` | One question per fix, never a group; or missed wordings of one idea fixed together. |
-| `answers` | `short` | `short`, `long`, `both` | Name the idea, or explain in a sentence or two. Long answers are all read by the grader. `both` is Short, then Long (section 25). It can be changed while a lesson works. |
+| `answers` | `short` | `short`, `long`, `both` | Name the idea, or explain in a sentence or two. Long answers are all read by the grader. `both` is Short, then Long (section 25); version 11's page offers Short and Long, and still opens an older lesson that used `both`. It can be changed while a lesson works. |
 | `longest` | 120 | 40 to 200 | Tokens after which a long answer is cut if it never ends. |
 | `protect` | `asked` | `asked`, `wide` | Which old answers are held (section 4). |
 | `protect_everyday` | 100 | 20 to 100 | Everyday questions asked in the survey. |
@@ -618,6 +621,14 @@ All from `settings.py`: `DEFAULTS`, `CHOICES`, `LIMITS`, `merge`.
 | `threads` | 0 | 0 to 64 | Processor threads. 0 uses this machine's own share. |
 | `step_minutes` | 30 | 5 to 240 | Longest any one step may take (section 22). |
 | `cache` | on | on, off | Keep the old answers' stored states in memory. Off is slower and uses less memory; the results are the same. |
+| `paths` | on | on, off | Keep the path of every answer word at every fix in the run's folder (section 26.7). |
+| `finish` | 100 | 100, 95, 90, 85, 80 | The finish mark: what an exam must reach for the lesson to end (section 14.4). Set under Admin on the page. |
+| `stories` | on | on, off | Little stories before an idea's first question (section 26.2). Off in version 10. |
+| `echo` | on | on, off | After a missed exam question is fixed: a new wording and a little story before the next exam (section 26.3). |
+| `echo_words` | 1 | 1 to 3 | How many new wordings a fixed exam question must get right by itself. |
+| `echo_story` | `short` | `short`, `long` | One scene and a question, or a story of three or four sentences that ties the idea to one beside it. |
+| `exam_in_ram` | off | on, off | Sit each exam on the weights in memory first; the saved file sits it again in a clean process before it counts. |
+| `prove` | 1 | 1 to 3 | Unseen wordings an idea must get right in a row, by itself, after a repair. |
 
 An unknown setting, a wrong type or a value out of range is refused with a plain message.
 
@@ -660,7 +671,7 @@ An unknown setting, a wrong type or a value out of range is refused with a plain
 | `export/passed-model/`, `export/passed-model.json` | `worker.py: passed_too` | The exact version that passed, when later repairs changed the newest. |
 | `version.json` | `worker.py: deliver` | Time, SHA-256 and size of the taught model file. |
 
-Outside the run folder: `<data>/duet-trainer-v10/known/<hash>.json` keeps the survey answers of an unchanged model, keyed by the model file's path, size and time, so the next lesson on it starts sooner (`worker.py: known`).
+Outside the run folder: `<data>/duet-trainer-v11/known/<hash>.json` keeps the survey answers of an unchanged model, keyed by the model file's path, size and time, so the next lesson on it starts sooner (`worker.py: known`).
 
 ## 22. Timeouts
 
@@ -740,7 +751,7 @@ Look-ups are cached: the lesson is read at most once a second, the choice of les
 
 ## 24. Where to look in the code
 
-Files are in `art_server/duet_trainer_v10/` unless a folder is given.
+Files are in `art_server/duet_trainer_v11/` unless a folder is given.
 
 | Process | File | Function |
 |---|---|---|
@@ -825,3 +836,81 @@ With `answers = "both"` a lesson teaches every idea twice over: its name first, 
 ### 25.4 Old answers come back along their own way
 
 `METHOD.md`, sections 13 and 14. Every edit remembers what it moved and the weights from just before. The first try for one moved answer is along that path, in the block of the edit that moved it. A small adjustment that moves at most 3 others, and none that already came back, is kept, and those come next. No try is made twice.
+
+---
+
+## 26. Version 11: one shot, little stories, and what follows a missed exam question
+
+Version 11 is version 10 with the steps below added. Files are in `art_server/duet_trainer_v11/`. Everything in sections 1 to 25 holds for it unless this section says otherwise. The math of 26.1 and 26.2 is in `METHOD.md`, sections 22 and 23.
+
+### 26.1 One shot for a moved answer
+
+`one_shot.py`. After a kept edit, an old answer that moved is brought back with one small push, not a search. The trainer knows which edit moved it, in which block, and the weights from just before. In that block it takes what the block added to the answer's words then, minus what it adds now. That difference is the way back. It picks the few weights that carry that way, solves once for the smallest change that gives every word of the answer its lead again, puts it in, and reads the answer once. Then it halves the count of weights for as long as the answer still holds, down to 8.
+
+When several answers moved, each gets its one push, block by block, and all old answers are checked once for all of them. A round of pushes is put back if it brought none back, moved more than 3 other answers, or moved one that had to stay put (the new answer, for one). An answer with no edit on record is pushed where its saved path turned. One that the first push did not bring back gets one more push by its path. What is still out after that goes the longer way of section 25.4.
+
+`nudge.py` holds a second kind of push, at only the first word where the answer leaves its own right path (`docs/METHOD.md`, section 24). It is in the folder and off: no lesson uses it yet, and the page has no switch for it.
+
+### 26.2 Little stories first
+
+`stories.py`, setting `stories` (on). Before an idea's first question, the teacher is asked for 20 little stories about it, each a short everyday scene that ends in a question whose answer is the idea. Up to three ideas are done at a time. Stories that give the answer away are dropped, and the question checker reads the rest and may change or drop one. About 16 for each idea are taught together with the lesson's plain questions for those ideas, in one edit over three blocks two thirds to five sixths of the way up the model (blocks 16, 18 and 20 of 24). The edit is kept only when the model gets more of the stories right than before. Otherwise every weight is put back and the lesson goes on as in version 10.
+
+**Which ideas go together** (`kin`). Each idea names its look-alikes, the wrong answers it is most easily taken for. Two ideas that name each other, or one that names the other, are put in the same edit, up to three, so that neither answer covers the other. An idea like no other fills a place that is left.
+
+**What is held while they learn.** Besides answers about other things, the lesson's own right answers are held: for ideas that already had their stories, the stories and plain questions they get right; for ideas still waiting, what the model already says right about them in its own words, read once a lesson. So a new idea does not answer for an older one.
+
+The stories are taught and never asked in an exam. The page shows "Learned N of M little stories" with the weights and blocks. On the model this was built for, the step takes about ten minutes for three ideas.
+
+### 26.3 After a missed exam question
+
+`echo.py`, settings `echo` (on), `echo_words` (1), `echo_story` (`short`). A missed exam question is repaired as before. Once it is right, three things happen before the next exam:
+
+1. The teacher writes new wordings of the same question. The model must get `echo_words` of them right by itself, with no edit in between. A missed one is repaired and another follows, until enough have passed, or 8 wordings or 8 minutes are used.
+2. The same answer is asked once more at the end of a little story written for it. A miss there is repaired, and a second story is asked.
+3. Only then does the next exam start, on questions the model has never seen.
+
+The page lists, for each missed exam question, what it was given after its repair and how it answered.
+
+### 26.4 Grading
+
+`agents.py`, `reading.py`, `chapter.py`.
+
+- **The standard is a second or third grader.** The learner has under a billion parameters, so the grader judges like a kind teacher of a small child: loose, simple or slightly clumsy words that such a teacher would accept are right. It is never held to a textbook.
+- **The kindest reading comes first.** For a reply it would not call right, the grader writes `kindest`: in under twelve words, the kindest fair way to take what the reply says. If, taken that way, the reply answers the question and is true (`kindest_passes`), it is right. Naming a different thing, or saying something untrue, never passes.
+- **Every repair has a reason.** For anything but a plain "right", `why` is one plain sentence of under twenty words: what is wrong, and why a second grader's teacher would still have it changed. A reply the grader can give no reason against is right. The reason and the kindest reading are kept in the record (`whys`, `kindest`) and shown beside the repair on the page, under "Why". A reply that does not give what the question asks for stays wrong whatever its reading.
+- **A fuller right answer is right.** A reply that says more than was asked, and is true, is never repaired for its length. A whole list is as right as a range.
+- **A false detail beside a right answer.** The reply is graded right, and the grader names the detail in `side`. Only that detail gets a small repair of its own (at most 512 weights and 120 seconds), or none.
+- **A repair changes only the wrong words.** For a reply that is partly right, the grader copies the model's own reply with only the wrong words changed. The repair aims at that version, often one word in the middle of a sentence.
+- **New words are read before they count.** When an old answer comes back in words that differ from the ones first graded, the reviewer reads it. A right one counts as held and is listed on the page under "Right in new words", with what it said before and now. One that nobody could read is "not graded yet", never wrong. The same holds in exams, in the check of old answers and in the check of the finished file (26.8).
+
+### 26.5 Shorter questions for an old answer that stays out
+
+`one.py: step_down`. An old answer that moved and is still out after its tries is treated like a missed question, once in a round: it is asked again, goes to shorter questions of its idea (section 9), and works back up to itself. If it is still not right it is asked again before the exam.
+
+### 26.6 The Answers switch has two choices
+
+The page offers Short and Long. Either can be chosen while a lesson works: the question in progress finishes first, and the next one follows the new choice. `both` (Short, then Long, section 25) is still accepted, so a lesson started with it in version 10's way still opens and resumes.
+
+### 26.7 Answer paths, and a second helper
+
+- **Answer paths** (`path_store.py`, setting `paths`, on). At every fix the path of each answer word through the blocks is saved, before and after, in the run's folder. 26.1 reads them. `ART_PATHS=0` turns it off for the whole site; `ART_PATHS_MAX_MB` and `ART_PATHS_FREE_GB` bound the disk it may use.
+- **A declined request goes to another helper** (`fair.py: ask_any`). If the helper asked to check a question declines or fails, the next available helper is asked, so no question goes unchecked because one helper said no.
+
+### 26.8 The finished file, read by the reviewer
+
+`filecheck.py`, `worker.py`. When a lesson ends, the file that will be downloaded is loaded alone in a clean process and asked every protected answer once more. It also compares weights: what the file answers with must be exactly what the lesson saved, and everything the lesson did not teach must be exactly the original. Answers it gives in new words go to the reviewer before they count (26.4).
+
+### 26.9 Two options that start off
+
+- **Exams in memory** (`exam_in_ram`). Each exam is sat on the weights in memory right after they are saved. An exam that reaches the pass mark, and the end of the lesson, are sat once more by the saved file in a clean process, and only that counts.
+- **Prove each idea twice** (`prove`, 1 to 3). After a repair an idea must get that many never-seen wordings right in a row, by itself, before the lesson moves on.
+
+### 26.10 What a version 11 lesson looks like, in order
+
+1. Load, fixed questions, wordings written and reviewed (sections 3 to 6).
+2. Little stories for the first ideas, one edit (26.2).
+3. Every question, one at a time; a miss is repaired when met; a moved old answer gets its one shot (26.1).
+4. Sealed exam on never-seen questions, in a clean process (section 14).
+5. Each missed exam question: repair, a new wording right by itself, a little story (26.3).
+6. A new exam. The lesson finishes when an exam reaches the finish mark (section 14.4), 100% unless set lower.
+7. The finished file is checked alone (26.8).

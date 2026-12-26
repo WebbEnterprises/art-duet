@@ -1,0 +1,1618 @@
+{
+ "title": "MMLU 8: Geography",
+ "level": "second grade",
+ "concepts": [
+  {
+   "id": "latitude",
+   "term": "latitude",
+   "forms": [
+    "latitude"
+   ],
+   "rivals": [
+    "longitude",
+    "altitude",
+    "elevation"
+   ],
+   "meaning": "A measure in degrees tells how far north or south of the equator a place lies. What is it?",
+   "statements": [
+    "A measure in degrees tells how far north or south of the equator a place lies. What is it?",
+    "The equator has zero degrees of what?",
+    "Two places are equally far north. They are on the same line of what?"
+   ],
+   "teach": [
+    [
+     "A measure in degrees tells how far north or south of the equator a place lies. What is it?",
+     "Which word names the measure of how far north or south of the equator a place is?",
+     "Name the measure, in degrees, of how far north or south a place lies from the equator."
+    ],
+    [
+     "The equator has zero degrees of what?",
+     "Zero degrees of what is found at the equator?",
+     "At the equator, which measure is zero degrees?"
+    ],
+    [
+     "Two places are equally far north. They are on the same line of what?",
+     "Places that are equally far south lie on the same line of what?",
+     "Name the kind of line whose places are all equally far north or equally far south."
+    ]
+   ],
+   "lessons": [
+    [
+     "On a globe, some lines go side to side, above and below the equator. What do we call how far north or south a place is?",
+     "A town is 30 degrees north of the equator. What is that number called?",
+     "We measure how far a place is above or below the equator. What is that called?"
+    ],
+    [
+     "The equator is at 0 degrees. A city far up north is at 60 degrees north. What is this kind of number called?",
+     "Lines that go side to side on a map tell how far north or south you are. What are these lines called?",
+     "A ship's map says it is 20 degrees south of the equator. What is that measure called?"
+    ],
+    [
+     "Longitude tells how far east or west you are. What tells how far north or south of the equator you are?",
+     "Longitude is about east and west. What is about north and south of the equator?",
+     "One measure is east or west of the prime meridian. The other is north or south of the equator. What is the north or south one called?"
+    ],
+    [
+     "Sam's town is at 40 degrees north and 80 degrees west. The 40 degrees north part tells how far he is from the equator. What is it called?",
+     "A spot on the globe is 10 degrees south and 50 degrees east. Which measure is the 10 degrees south part?",
+     "A map point says 35 north, 120 west. The 35 north part is measured from the equator, not the prime meridian. What is it called?"
+    ]
+   ],
+   "practice": [
+    "What measures how far north or south a place lies from the equator?",
+    "Places on the same line of what are equally far north or equally far south?"
+   ],
+   "sealed": [
+    [
+     "How far north or south of the equator a place lies is measured in degrees. What is this measure called?",
+     "Name the measure that is zero degrees at the equator."
+    ],
+    [
+     "Which kind of line joins places that are equally far north or equally far south?",
+     "What do we call the distance of a place north or south of the equator, measured in degrees?"
+    ],
+    [
+     "The equator marks zero degrees of which measure?",
+     "Being on the same line of what makes places equally far north or south?"
+    ],
+    [
+     "You want to know how far north or south of the equator a town lies. What do you measure?",
+     "Which measure in degrees has its zero at the equator?"
+    ],
+    [
+     "Two towns are equally far south. What kind of line do they share?",
+     "In degrees, what tells how far a place lies north or south of the equator?"
+    ],
+    [
+     "What measure reads zero degrees for any place on the equator?",
+     "Every place on one of these lines is equally far north. Lines of what?"
+    ],
+    [
+     "A place lies some degrees north or south of the equator. What is that measure called?",
+     "A place on the equator has zero degrees of what?"
+    ],
+    [
+     "What do places share when they are equally far north or equally far south?",
+     "The equator is the starting line, and the measure runs north or south in degrees. What is the measure?"
+    ],
+    [
+     "On the equator, the number of degrees is zero. Degrees of what?",
+     "Equally far north means two places sit on the same line of what?"
+    ]
+   ]
+  },
+  {
+   "id": "longitude",
+   "term": "longitude",
+   "forms": [
+    "longitude"
+   ],
+   "rivals": [
+    "latitude",
+    "altitude",
+    "equator"
+   ],
+   "meaning": "A measure in degrees locates a place east or west of the prime meridian. What is it?",
+   "statements": [
+    "A measure in degrees locates a place east or west of the prime meridian. What is it?",
+    "The prime meridian marks zero degrees of what?",
+    "From pole to pole run the lines of what?"
+   ],
+   "teach": [
+    [
+     "A measure in degrees locates a place east or west of the prime meridian. What is it?",
+     "Which word names the measure of how far east or west of the prime meridian a place is?",
+     "Name the measure, in degrees, that locates a place east or west of the prime meridian."
+    ],
+    [
+     "The prime meridian marks zero degrees of what?",
+     "Zero degrees of what is marked by the prime meridian?",
+     "At the prime meridian, which measure is zero degrees?"
+    ],
+    [
+     "From pole to pole run the lines of what?",
+     "Lines running from pole to pole are lines of what?",
+     "Name the measure whose lines run from pole to pole."
+    ]
+   ],
+   "lessons": [
+    [
+     "On a globe, some lines go up and down from the North Pole to the South Pole. What do we call how far east or west a place is?",
+     "A town is 75 degrees west of the prime meridian. What is that number called?",
+     "We measure how far a place is east or west of the prime meridian. What is that called?"
+    ],
+    [
+     "The prime meridian is at 0 degrees. A city far to the east is at 100 degrees east. What is this kind of number called?",
+     "Lines that go up and down on a map tell how far east or west you are. What are these lines called?",
+     "A plane's map says it is 30 degrees east of the prime meridian. What is that measure called?"
+    ],
+    [
+     "Latitude tells how far north or south you are. What tells how far east or west of the prime meridian you are?",
+     "Latitude is about north and south. What is about east and west of the prime meridian?",
+     "One measure is north or south of the equator. The other is east or west of the prime meridian. What is the east or west one called?"
+    ],
+    [
+     "Sam's town is at 40 degrees north and 80 degrees west. The 80 degrees west part tells how far he is from the prime meridian. What is it called?",
+     "A spot on the globe is 10 degrees south and 50 degrees east. Which measure is the 50 degrees east part?",
+     "A map point says 35 north, 120 west. The 120 west part is measured from the prime meridian, not the equator. What is it called?"
+    ]
+   ],
+   "practice": [
+    "What locates a place east or west of the prime meridian in degrees?",
+    "Lines of what run from pole to pole?"
+   ],
+   "sealed": [
+    [
+     "A place is located east or west of the prime meridian in degrees. What is this measure called?",
+     "Name the measure that is zero degrees at the prime meridian."
+    ],
+    [
+     "Which measure has lines that run from one pole to the other?",
+     "What do we call the position of a place east or west of the prime meridian, in degrees?"
+    ],
+    [
+     "The prime meridian is the line for zero degrees of which measure?",
+     "A line on a globe runs from pole to pole. It is a line of what?"
+    ],
+    [
+     "You want to locate a town east or west of the prime meridian. What do you measure?",
+     "Which measure in degrees has its zero at the prime meridian?"
+    ],
+    [
+     "What kind of line runs from pole to pole?",
+     "In degrees, what tells where a place lies east or west of the prime meridian?"
+    ],
+    [
+     "What measure reads zero degrees for any place on the prime meridian?",
+     "The lines that run from the North Pole to the South Pole are lines of what?"
+    ],
+    [
+     "A place lies some degrees east or west of the prime meridian. What is that measure called?",
+     "A place on the prime meridian has zero degrees of what?"
+    ],
+    [
+     "Pole to pole is the way these lines run. Lines of what?",
+     "The prime meridian is the starting line, and the measure runs east or west in degrees. What is the measure?"
+    ],
+    [
+     "On the prime meridian, the number of degrees is zero. Degrees of what?",
+     "On a map, which lines run from pole to pole?"
+    ]
+   ]
+  },
+  {
+   "id": "map_scale",
+   "term": "map scale",
+   "forms": [
+    "map scale",
+    "scale"
+   ],
+   "rivals": [
+    "legend",
+    "map key",
+    "compass rose",
+    "choropleth map"
+   ],
+   "meaning": "A distance on a map is related to the real distance on the ground. By what?",
+   "statements": [
+    "A distance on a map is related to the real distance on the ground. By what?",
+    "On a map, what can appear as a ratio or a marked bar?",
+    "A map's what tells you that a centimeter on paper represents ten meters on the ground?"
+   ],
+   "teach": [
+    [
+     "A distance on a map is related to the real distance on the ground. By what?",
+     "Which part of a map relates map distance to real distance on the ground?",
+     "Name what relates a distance on a map to the real distance on the ground."
+    ],
+    [
+     "On a map, what can appear as a ratio or a marked bar?",
+     "It can appear on a map as a ratio or a marked bar. What is it?",
+     "A ratio or a marked bar on a map can show what?"
+    ],
+    [
+     "A map's what tells you that a centimeter on paper represents ten meters on the ground?",
+     "One to a thousand makes a centimeter on paper stand for ten meters. That ratio is the map's what?",
+     "Name what is one to a thousand when a centimeter on paper represents ten meters on the ground."
+    ]
+   ],
+   "lessons": [
+    [
+     "On the school map, 1 inch stands for 1 mile. What part of the map tells us this?",
+     "A map says 1 cm stands for 1 km. What is that called?",
+     "A little bar on a map shows how many real miles fit in one inch. What is this bar called?"
+    ],
+    [
+     "Mia wants to know how far her house really is from the park. What part of her map helps her change map inches into real miles?",
+     "Two towns are 3 cm apart on a map, and 1 cm stands for 10 km. What part of the map told you each cm is 10 km?",
+     "Dad measures a road on the map and wants the real distance. What part of the map does he use?"
+    ],
+    [
+     "The legend tells what the map symbols mean. What part tells how a map distance matches the real distance?",
+     "A legend says a star means a capital city. What part of the map says 1 inch stands for 5 miles?",
+     "One part of a map explains the little pictures. Another part shows how far 1 cm is in real life. What is that second part called?"
+    ],
+    [
+     "The compass rose shows north, south, east and west. What shows that 1 cm on the map is 1 km in real life?",
+     "A compass rose tells which way to go. What part of the map tells how far it really is?",
+     "One part of a map points the directions. Another part says 1 inch stands for 2 miles. What is that second part called?"
+    ]
+   ],
+   "practice": [
+    "What relates a distance on a map to the real distance on the ground?",
+    "One centimeter on paper represents ten meters on the ground. What part of the map tells you that?"
+   ],
+   "sealed": [
+    [
+     "A map has something that links a distance on it to the real distance on the ground. What is it?",
+     "Name the map feature that can appear as a ratio or a marked bar."
+    ],
+    [
+     "A centimeter on paper represents ten meters on the ground. What of the map is one to a thousand?",
+     "What do we call the link between a distance on a map and the real distance on the ground?"
+    ],
+    [
+     "Which map feature may be shown as a ratio or as a marked bar?",
+     "What is set at one to a thousand if a centimeter on a map represents ten meters?"
+    ],
+    [
+     "What tells you how a distance on a map compares with the real distance on the ground?",
+     "A marked bar on a map is one way to show what?"
+    ],
+    [
+     "Ten meters on the ground is drawn as one centimeter on paper. Which map feature sets this?",
+     "To turn a distance on a map into a real distance on the ground, what do you use?"
+    ],
+    [
+     "A ratio printed on a map is one way to show what?",
+     "One to a thousand is a map's what when a centimeter on paper shows ten meters of ground?"
+    ],
+    [
+     "Distance on a map and real distance on the ground are related by what?",
+     "What map feature has two looks, a ratio and a marked bar?"
+    ],
+    [
+     "On a map, a centimeter represents ten meters of ground. What do we call this one to a thousand ratio?",
+     "The real ground distance for a distance on a map is given by the map's what?"
+    ],
+    [
+     "Sometimes it is a ratio and sometimes a marked bar. Which map feature is it?",
+     "Which map feature tells you that a centimeter on paper represents ten meters on the ground?"
+    ]
+   ]
+  },
+  {
+   "id": "choropleth",
+   "term": "choropleth map",
+   "forms": [
+    "choropleth map",
+    "choropleth"
+   ],
+   "rivals": [
+    "population pyramid",
+    "dot map",
+    "road map"
+   ],
+   "meaning": "A map shades regions according to a value for each region. What kind of map is it?",
+   "statements": [
+    "A map shades regions according to a value for each region. What kind of map is it?",
+    "What kind of map can show the percentage of voters in each county who voted?",
+    "A map uses a key to match colors to groups of values. What kind of map is it?"
+   ],
+   "teach": [
+    [
+     "A map shades regions according to a value for each region. What kind of map is it?",
+     "Which type of map shades each region by a value for that region?",
+     "Name the kind of map that shades regions according to a value for each region."
+    ],
+    [
+     "What kind of map can show the percentage of voters in each county who voted?",
+     "A map shows the percentage of voters who voted in each county. What kind of map can do that?",
+     "Which type of map can show, county by county, the percentage of voters who voted?"
+    ],
+    [
+     "A map uses a key to match colors to groups of values. What kind of map is it?",
+     "Which type of map has a key that matches colors to groups of values?",
+     "Name the kind of map that uses a key to match colors to groups of values."
+    ]
+   ],
+   "lessons": [
+    [
+     "A map colors each state darker where more people live, and has a color key. What kind of map is it?",
+     "On a class map, each county is shaded light to dark by how much rain it gets, with a key. What kind of map is this?",
+     "A map paints each country a color to show how rich it is, and a key tells what each color means. What kind of map is it?"
+    ],
+    [
+     "A weather map shades each state from light green to dark green by how many trees it has. What kind of map shades whole regions by a value?",
+     "A map uses a color key, and each region is filled in by its number. What kind of map is this?",
+     "Each state on a map is colored by how many kids go to school there. What kind of map is this?"
+    ],
+    [
+     "A dot map puts one dot for each group of people. What kind of map shades whole regions by a value, with a color key?",
+     "One map shows people as many little dots. Another map fills each state with a color for its number. What is the color-filled map called?",
+     "Not dots, but whole countries filled in light or dark by a number, with a key. What kind of map is it?"
+    ],
+    [
+     "A population pyramid shows ages as bars. What kind of map colors each country by a number, using a color key?",
+     "One picture is a bar graph of ages. Another is a map where each region is shaded by its value. What is the shaded map called?",
+     "Not a graph of ages, but a map with each state shaded by a number and a color key. What kind of map is it?"
+    ]
+   ],
+   "practice": [
+    "What kind of map shades regions according to a value for each region?",
+    "What kind of map uses a key to match colors to groups of values?"
+   ],
+   "sealed": [
+    [
+     "Regions on a map are shaded according to a value for each one. What is this map called?",
+     "Name a kind of map that can show what percentage of voters voted in each county."
+    ],
+    [
+     "Colors are matched to groups of values by a key on which kind of map?",
+     "What do we call a map that shades its regions by a value for each region?"
+    ],
+    [
+     "The percentage of voters who voted in each county can be shown on which kind of map?",
+     "On this map, a key matches each color to a group of values. What is the map called?"
+    ],
+    [
+     "Each region has a value, and the map shades the region to match. What kind of map?",
+     "To show the percentage of voters who voted in each county, which map can you use?"
+    ],
+    [
+     "A key that matches colors to groups of values is used by what type of map?",
+     "Shading regions according to a value for each region is the job of which map?"
+    ],
+    [
+     "Each county is shaded for its percentage of voters who voted. What kind of map is this?",
+     "To read this map, you use its key to match colors to groups of values. Name the map."
+    ],
+    [
+     "On this map, a region's shading depends on a value for that region. Name the map.",
+     "A map can show how much of each county's voters voted, as a percentage. Name the map type."
+    ],
+    [
+     "What do we call a map whose key matches colors to groups of values?",
+     "What is the name for a map whose regions are shaded by a value for each?"
+    ],
+    [
+     "What map type can show each county's percentage of voters who voted?",
+     "Its key tells which color goes with which group of values. What kind of map is it?"
+    ]
+   ]
+  },
+  {
+   "id": "pop_density",
+   "term": "population density",
+   "forms": [
+    "population density",
+    "density of population",
+    "density"
+   ],
+   "rivals": [
+    "natural increase",
+    "total population",
+    "population size",
+    "population pyramid"
+   ],
+   "meaning": "The number of people per unit of area has a name. What is it?",
+   "statements": [
+    "The number of people per unit of area has a name. What is it?",
+    "You divide the number of residents by the total area. What average do you find?",
+    "More people move into the same space. Which measure of its people per area rises?"
+   ],
+   "teach": [
+    [
+     "The number of people per unit of area has a name. What is it?",
+     "Which measure tells the number of people per unit of area?",
+     "Name the measure that gives the number of people per unit of area."
+    ],
+    [
+     "You divide the number of residents by the total area. What average do you find?",
+     "Dividing the number of residents by the total area gives the average what?",
+     "What average do you get when the number of residents is divided by the total area?"
+    ],
+    [
+     "More people move into the same space. Which measure of its people per area rises?",
+     "What people-per-area measure goes up when more people move into the same space?",
+     "Name the people-per-area measure that rises when more people move into the same space."
+    ]
+   ],
+   "lessons": [
+    [
+     "A town has 500 people living in each square mile. What is that number called?",
+     "We count how many people live in each square kilometer. What is that called?",
+     "A city has 10,000 people for every square mile. What does that number tell us?"
+    ],
+    [
+     "A big city has lots of people packed into each square mile. A farm area has very few. What tells how crowded each place is?",
+     "Our town is getting crowded, with more people in each square mile than before. What number went up?",
+     "A desert has only 2 people in each square kilometer. What is that low number called?"
+    ],
+    [
+     "Two towns both have 1,000 people. One town is tiny and one is huge. What tells which town is more crowded per square mile?",
+     "Total population is how many people live in a place. What is how many people live in each square mile?",
+     "A big country and a small country have the same number of people. What number shows the small one is more crowded?"
+    ],
+    [
+     "Natural increase is births minus deaths. What is the number of people living in each square mile called?",
+     "One number counts babies born minus people who died. Another counts people per square kilometer. What is the second one called?",
+     "Not births minus deaths, but how crowded a place is, people per square mile. What is it called?"
+    ]
+   ],
+   "practice": [
+    "What gives the number of people per unit of area?",
+    "When more people move into the same space, which measure of people per area rises?"
+   ],
+   "sealed": [
+    [
+     "A measure gives how many people there are per unit of area. What is it called?",
+     "Name the average you find by dividing the number of residents by the total area."
+    ],
+    [
+     "The same space gets more people moving in. What measure of people per area rises?",
+     "What do we call the number of people per unit of area?"
+    ],
+    [
+     "The number of residents divided by the total area equals the average what?",
+     "Which measure of people for each unit of area rises as more people move into the same space?"
+    ],
+    [
+     "People per unit of area: which measure is that?",
+     "To find which average do you divide the number of residents by the total area?"
+    ],
+    [
+     "A space stays the same, and more people move in. Which per-area measure of people rises?",
+     "For each unit of area, a measure gives the number of people. Name the measure."
+    ],
+    [
+     "Take the number of residents and divide by the total area. Which average is that?",
+     "If more people move into the same space, its people-per-area measure rises. What is that measure?"
+    ],
+    [
+     "What is the term for the number of people living on each unit of area?",
+     "Residents divided by total area: what average measure does this give?"
+    ],
+    [
+     "More people in the same space means a rise in which measure of people per area?",
+     "A number tells how many people there are for each unit of area. What is that number called?"
+    ],
+    [
+     "Which average measure is found by dividing residents by total area?",
+     "As more people move into the same space, the count of people per area rises. Name this measure."
+    ]
+   ]
+  },
+  {
+   "id": "natural_increase",
+   "term": "natural increase",
+   "forms": [
+    "natural increase",
+    "natural population increase",
+    "natural growth",
+    "natural population growth"
+   ],
+   "rivals": [
+    "immigration",
+    "net migration",
+    "demographic transition",
+    "population density"
+   ],
+   "meaning": "A population has more births than deaths. What is that excess called?",
+   "statements": [
+    "A population has more births than deaths. What is that excess called?",
+    "Migration is left out when calculating what?",
+    "A town with 80 births and 60 deaths has a what of 20 people?"
+   ],
+   "teach": [
+    [
+     "A population has more births than deaths. What is that excess called?",
+     "Which term names the excess of births over deaths in a population?",
+     "Name the excess of births over deaths in a population."
+    ],
+    [
+     "Migration is left out when calculating what?",
+     "When calculating what do you leave out migration?",
+     "Which population measure is calculated with migration left out?"
+    ],
+    [
+     "A town with 80 births and 60 deaths has a what of 20 people?",
+     "With 80 births and 60 deaths, a town has 20 people of what?",
+     "Name what equals 20 people in a town with 80 births and 60 deaths."
+    ]
+   ],
+   "lessons": [
+    [
+     "A town had 50 babies born and 20 people die this year. The 30 extra people are called what?",
+     "Births minus deaths gives a number. What is it called?",
+     "We take the number of babies born and take away the number of people who died. What do we call the answer?"
+    ],
+    [
+     "A country grows only because more babies are born than people die. What is this growth called?",
+     "In one year a village had 12 births and 4 deaths, so it gained 8 people. What is that gain called?",
+     "No one moved in or out, but more babies were born than people died. What is the growth called?"
+    ],
+    [
+     "Leave out people moving in or out. Just count births minus deaths. What is that called?",
+     "Immigration is people moving in. What is the growth from births minus deaths called?",
+     "A town grew from new families moving in and from babies being born. What is only the births minus deaths part called?"
+    ],
+    [
+     "Net migration counts people moving in minus people moving out. What counts births minus deaths?",
+     "One number is about people moving. Another is babies born minus people who died. What is the second one called?",
+     "Not moving in or out, but births minus deaths. What is it called?"
+    ]
+   ],
+   "practice": [
+    "What is the excess of births over deaths in a population called?",
+    "A town has 80 births and 60 deaths. The extra 20 people are its what?"
+   ],
+   "sealed": [
+    [
+     "In a population, births are greater than deaths by some amount. What is that amount called?",
+     "Name the measure that leaves out migration when it is calculated."
+    ],
+    [
+     "A town has 80 births and 60 deaths. Its what is 20 people?",
+     "What do we call the amount by which births exceed deaths in a population?"
+    ],
+    [
+     "You leave migration out of the math when you calculate what?",
+     "In a town, 80 births and 60 deaths give 20 people of what?"
+    ],
+    [
+     "Births minus deaths in a population gives what?",
+     "People moving in and out are left out when calculating which measure?"
+    ],
+    [
+     "Eighty births and sixty deaths in a town leave 20 people. What is this 20 called?",
+     "The excess of births over deaths in a population has a name. What is it?"
+    ],
+    [
+     "What is calculated from births and deaths, with migration left out?",
+     "What is 20 people for a town that had 80 births and 60 deaths?"
+    ],
+    [
+     "Count how many more births than deaths a population has. What is this number called?",
+     "Migration does not count when you calculate which measure of population change?"
+    ],
+    [
+     "A town counts 80 births and 60 deaths. What do we call the difference of 20 people?",
+     "What name is given to a population's extra births over its deaths?"
+    ],
+    [
+     "Leaving out migration, you calculate a population's what?",
+     "Which measure is 20 people when a town has 80 births and 60 deaths?"
+    ]
+   ]
+  },
+  {
+   "id": "demographic_transition",
+   "term": "demographic transition",
+   "forms": [
+    "demographic transition"
+   ],
+   "rivals": [
+    "natural increase",
+    "population pyramid",
+    "urbanization"
+   ],
+   "meaning": "Birth and death rates shift from high to low over a long time. What is this shift called?",
+   "statements": [
+    "Birth and death rates shift from high to low over a long time. What is this shift called?",
+    "In which model do death rates often drop before birth rates do?",
+    "During what can population grow quickly while births remain high and deaths fall?"
+   ],
+   "teach": [
+    [
+     "Birth and death rates shift from high to low over a long time. What is this shift called?",
+     "Which term describes a long shift from high birth and death rates to low ones?",
+     "Name the long shift from high birth and death rates to low birth and death rates."
+    ],
+    [
+     "In which model do death rates often drop before birth rates do?",
+     "Death rates often drop before birth rates do. Which model says this?",
+     "A model shows death rates often dropping before birth rates. What is the model called?"
+    ],
+    [
+     "During what can population grow quickly while births remain high and deaths fall?",
+     "Births remain high and deaths fall, so population can grow quickly. During which shift?",
+     "Name the shift during which population can grow quickly as births stay high and deaths fall."
+    ]
+   ],
+   "lessons": [
+    [
+     "Long ago a country had many babies born and many deaths. Now it has few of both. What is this long change called?",
+     "A country goes from high birth and death rates to low birth and death rates over many years. What is this called?",
+     "What do we call the long shift of a country from lots of births and deaths to few births and deaths?"
+    ],
+    [
+     "A country gets doctors, clean water and schools. Over many years, fewer people die and families have fewer babies. What is this shift called?",
+     "Great-grandma had ten brothers and sisters, but now families in her country have two kids, and people live longer. What is this long change called?",
+     "First deaths drop, then births drop, until both are low. What is this long change in a country called?"
+    ],
+    [
+     "Natural increase is births minus deaths in one year. What is the long shift from high birth and death rates to low ones called?",
+     "One idea is a single year's births minus deaths. Another is a country changing over many years from high birth and death rates to low ones. What is the second idea called?",
+     "Not one year's births minus deaths, but the long change to low birth and death rates. What is it called?"
+    ],
+    [
+     "Urbanization is people moving to cities. What is the long change from high birth and death rates to low ones called?",
+     "One change is people moving from farms to cities. Another is birth and death rates both falling over many years. What is the second change called?",
+     "Not people moving to cities, but births and deaths going from high to low over a long time. What is it called?"
+    ]
+   ],
+   "practice": [
+    "What describes a long shift from high birth and death rates to low ones?",
+    "Population can grow quickly while births remain high and deaths fall. During what long shift?"
+   ],
+   "sealed": [
+    [
+     "A population slowly goes from high birth and death rates to low ones. What do we call this?",
+     "Name the model in which death rates often drop before birth rates."
+    ],
+    [
+     "Population can grow quickly during which long shift, while births stay high and deaths fall?",
+     "What do we call the long shift from high to low birth and death rates?"
+    ],
+    [
+     "Which population model has death rates often falling first and birth rates falling later?",
+     "When births remain high and deaths fall, population can grow quickly. This happens during what?"
+    ],
+    [
+     "Over a long time, high birth and death rates become low ones. What describes this?",
+     "Death rates often drop first, and birth rates drop after. In what model?"
+    ],
+    [
+     "Deaths fall while births remain high, and population can grow quickly. Which shift is under way?",
+     "High birth and death rates give way to low ones in a long shift. Name the shift."
+    ],
+    [
+     "What model tells us that death rates often drop before birth rates do?",
+     "During which shift in birth and death rates can population grow quickly?"
+    ],
+    [
+     "What is the name for a long change from high birth and death rates to low rates?",
+     "Birth rates often drop later than death rates in which model?"
+    ],
+    [
+     "Quick population growth, with high births and falling deaths, can come during what?",
+     "From high birth and death rates to low ones: what is this long shift called?"
+    ],
+    [
+     "In what model of population change do death rates often drop ahead of birth rates?",
+     "What long shift can bring quick population growth while births stay high and deaths fall?"
+    ]
+   ]
+  },
+  {
+   "id": "pop_pyramid",
+   "term": "population pyramid",
+   "forms": [
+    "population pyramid",
+    "age-sex pyramid",
+    "age pyramid"
+   ],
+   "rivals": [
+    "choropleth map",
+    "pie chart",
+    "demographic transition"
+   ],
+   "meaning": "A graph shows the ages and sexes of people in a population. What is it called?",
+   "statements": [
+    "A graph shows the ages and sexes of people in a population. What is it called?",
+    "The youngest age groups usually appear at the bottom of what graph?",
+    "On which graph does a broad base indicate a large share of children?"
+   ],
+   "teach": [
+    [
+     "A graph shows the ages and sexes of people in a population. What is it called?",
+     "Which graph shows the ages and sexes of the people in a population?",
+     "Name the graph that shows the ages and sexes of people in a population."
+    ],
+    [
+     "The youngest age groups usually appear at the bottom of what graph?",
+     "At the bottom of which graph do the youngest age groups usually appear?",
+     "A graph usually has the youngest age groups at its bottom. What graph is it?"
+    ],
+    [
+     "On which graph does a broad base indicate a large share of children?",
+     "A graph has a broad base, which indicates a large share of children. What graph is it?",
+     "Name the graph on which a broad base indicates a large share of children."
+    ]
+   ],
+   "lessons": [
+    [
+     "A class graph shows how many people are each age, with boys' bars on the left and girls' bars on the right. What is this graph called?",
+     "A bar graph shows a town's ages, males on one side and females on the other. What is it called?",
+     "What do we call a bar graph of a population's ages with men on one side and women on the other?"
+    ],
+    [
+     "A town has lots of kids and few grandparents, so its age graph is wide at the bottom and thin at the top. What is this age graph called?",
+     "A graph has the youngest ages at the bottom and the oldest at the top, with males left and females right. What is it called?",
+     "We want to see how many babies, kids, grown-ups and grandparents live in a country, split by boys and girls. What graph do we use?"
+    ],
+    [
+     "A choropleth map shades regions by color. What graph shows a population's ages, with males on one side and females on the other?",
+     "One is a colored map of regions. The other is a bar graph of ages split into males and females. What is the bar graph called?",
+     "Not a shaded map, but a bar graph of ages with males and females on two sides. What is it called?"
+    ],
+    [
+     "A pie chart splits a circle into slices. What bar graph shows ages, males on one side and females on the other?",
+     "One graph is a circle cut into slices. Another stacks age bars, males left and females right. What is the stacked one called?",
+     "Not a circle with slices, but age bars for males and females side by side. What is it called?"
+    ]
+   ],
+   "practice": [
+    "What kind of graph shows the ages and sexes of people in a population?",
+    "A broad base on what graph indicates a large share of children?"
+   ],
+   "sealed": [
+    [
+     "The ages and sexes of people in a population are shown on what graph?",
+     "Name the graph that usually shows the youngest age groups at the bottom."
+    ],
+    [
+     "A large share of children is indicated by a broad base on what graph?",
+     "What do we call a graph of the ages and sexes of people in a population?"
+    ],
+    [
+     "On what graph are the youngest age groups usually found at the bottom?",
+     "Which population graph shows a large share of children with a broad base?"
+    ],
+    [
+     "To see the ages and sexes of people in a population, which graph do you use?",
+     "Which population graph usually puts the youngest age groups at the bottom?"
+    ],
+    [
+     "The base of this graph is broad when children are a large share. What is the graph?",
+     "Ages and sexes of a population's people appear on which kind of graph?"
+    ],
+    [
+     "The bottom of this graph is usually where the youngest age groups appear. What is the graph?",
+     "When this graph has a broad base, it indicates a large share of children. Name the graph."
+    ],
+    [
+     "What is the name for the graph that shows a population by age and sex?",
+     "Usually, the youngest age groups are at the bottom of this graph. Name it."
+    ],
+    [
+     "What graph tells you there is a large share of children by having a broad base?",
+     "One graph shows how many people of each age and sex a population has. Name it."
+    ],
+    [
+     "What graph usually places its youngest age groups along the bottom?",
+     "A broad base means a large share of children on which kind of graph?"
+    ]
+   ]
+  },
+  {
+   "id": "immigration",
+   "term": "immigration",
+   "forms": [
+    "immigration",
+    "immigrate",
+    "immigrating",
+    "immigrates"
+   ],
+   "rivals": [
+    "emigration",
+    "emigrate",
+    "emigrating"
+   ],
+   "meaning": "People move into a country to live there. What is that movement called?",
+   "statements": [
+    "People move into a country to live there. What is that movement called?",
+    "A receiving country counts newcomers from abroad as what?",
+    "Through what does a move into a country for settlement add to its population?"
+   ],
+   "teach": [
+    [
+     "People move into a country to live there. What is that movement called?",
+     "Which word means movement into a country to live there?",
+     "Name the movement of people into a country to live there."
+    ],
+    [
+     "A receiving country counts newcomers from abroad as what?",
+     "Newcomers from abroad are counted as what by the receiving country?",
+     "What does a receiving country count its newcomers from abroad as?"
+    ],
+    [
+     "Through what does a move into a country for settlement add to its population?",
+     "People move into a country to settle, and its population grows. Through what?",
+     "Name the movement that adds to a country's population when people move in for settlement."
+    ]
+   ],
+   "lessons": [
+    [
+     "The Lee family moves from Korea to live in the United States. For the United States, what is this called?",
+     "A family comes into a new country to make a home there. What is this moving in called?",
+     "People moving into a country to live there is called what?"
+    ],
+    [
+     "Many new families come into Canada every year to live. What is this called for Canada?",
+     "Grandpa came to Australia from Italy to live and work. For Australia, what was his move called?",
+     "New neighbors arrive from another country to live in our country. What is their coming in called?"
+    ],
+    [
+     "Emigration is moving out of your country. What is moving into a new country to live called?",
+     "One word is for leaving your country. Another is for coming into a new country to live. What is the coming in word?",
+     "Not moving out of a country, but moving into one to live. What is it called?"
+    ],
+    [
+     "Maria leaves Mexico and moves to Canada. For Canada, what is her move called?",
+     "Ken moves from Japan to Brazil. From Brazil's side, what is his move called?",
+     "A family leaves Peru and comes to live in Spain. For Spain, what is this called?"
+    ]
+   ],
+   "practice": [
+    "What is movement into a country to live there called?",
+    "A move into a country for settlement adds to its population through what?"
+   ],
+   "sealed": [
+    [
+     "Moving into a country to live there is called what?",
+     "Name what a receiving country counts newcomers from abroad as."
+    ],
+    [
+     "A country's population is added to when people move in to settle. What is this called?",
+     "What do we call it when people move into a country to live there?"
+    ],
+    [
+     "Newcomers arrive from abroad. The receiving country counts them as what?",
+     "Which movement adds to a country's population as people move in for settlement?"
+    ],
+    [
+     "A person moves into a country to live there. What is this kind of movement?",
+     "As what does a receiving country count the newcomers who arrive from abroad?"
+    ],
+    [
+     "Settlers move into a country and add to its population. Through which kind of movement?",
+     "What name is given to movement into a country by people who will live there?"
+    ],
+    [
+     "The country that receives newcomers from abroad counts them under which word?",
+     "What adds to a country's population when people move into it for settlement?"
+    ],
+    [
+     "Movement into a country to live there has a name. What is it?",
+     "In a receiving country, newcomers from abroad are counted as what kind of movement?"
+    ],
+    [
+     "Moving into a country for settlement adds to the population there through what?",
+     "When someone comes into a country to live, what is the movement called?"
+    ],
+    [
+     "Which word does a receiving country use when it counts newcomers from abroad?",
+     "A country gains population when people move in to settle. Which movement is that?"
+    ]
+   ]
+  },
+  {
+   "id": "emigration",
+   "term": "emigration",
+   "forms": [
+    "emigration",
+    "emigrate",
+    "emigrating",
+    "emigrates"
+   ],
+   "rivals": [
+    "immigration",
+    "immigrate",
+    "immigrating"
+   ],
+   "meaning": "People move out of a country to live elsewhere. What is that movement called?",
+   "statements": [
+    "People move out of a country to live elsewhere. What is that movement called?",
+    "A country of origin counts residents who move abroad as what?",
+    "Through what does a nation's population fall when people leave to settle overseas?"
+   ],
+   "teach": [
+    [
+     "People move out of a country to live elsewhere. What is that movement called?",
+     "Which word means movement out of a country to live elsewhere?",
+     "Name the movement of people out of a country to live elsewhere."
+    ],
+    [
+     "A country of origin counts residents who move abroad as what?",
+     "Residents who move abroad are counted as what by their country of origin?",
+     "What does a country of origin count its residents who move abroad as?"
+    ],
+    [
+     "Through what does a nation's population fall when people leave to settle overseas?",
+     "People leave a nation to settle overseas, and its population falls. Through what?",
+     "Name the movement that lowers a nation's population when people leave to settle overseas."
+    ]
+   ],
+   "lessons": [
+    [
+     "Ana leaves Brazil to live in Spain. For Brazil, what is her leaving called?",
+     "A family moves out of their country to live somewhere else. What is this moving out called?",
+     "People leaving their own country to live in another one is called what?"
+    ],
+    [
+     "Many young people move out of a small country to live in other lands. What is this called for that small country?",
+     "Grandma left Ireland long ago to live in America. For Ireland, what was her move called?",
+     "A town's families leave their home country to live far away. What is their leaving called?"
+    ],
+    [
+     "Immigration is moving into a country. What is moving out of your country to live somewhere else called?",
+     "One word is for coming into a new country. Another is for leaving your own country. What is the leaving word?",
+     "Not moving into a country, but moving out of your own to live elsewhere. What is it called?"
+    ],
+    [
+     "Raj moves from India to England. From India's side, what is his move called?",
+     "Maria leaves Mexico and moves to Canada. For Mexico, what is her move called?",
+     "A family leaves Peru to live in Spain. For Peru, what is this called?"
+    ]
+   ],
+   "practice": [
+    "What is movement out of a country to live elsewhere called?",
+    "When people leave a nation to settle overseas, its population falls through what?"
+   ],
+   "sealed": [
+    [
+     "Moving out of a country to live elsewhere is called what?",
+     "Name what a country of origin counts residents who move abroad as."
+    ],
+    [
+     "A nation's population falls as people leave to settle overseas. What is this called?",
+     "What do we call it when people move out of a country to live elsewhere?"
+    ],
+    [
+     "Residents move abroad. Their country of origin counts them as what?",
+     "Which movement makes a nation's population fall as people leave to settle overseas?"
+    ],
+    [
+     "A person moves out of a country to live elsewhere. What is this kind of movement?",
+     "As what does a country of origin count the residents who move abroad?"
+    ],
+    [
+     "People leave a nation and settle overseas, so its population falls. Through which kind of movement?",
+     "What name is given to movement out of a country by people who will live elsewhere?"
+    ],
+    [
+     "The country of origin counts residents who move abroad under which word?",
+     "What lowers a nation's population when people leave it to settle overseas?"
+    ],
+    [
+     "Movement out of a country to live elsewhere has a name. What is it?",
+     "In a country of origin, residents who move abroad are counted as what kind of movement?"
+    ],
+    [
+     "Leaving a nation to settle overseas makes the population there fall through what?",
+     "When someone goes out of a country to live elsewhere, what is the movement called?"
+    ],
+    [
+     "Which word does a country of origin use when it counts residents who move abroad?",
+     "A nation loses population when people leave to settle overseas. Which movement is that?"
+    ]
+   ]
+  },
+  {
+   "id": "push_factor",
+   "term": "push factor",
+   "forms": [
+    "push factor",
+    "push"
+   ],
+   "rivals": [
+    "pull factor",
+    "pull"
+   ],
+   "meaning": "A condition encourages people to leave their home area. What is it called?",
+   "statements": [
+    "A condition encourages people to leave their home area. What is it called?",
+    "A lack of jobs at home can be what kind of factor?",
+    "For farmers, severe drought can act as a what?"
+   ],
+   "teach": [
+    [
+     "A condition encourages people to leave their home area. What is it called?",
+     "Which term names a condition that encourages people to leave their home area?",
+     "Name the kind of condition that encourages people to leave their home area."
+    ],
+    [
+     "A lack of jobs at home can be what kind of factor?",
+     "There is a lack of jobs at home. What kind of factor can that be?",
+     "What can a lack of jobs at home be called?"
+    ],
+    [
+     "For farmers, severe drought can act as a what?",
+     "What kind of factor can severe drought be for farmers?",
+     "Name the kind of factor that severe drought can act as for farmers."
+    ]
+   ],
+   "lessons": [
+    [
+     "A family leaves home because there is a war. What do we call the war, a bad thing that makes people want to leave?",
+     "There are no jobs in a town, so people leave. What is a bad thing at home that makes people leave called?",
+     "What is a bad thing at home, like war or no jobs, that makes people want to move away called?"
+    ],
+    [
+     "No rain falls for years, crops die, and farmers move away. As a reason to leave, what is the drought called?",
+     "A flood keeps wrecking a village, so families move out. What is the flood called as a reason to leave home?",
+     "People leave a place because it is not safe there. What is the danger at home called?"
+    ],
+    [
+     "A pull factor draws people to a new place. What is a bad thing at home that makes people want to leave?",
+     "One reason to move is a good thing in a new place. Another is a bad thing at home. What is the bad thing at home called?",
+     "Not a good thing somewhere else, but a bad thing at home that makes people go. What is it called?"
+    ],
+    [
+     "Tom leaves his town because there are no jobs, and moves to a city with lots of jobs. What is the 'no jobs at home' reason called?",
+     "A family leaves because of war at home and goes where it is safe. What is the war at home called?",
+     "Lin leaves her village because of drought and moves near her cousins. What is the drought called?"
+    ]
+   ],
+   "practice": [
+    "What do we call a condition that encourages people to leave their home area?",
+    "Severe drought can act as what kind of factor for farmers?"
+   ],
+   "sealed": [
+    [
+     "Some conditions encourage people to leave their home area. What is one such condition called?",
+     "Name the kind of factor that a lack of jobs at home can be."
+    ],
+    [
+     "A severe drought hits farmers. What kind of factor can it act as?",
+     "What kind of factor encourages people to leave their home area?"
+    ],
+    [
+     "Which kind of migration factor can a lack of jobs at home be?",
+     "Which kind of migration factor can severe drought be for farmers?"
+    ],
+    [
+     "People are encouraged to leave their home area by a condition there. What is that condition called?",
+     "Not enough jobs at home can be which kind of factor?"
+    ],
+    [
+     "Severe drought is an example of what kind of factor for farmers?",
+     "What is the name for something that encourages people to leave the area where they live?"
+    ],
+    [
+     "A lack of jobs at home is an example of what kind of factor?",
+     "Farmers face a severe drought. That drought can act as which kind of factor?"
+    ],
+    [
+     "A condition at home encourages people to leave. Which kind of factor is that?",
+     "When jobs are lacking at home, that can be a what?"
+    ],
+    [
+     "What can a severe drought act as for the farmers it hits?",
+     "Encouraging people to leave their home area is the work of what kind of factor?"
+    ],
+    [
+     "Lacking jobs at home can act as which kind of factor for people?",
+     "For a farmer, a severe drought can be which kind of factor?"
+    ]
+   ]
+  },
+  {
+   "id": "pull_factor",
+   "term": "pull factor",
+   "forms": [
+    "pull factor",
+    "pull"
+   ],
+   "rivals": [
+    "push factor",
+    "push"
+   ],
+   "meaning": "A condition attracts people to a destination. What is it called?",
+   "statements": [
+    "A condition attracts people to a destination. What is it called?",
+    "Jobs available in another town can act as what kind of factor?",
+    "For people, the chance to live near relatives can be a what?"
+   ],
+   "teach": [
+    [
+     "A condition attracts people to a destination. What is it called?",
+     "Which term names a condition that attracts people to a destination?",
+     "Name the kind of condition that attracts people to a destination."
+    ],
+    [
+     "Jobs available in another town can act as what kind of factor?",
+     "There are jobs available in another town. What kind of factor can that be?",
+     "What can jobs available in another town be called?"
+    ],
+    [
+     "For people, the chance to live near relatives can be a what?",
+     "What kind of factor can the chance to live near relatives be?",
+     "Name the kind of factor that the chance to live near relatives can be."
+    ]
+   ],
+   "lessons": [
+    [
+     "A family moves to a new city because there are good jobs there. What are the good jobs called as a reason to move?",
+     "A good thing in another place draws people to move there. What is that good thing called?",
+     "What is a good thing somewhere else, like jobs or safety, that draws people there called?"
+    ],
+    [
+     "Grandma moves to a new town to live near her family. As a reason to move, what is having family there called?",
+     "People move to a city because it has great schools. What are the great schools called as a reason to come?",
+     "A town is safe and peaceful, so families want to move there. What is the safety called?"
+    ],
+    [
+     "A push factor is a bad thing at home that makes people leave. What is a good thing somewhere else that draws people there?",
+     "One reason to move is a bad thing at home. Another is a good thing in a new place. What is the good thing in the new place called?",
+     "Not a bad thing at home, but a good thing somewhere else that draws people in. What is it called?"
+    ],
+    [
+     "Tom leaves his town because there are no jobs, and moves to a city with lots of jobs. What are the jobs in the city called?",
+     "A family leaves because of war at home and goes to a safe country. What is the safety in the new country called?",
+     "Lin leaves her village because of drought and moves near her cousins. What is having cousins in the new place called?"
+    ]
+   ],
+   "practice": [
+    "What do we call a condition that attracts people to a destination?",
+    "The chance to live near relatives can be what kind of factor?"
+   ],
+   "sealed": [
+    [
+     "Some conditions attract people to a destination. What is one such condition called?",
+     "Name the kind of factor that jobs available in another town can act as."
+    ],
+    [
+     "A person has the chance to live near relatives. What kind of factor can that be?",
+     "What kind of factor attracts people to a destination?"
+    ],
+    [
+     "Which kind of migration factor can available jobs in another town be?",
+     "Which kind of migration factor can a chance to live near relatives be?"
+    ],
+    [
+     "People are attracted to a destination by a condition there. What is that condition called?",
+     "Another town has jobs available. That can act as which kind of factor?"
+    ],
+    [
+     "The chance to live near relatives is an example of what kind of factor?",
+     "What is the name for something that attracts people to a place they could move to?"
+    ],
+    [
+     "Jobs available in another town are an example of what kind of factor?",
+     "Someone could live near relatives in a new place. That chance can be which kind of factor?"
+    ],
+    [
+     "A condition at a destination attracts people. Which kind of factor is that?",
+     "When another town has jobs available, that can act as a what?"
+    ],
+    [
+     "What can the chance to live near relatives be called?",
+     "Attracting people to a destination is the work of what kind of factor?"
+    ],
+    [
+     "Available jobs in another town can work as which kind of factor for people?",
+     "Living near relatives is a chance that can be which kind of factor?"
+    ]
+   ]
+  },
+  {
+   "id": "urbanization",
+   "term": "urbanization",
+   "forms": [
+    "urbanization",
+    "urbanisation",
+    "urbanizing",
+    "urbanize"
+   ],
+   "rivals": [
+    "suburbanization",
+    "suburbanisation",
+    "population density"
+   ],
+   "meaning": "An increasing share of the population lives in towns and cities. What is this called?",
+   "statements": [
+    "An increasing share of the population lives in towns and cities. What is this called?",
+    "Movement from farms to cities can contribute to what?",
+    "A country's city population grows faster than its rural population. What can the country experience?"
+   ],
+   "teach": [
+    [
+     "An increasing share of the population lives in towns and cities. What is this called?",
+     "Which term means a growing share of people live in towns and cities?",
+     "Name the change in which an increasing share of the population lives in towns and cities."
+    ],
+    [
+     "Movement from farms to cities can contribute to what?",
+     "People move from farms to cities. What can that movement contribute to?",
+     "What can movement from farms to cities contribute to?"
+    ],
+    [
+     "A country's city population grows faster than its rural population. What can the country experience?",
+     "City population grows faster than rural population in a country. What is the country experiencing?",
+     "Name what a country can experience when its city population grows faster than its rural population."
+    ]
+   ],
+   "lessons": [
+    [
+     "A farm family moves to the city to find work. Many families do this. What is this growth of cities called?",
+     "More and more people live in towns and cities. What is this called?",
+     "What do we call more people moving from farms to live in towns and cities?"
+    ],
+    [
+     "A small town grows into a big city as more people move in from farms. What is this called?",
+     "Long ago most people in a country lived on farms. Now most live in cities. What is this change called?",
+     "Farms empty out and cities fill up with people. What is this called?"
+    ],
+    [
+     "Some families move out from the city center to the edges around it. What is more and more people living in towns and cities called?",
+     "One change is people moving from the city center out to the edges. Another is people moving from farms into cities. What is the second change called?",
+     "Not spreading out to the edge of the city, but people coming in from farms to live in cities. What is it called?"
+    ],
+    [
+     "Families moving from the city center out to the edges is one thing. Families moving from farms into cities is another. What is the move from farms into cities called?",
+     "A mall at the edge of town is not the answer. A whole country going from farm life to city life is. What is that called?",
+     "Not stores moving to the edge of town, but more and more people living in cities. What is it called?"
+    ]
+   ],
+   "practice": [
+    "What word means an increasing share of the population lives in towns and cities?",
+    "What can a country experience when its city population grows faster than its rural population?"
+   ],
+   "sealed": [
+    [
+     "The share of the population living in towns and cities keeps increasing. What do we call this?",
+     "Name the change that movement from farms to cities can contribute to."
+    ],
+    [
+     "When city population grows faster than rural population, a country can experience what?",
+     "What do we call it when an increasing share of the population lives in towns and cities?"
+    ],
+    [
+     "To what change can movement from farms to cities contribute?",
+     "Which change can a country experience as its city population outgrows its rural population?"
+    ],
+    [
+     "More and more of the population lives in towns and cities. What is this change called?",
+     "Which change can be helped along by movement from farms to cities?"
+    ],
+    [
+     "In one country, the city population grows faster than the rural one. What change is that?",
+     "Towns and cities hold an increasing share of the population. Name this change."
+    ],
+    [
+     "When people move from farms to cities, what can this contribute to?",
+     "A country's cities gain people faster than its rural areas. What can the country be going through?"
+    ],
+    [
+     "What is the name for a rising share of the population living in towns and cities?",
+     "Movement from farms to cities can add to which change in where people live?"
+    ],
+    [
+     "What is a country experiencing if its city population grows faster than its rural population?",
+     "When a bigger and bigger share of the population lives in towns and cities, what is happening?"
+    ],
+    [
+     "Farm families move to cities. That movement can contribute to what?",
+     "Faster growth in city population than in rural population can mean a country is experiencing what?"
+    ]
+   ]
+  },
+  {
+   "id": "suburbanization",
+   "term": "suburbanization",
+   "forms": [
+    "suburbanization",
+    "suburbanisation",
+    "suburbanizing",
+    "suburban growth"
+   ],
+   "rivals": [
+    "urbanization",
+    "urbanisation",
+    "emigration"
+   ],
+   "meaning": "Communities outside a city's central area grow. What is this growth called?",
+   "statements": [
+    "Communities outside a city's central area grow. What is this growth called?",
+    "Families moving from a city center to nearby residential towns can drive what?",
+    "During what change may jobs and stores follow families to the edges of a city?"
+   ],
+   "teach": [
+    [
+     "Communities outside a city's central area grow. What is this growth called?",
+     "Which term names growth in communities outside a city's central area?",
+     "Name the change that involves growth in communities outside a city's central area."
+    ],
+    [
+     "Families moving from a city center to nearby residential towns can drive what?",
+     "Families move from a city center to nearby residential towns. What can that drive?",
+     "What can be driven by families moving from a city center to nearby residential towns?"
+    ],
+    [
+     "During what change may jobs and stores follow families to the edges of a city?",
+     "Jobs and stores follow families to the edges of a city. During which change may this happen?",
+     "Name the change during which jobs and stores may follow families to the edges of a city."
+    ]
+   ],
+   "lessons": [
+    [
+     "A big shopping mall is built at the edge of town, and new houses go up around it. What is this spreading out called?",
+     "People and stores spread out from the city center to the edge areas around it. What is this called?",
+     "What do we call people moving from the middle of a city out to the edge areas around it?"
+    ],
+    [
+     "The Smith family moves from an apartment downtown to a house with a yard at the edge of the city. Many families do this. What is it called?",
+     "Stores leave downtown and open in new strip malls at the city's edge. What is this called?",
+     "Fields at the edge of a city turn into new neighborhoods for people who leave the center. What is this called?"
+    ],
+    [
+     "Urbanization is people moving into towns and cities. What is people and stores spreading out from the city center to the edge areas?",
+     "One change is people moving from farms into cities. Another is people moving from the city center to the edges. What is the second change called?",
+     "Not farm families moving into the city, but city families moving out to the edges. What is it called?"
+    ],
+    [
+     "Farm families moving into the city is one thing. City families moving out to the edges is another. What is the move out to the edges called?",
+     "A country going from farm life to city life is not the answer. A city's homes and malls spreading to its edges is. What is that called?",
+     "Not more people coming into cities, but people and stores moving out from the center to the edge. What is it called?"
+    ]
+   ],
+   "practice": [
+    "What involves growth in communities outside a city's central area?",
+    "Jobs and stores may follow families to the edges of a city during what?"
+   ],
+   "sealed": [
+    [
+     "Growth takes place in communities outside the central area of a city. What do we call this?",
+     "Name the change that families can drive by moving from a city center to nearby residential towns."
+    ],
+    [
+     "Families go to the edges of a city, and jobs and stores may follow. What change is this?",
+     "What do we call the growth of communities that lie outside a city's central area?"
+    ],
+    [
+     "Which change can families drive when they move from a city center to nearby residential towns?",
+     "Which change may bring jobs and stores to the edges of a city after families?"
+    ],
+    [
+     "Outside a city's central area, communities are growing. What is this change called?",
+     "Moving from a city center to nearby residential towns, families can drive what change?"
+    ],
+    [
+     "To the edges of a city, jobs and stores may follow families. During what?",
+     "The communities outside the central area of a city get bigger. Name this change."
+    ],
+    [
+     "When families leave a city center for nearby residential towns, what can they drive?",
+     "Stores and jobs may move to a city's edges, following families. What is this change called?"
+    ],
+    [
+     "What is the name for growth in the communities around a city's central area?",
+     "Nearby residential towns gain families from a city center. What can this movement drive?"
+    ],
+    [
+     "When jobs and stores follow families to the edges of a city, what is under way?",
+     "When communities outside a city's central area grow, what is happening?"
+    ],
+    [
+     "A family moves from the city center to a nearby residential town. Moves like this can drive what?",
+     "What change is going on when jobs and stores follow families out to a city's edges?"
+    ]
+   ]
+  },
+  {
+   "id": "cultural_hearth",
+   "term": "cultural hearth",
+   "forms": [
+    "cultural hearth",
+    "culture hearth",
+    "hearth"
+   ],
+   "rivals": [
+    "relocation diffusion",
+    "diffusion",
+    "destination"
+   ],
+   "meaning": "A cultural practice or set of ideas begins in an area. What is that area called?",
+   "statements": [
+    "A cultural practice or set of ideas begins in an area. What is that area called?",
+    "An invention can spread far from its what?",
+    "A tradition has a birthplace. What can that birthplace be called?"
+   ],
+   "teach": [
+    [
+     "A cultural practice or set of ideas begins in an area. What is that area called?",
+     "Which term names the area where a cultural practice or set of ideas begins?",
+     "Name the area where a cultural practice or set of ideas begins."
+    ],
+    [
+     "An invention can spread far from its what?",
+     "From what starting area can an invention spread far?",
+     "An invention spreads far from the area where it began. What is that area called?"
+    ],
+    [
+     "A tradition has a birthplace. What can that birthplace be called?",
+     "What can the birthplace of a tradition be?",
+     "Name what the birthplace of a tradition can be."
+    ]
+   ],
+   "lessons": [
+    [
+     "Pizza was first made in Italy. For pizza, what is Italy called?",
+     "The place where an idea, food or tradition first began is called what?",
+     "A special dance first started in one small town long ago. What is that town called for the dance?"
+    ],
+    [
+     "Grandma says her family's holiday began in one village long ago. What is the place where a tradition first starts called?",
+     "Writing was first invented in one place long ago. What is that first place called?",
+     "Soccer first began in one country before the whole world played it. What is that first country called?"
+    ],
+    [
+     "Tacos began in Mexico. Later, families who moved took tacos to new towns. What is Mexico called for tacos?",
+     "An idea can spread when people move. But what is the place where the idea first began called?",
+     "Not the spreading of a custom, but the place where it first started. What is it called?"
+    ],
+    [
+     "A song first started in one village. Then people carried it far away when they moved. What is that first village called?",
+     "Tea first began in China, and people later brought it to new lands. What is China called for tea?",
+     "Not the new places a food went to, but where it was first made. What is that first place called?"
+    ]
+   ],
+   "practice": [
+    "What is an area where a cultural practice or set of ideas begins called?",
+    "The birthplace of a tradition can be its what?"
+   ],
+   "sealed": [
+    [
+     "A set of ideas begins in one area. What do we call that area?",
+     "Name the area that an invention can spread far away from."
+    ],
+    [
+     "The place where a tradition was born can be its what?",
+     "What do we call the area where a cultural practice begins?"
+    ],
+    [
+     "Far from what can an invention spread?",
+     "Which term can be used for the birthplace of a tradition?"
+    ],
+    [
+     "Every cultural practice begins in some area. What is that starting area called?",
+     "An invention can travel far from the area where it started. What is that area?"
+    ],
+    [
+     "A tradition's birthplace can be known as its what?",
+     "An area is the place where a cultural practice or set of ideas begins. Name this kind of area."
+    ],
+    [
+     "What do we call the area an invention starts in and can spread far from?",
+     "What do we call the birthplace of a tradition?"
+    ],
+    [
+     "What is the name for the area in which a set of ideas or a cultural practice begins?",
+     "Spreading far, an invention leaves which starting area behind?"
+    ],
+    [
+     "If a place is the birthplace of a tradition, it can be that tradition's what?",
+     "The area where a cultural practice first begins is known as its what?"
+    ],
+    [
+     "An invention began in one area and then spread far from it. Name that kind of area.",
+     "A tradition was born in one place. That place can be its what?"
+    ]
+   ]
+  },
+  {
+   "id": "relocation_diffusion",
+   "term": "relocation diffusion",
+   "forms": [
+    "relocation diffusion",
+    "diffusion by relocation"
+   ],
+   "rivals": [
+    "cultural hearth",
+    "expansion diffusion",
+    "contagious diffusion",
+    "hierarchical diffusion"
+   ],
+   "meaning": "People move to a new place and carry a practice with them. What is this kind of spread called?",
+   "statements": [
+    "People move to a new place and carry a practice with them. What is this kind of spread called?",
+    "Migrants can spread a language through what?",
+    "A traditional recipe brought to a new home by a family illustrates what?"
+   ],
+   "teach": [
+    [
+     "People move to a new place and carry a practice with them. What is this kind of spread called?",
+     "Which term names the spread of a practice to a new place by people moving there?",
+     "Name the kind of spread that carries a practice to a new place when people move there."
+    ],
+    [
+     "Migrants can spread a language through what?",
+     "Through what kind of spread can migrants carry a language?",
+     "A language is spread by migrants. Through what?"
+    ],
+    [
+     "A traditional recipe brought to a new home by a family illustrates what?",
+     "What is illustrated by a family bringing a traditional recipe to a new home?",
+     "Name what a traditional recipe brought to a new home by a family illustrates."
+    ]
+   ],
+   "lessons": [
+    [
+     "The Garcia family moves to a new town and brings grandma's tamale recipe. Soon the neighbors make tamales too. What is this kind of spreading called?",
+     "An idea or custom spreads because the people who have it move to a new place and bring it. What is this called?",
+     "What do we call a custom spreading because the people who know it move away and take it with them?"
+    ],
+    [
+     "Families from Ireland moved to America and brought their holiday with them. What is this kind of spreading called?",
+     "A family moves to a new country and teaches their new friends a game from home. What is this kind of spreading called?",
+     "People moved across the sea and carried their language with them. What is this kind of spreading called?"
+    ],
+    [
+     "Tea first began in China. Later, people from China moved to new lands and brought tea. What is this spreading by moving called?",
+     "The place where a custom begins is not the answer here. When people move away and take the custom to a new place, what is that spreading called?",
+     "Not where a food first began, but how it got to a new town when a family moved there. What is that spreading called?"
+    ],
+    [
+     "A game spreads from friend to friend while everyone stays home. Another game spreads because a family moves and teaches it in their new town. What is the second kind of spreading called?",
+     "One idea spreads to neighbors nearby without anyone moving. Another spreads because people pack up, move far away and bring it. What is the second kind called?",
+     "Not spreading to people next door, but spreading because the people who have it move to a new place. What is it called?"
+    ]
+   ],
+   "practice": [
+    "What carries a practice to a new place when people move there?",
+    "A family brings a traditional recipe to a new home. What does this illustrate?"
+   ],
+   "sealed": [
+    [
+     "A practice is carried to a new place when people move there. What do we call this?",
+     "Name the kind of spread by which migrants can spread a language."
+    ],
+    [
+     "A traditional recipe goes with a family to a new home. This illustrates what kind of spread?",
+     "What do we call the spread of a practice by people who move to a new place?"
+    ],
+    [
+     "Which kind of spread lets migrants spread a language?",
+     "Which kind of spread is illustrated when a family brings a traditional recipe to a new home?"
+    ],
+    [
+     "When people move to a new place, a practice goes with them. What is this spread called?",
+     "Migrants spread their language. What is this kind of spread called?"
+    ],
+    [
+     "To a new home, a family brings a traditional recipe. What kind of spread does that show?",
+     "A practice reaches a new place because people moved there. Which kind of spread is this?"
+    ],
+    [
+     "What do we call the way migrants can spread a language?",
+     "A family's traditional recipe arrives in their new home. What is this an example of?"
+    ],
+    [
+     "What is the name for a practice spreading to a new place as people move there?",
+     "A language can be spread by migrants through which kind of spread?"
+    ],
+    [
+     "What kind of spread is a family carrying a traditional recipe to a new home?",
+     "People who move to a new place bring a practice along. Name this kind of spread."
+    ],
+    [
+     "When migrants spread a language, what kind of spread is at work?",
+     "Bringing a traditional recipe to a new home, a family gives an example of what?"
+    ]
+   ]
+  }
+ ]
+}

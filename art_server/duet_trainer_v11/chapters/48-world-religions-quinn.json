@@ -1,0 +1,1616 @@
+{
+ "title": "MMLU 48: World Religions",
+ "level": "second grade",
+ "concepts": [
+  {
+   "id": "hinduism",
+   "term": "Hinduism",
+   "forms": [
+    "Hinduism",
+    "Hindu religion",
+    "Hindu faith",
+    "Sanatana Dharma"
+   ],
+   "rivals": [
+    "Buddhism",
+    "Sikhism",
+    "Islam"
+   ],
+   "meaning": "Which religion includes many traditions rooted in South Asia?",
+   "statements": [
+    "Which religion includes many traditions rooted in South Asia?",
+    "The Vedas are sacred texts of which religion?",
+    "Followers honor Shiva and Vishnu in which religion?"
+   ],
+   "teach": [
+    [
+     "Which religion includes many traditions rooted in South Asia?",
+     "What faith has many traditions with roots in South Asia?",
+     "Name the religion made of many South Asian traditions."
+    ],
+    [
+     "The Vedas are sacred texts of which religion?",
+     "Which faith counts the Vedas among its holy books?",
+     "Name the religion whose sacred texts include the Vedas."
+    ],
+    [
+     "Followers honor Shiva and Vishnu in which religion?",
+     "Which faith has many followers who honor Shiva?",
+     "Name the religion in which many honor Vishnu."
+    ]
+   ],
+   "lessons": [
+    [
+     "A family in India lights lamps for Diwali and prays at a temple to gods like Ganesha and Krishna. What religion do they follow?",
+     "A very old religion from India with many gods, like Vishnu and Shiva, is called what?",
+     "What is the main religion that began in India and has many gods and goddesses?"
+    ],
+    [
+     "A girl's family bathes in the Ganges River, which they see as holy, and reads the Vedas. What is their religion?",
+     "A religion whose followers see the Ganges River as holy and read the Vedas is called what?",
+     "What religion has the Vedas as its oldest holy writings?"
+    ],
+    [
+     "Neighbors celebrate Holi by throwing colored powder and visit a temple to honor Lakshmi. What religion is this?",
+     "Holi, colored powder, and the goddess Lakshmi belong to which religion?",
+     "What is one of the oldest religions in the world, from India, with beliefs like karma?"
+    ],
+    [
+     "Buddhism follows the teachings of the Buddha. Which religion from India honors many gods like Vishnu and Shiva?",
+     "Sikhism began with Guru Nanak and has one God. Which older religion from India has many gods?",
+     "Not Buddhism or Sikhism, but the old Indian religion with many gods and the Vedas, is called what?"
+    ]
+   ],
+   "practice": [
+    "What religion began long ago in South Asia with many traditions?",
+    "Which religion reads the Vedas as sacred?"
+   ],
+   "sealed": [
+    [
+     "Shiva and Vishnu are honored in what religion?",
+     "Which faith from India includes many traditions?"
+    ],
+    [
+     "The Vedas belong to what religion?",
+     "Which religion has deities named Shiva and Vishnu?"
+    ],
+    [
+     "Name the religion with many traditions from South Asia.",
+     "What faith has holy texts called the Vedas?"
+    ],
+    [
+     "People pray to Vishnu in which faith?",
+     "Many traditions from India make up which religion?"
+    ],
+    [
+     "Name the religion of the Vedas.",
+     "Name the faith where Shiva is honored."
+    ],
+    [
+     "What is the old religion rooted in South Asia with many paths?",
+     "Which religion holds the Vedas as holy writings?"
+    ],
+    [
+     "What religion includes gods such as Shiva?",
+     "Which South Asian religion has many different traditions?"
+    ],
+    [
+     "The old holy books called the Vedas come from which faith?",
+     "Which faith honors Vishnu and other deities?"
+    ],
+    [
+     "Which religion grew from many traditions in South Asia?",
+     "Which faith treats the Vedas as some of its holiest books?"
+    ]
+   ]
+  },
+  {
+   "id": "buddhism",
+   "term": "Buddhism",
+   "forms": [
+    "Buddhism",
+    "Buddhist",
+    "Buddhist faith",
+    "Buddhist religion"
+   ],
+   "rivals": [
+    "Hinduism",
+    "Sikhism",
+    "meditation"
+   ],
+   "meaning": "Which religion grew out of what the Buddha taught?",
+   "statements": [
+    "Which religion grew out of what the Buddha taught?",
+    "Which religion teaches the Four Noble Truths?",
+    "The Eightfold Path guides followers of which religion?"
+   ],
+   "teach": [
+    [
+     "Which religion grew out of what the Buddha taught?",
+     "What faith is based on what the Buddha taught?",
+     "Name the religion that came from the Buddha's teachings."
+    ],
+    [
+     "Which religion teaches the Four Noble Truths?",
+     "The Four Noble Truths are part of what faith?",
+     "Name the religion whose teachings include the Four Noble Truths."
+    ],
+    [
+     "The Eightfold Path guides followers of which religion?",
+     "Which faith follows the Eightfold Path?",
+     "Name the religion whose followers use the Eightfold Path."
+    ]
+   ],
+   "lessons": [
+    [
+     "A man sits still and calm in front of a statue of the Buddha and follows his teachings. What religion is this?",
+     "The religion that follows the teachings of the Buddha is called what?",
+     "What religion was started by Siddhartha Gautama, called the Buddha?"
+    ],
+    [
+     "Monks in orange robes in Thailand follow the path the Buddha taught to end suffering. What religion do they follow?",
+     "Monks in orange robes who follow the Buddha's path belong to which religion?",
+     "What religion teaches the Four Noble Truths and the Eightfold Path?"
+    ],
+    [
+     "A girl learns about a prince who left his palace, sat under a tree, and became enlightened. Which religion tells this story?",
+     "The story of a prince who became enlightened under a tree belongs to which religion?",
+     "What religion focuses on calming the mind and ending suffering, as the Buddha taught?"
+    ],
+    [
+     "Hinduism has many gods. Which faith grew from the lessons of the man called the Buddha?",
+     "Sikhism follows Guru Nanak. Which religion follows Siddhartha Gautama?",
+     "Not Hinduism, but the religion of the Buddha's teachings, is called what?"
+    ]
+   ],
+   "practice": [
+    "The Buddha's lessons started which religion?",
+    "What faith has the Four Noble Truths?"
+   ],
+   "sealed": [
+    [
+     "What religion has the Eightfold Path?",
+     "What religion follows the teachings of the Buddha?"
+    ],
+    [
+     "In which religion do people learn the Four Noble Truths?",
+     "Many people follow the Eightfold Path in which faith?"
+    ],
+    [
+     "Which faith began with a teacher called the Buddha?",
+     "The Four Noble Truths come from which religion?"
+    ],
+    [
+     "Which religion is guided by an eightfold path?",
+     "Name the religion founded on the Buddha's words."
+    ],
+    [
+     "Name the faith that teaches four noble truths.",
+     "Name the faith with the Eightfold Path."
+    ],
+    [
+     "What faith came from the Buddha?",
+     "Which religion's lessons include the Four Noble Truths?"
+    ],
+    [
+     "The Eightfold Path belongs to what religion?",
+     "Which religion is built on what the Buddha taught?"
+    ],
+    [
+     "What religion lists four truths called noble?",
+     "Followers walk the Eightfold Path in which religion?"
+    ],
+    [
+     "What religion traces back to the Buddha?",
+     "Four Noble Truths are taught in what faith?"
+    ]
+   ]
+  },
+  {
+   "id": "judaism",
+   "term": "Judaism",
+   "forms": [
+    "Judaism",
+    "Jewish faith",
+    "Jewish religion"
+   ],
+   "rivals": [
+    "Christianity",
+    "Islam"
+   ],
+   "meaning": "What is the religion of the Jewish people?",
+   "statements": [
+    "What is the religion of the Jewish people?",
+    "The Torah is central to which religion?",
+    "Which religion's day of rest starts at Friday sunset?"
+   ],
+   "teach": [
+    [
+     "What is the religion of the Jewish people?",
+     "Which religion do Jewish people follow?",
+     "Name the faith that belongs to the Jewish people."
+    ],
+    [
+     "The Torah is central to which religion?",
+     "Which faith has the Torah at its center?",
+     "Name the religion where the Torah is most important."
+    ],
+    [
+     "Which religion's day of rest starts at Friday sunset?",
+     "Shabbat starts when the sun sets on Friday in what faith?",
+     "Name the religion that keeps Shabbat from Friday sunset."
+    ]
+   ],
+   "lessons": [
+    [
+     "A family lights candles on Friday night for Shabbat and goes to the synagogue. What religion do they follow?",
+     "The religion of people who keep Shabbat, read the Torah, and pray at a synagogue is called what?",
+     "What religion has the Torah as its most holy book?"
+    ],
+    [
+     "Kids light a menorah for eight nights of Hanukkah and spin a dreidel. What religion is this holiday from?",
+     "Hanukkah, the menorah, and the dreidel belong to which religion?",
+     "What religion celebrates Hanukkah, Passover, and Yom Kippur?"
+    ],
+    [
+     "A family eats matzah at a Passover meal and tells how the people left Egypt. What religion is this?",
+     "A Passover meal with matzah is part of which religion?",
+     "What very old religion believes in one God and traces back to Abraham, with Hebrew as its language of prayer?"
+    ],
+    [
+     "Christianity follows Jesus. Which older religion reads the Torah and keeps Shabbat?",
+     "Islam reads the Quran. Which religion reads the Torah in a synagogue?",
+     "Not Christianity or Islam, but the religion of the Torah and Shabbat, is called what?"
+    ]
+   ],
+   "practice": [
+    "What faith belongs to the Jews?",
+    "What religion holds the Torah at its heart?"
+   ],
+   "sealed": [
+    [
+     "Which faith keeps Shabbat each week?",
+     "Jewish people practice which religion?"
+    ],
+    [
+     "In which faith is the Torah central?",
+     "Friday at sunset starts Shabbat in which religion?"
+    ],
+    [
+     "Which religion is followed by Jews?",
+     "The Torah is most important in what religion?"
+    ],
+    [
+     "What religion has a rest day called Shabbat?",
+     "Name the faith of the Jews."
+    ],
+    [
+     "Name the faith centered on the Torah.",
+     "Name the faith whose Shabbat starts Friday evening."
+    ],
+    [
+     "What religion is practiced by Jewish families?",
+     "Which religion treasures the Torah above all?"
+    ],
+    [
+     "Shabbat is kept by followers of what religion?",
+     "Which faith do Jewish people call their own?"
+    ],
+    [
+     "What faith reads the Torah as its core text?",
+     "Which religion starts its Shabbat as the sun sets on Friday?"
+    ],
+    [
+     "What do we call the religion of Jews?",
+     "Which religion's main teaching is the Torah?"
+    ]
+   ]
+  },
+  {
+   "id": "christianity",
+   "term": "Christianity",
+   "forms": [
+    "Christianity",
+    "Christian faith",
+    "Christian religion"
+   ],
+   "rivals": [
+    "Judaism",
+    "Islam"
+   ],
+   "meaning": "Which religion centers on Jesus Christ?",
+   "statements": [
+    "Which religion centers on Jesus Christ?",
+    "Which religion's Bible includes the New Testament?",
+    "Which religion celebrates Easter for Jesus rising again?"
+   ],
+   "teach": [
+    [
+     "Which religion centers on Jesus Christ?",
+     "What faith is built around Jesus Christ?",
+     "Name the religion centered on Jesus Christ."
+    ],
+    [
+     "Which religion's Bible includes the New Testament?",
+     "The New Testament is in the Bible of what faith?",
+     "Name the religion with a Bible that has the New Testament."
+    ],
+    [
+     "Which religion celebrates Easter for Jesus rising again?",
+     "In what faith does Easter mark the resurrection of Jesus?",
+     "Name the religion that marks the resurrection of Jesus at Easter."
+    ]
+   ],
+   "lessons": [
+    [
+     "A family goes to church on Sunday, reads the Bible, and celebrates Christmas and Easter. What religion is this?",
+     "Which religion believes Jesus is the Son of God and celebrates his birth at Christmas?"
+    ],
+    [
+     "Kids put up a nativity scene at Christmas to remember the birth of Jesus. What religion is this from?",
+     "Remembering the birth of Jesus at Christmas is part of which religion?",
+     "What is the world's largest religion, which follows Jesus?"
+    ],
+    [
+     "A girl goes to Sunday school and learns stories from the New Testament. What religion is this?",
+     "Learning New Testament stories at Sunday school is part of which religion?",
+     "What religion has the Bible, with an Old and New Testament, as its holy book?"
+    ],
+    [
+     "Judaism reads the Torah and keeps Shabbat. Which religion follows Jesus and goes to church?",
+     "Islam follows the Quran. Which religion follows the Bible and Jesus?",
+     "Not Judaism or Islam, but the religion of Jesus and the Bible, is called what?"
+    ]
+   ],
+   "practice": [
+    "Jesus Christ is at the center of which religion?",
+    "What faith reads the New Testament?"
+   ],
+   "sealed": [
+    [
+     "Which faith celebrates Easter?",
+     "What faith follows Jesus Christ?"
+    ],
+    [
+     "The New Testament belongs to which religion's Bible?",
+     "Easter is a big holiday in what religion?"
+    ],
+    [
+     "Which religion is about the life of Jesus Christ?",
+     "In which religion is the New Testament holy?"
+    ],
+    [
+     "What religion celebrates Jesus rising from the dead?",
+     "Name the faith of people who follow Jesus."
+    ],
+    [
+     "Name the faith whose holy book includes the New Testament.",
+     "Name the faith that honors the resurrection of Jesus."
+    ],
+    [
+     "What religion has Jesus Christ at its heart?",
+     "Which religion has a New Testament in its Bible?"
+    ],
+    [
+     "Which religion holds Easter as a holy day?",
+     "Followers of Jesus Christ belong to which religion?"
+    ],
+    [
+     "What religion adds the New Testament to its Bible?",
+     "The resurrection of Jesus is celebrated in what faith?"
+    ],
+    [
+     "Which faith is focused on Jesus Christ?",
+     "The New Testament is sacred in what faith?"
+    ]
+   ]
+  },
+  {
+   "id": "islam",
+   "term": "Islam",
+   "forms": [
+    "Islam",
+    "Islamic faith",
+    "Muslim faith",
+    "Muslim religion"
+   ],
+   "rivals": [
+    "Judaism",
+    "Christianity",
+    "Sikhism"
+   ],
+   "meaning": "What religion do Muslims follow?",
+   "statements": [
+    "What religion do Muslims follow?",
+    "The Quran is the main sacred text of which religion?",
+    "Which religion has Five Pillars that include prayer and charity?"
+   ],
+   "teach": [
+    [
+     "What religion do Muslims follow?",
+     "Which faith is followed by Muslims?",
+     "Name the religion of Muslims."
+    ],
+    [
+     "The Quran is the main sacred text of which religion?",
+     "Which faith has the Quran as its holy book?",
+     "Name the religion whose main sacred book is the Quran."
+    ],
+    [
+     "Which religion has Five Pillars that include prayer and charity?",
+     "Prayer and charity are among the Five Pillars of what faith?",
+     "Name the religion with the Five Pillars."
+    ]
+   ],
+   "lessons": [
+    [
+     "A family prays five times a day, reads the Quran, and fasts during Ramadan. What religion do they follow?",
+     "The religion whose holy book is the Quran is called what?",
+     "What religion was taught by the Prophet Muhammad?"
+    ],
+    [
+     "A man goes to the mosque on Friday for prayer and faces toward Mecca. What religion does he follow?",
+     "Praying at a mosque and facing Mecca is part of which religion?",
+     "What religion has the Five Pillars, like prayer and giving to the poor?"
+    ],
+    [
+     "Kids celebrate Eid with new clothes and sweets after a month of fasting. What religion is this?",
+     "Eid after a month of fasting is a holiday in which religion?",
+     "What religion's followers make a trip to Mecca called the Hajj?"
+    ],
+    [
+     "Christianity follows the Bible. Which religion follows the Quran?",
+     "Judaism prays in a synagogue. Which religion prays in a mosque?",
+     "Not Judaism or Christianity, but the religion of the Quran and Muhammad, is called what?"
+    ]
+   ],
+   "practice": [
+    "Muslims practice which religion?",
+    "What religion reads the Quran?"
+   ],
+   "sealed": [
+    [
+     "The Five Pillars belong to which religion?",
+     "What faith do Muslims belong to?"
+    ],
+    [
+     "Which faith holds the Quran as most sacred?",
+     "What faith has Five Pillars?"
+    ],
+    [
+     "Which religion is followed by Muslim families?",
+     "The Quran is the most important book of what religion?"
+    ],
+    [
+     "Which religion lists prayer and giving to charity as pillars?",
+     "Name the faith practiced by Muslims."
+    ],
+    [
+     "Name the faith of the Quran.",
+     "Name the faith whose pillars include prayer."
+    ],
+    [
+     "What is the religion of Muslims called?",
+     "In which religion is the Quran the central text?"
+    ],
+    [
+     "Charity is one of the Five Pillars of what religion?",
+     "Which religion do Muslims call their faith?"
+    ],
+    [
+     "Which religion's holy book is the Quran?",
+     "In which religion are there Five Pillars to follow?"
+    ],
+    [
+     "Muslims around the world follow what religion?",
+     "What faith treats the Quran as its central scripture?"
+    ]
+   ]
+  },
+  {
+   "id": "sikhism",
+   "term": "Sikhism",
+   "forms": [
+    "Sikhism",
+    "Sikh faith",
+    "Sikh religion"
+   ],
+   "rivals": [
+    "Hinduism",
+    "Islam",
+    "Buddhism"
+   ],
+   "meaning": "Which religion began in the Punjab region?",
+   "statements": [
+    "Which religion began in the Punjab region?",
+    "Guru Nanak was the first Guru of which religion?",
+    "The Guru Granth Sahib is the central scripture of which religion?"
+   ],
+   "teach": [
+    [
+     "Which religion began in the Punjab region?",
+     "What faith started in Punjab?",
+     "Name the religion that began in the Punjab."
+    ],
+    [
+     "Guru Nanak was the first Guru of which religion?",
+     "Which faith had Guru Nanak as its first Guru?",
+     "Name the religion whose first Guru was Guru Nanak."
+    ],
+    [
+     "The Guru Granth Sahib is the central scripture of which religion?",
+     "Which faith reads the Guru Granth Sahib?",
+     "Name the religion whose main scripture is the Guru Granth Sahib."
+    ]
+   ],
+   "lessons": [
+    [
+     "A man wears a turban and prays at a gurdwara, following the teachings of Guru Nanak. What religion is this?",
+     "The religion started by Guru Nanak in the Punjab region is called what?",
+     "What religion follows the ten Gurus and the Guru Granth Sahib?"
+    ],
+    [
+     "At a gurdwara, everyone sits on the floor and eats a free meal together called langar. What religion is this from?",
+     "A free shared meal called langar at a gurdwara belongs to which religion?",
+     "What religion has the Golden Temple in Amritsar as its holiest place?"
+    ],
+    [
+     "A family reads from the Guru Granth Sahib, their holy book. What religion do they follow?",
+     "A religion whose holy book is the Guru Granth Sahib is called what?",
+     "What religion from India believes in one God and equality of all people, taught by Guru Nanak?"
+    ],
+    [
+     "Hinduism has many gods and the Vedas. Which religion follows Guru Nanak and one God?",
+     "Buddhism follows the Buddha. Which religion follows the ten Gurus?",
+     "Not Hinduism or Buddhism, but the religion of Guru Nanak, is called what?"
+    ]
+   ],
+   "practice": [
+    "The Punjab region is where which religion started?",
+    "Which religion began with Guru Nanak?"
+   ],
+   "sealed": [
+    [
+     "What religion has the Guru Granth Sahib?",
+     "What religion was born in the Punjab?"
+    ],
+    [
+     "Guru Nanak led which faith first?",
+     "Which faith holds the Guru Granth Sahib as its holy book?"
+    ],
+    [
+     "Which faith first began in the Punjab region of South Asia?",
+     "What religion counts Guru Nanak as its first Guru?"
+    ],
+    [
+     "The Guru Granth Sahib belongs to which religion?",
+     "Name the faith that started in Punjab."
+    ],
+    [
+     "Name the faith founded by Guru Nanak.",
+     "Name the faith of the Guru Granth Sahib."
+    ],
+    [
+     "What religion has its roots in the Punjab?",
+     "The first Guru of what religion was Guru Nanak?"
+    ],
+    [
+     "In which religion is the Guru Granth Sahib central?",
+     "Which religion came from the Punjab region?"
+    ],
+    [
+     "Which religion honors Guru Nanak as its first teacher?",
+     "What faith's main holy book is the Guru Granth Sahib?"
+    ],
+    [
+     "From the Punjab came which religion?",
+     "Guru Nanak started which religion?"
+    ]
+   ]
+  },
+  {
+   "id": "torah",
+   "term": "Torah",
+   "forms": [
+    "Torah",
+    "Pentateuch",
+    "Five Books of Moses"
+   ],
+   "rivals": [
+    "Bible",
+    "Quran",
+    "Vedas"
+   ],
+   "meaning": "What can mean the first five books of the Hebrew Bible?",
+   "statements": [
+    "What can mean the first five books of the Hebrew Bible?",
+    "Which holy writing begins with Genesis?",
+    "A handwritten scroll of what is read aloud in synagogues?"
+   ],
+   "teach": [
+    [
+     "What can mean the first five books of the Hebrew Bible?",
+     "The first five books of the Hebrew Bible are called what?",
+     "Name the first five books of the Hebrew Bible."
+    ],
+    [
+     "Which holy writing begins with Genesis?",
+     "Genesis is the first book of what?",
+     "Name the sacred text that opens with Genesis."
+    ],
+    [
+     "A handwritten scroll of what is read aloud in synagogues?",
+     "In synagogues, which text is read from a handwritten scroll?",
+     "Name the text read publicly from a handwritten scroll in synagogues."
+    ]
+   ],
+   "lessons": [
+    [
+     "In a synagogue, a rabbi reads from a big scroll with the first five books, starting with Genesis. What is the scroll called?",
+     "The holy scroll read in a synagogue, with the first five books of the Hebrew scriptures, is called what?",
+     "What is the most holy book of Judaism called?"
+    ],
+    [
+     "A boy at his bar mitzvah reads in Hebrew from the holy scroll. What is he reading from?",
+     "At a bar mitzvah, a boy reads from which holy scroll?",
+     "What holy text has Genesis, Exodus, Leviticus, Numbers, and Deuteronomy?"
+    ],
+    [
+     "The scroll is kept in a special cabinet called the ark and is written by hand. What holy text is it?",
+     "A handwritten scroll kept in the ark of a synagogue is which holy text?",
+     "What do Jewish people call the five books that hold their law and teachings?"
+    ],
+    [
+     "The Quran is the holy book of Islam. What is the holy scroll of Judaism called?",
+     "A synagogue is the building. The holy scroll read inside it is called what?",
+     "Not the Quran, but the holy scroll of Judaism, is called what?"
+    ]
+   ],
+   "practice": [
+    "What name is given to the first five books of the Hebrew Bible?",
+    "What opens with the book of Genesis?"
+   ],
+   "sealed": [
+    [
+     "What is written by hand on a scroll for synagogue readings?",
+     "Which holy writing is the first five books of the Hebrew Bible?"
+    ],
+    [
+     "The book of Genesis starts which Jewish holy text?",
+     "Which holy scroll is read aloud in a synagogue?"
+    ],
+    [
+     "The Hebrew Bible starts with five books. What are they called together?",
+     "Which sacred writing has Genesis as its first book?"
+    ],
+    [
+     "A handwritten scroll of this is used in synagogues. What is it?",
+     "Name the opening five books of the Hebrew Bible."
+    ],
+    [
+     "Name the Jewish holy text that starts with Genesis.",
+     "Name the text on the scroll read in synagogue services."
+    ],
+    [
+     "What do Jews call the first five books of their Bible?",
+     "Genesis comes first in what holy writing?"
+    ],
+    [
+     "In a synagogue, people read from a scroll of what?",
+     "Which five books open the Hebrew Bible?"
+    ],
+    [
+     "What Jewish scripture begins with Genesis?",
+     "What sacred text is copied by hand onto a scroll for public reading?"
+    ],
+    [
+     "The first part of the Hebrew Bible, five books long, is called what?",
+     "Which text starts with the story of Genesis?"
+    ]
+   ]
+  },
+  {
+   "id": "quran",
+   "term": "Quran",
+   "forms": [
+    "Quran",
+    "Koran",
+    "Qur'an"
+   ],
+   "rivals": [
+    "Bible",
+    "Torah",
+    "Vedas"
+   ],
+   "meaning": "What is the most important holy book of Islam?",
+   "statements": [
+    "What is the most important holy book of Islam?",
+    "Which holy book has chapters called surahs?",
+    "Muslims recite verses of which book in Arabic when they pray?"
+   ],
+   "teach": [
+    [
+     "What is the most important holy book of Islam?",
+     "Which book is the central holy book in Islam?",
+     "Name the main holy book of Islam."
+    ],
+    [
+     "Which holy book has chapters called surahs?",
+     "Surahs are the chapters of what book?",
+     "Name the book whose chapters are called surahs."
+    ],
+    [
+     "Muslims recite verses of which book in Arabic when they pray?",
+     "Which book's verses are recited in Arabic during prayer?",
+     "Name the book whose verses Muslims recite in Arabic in prayer."
+    ]
+   ],
+   "lessons": [
+    [
+     "A girl learns to read Arabic verses from the holy book of Islam. What is this book called?",
+     "Muslims read one special holy book. What is its name?",
+     "What is the holy book that Muslims believe was revealed to the Prophet Muhammad?"
+    ],
+    [
+     "During Ramadan, a family reads one part of their holy book each night until they finish all of it. What book is it?",
+     "The holy book Muslims read through during Ramadan is called what?",
+     "What holy book is written in Arabic and has chapters called surahs?"
+    ],
+    [
+     "At the mosque, kids practice reciting verses from memory from the holy book. What book are they learning?",
+     "Kids at a mosque recite verses from which holy book?",
+     "What do Muslims call the book they believe is the word of God?"
+    ],
+    [
+     "The Bible is read in church. Which book is read as holy by Muslims?",
+     "The Torah is read in a synagogue. Which book is read as holy in a mosque?",
+     "Not the Bible or the Torah, but the holy book of Islam, is called what?"
+    ]
+   ],
+   "practice": [
+    "What holy book is at the heart of Islam?",
+    "What book is divided into surahs?"
+   ],
+   "sealed": [
+    [
+     "During prayer, Muslims recite verses from what book?",
+     "Which book do Muslims hold most sacred?"
+    ],
+    [
+     "The chapters of which holy book are surahs?",
+     "Which holy book is recited in Arabic at prayer time?"
+    ],
+    [
+     "Name the central sacred book of Islam.",
+     "Surahs make up what sacred book?"
+    ],
+    [
+     "Verses in Arabic from this book are said in prayer. What book?",
+     "What is Islam's central scripture called?"
+    ],
+    [
+     "Name the holy book made of surahs.",
+     "Name the book Muslims recite from when they pray."
+    ],
+    [
+     "Which holy book is central to Muslims?",
+     "Which scripture calls its chapters surahs?"
+    ],
+    [
+     "What sacred book's verses are spoken in Arabic in prayer?",
+     "What book is the center of the Islamic faith?"
+    ],
+    [
+     "In what holy book is each chapter a surah?",
+     "Muslims pray using Arabic verses from which book?"
+    ],
+    [
+     "Islam's most important book is called what?",
+     "What holy text names its chapters surahs?"
+    ]
+   ]
+  },
+  {
+   "id": "bible",
+   "term": "Bible",
+   "forms": [
+    "Bible",
+    "Christian Bible",
+    "Holy Bible"
+   ],
+   "rivals": [
+    "Torah",
+    "Quran",
+    "Vedas"
+   ],
+   "meaning": "What Christian holy book has both the Old and New Testaments?",
+   "statements": [
+    "What Christian holy book has both the Old and New Testaments?",
+    "Which holy book contains many books and letters?",
+    "The Gospels appear in the New Testament of what book?"
+   ],
+   "teach": [
+    [
+     "What Christian holy book has both the Old and New Testaments?",
+     "The Old and New Testaments together make up what?",
+     "Name the Christian holy book with an Old and a New Testament."
+    ],
+    [
+     "Which holy book contains many books and letters?",
+     "What Christian scripture is made of many books and letters?",
+     "Name the Christian holy book that holds many books and letters."
+    ],
+    [
+     "The Gospels appear in the New Testament of what book?",
+     "Which holy book has the Gospels in its New Testament?",
+     "Name the book whose New Testament holds the Gospels."
+    ]
+   ],
+   "lessons": [
+    [
+     "At church, a pastor reads the story of Noah's ark from the holy book. What is this holy book called?",
+     "The holy book of Christianity, with an Old and New Testament, is called what?",
+     "What is the holy book Christians read called?"
+    ],
+    [
+     "A boy gets a book with the stories of Jesus in the New Testament. What is the full holy book called?",
+     "The holy book with the New Testament stories of Jesus is called what?",
+     "What holy book has two parts, the Old Testament and the New Testament?"
+    ],
+    [
+     "In a hotel drawer, a family finds a holy book with the Gospels and Psalms. What is it?",
+     "A holy book with the Gospels and Psalms is called what?",
+     "What do Christians call their book of holy writings?"
+    ],
+    [
+     "A Muslim reads the Quran. A pastor reads Psalms and the Gospels from what holy book?",
+     "The Torah is the holy scroll of Judaism. What do Christians read at church?",
+     "Not the Quran or the Torah, but the Christian holy book, is called what?"
+    ]
+   ],
+   "practice": [
+    "Which holy book includes the Old Testament and the New Testament?",
+    "What holy book is a collection of many books and letters?"
+   ],
+   "sealed": [
+    [
+     "Where would you find the Gospels? Name the holy book.",
+     "What book joins the Old and New Testaments?"
+    ],
+    [
+     "Letters to early churches are found in what holy book?",
+     "Which Christian book contains the Gospels?"
+    ],
+    [
+     "The Old Testament is the first part of what Christian book?",
+     "Which sacred book has dozens of books inside it?"
+    ],
+    [
+     "The Gospels are part of what holy book?",
+     "Name the book Christians read that has two Testaments."
+    ],
+    [
+     "Many books and letters are gathered in what Christian scripture?",
+     "What scripture has the Gospels in its second part?"
+    ],
+    [
+     "What holy book of Christians has an Old Testament?",
+     "Name the holy book full of books and letters."
+    ],
+    [
+     "Name the holy book that includes the four Gospels.",
+     "Which sacred book holds both Testaments?"
+    ],
+    [
+     "What Christian book holds many smaller books?",
+     "In what book's New Testament are the Gospels found?"
+    ],
+    [
+     "What do Christians call their holy book of two Testaments?",
+     "Which scripture includes letters written by early Christians?"
+    ]
+   ]
+  },
+  {
+   "id": "mosque",
+   "term": "mosque",
+   "forms": [
+    "mosque",
+    "masjid"
+   ],
+   "rivals": [
+    "synagogue",
+    "church",
+    "temple"
+   ],
+   "meaning": "What is a place of worship in Islam called?",
+   "statements": [
+    "What is a place of worship in Islam called?",
+    "Where may Muslims gather for Friday prayer?",
+    "Which place of worship has a prayer niche facing Mecca?"
+   ],
+   "teach": [
+    [
+     "What is a place of worship in Islam called?",
+     "Where do Muslims go to worship?",
+     "Name the Islamic place of worship."
+    ],
+    [
+     "Where may Muslims gather for Friday prayer?",
+     "Muslims gather in what place for Friday prayer?",
+     "Name the place where Muslims meet for Friday prayer."
+    ],
+    [
+     "Which place of worship has a prayer niche facing Mecca?",
+     "A niche showing the direction of Mecca is found in what building?",
+     "Name the building where a niche marks the way to Mecca."
+    ]
+   ],
+   "lessons": [
+    [
+     "A building has a tall tower called a minaret, and people go inside on Friday to pray toward Mecca. What is the building called?",
+     "The place where Muslims gather to pray is called what?",
+     "What is a Muslim house of worship called?"
+    ],
+    [
+     "Before going in to pray, people take off their shoes and wash their hands and feet. Then they pray on rugs. Where are they?",
+     "A place of Muslim prayer where people remove shoes and pray on rugs is called what?",
+     "What building has a minaret and a call to prayer five times a day?"
+    ],
+    [
+     "An imam leads Friday prayers in a building with a big dome. What is this building called?",
+     "The domed building where an imam leads Friday prayers is called what?",
+     "Where do Muslims gather for Friday prayers?"
+    ],
+    [
+     "A church is a Christian place of worship. What is a Muslim place of worship called?",
+     "A synagogue is a Jewish house of prayer. What is the Muslim house of prayer called?",
+     "Not a church or a synagogue, but the place where Muslims pray, is called what?"
+    ]
+   ],
+   "practice": [
+    "Which building is used for worship in Islam?",
+    "Friday prayer often happens in which building?"
+   ],
+   "sealed": [
+    [
+     "In what building does a niche show which way Mecca is?",
+     "What do Muslims call their place of worship?"
+    ],
+    [
+     "Where do many Muslims pray together on Friday?",
+     "Where does a prayer niche point toward Mecca?"
+    ],
+    [
+     "Name the house of worship for Muslims.",
+     "What place fills up with Muslims for Friday prayer?"
+    ],
+    [
+     "Which place of worship marks the direction of Mecca?",
+     "Where do Muslims worship together?"
+    ],
+    [
+     "Name the building used for Friday prayer in Islam.",
+     "A small niche faces Mecca in what building?"
+    ],
+    [
+     "What is the place of worship for followers of Islam?",
+     "On Fridays, Muslims may meet to pray in a what?"
+    ],
+    [
+     "Name the worship place with a niche facing Mecca.",
+     "Which place of worship belongs to Islam?"
+    ],
+    [
+     "Which place hosts Friday prayer for Muslims?",
+     "What building has a niche to show worshippers where Mecca is?"
+    ],
+    [
+     "What is the worship building of Islam called?",
+     "Where would you find Muslims at Friday prayer?"
+    ]
+   ]
+  },
+  {
+   "id": "synagogue",
+   "term": "synagogue",
+   "forms": [
+    "synagogue",
+    "shul"
+   ],
+   "rivals": [
+    "mosque",
+    "church",
+    "temple"
+   ],
+   "meaning": "What is a Jewish place for gathering and worship called?",
+   "statements": [
+    "What is a Jewish place for gathering and worship called?",
+    "Which Jewish building can hold classes as well as services?",
+    "In which building does an ark hold the sacred scrolls?"
+   ],
+   "teach": [
+    [
+     "What is a Jewish place for gathering and worship called?",
+     "Where do Jewish people gather to worship?",
+     "Name the Jewish place of worship and gathering."
+    ],
+    [
+     "Which Jewish building can hold classes as well as services?",
+     "Classes and services both happen in what Jewish building?",
+     "Name the Jewish place that holds both classes and services."
+    ],
+    [
+     "In which building does an ark hold the sacred scrolls?",
+     "The ark with sacred scrolls is kept in what place of worship?",
+     "Name the place where an ark holds holy scrolls."
+    ]
+   ],
+   "lessons": [
+    [
+     "On Saturday morning, a Jewish family goes to a building where a rabbi reads from the Torah. What is this building called?",
+     "The building where Jewish people gather to pray and read the Torah is called what?",
+     "Where does a rabbi lead prayers and read from the Torah scrolls?"
+    ],
+    [
+     "In this building, the Torah scrolls are kept in an ark, and a lamp is always lit above it. What is the building?",
+     "The building with the Torah ark and an always-lit lamp is called what?",
+     "Where do Jewish people go for Shabbat services?"
+    ],
+    [
+     "A girl goes to Hebrew school in the same building where her family prays on Shabbat. What is the building?",
+     "A Jewish building for prayer, study, and meeting is called what?",
+     "What building is led by a rabbi and used for Jewish prayer?"
+    ],
+    [
+     "A mosque is a Muslim house of prayer. What is a Jewish house of prayer called?",
+     "A church is for Christian worship. What is the Jewish place of worship called?",
+     "Not a church or a mosque, but the place where Jewish people pray, is called what?"
+    ]
+   ],
+   "practice": [
+    "What building do Jews use for worship?",
+    "Where can Jewish children take classes and attend services?"
+   ],
+   "sealed": [
+    [
+     "Where is the ark that keeps the sacred scrolls?",
+     "Which place do Jewish families go to worship together?"
+    ],
+    [
+     "What Jewish building is used for lessons and worship?",
+     "Which Jewish building has an ark for the scrolls?"
+    ],
+    [
+     "Name the house of worship in Judaism.",
+     "Name the place of worship that also has classes for Jews."
+    ],
+    [
+     "Holy scrolls rest inside an ark in what building?",
+     "What is the Jewish place of prayer called?"
+    ],
+    [
+     "Which building hosts Hebrew classes and services?",
+     "Name the Jewish worship place with an ark."
+    ],
+    [
+     "Where do Jewish people meet to pray?",
+     "Services and school both happen in which Jewish building?"
+    ],
+    [
+     "What building has a special cabinet called an ark?",
+     "Which building is a Jewish place to gather and pray?"
+    ],
+    [
+     "What Jewish place is for learning and worship?",
+     "The sacred scrolls are stored in an ark in a what?"
+    ],
+    [
+     "What is the gathering place for worship in Judaism?",
+     "Where might a Jewish family go for a class and a service?"
+    ]
+   ]
+  },
+  {
+   "id": "church",
+   "term": "church",
+   "forms": [
+    "church",
+    "chapel"
+   ],
+   "rivals": [
+    "mosque",
+    "synagogue",
+    "temple"
+   ],
+   "meaning": "What is a Christian place of worship called?",
+   "statements": [
+    "What is a Christian place of worship called?",
+    "What word can also mean a community of believers?",
+    "Where do many congregations gather on Sundays?"
+   ],
+   "teach": [
+    [
+     "What is a Christian place of worship called?",
+     "Where do Christians go to worship?",
+     "Name a Christian building for worship."
+    ],
+    [
+     "What word can also mean a community of believers?",
+     "A group of Christian believers can be called a what?",
+     "Name the word for a community of Christian believers."
+    ],
+    [
+     "Where do many congregations gather on Sundays?",
+     "Many groups of Christians meet in what place on Sundays?",
+     "Name the place where congregations gather on Sunday."
+    ]
+   ],
+   "lessons": [
+    [
+     "On Sunday, a family goes to a building with a steeple and a cross, sings hymns, and listens to a pastor. What is the building called?",
+     "The building where Christians gather to worship is called what?",
+     "What is a Christian place of worship called?"
+    ],
+    [
+     "A couple gets married in a building with stained-glass windows and pews, where a priest leads the service. What is it?",
+     "A Christian building with pews and stained-glass windows is called what?",
+     "Where do Christians often go to pray, sing, and hear the Bible?"
+    ],
+    [
+     "On Christmas Eve, people light candles and sing carols in a building with a bell tower. What is this building?",
+     "Singing carols on Christmas Eve in a building with a bell tower happens in a what?",
+     "What do we call a building used for Christian services?"
+    ],
+    [
+     "A synagogue is a Jewish house of prayer. What is a Christian place of worship called?",
+     "A mosque is where Muslims pray. Where do Christians go to worship?",
+     "Not a mosque or a synagogue, but the Christian place of worship, is called what?"
+    ]
+   ],
+   "practice": [
+    "Which building do Christians use for worship?",
+    "A community of Christians is called a what?"
+   ],
+   "sealed": [
+    [
+     "On Sunday, Christian congregations meet in a what?",
+     "What place of worship belongs to Christianity?"
+    ],
+    [
+     "Which word names a group of believers, not just a building?",
+     "Where do many Christians go on Sunday morning?"
+    ],
+    [
+     "Name the house of worship for Christians.",
+     "The believers themselves can be called the what?"
+    ],
+    [
+     "Which building fills with congregations on Sundays?",
+     "What is the Christian place of prayer called?"
+    ],
+    [
+     "What can mean the people who believe, not only the place?",
+     "Name the place many Christians gather every Sunday."
+    ],
+    [
+     "Where do Christians pray together?",
+     "Name the word for Christian believers together."
+    ],
+    [
+     "Sunday services are held in what building?",
+     "What Christian building is used for prayer and worship?"
+    ],
+    [
+     "Christians who worship together form a what?",
+     "Where does a congregation usually meet on Sunday?"
+    ],
+    [
+     "Which worship building do Christians call their own?",
+     "What word means both a building and a group of believers?"
+    ]
+   ]
+  },
+  {
+   "id": "pilgrimage",
+   "term": "pilgrimage",
+   "forms": [
+    "pilgrimage"
+   ],
+   "rivals": [
+    "meditation",
+    "Ramadan",
+    "prayer"
+   ],
+   "meaning": "What is a journey to a sacred place called?",
+   "statements": [
+    "What is a journey to a sacred place called?",
+    "People travel to honor their faith. What is that trip called?",
+    "Each religion has its own holy destinations for which journey?"
+   ],
+   "teach": [
+    [
+     "What is a journey to a sacred place called?",
+     "Traveling to a holy place is called what?",
+     "Name a journey to a place held sacred."
+    ],
+    [
+     "People travel to honor their faith. What is that trip called?",
+     "What trip do people take to honor their faith?",
+     "Name the trip made to honor one's faith."
+    ],
+    [
+     "Each religion has its own holy destinations for which journey?",
+     "Each religion may have its own sacred place to travel to. What is that trip?",
+     "Name the journey whose holy destination differs by religion."
+    ]
+   ],
+   "lessons": [
+    [
+     "Millions of Muslims travel to Mecca for the Hajj. What is a trip to a holy place for religious reasons called?",
+     "A journey to a holy place to pray or honor one's faith is called what?",
+     "What is a religious journey to a sacred place called?"
+    ],
+    [
+     "A Hindu family travels a long way to bathe in the Ganges at the city of Varanasi. What kind of trip is this?",
+     "Traveling far to bathe in a holy river for one's faith is what kind of trip?",
+     "What do we call a trip people make to a place that is holy to them?"
+    ],
+    [
+     "Some Christians walk for many days on the Camino to a holy church in Spain. What is this walk called?",
+     "Walking many days to reach a holy church for faith is called what?",
+     "In world religions, what is a sacred journey called?"
+    ],
+    [
+     "Meditation is sitting quietly to calm the mind. A journey to a holy place is called what?",
+     "Ramadan is a month of fasting. A trip to a holy place like Mecca is called what?",
+     "Not meditation, but a long religious journey to a holy place, is called what?"
+    ]
+   ],
+   "practice": [
+    "What do we call a trip to a holy place?",
+    "A family travels far to honor their faith. What is the trip?"
+   ],
+   "sealed": [
+    [
+     "Mecca, Jerusalem and the Ganges are destinations for what kind of trip?",
+     "Which journey goes to a place people hold sacred?"
+    ],
+    [
+     "Which journey is taken to show love for one's faith?",
+     "Each faith has its own holy places to visit. What is the visit?"
+    ],
+    [
+     "Name the trip believers make to a sacred site.",
+     "What do believers make when they travel to honor their religion?"
+    ],
+    [
+     "Which journey has different holy places in different religions?",
+     "Walking a long way to a holy shrine is a what?"
+    ],
+    [
+     "Name the faith journey people take.",
+     "Name the trip that goes to a faith's holy destination."
+    ],
+    [
+     "What is a religious journey to a sacred spot called?",
+     "Traveling to honor God is called a what?"
+    ],
+    [
+     "What journey might go to Mecca for one faith and Varanasi for another?",
+     "A trip to a holy city for faith is called what?"
+    ],
+    [
+     "What kind of trip honors a person's faith?",
+     "Holy places differ by religion for which kind of journey?"
+    ],
+    [
+     "Which word names travel to a place that is sacred?",
+     "Which faith trip do many believers make once in life?"
+    ]
+   ]
+  },
+  {
+   "id": "meditation",
+   "term": "meditation",
+   "forms": [
+    "meditation",
+    "meditate",
+    "meditating",
+    "meditates"
+   ],
+   "rivals": [
+    "prayer",
+    "pilgrimage",
+    "Shabbat"
+   ],
+   "meaning": "What is a practice of training attention or awareness?",
+   "statements": [
+    "What is a practice of training attention or awareness?",
+    "Focusing on your breathing is a way to do what practice?",
+    "People in several faiths practice it, and so do others. What is it?"
+   ],
+   "teach": [
+    [
+     "What is a practice of training attention or awareness?",
+     "Which practice trains your attention?",
+     "Name the practice that trains awareness."
+    ],
+    [
+     "Focusing on your breathing is a way to do what practice?",
+     "Some people focus on breathing during which practice?",
+     "Name the practice where some people focus on breath."
+    ],
+    [
+     "People in several faiths practice it, and so do others. What is it?",
+     "Which practice is done in many faiths and by others too?",
+     "Name a practice found in several religions and outside them."
+    ]
+   ],
+   "lessons": [
+    [
+     "A woman sits still with eyes closed, breathes slowly, and focuses her mind. What practice is this?",
+     "Sitting quietly and focusing the mind to feel calm is called what?",
+     "What is the practice of calming and focusing the mind called?"
+    ],
+    [
+     "Buddhist monks sit quietly for an hour and pay attention to their breathing. What are they doing?",
+     "Monks sitting quietly and paying attention to their breath are doing what practice?",
+     "What practice, important in Buddhism and Hinduism, trains the mind to be calm and aware?"
+    ],
+    [
+     "At school, a teacher asks kids to close their eyes and quietly notice their breath for two minutes. What is this practice?",
+     "Closing your eyes and quietly noticing your breath is a practice called what?",
+     "What do we call quiet, focused attention used to calm the mind?"
+    ],
+    [
+     "A pilgrimage is a journey to a holy place. Sitting still to calm the mind is called what?",
+     "Prayer often speaks to God. Quietly focusing the mind on the breath is called what?",
+     "Not a pilgrimage, but sitting still to focus the mind, is called what?"
+    ]
+   ],
+   "practice": [
+    "What practice helps you train your attention?",
+    "You sit still and count your breaths. What are you doing?"
+   ],
+   "sealed": [
+    [
+     "Buddhists, Christians and people with no faith may all do which practice?",
+     "Sitting quietly to train awareness is called what?"
+    ],
+    [
+     "Which practice may focus on breathing in and out?",
+     "What practice is shared by many religions and non-religious people?"
+    ],
+    [
+     "Name a practice for training the mind's focus.",
+     "Paying close attention to your breath is part of what practice?"
+    ],
+    [
+     "Which practice is not owned by just one faith?",
+     "Which practice builds awareness by quiet focus?"
+    ],
+    [
+     "Name the practice that can center on breathing.",
+     "Name the practice used in several faiths and beyond."
+    ],
+    [
+     "What do we call training your attention in a calm way?",
+     "What quiet practice often watches the breath?"
+    ],
+    [
+     "What calm practice is done by followers of many religions?",
+     "A practice that trains awareness is called what?"
+    ],
+    [
+     "Breathing slowly and noticing each breath is a kind of what?",
+     "People of many faiths and of none do what practice?"
+    ],
+    [
+     "What practice sharpens attention through quiet focus?",
+     "Which practice uses attention to breathing?"
+    ]
+   ]
+  },
+  {
+   "id": "ramadan",
+   "term": "Ramadan",
+   "forms": [
+    "Ramadan",
+    "Ramazan"
+   ],
+   "rivals": [
+    "Diwali",
+    "Easter",
+    "Shabbat"
+   ],
+   "meaning": "What is the ninth month of the Islamic calendar?",
+   "statements": [
+    "What is the ninth month of the Islamic calendar?",
+    "Many Muslims fast from dawn to sunset in which month?",
+    "Eid al-Fitr marks the end of which month?"
+   ],
+   "teach": [
+    [
+     "What is the ninth month of the Islamic calendar?",
+     "Which month comes ninth in the Islamic calendar?",
+     "Name the ninth month of the Islamic calendar."
+    ],
+    [
+     "Many Muslims fast from dawn to sunset in which month?",
+     "During what month do Muslims fast from dawn until sunset?",
+     "Name the month when many Muslims fast all day."
+    ],
+    [
+     "Eid al-Fitr marks the end of which month?",
+     "Which month ends with Eid al-Fitr?",
+     "Name the month that Eid al-Fitr closes."
+    ]
+   ],
+   "lessons": [
+    [
+     "For one month, a family does not eat or drink from dawn to sunset, then shares a meal at night. What is this Muslim month called?",
+     "The Islamic month of fasting from dawn to sunset is called what?",
+     "What is the holy month when Muslims fast during the day?"
+    ],
+    [
+     "Each evening at sunset, a family breaks its fast with dates and water. Then they pray. What month is it?",
+     "Breaking the fast with dates at sunset each day happens in which Muslim month?",
+     "What month ends with the holiday of Eid al-Fitr?"
+    ],
+    [
+     "During this month, Muslims fast, pray more, read the Quran, and give to the poor. What month is it?",
+     "The month when Muslims fast, pray more, and give to the poor is called what?",
+     "What is the ninth month of the Islamic calendar, a time of fasting?"
+    ],
+    [
+     "Diwali is a festival of lights. What is the Muslim month of fasting called?",
+     "Eid is the party at the end. What is the month of fasting before it called?",
+     "Not Diwali, but the Muslim month of daytime fasting, is called what?"
+    ]
+   ],
+   "practice": [
+    "In the Islamic calendar, what is month nine called?",
+    "Which month do Muslims fast during daylight?"
+   ],
+   "sealed": [
+    [
+     "What holy month is over when Eid al-Fitr comes?",
+     "Which holy month is ninth on the Islamic calendar?"
+    ],
+    [
+     "Muslims skip food from sunrise to sunset in what month?",
+     "Eid al-Fitr celebrates the end of what?"
+    ],
+    [
+     "Name month number nine of the Islamic year.",
+     "In which holy month do many Muslims fast each day?"
+    ],
+    [
+     "Which month finishes with the feast of Eid al-Fitr?",
+     "What month is ninth in the Muslim calendar?"
+    ],
+    [
+     "Name the month of daytime fasting in Islam.",
+     "Name the month followed by Eid al-Fitr."
+    ],
+    [
+     "Which month is the ninth in Islam's calendar?",
+     "What month has Muslims fasting from dawn till dusk?"
+    ],
+    [
+     "Muslims celebrate Eid al-Fitr after which month of fasting?",
+     "The ninth Islamic month is called what?"
+    ],
+    [
+     "Fasting from dawn to sunset happens during which month?",
+     "What month does Eid al-Fitr bring to a close?"
+    ],
+    [
+     "What holy month falls ninth in the Islamic year?",
+     "Which month is known for Muslims fasting until sunset?"
+    ]
+   ]
+  },
+  {
+   "id": "diwali",
+   "term": "Diwali",
+   "forms": [
+    "Diwali",
+    "Deepavali"
+   ],
+   "rivals": [
+    "Ramadan",
+    "Easter",
+    "Shabbat"
+   ],
+   "meaning": "Which festival is often called the Festival of Lights?",
+   "statements": [
+    "Which festival is often called the Festival of Lights?",
+    "During which festival do families light small lamps called diyas?",
+    "Hindu, Jain and Sikh communities may mark which festival in different ways?"
+   ],
+   "teach": [
+    [
+     "Which festival is often called the Festival of Lights?",
+     "What festival is known as the Festival of Lights?",
+     "Name the festival people call the Festival of Lights."
+    ],
+    [
+     "During which festival do families light small lamps called diyas?",
+     "Small lamps called diyas are lit for what festival?",
+     "Name the festival when many families light diyas."
+    ],
+    [
+     "Hindu, Jain and Sikh communities may mark which festival in different ways?",
+     "Which festival do Hindus, Jains and Sikhs each celebrate in their own way?",
+     "Name the festival marked differently by Hindu, Jain and Sikh communities."
+    ]
+   ],
+   "lessons": [
+    [
+     "A family lights rows of small clay lamps, sets off fireworks, and shares sweets for the festival of lights. What festival is it?",
+     "The Hindu festival of lights is called what?",
+     "What festival celebrates light winning over darkness with lamps called diyas?"
+    ],
+    [
+     "People clean their homes, draw colorful rangoli patterns at the door, and pray to Lakshmi. What festival is this?",
+     "Rangoli patterns and prayers to Lakshmi are part of which festival?",
+     "What festival of lights do Hindus, Sikhs, and Jains celebrate in autumn?"
+    ],
+    [
+     "The festival remembers Rama coming home, and people light lamps to welcome him. What festival is this?",
+     "Lighting lamps to remember Rama coming home is part of which festival?",
+     "What is the most famous festival of lights from India called?"
+    ],
+    [
+     "Ramadan is a month of fasting. What is the Hindu festival of lights called?",
+     "Hanukkah is a Jewish festival of lights with a menorah. What is the Hindu festival of lights with diyas called?",
+     "Not Ramadan or Hanukkah, but the festival of lights with diyas, is called what?"
+    ]
+   ],
+   "practice": [
+    "The Festival of Lights is another name for what festival?",
+    "Which festival has families lighting diyas?"
+   ],
+   "sealed": [
+    [
+     "What festival do Hindus, Sikhs and Jains all celebrate?",
+     "What holiday is nicknamed the Festival of Lights?"
+    ],
+    [
+     "Diyas glow in many homes during what festival?",
+     "Which festival is marked by Jain communities too?"
+    ],
+    [
+     "Which festival goes by the name Festival of Lights?",
+     "What festival is known for small clay lamps called diyas?"
+    ],
+    [
+     "Sikhs and Hindus both mark which festival?",
+     "Name the festival also called the Festival of Lights."
+    ],
+    [
+     "Name the festival of diyas.",
+     "Name a festival shared by Hindu, Jain and Sikh communities."
+    ],
+    [
+     "What festival is famous as a festival of lights?",
+     "Families set out tiny lamps for which festival?"
+    ],
+    [
+     "Which festival is kept in different ways by three faiths?",
+     "People call which festival the Festival of Lights?"
+    ],
+    [
+     "In what festival are diyas lit?",
+     "Jains, Sikhs and Hindus may each mark what festival?"
+    ],
+    [
+     "What is the festival often named the Festival of Lights?",
+     "Which festival fills homes with little lamps called diyas?"
+    ]
+   ]
+  }
+ ]
+}

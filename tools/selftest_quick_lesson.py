@@ -27,9 +27,9 @@ import quick_lesson as QL
 PASSWORD = "pretend-password-for-this-test"
 JOBS = ("teacher", "examiner", "grader", "reviewer", "checker")
 DEFAULTS = dict(rounds=8, exam_questions=4, family_weights=10000, protect_everyday=100, protect_chapters=150, max_calls=1_000_000, threads=0, short_lesson=True, general=False, prerun=False, short_ideas=3,
-                step_minutes=30, reading_level="as the chapter says", way="one", answers="short", longest=120, fixing="strategic", protect="asked", deep=False, cache=True)
+                step_minutes=30, reading_level="as the chapter says", way="one", answers="short", longest=120, fixing="strategic", protect="asked", deep=False, cache=True, finish=100)
 CHOICES = dict(way=("one", "together"), fixing=("strategic", "grouped"), protect=("asked", "wide"), answers=("short", "long"), reading_level=("as the chapter says", "second grade", "fifth grade", "eighth grade", "high school", "college"))
-LIMITS = dict(rounds=(1, 20), exam_questions=(3, 6), family_weights=(500, 40000), protect_everyday=(20, 100), protect_chapters=(0, 600), max_calls=(0, 1_000_000), threads=(0, 64), short_ideas=(1, 4), step_minutes=(5, 240), longest=(40, 200))
+LIMITS = dict(rounds=(1, 20), exam_questions=(3, 6), family_weights=(500, 40000), protect_everyday=(20, 100), protect_chapters=(0, 600), max_calls=(0, 1_000_000), threads=(0, 64), short_ideas=(1, 4), step_minutes=(5, 240), longest=(40, 200), finish=(80, 100))
 PAGE_SENDS = {"short_lesson", "general", "prerun", "deep", "cache", "rounds", "exam_questions", "family_weights", "protect_everyday", "protect_chapters", "threads", "short_ideas", "step_minutes", "longest", "fixing", "answers", "reading_level", "protect"}
 CHAPTERS = [dict(title="MMLU 1: Anatomy", ideas=16, problem=None, name="01-anatomy-quinn.json", group="Study MMLU"), dict(title="MMLU 3: Water", ideas=8, problem=None, name="03-water-full-quinn.json", group="Study MMLU"),
             dict(title="Broken", ideas=0, problem="This file can't be read.", name="zz-broken.json", group=None)]
@@ -64,13 +64,13 @@ WAITING = [view("queued", "waiting for a worker", status="waiting")] * 2
 
 class Pretend:
     """What the pretend site is set to do in one test, and what it saw."""
-    def __init__(self, slug="duet-trainer-v10", script=PASSING, models=None, origin=None, base=""):
-        self.slug, self.script, self.origin, self.base = slug, script, origin, base; self.step = 0; self.posted = None; self.headers = None; self.cookie_seen = False; self.logins = 0
+    def __init__(self, slug="duet-trainer-v11", script=PASSING, models=None, origin=None, base=""):
+        self.slug, self.script, self.origin, self.base = slug, script, origin, base; self.step = 0; self.posted = None; self.headers = None; self.cookie_seen = False; self.logins = 0; self.without = ()          # without: settings an older trainer does not have
         self.models = [dict(id="Qwen3.5-0.8B", name="Qwen3.5-0.8B", kind="uploaded", problem=None), dict(id="half-there", name="half-there", kind="uploaded", problem="still downloading")] if models is None else models
 
     def info(self):
-        prefs = dict(settings=dict(DEFAULTS), agents={j: "helper" for j in JOBS}, model=None, chapters=[], agent_models={}, prompts={})
-        return dict(title="Duet Trainer v10", version=10, forks=dict(art=dict(name="ART Trainer", line="", how="", models=self.models, prefs=prefs), tideline=dict(name="Tideline", line="", how="", models=[], prefs=prefs)), checking=False, chapters=CHAPTERS,
+        prefs = dict(settings={k: v for k, v in DEFAULTS.items() if k not in self.without}, agents={j: "helper" for j in JOBS}, model=None, chapters=[], agent_models={}, prompts={})
+        return dict(title="Duet Trainer v11", version=11, forks=dict(art=dict(name="ART Trainer", line="", how="", models=self.models, prefs=prefs), tideline=dict(name="Tideline", line="", how="", models=[], prefs=prefs)), checking=False, chapters=CHAPTERS,
                     agents=[dict(id="helper", name="Helper", service="A service", model="standin", models=["standin"], ready=True)], jobs={j: dict(name=j, does="", prompt="") for j in JOBS}, no_limit=1_000_000, limits=LIMITS, help={}, choices=CHOICES)
 
     def create(self, b):
@@ -121,7 +121,7 @@ def handler(P):
             if p is None: return self.send(404, dict(detail="Not Found"))
             if p.startswith("/api/") and not self.signed_in(): return self.send(401, dict(error="sign in first"))
             if p == api + "/info": P.cookie_seen = True; return self.send(200, P.info())
-            if p == api + "/runs": return self.send(200, dict(runs=[], busy=[dict(id="OTHER", name="Another lesson", engine="duet_trainer_v10", minutes=12)], versions={}))
+            if p == api + "/runs": return self.send(200, dict(runs=[], busy=[dict(id="OTHER", name="Another lesson", engine="duet_trainer_v11", minutes=12)], versions={}))
             if p == api + "/runs/RUN":
                 v = P.script[min(P.step, len(P.script) - 1)]; P.step += 1; return self.send(200, v)
             self.send(404, dict(detail="Not Found"))
@@ -188,10 +188,21 @@ def main():
     check("questions right the first time and repaired are counted from the lesson's own rows", "right the first time:       2" in out and "repaired:                   2 (3 repairs saved)" in out, out[-1200:])
     check("the password is never printed", PASSWORD not in out + err)
     # 2. the password given on the command line, a model and a chapter named, another trainer page
-    P = Pretend(slug="duet-trainer-v10"); code, out, err, site = drive(P, ["--password", PASSWORD, "--trainer", "duet-trainer-v10", "--model", "Qwen3.5-0.8B", "--chapter", "01-anatomy-quinn", "--ideas", "9"], password_in_env=False)
+    P = Pretend(slug="duet-trainer-v11"); code, out, err, site = drive(P, ["--password", PASSWORD, "--trainer", "duet-trainer-v11", "--model", "Qwen3.5-0.8B", "--chapter", "01-anatomy-quinn", "--ideas", "9"], password_in_env=False)
     check("a later trainer page works by its name, with the password, model and chapter given", code == 0 and (P.posted or {}).get("chapters") == ["01-anatomy-quinn.json"], (code, err, P.posted))
     check("more ideas than the trainer takes are brought down to its limit", (P.posted or {}).get("settings", {}).get("short_ideas") == 4 and "using 4" in out, out[:300])
     check("the password given on the command line is not printed either", PASSWORD not in out + err)
+    check("with no --finish, the finish mark is left to the site", "finish" not in (P.posted or {}).get("settings", {}), (P.posted or {}).get("settings"))
+    P = Pretend(); code, out, err, site = drive(P, ["--finish", "90"])
+    check("--finish 90 is sent with the lesson's settings", code == 0 and (P.posted or {}).get("settings", {}).get("finish") == 90, (code, err, (P.posted or {}).get("settings")))
+    P = Pretend(); P.without = ("finish",); code, out, err, site = drive(P, ["--finish", "90"])
+    check("--finish is left out, and said so, for a trainer that has no finish mark", code == 0 and "finish" not in (P.posted or {}).get("settings", {}) and "is left out" in out, (code, err, out[:300]))
+    P = Pretend(); code, out, err, site = drive(P, ["--set", "deep=on", "--set", "rounds=3", "--set", "fixing=grouped"]); sent = (P.posted or {}).get("settings", {})
+    check("--set sends each setting as the kind of value the trainer holds", code == 0 and sent.get("deep") is True and sent.get("rounds") == 3 and sent.get("fixing") == "grouped", (code, err, sent))
+    P = Pretend(); code, out, err, site = drive(P, ["--set", "nosuch=1"])
+    check("--set with a name the trainer does not have stops before a lesson starts", code != 0 and P.posted is None and "no setting called" in (out + err), (code, out[-200:], err[-200:]))
+    P = Pretend(); code, out, err, site = drive(P, ["--set", "deep=maybe"])
+    check("--set with a value that is not on or off for an on or off setting stops before a lesson starts", code != 0 and P.posted is None and "on or off" in (out + err), (code, out[-200:], err[-200:]))
     # 3. a site under a path
     P = Pretend(base="/art"); code, out, err, site = drive(P, [])
     check("a site that sits under a path works, and Origin is the address without the path", code == 0 and (P.headers or {}).get("Origin") == site and f"{site}/art/watch/" in out, (code, err, P.headers))

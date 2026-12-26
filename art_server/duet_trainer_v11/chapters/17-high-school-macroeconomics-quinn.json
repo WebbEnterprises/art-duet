@@ -1,0 +1,1628 @@
+{
+ "title": "MMLU 17: High School Macroeconomics",
+ "level": "second grade",
+ "concepts": [
+  {
+   "id": "gdp",
+   "term": "GDP",
+   "forms": [
+    "GDP",
+    "gross domestic product"
+   ],
+   "rivals": [
+    "CPI",
+    "net exports",
+    "national debt"
+   ],
+   "meaning": "What measures the value of final goods and services made inside a country in a period?",
+   "statements": [
+    "What measures the value of final goods and services made inside a country in a period?",
+    "A paid haircut counts in which measure of a country's output?",
+    "Used goods resold do not count as new production in what?"
+   ],
+   "teach": [
+    [
+     "What measures the value of final goods and services made inside a country in a period?",
+     "Which measure adds up the value of final goods and services a country makes in a period?",
+     "Name the measure of the value of final goods and services made in a country in a time period."
+    ],
+    [
+     "A paid haircut counts in which measure of a country's output?",
+     "What measure includes work like paid haircuts?",
+     "Name the measure of output that counts paid haircuts."
+    ],
+    [
+     "Used goods resold do not count as new production in what?",
+     "What measure leaves out used goods that are resold?",
+     "Name the measure that does not count resold used goods."
+    ]
+   ],
+   "lessons": [
+    [
+     "A country makes bread, toys, cars, and haircuts all year. The total value of all of it is called what?",
+     "Add up the value of every good and service a country makes in a year. What is that total called?",
+     "What is the total value of all goods and services made in a country in a year called?"
+    ],
+    [
+     "A small island bakes bread, catches fish, and gives boat rides. The money value of all that in one year is called what?",
+     "The value of everything the island produces in a year has what name?",
+     "What do we call the measure of a whole country's output?"
+    ],
+    [
+     "People say a country's economy grew because it made more stuff this year. Which number measures all it made?",
+     "The biggest number for the size of a country's economy is called what?",
+     "What is the main measure of how much a country produces?"
+    ],
+    [
+     "The CPI tracks prices. The total value of everything a country makes in a year is called what?",
+     "Net exports are exports minus imports. The total value of all goods and services made in the country is called what?",
+     "Unemployment counts people without jobs. What is the total value of a country's yearly output called?"
+    ]
+   ],
+   "practice": [
+    "What measures the value of final goods and services a country makes?",
+    "Which measure counts a paid haircut but not a resold used car?"
+   ],
+   "sealed": [
+    [
+     "What adds up the value of all final goods and services a country makes in a year?",
+     "A barber gets paid for a haircut. Which measure of output does it add to?"
+    ],
+    [
+     "Paid services like haircuts are counted in what?",
+     "Selling an old bike at a yard sale does not add to what?"
+    ],
+    [
+     "Which measure skips used cars sold again?",
+     "Which number shows the total value of what a country produces in a period?"
+    ],
+    [
+     "What do we call the value of all new final products made inside a country?",
+     "Which measure grows when people pay for haircuts?"
+    ],
+    [
+     "You pay for a haircut. Which national output measure counts it?",
+     "A used book is sold again. Which output measure does not count it?"
+    ],
+    [
+     "Resold used items are left out of which measure?",
+     "A country's yearly output of final goods and services is measured by what?"
+    ],
+    [
+     "Which measure tells how much a country produced inside its borders in a period?",
+     "What counts services, such as a haircut someone pays for?"
+    ],
+    [
+     "Paid haircuts are part of which total of a country's production?",
+     "What measure counts new production only, not things sold secondhand?"
+    ],
+    [
+     "Why doesn't a used couch sale add to output? It is not new production in what?",
+     "What measure counts finished goods and services made within one country?"
+    ]
+   ]
+  },
+  {
+   "id": "real_gdp",
+   "term": "real GDP",
+   "forms": [
+    "real GDP",
+    "real gross domestic product",
+    "real output"
+   ],
+   "rivals": [
+    "nominal GDP",
+    "GDP",
+    "CPI"
+   ],
+   "meaning": "What adjusts domestic output for price changes?",
+   "statements": [
+    "What adjusts domestic output for price changes?",
+    "Constant prices help us compare which GDP across years?",
+    "Which GDP can grow when a country makes more goods?"
+   ],
+   "teach": [
+    [
+     "What adjusts domestic output for price changes?",
+     "Which kind of GDP is adjusted for price changes?",
+     "Name the GDP measure that adjusts output for price changes."
+    ],
+    [
+     "Constant prices help us compare which GDP across years?",
+     "Which GDP uses constant prices to compare years?",
+     "Name the GDP that constant prices let us compare across years."
+    ],
+    [
+     "Which GDP can grow when a country makes more goods?",
+     "What kind of GDP rises when a country makes more goods?",
+     "Name the GDP that grows when more goods are made."
+    ]
+   ],
+   "lessons": [
+    [
+     "A country makes the same toys as last year, but prices went up. To see if it really made more, it uses last year's prices. What is that called?",
+     "Output measured with prices held steady so price rises don't fool you is called what?",
+     "What is the total output of a country adjusted for price changes called?"
+    ],
+    [
+     "A town's bakery made 100 loaves both years, but bread cost more this year. Which measure shows output did not grow?",
+     "The measure of a country's output after taking out inflation is called what?",
+     "What do we call GDP that uses fixed prices from a base year?"
+    ],
+    [
+     "To compare how much stuff was made in 1990 and today, economists remove price changes. What measure is that?",
+     "GDP with inflation taken out is called what?",
+     "What is the measure that shows real growth in what a country makes?"
+    ],
+    [
+     "Nominal GDP uses this year's prices. GDP using fixed prices is called what?",
+     "Nominal GDP can rise just from higher prices. Which measure only rises if more is really made?",
+     "GDP counts output at current prices. What is it called when price changes are taken out?"
+    ]
+   ],
+   "practice": [
+    "What do we call GDP adjusted for price changes?",
+    "Which GDP uses constant prices so years can be compared?"
+   ],
+   "sealed": [
+    [
+     "GDP with the effect of rising prices taken out is called what?",
+     "To compare output in 2010 and 2020 fairly, which GDP do we use?"
+    ],
+    [
+     "Which GDP holds prices steady to compare different years?",
+     "A country makes more cars at the same prices. Which GDP goes up?"
+    ],
+    [
+     "Which GDP goes up only when more is actually produced?",
+     "Which GDP removes price changes so we see true output?"
+    ],
+    [
+     "What do we call output measured after fixing for price changes?",
+     "Using the same prices for every year gives which GDP?"
+    ],
+    [
+     "What GDP uses fixed prices from one base year?",
+     "Factories make more goods this year. Which GDP shows that growth?"
+    ],
+    [
+     "What GDP grows from making more stuff, not from higher prices?",
+     "Prices went up, but we adjust for that. Which GDP do we get?"
+    ],
+    [
+     "What kind of GDP corrects for changes in prices?",
+     "Which GDP lets us compare years without price changes getting in the way?"
+    ],
+    [
+     "Prices are kept constant across years. Which GDP is that?",
+     "More goods made means growth in which GDP?"
+    ],
+    [
+     "Which GDP shows true growth in the amount produced?",
+     "Name the GDP that is adjusted so price changes do not fool us."
+    ]
+   ]
+  },
+  {
+   "id": "nominal_gdp",
+   "term": "nominal GDP",
+   "forms": [
+    "nominal GDP",
+    "nominal gross domestic product",
+    "nominal output"
+   ],
+   "rivals": [
+    "real GDP",
+    "GDP",
+    "CPI"
+   ],
+   "meaning": "Which GDP uses the prices of the period measured?",
+   "statements": [
+    "Which GDP uses the prices of the period measured?",
+    "Which GDP can rise just because prices rise?",
+    "Current prices give the dollar value of which GDP?"
+   ],
+   "teach": [
+    [
+     "Which GDP uses the prices of the period measured?",
+     "What GDP is figured with that period's own prices?",
+     "Name the GDP that uses the prices of the period being measured."
+    ],
+    [
+     "Which GDP can rise just because prices rise?",
+     "What kind of GDP goes up when only prices go up?",
+     "Name the GDP that can grow just from rising prices."
+    ],
+    [
+     "Current prices give the dollar value of which GDP?",
+     "What GDP is the dollar value at current prices?",
+     "Name the GDP given in dollars at current prices."
+    ]
+   ],
+   "lessons": [
+    [
+     "A country adds up all it made this year using this year's prices. What is that called?",
+     "Total output counted at today's prices, with no adjustment for inflation, is called what?",
+     "What is GDP measured in current prices called?"
+    ],
+    [
+     "Prices doubled, so the country's output number doubled even though it made the same stuff. Which measure did that?",
+     "The output measure that rises just because prices rise is called what?",
+     "What do we call GDP that is not adjusted for inflation?"
+    ],
+    [
+     "A newspaper reports output in today's dollars, without fixing prices. What measure is that?",
+     "GDP in today's dollars, prices not held steady, is called what?",
+     "What is the money value of output at the prices of that same year called?"
+    ],
+    [
+     "Real GDP uses fixed prices. GDP using current prices is called what?",
+     "Real GDP takes out inflation. What is the measure that leaves inflation in called?",
+     "GDP is the total value of output. What is that total at today's prices, with no price fix, called?"
+    ]
+   ],
+   "practice": [
+    "What do we call GDP measured with the prices of that same period?",
+    "Which GDP can rise only because prices went up?"
+   ],
+   "sealed": [
+    [
+     "GDP for 2020 is figured with 2020 prices. What is it called?",
+     "Nothing more was made, but prices rose. Which GDP still went up?"
+    ],
+    [
+     "Which GDP can be fooled by higher prices?",
+     "Which GDP is counted in today's dollars?"
+    ],
+    [
+     "Output times current prices gives which GDP?",
+     "Which GDP uses each year's own prices?"
+    ],
+    [
+     "What kind of GDP is not adjusted for price changes?",
+     "Prices doubled and output stayed the same. Which GDP doubled?"
+    ],
+    [
+     "What GDP can climb from price rises alone?",
+     "What GDP shows the dollar value using current prices?"
+    ],
+    [
+     "Which GDP is reported in current dollars?",
+     "Output valued at the prices of the same year is which GDP?"
+    ],
+    [
+     "What GDP uses the prices from the time measured?",
+     "Which GDP grows when the same goods cost more?"
+    ],
+    [
+     "Rising prices can push up which GDP without more production?",
+     "Using current prices to find the dollar total gives what?"
+    ],
+    [
+     "What do we call GDP in dollars at present prices?",
+     "Name the GDP that takes prices as they were in that period."
+    ]
+   ]
+  },
+  {
+   "id": "recession",
+   "term": "recession",
+   "forms": [
+    "recession",
+    "recessions",
+    "economic downturn",
+    "downturn",
+    "contraction",
+    "slump"
+   ],
+   "rivals": [
+    "expansion",
+    "business cycle",
+    "budget deficit"
+   ],
+   "meaning": "What is a broad drop in economic activity that lasts a while?",
+   "statements": [
+    "What is a broad drop in economic activity that lasts a while?",
+    "Many firms sell less during what?",
+    "Jobs can become harder to find in what?"
+   ],
+   "teach": [
+    [
+     "What is a broad drop in economic activity that lasts a while?",
+     "Which word means a wide fall in economic activity lasting some time?",
+     "Name a broad drop in economic activity that lasts a while."
+    ],
+    [
+     "Many firms sell less during what?",
+     "During what do many firms sell less?",
+     "Name the time when many firms sell less."
+    ],
+    [
+     "Jobs can become harder to find in what?",
+     "In what can jobs become harder to find?",
+     "Name the time when jobs can get harder to find."
+    ]
+   ],
+   "lessons": [
+    [
+     "Stores sell less, factories make less, and many people lose jobs for months. What is this time called?",
+     "When a country's economy shrinks for a while, what is that called?",
+     "What is a time when the whole economy shrinks and jobs are lost called?"
+    ],
+    [
+     "A family's dad loses his job, and many neighbors do too, while shops close. What might the economy be in?",
+     "When output falls for two quarters in a row, what is that called?",
+     "What do we call a period of falling output and rising unemployment?"
+    ],
+    [
+     "A town sees fewer shoppers, fewer new houses, and more empty stores for a year. What is that period called?",
+     "A long stretch of the economy getting smaller is called what?",
+     "What is a period of economic decline called?"
+    ],
+    [
+     "An expansion is when the economy grows. When it shrinks for months, it is called what?",
+     "The business cycle has ups and downs. What is a down part called?",
+     "In a boom, jobs are easy to find. When output falls and jobs are lost, it is called what?"
+    ]
+   ],
+   "practice": [
+    "What do we call a broad drop in economic activity?",
+    "Many firms sell less and jobs are hard to find. What is happening?"
+   ],
+   "sealed": [
+    [
+     "The whole economy slows down for months. What is that called?",
+     "Stores and factories sell less than usual. What might be happening?"
+    ],
+    [
+     "When do many businesses see sales fall?",
+     "People look for work but find few jobs. What could the economy be in?"
+    ],
+    [
+     "When can jobs become scarce for a while?",
+     "What do we call a long, wide decline in economic activity?"
+    ],
+    [
+     "Economic activity falls across many areas for a while. What is it?",
+     "Firms everywhere are selling less. What is the economy in?"
+    ],
+    [
+     "Which bad time for the economy brings lower sales to many firms?",
+     "Which economic time makes it harder to get hired?"
+    ],
+    [
+     "Finding a job gets tough during what?",
+     "Which word names a lasting dip in the economy?"
+    ],
+    [
+     "What is it called when the economy shrinks for several months?",
+     "What period makes many companies sell fewer goods?"
+    ],
+    [
+     "Sales drop at lots of firms during which part of the economy?",
+     "What is the economy in when fewer jobs are open?"
+    ],
+    [
+     "Jobs are hard to find because the economy fell. What is this period?",
+     "A broad fall in business that does not end quickly is called what?"
+    ]
+   ]
+  },
+  {
+   "id": "expansion",
+   "term": "expansion",
+   "forms": [
+    "expansion",
+    "expansions",
+    "economic expansion",
+    "boom"
+   ],
+   "rivals": [
+    "recession",
+    "business cycle",
+    "peak"
+   ],
+   "meaning": "What is the growing part of a business cycle?",
+   "statements": [
+    "What is the growing part of a business cycle?",
+    "During what may firms add workers?",
+    "What runs from a low point toward a peak?"
+   ],
+   "teach": [
+    [
+     "What is the growing part of a business cycle?",
+     "Which part of a business cycle is the growing part?",
+     "Name the growing part of a business cycle."
+    ],
+    [
+     "During what may firms add workers?",
+     "Firms may add workers during what?",
+     "Name the time when firms may add workers."
+    ],
+    [
+     "What runs from a low point toward a peak?",
+     "Which part of the cycle goes from a low point up toward a peak?",
+     "Name the part of the cycle from a low point to a peak."
+    ]
+   ],
+   "lessons": [
+    [
+     "Stores are busy, factories hire more people, and new houses go up. What is this time in the economy called?",
+     "When a country's economy keeps growing for a while, what is that called?",
+     "What is a time when output grows and jobs are added called?"
+    ],
+    [
+     "A town opens new shops, and lots of people find work. What phase is the economy in?",
+     "The rising part of the business cycle is called what?",
+     "What do we call a period of economic growth?"
+    ],
+    [
+     "More people are buying cars and going out to eat, and factories are working hard. What is that phase called?",
+     "A stretch of time when GDP keeps going up is called what?",
+     "What is the growing phase of the economy called?"
+    ],
+    [
+     "A recession is when the economy shrinks. When it grows, it is called what?",
+     "The business cycle goes up and down. What is the up part called?",
+     "In a recession jobs are lost. When jobs are being added and output grows, it is called what?"
+    ]
+   ],
+   "practice": [
+    "What do we call the time when the economy grows?",
+    "Firms add workers and activity climbs toward a peak. What is this phase?"
+   ],
+   "sealed": [
+    [
+     "The economy is growing in this part of the cycle. What is it called?",
+     "Companies are hiring more people. What might the economy be in?"
+    ],
+    [
+     "When do many firms tend to add jobs?",
+     "The economy climbs from the bottom up to the top. What is that climb?"
+    ],
+    [
+     "Which phase starts at a low point and heads to a peak?",
+     "Which phase of the business cycle has rising activity?"
+    ],
+    [
+     "What do we call the part of the cycle when the economy grows?",
+     "Which good time for the economy brings more hiring?"
+    ],
+    [
+     "Businesses grow and add staff during what?",
+     "After the lowest point, the economy grows toward a peak. What is this?"
+    ],
+    [
+     "What do we call the rise from a trough to a peak?",
+     "Economic activity rises for a while. Which part of the cycle is this?"
+    ],
+    [
+     "What is the up phase of a business cycle?",
+     "What period makes many companies hire more workers?"
+    ],
+    [
+     "New jobs open up at many firms. Which phase of the cycle is it?",
+     "Between a low point and the next peak is which phase?"
+    ],
+    [
+     "Name the stretch where activity moves up toward the peak.",
+     "Name the time when the business cycle is growing."
+    ]
+   ]
+  },
+  {
+   "id": "business_cycle",
+   "term": "business cycle",
+   "forms": [
+    "business cycle",
+    "business cycles",
+    "economic cycle",
+    "trade cycle"
+   ],
+   "rivals": [
+    "expansion",
+    "recession",
+    "GDP"
+   ],
+   "meaning": "What is the rise and fall of economic activity called?",
+   "statements": [
+    "What is the rise and fall of economic activity called?",
+    "Growth and decline are parts of what?",
+    "What need not last the same number of years each time?"
+   ],
+   "teach": [
+    [
+     "What is the rise and fall of economic activity called?",
+     "Which word names the ups and downs of economic activity?",
+     "Name the rise and fall of economic activity."
+    ],
+    [
+     "Growth and decline are parts of what?",
+     "What has growth and decline as its parts?",
+     "Name what growth and decline are both parts of."
+    ],
+    [
+     "What need not last the same number of years each time?",
+     "Which economic pattern can last different numbers of years?",
+     "Name the pattern of ups and downs that need not last the same number of years."
+    ]
+   ],
+   "lessons": [
+    [
+     "The economy grows for a few years, then shrinks, then grows again. What is this up-and-down pattern called?",
+     "Good times, then bad times, then good times again in the economy make what?",
+     "What is the repeating rise and fall of a country's economy called?"
+    ],
+    [
+     "A shop is busy for years, slow for a year, then busy again, because the whole economy moves that way. What is this called?",
+     "The ups and downs of output over time are called what?",
+     "What do we call the pattern of expansions and recessions?"
+    ],
+    [
+     "Like a roller coaster, the economy goes up to a peak, down to a low point, and back up. What is that called?",
+     "The peak, the fall, the low point, and the climb again make up what?",
+     "What is the wave-like pattern of the economy called?"
+    ],
+    [
+     "An expansion is one part. A recession is another. The whole up-and-down pattern is called what?",
+     "GDP is the size of the economy. The repeating rise and fall of GDP is called what?",
+     "A recession is a down time. What is the full pattern of up times and down times called?"
+    ]
+   ],
+   "practice": [
+    "What do we call the rise and fall of economic activity over time?",
+    "Growth and decline are both parts of which pattern?"
+   ],
+   "sealed": [
+    [
+     "The economy goes up, then down, then up again. What is this pattern?",
+     "Expansions and recessions are both parts of what?"
+    ],
+    [
+     "What is made of times of growth and times of decline?",
+     "One lasted five years, the next ten. What are these patterns?"
+    ],
+    [
+     "Which economic pattern has no set length?",
+     "What do we call the ups and downs in the economy over time?"
+    ],
+    [
+     "Economic activity rises and falls again and again. What is that?",
+     "Which pattern includes a growing phase and a shrinking phase?"
+    ],
+    [
+     "Growth is one part and decline is another. Parts of what?",
+     "Some are short and some are long. What are these economic patterns?"
+    ],
+    [
+     "What pattern of ups and downs can vary in how long it lasts?",
+     "Which pattern describes the economy growing, then shrinking?"
+    ],
+    [
+     "What name is given to the economy's swings up and down?",
+     "What do we call the whole pattern of economic growth and decline?"
+    ],
+    [
+     "A peak and a low point are both found in what?",
+     "Its length changes from one time to the next. What is this economic pattern?"
+    ],
+    [
+     "The economy's ups and downs do not follow a set number of years. What are they called?",
+     "Booms and slumps together make up what?"
+    ]
+   ]
+  },
+  {
+   "id": "labor_force",
+   "term": "labor force",
+   "forms": [
+    "labor force",
+    "labour force",
+    "workforce",
+    "work force"
+   ],
+   "rivals": [
+    "unemployment rate",
+    "national debt",
+    "GDP"
+   ],
+   "meaning": "What includes people with jobs and people actively seeking work who are available?",
+   "statements": [
+    "What includes people with jobs and people actively seeking work who are available?",
+    "People without jobs who stop looking usually leave what?",
+    "Jobless workers looking for work can be in what?"
+   ],
+   "teach": [
+    [
+     "What includes people with jobs and people actively seeking work who are available?",
+     "Which group counts workers plus people looking for work?",
+     "Name the group made of people with jobs and people actively looking for work."
+    ],
+    [
+     "People without jobs who stop looking usually leave what?",
+     "What do jobless people who stop looking usually leave?",
+     "Name the group that jobless people leave when they stop looking for work."
+    ],
+    [
+     "Jobless workers looking for work can be in what?",
+     "What group can include jobless workers who are looking for work?",
+     "Name the group jobless workers looking for work can be in."
+    ]
+   ],
+   "lessons": [
+    [
+     "A town has people with jobs and people looking for jobs. Together they make up what?",
+     "Everyone who is working or trying to find work is counted as what?",
+     "What is the group of people who have a job or are looking for one called?"
+    ],
+    [
+     "Mom works at a store and Uncle Joe is job hunting. Both are part of what group?",
+     "Workers plus job seekers together are called what?",
+     "What do we call all the people able and willing to work?"
+    ],
+    [
+     "A retired grandpa and a little kid are not counted, but a teen with a job is. What group is the teen in?",
+     "The people who are employed or unemployed, but not retirees or small kids, are called what?",
+     "What is the count of employed plus unemployed people called?"
+    ],
+    [
+     "The unemployment rate is a percent. The group of workers and job seekers it is based on is called what?",
+     "Unemployed people are looking for work. Employed people have work. Both together are called what?",
+     "GDP counts output. What counts all the people working or seeking work?"
+    ]
+   ],
+   "practice": [
+    "What group is made of people working and people looking for work?",
+    "Someone without a job stops looking. What group do they usually leave?"
+   ],
+   "sealed": [
+    [
+     "Add employed people to people hunting for jobs. What group do you get?",
+     "Sam lost a job and quit searching. Sam is no longer in what?"
+    ],
+    [
+     "Stop looking for work, and you usually drop out of which group?",
+     "Alex has no job but searches every day. Which group counts Alex?"
+    ],
+    [
+     "Which group can count people with no job who are hunting for one?",
+     "Which group includes everyone working and everyone looking for work?"
+    ],
+    [
+     "What do we call all people who have jobs plus those seeking one?",
+     "Which group no longer counts someone who gave up looking for a job?"
+    ],
+    [
+     "A jobless person stops searching. What group do they leave?",
+     "A person is out of work but looking hard. What group are they still in?"
+    ],
+    [
+     "Job seekers without work still belong to which group?",
+     "Workers plus job seekers make up what?"
+    ],
+    [
+     "Which group counts both the working and those trying to find work?",
+     "People who give up job hunting usually fall out of what?"
+    ],
+    [
+     "Quitting the job search usually takes a person out of which group?",
+     "What group includes jobless people who keep searching?"
+    ],
+    [
+     "Looking for work while jobless keeps you in what group?",
+     "What is the group of available people who work, plus those looking?"
+    ]
+   ]
+  },
+  {
+   "id": "unemployment_rate",
+   "term": "unemployment rate",
+   "forms": [
+    "unemployment rate",
+    "jobless rate",
+    "rate of unemployment"
+   ],
+   "rivals": [
+    "labor force",
+    "CPI",
+    "exchange rate"
+   ],
+   "meaning": "What is the share of the labor force without work and counted as unemployed?",
+   "statements": [
+    "What is the share of the labor force without work and counted as unemployed?",
+    "Dividing unemployed people by the labor force gives what?",
+    "Which jobless measure is usually shown as a percent?"
+   ],
+   "teach": [
+    [
+     "What is the share of the labor force without work and counted as unemployed?",
+     "Which number is the part of the labor force that is unemployed?",
+     "Name the share of the labor force counted as unemployed."
+    ],
+    [
+     "Dividing unemployed people by the labor force gives what?",
+     "What do you compute by dividing unemployed people by the labor force?",
+     "Name what you get when you divide the unemployed by the labor force."
+    ],
+    [
+     "Which jobless measure is usually shown as a percent?",
+     "What is usually written as a percent, like five percent of workers jobless?",
+     "Name the jobs measure that is usually shown as a percent."
+    ]
+   ],
+   "lessons": [
+    [
+     "In a town of 100 workers and job seekers, 5 can't find a job. The 5 percent is called what?",
+     "The percent of people in the labor force who are looking for work but have none is called what?",
+     "What is the share of the labor force without a job called?"
+    ],
+    [
+     "The news says 4 out of every 100 workers are out of work. What is that number called?",
+     "4 percent of job seekers can't find work. What is that percent called?",
+     "What do we call the percent of people who want jobs but don't have them?"
+    ],
+    [
+     "During a recession, the percent of people out of work goes up. What is that percent called?",
+     "A number that rises when many people lose their jobs is called what?",
+     "What is the main percent that tracks how many people are out of work?"
+    ],
+    [
+     "The labor force is the group. The percent of that group without jobs is called what?",
+     "The CPI tracks prices. What tracks the share of workers who can't find jobs?",
+     "GDP measures output. The percent of job seekers with no job is called what?"
+    ]
+   ],
+   "practice": [
+    "What is the share of the labor force that is unemployed called?",
+    "What do you get when unemployed people are divided by the labor force?"
+   ],
+   "sealed": [
+    [
+     "What tells how much of the labor force cannot find work?",
+     "Ten unemployed out of a labor force of one hundred gives what?"
+    ],
+    [
+     "Unemployed people divided by the labor force equals which number?",
+     "News says it is four percent this month. What jobs number is that?"
+    ],
+    [
+     "Which jobs measure do reporters give as a percent?",
+     "The part of the labor force without jobs is called what?"
+    ],
+    [
+     "Which measure shows the share of job seekers who have no work?",
+     "Which number comes from the unemployed over the labor force?"
+    ],
+    [
+     "Divide jobless people by all in the labor force. What did you find?",
+     "It is six percent, so six of every hundred in the labor force lack work. What is it?"
+    ],
+    [
+     "What jobs number is given as a percent each month?",
+     "What is the fraction of the labor force that is unemployed?"
+    ],
+    [
+     "Which number shows how many in the labor force are out of work, as a share?",
+     "Five unemployed and fifty in the labor force make ten percent. Ten percent is what?"
+    ],
+    [
+     "What do you get from unemployed people over the whole labor force?",
+     "Which percent tells how many in the labor force are jobless?"
+    ],
+    [
+     "A jobs report gives a percent of workers out of work. What is it called?",
+     "Name the measure of the labor force share with no job."
+    ]
+   ]
+  },
+  {
+   "id": "cpi",
+   "term": "CPI",
+   "forms": [
+    "CPI",
+    "consumer price index"
+   ],
+   "rivals": [
+    "GDP",
+    "unemployment rate",
+    "exchange rate"
+   ],
+   "meaning": "What tracks price changes for a basket of things people buy?",
+   "statements": [
+    "What tracks price changes for a basket of things people buy?",
+    "Food and clothing can be part of which basket?",
+    "What helps measure changes in consumer prices over time?"
+   ],
+   "teach": [
+    [
+     "What tracks price changes for a basket of things people buy?",
+     "Which index follows prices for a basket of things people buy?",
+     "Name the index that tracks prices for a basket of goods people buy."
+    ],
+    [
+     "Food and clothing can be part of which basket?",
+     "Which price basket can include food and clothing?",
+     "Name the index whose basket can hold food and clothing."
+    ],
+    [
+     "What helps measure changes in consumer prices over time?",
+     "Which index helps show changes in consumer prices over time?",
+     "Name the index that helps measure consumer price changes over time."
+    ]
+   ],
+   "lessons": [
+    [
+     "A family buys the same basket of milk, bread, and gas each year. A number that tracks the basket's price is called what?",
+     "A price number that shows how much a family's usual shopping costs over time is called what?",
+     "What is the index that tracks the prices of things families buy called?"
+    ],
+    [
+     "Last year a basket of groceries cost 100 dollars, now it costs 103. Which index shows that rise?",
+     "The number used to measure inflation for shoppers is called what?",
+     "What do we call the measure of the average change in prices people pay?"
+    ],
+    [
+     "The government checks prices of food, rent, and clothes each month. What index is that?",
+     "A monthly price index for everyday stuff is called what?",
+     "What is the index of consumer prices called?"
+    ],
+    [
+     "GDP measures output. What index measures the prices shoppers pay?",
+     "The unemployment rate tracks jobs. What tracks the cost of a basket of goods?",
+     "Real GDP takes out inflation. What index is often used to measure that inflation?"
+    ]
+   ],
+   "practice": [
+    "What index tracks the prices of a basket of goods?",
+    "Which index can include food and clothing in its basket?"
+   ],
+   "sealed": [
+    [
+     "What follows the prices of a set basket of goods over time?",
+     "Bread and shirts are in the basket of which price index?"
+    ],
+    [
+     "What index has a basket with groceries and clothes?",
+     "What do we use to see if shoppers pay more than last year?"
+    ],
+    [
+     "Which index shows how consumer prices rise over time?",
+     "Which price index watches a basket of things families buy?"
+    ],
+    [
+     "Prices for a basket of everyday goods are tracked by what?",
+     "Milk and shoes can be in which basket of prices?"
+    ],
+    [
+     "Which index basket includes things like food and jackets?",
+     "To measure inflation for shoppers, which index do we use?"
+    ],
+    [
+     "What tells us how much prices for shoppers changed this year?",
+     "What index checks how the cost of a basket of goods changes?"
+    ],
+    [
+     "Which measure tracks a shopping basket's prices month by month?",
+     "What price measure counts the cost of food and clothing in its basket?"
+    ],
+    [
+     "Apples and socks can be in the basket of what index?",
+     "Which measure tracks the cost of living over time?"
+    ],
+    [
+     "What index helps show changes in prices people pay in stores?",
+     "Name the index built from a basket of things people buy."
+    ]
+   ]
+  },
+  {
+   "id": "central_bank",
+   "term": "central bank",
+   "forms": [
+    "central bank",
+    "central banks",
+    "Federal Reserve",
+    "the Fed"
+   ],
+   "rivals": [
+    "monetary policy",
+    "fiscal policy",
+    "national debt"
+   ],
+   "meaning": "What helps guide a country's money and credit?",
+   "statements": [
+    "What helps guide a country's money and credit?",
+    "Many of which banks set a key interest rate?",
+    "What can lend to other banks in trouble?"
+   ],
+   "teach": [
+    [
+     "What helps guide a country's money and credit?",
+     "Which bank helps guide a country's money and credit?",
+     "Name the bank that helps guide a country's money and credit."
+    ],
+    [
+     "Many of which banks set a key interest rate?",
+     "What kind of bank often sets a key interest rate?",
+     "Name the bank that often sets a key interest rate."
+    ],
+    [
+     "What can lend to other banks in trouble?",
+     "Which bank can lend money to other banks in trouble?",
+     "Name the bank that can lend to other banks in trouble."
+    ]
+   ],
+   "lessons": [
+    [
+     "A country has one special bank that prints money and sets interest rates. What is it called?",
+     "The bank that runs a country's money supply, not a bank for regular people, is called what?",
+     "What is the bank in charge of a country's money and interest rates called?"
+    ],
+    [
+     "Regular banks keep money for families. Which bank keeps money for the regular banks?",
+     "The banks' bank for the whole country is called what?",
+     "What do we call the national bank that controls money?"
+    ],
+    [
+     "When prices rise too fast, one bank raises interest rates for the country. What is that bank called?",
+     "The bank that runs monetary policy is called what?",
+     "What is the government's money bank called?"
+    ],
+    [
+     "Fiscal policy is run by the government's budget. Monetary policy is run by which bank?",
+     "A neighborhood bank holds your savings. The bank that sets the nation's interest rates is called what?",
+     "The exchange rate is the price of money in another currency. Which bank controls how much of a country's own money exists?"
+    ]
+   ],
+   "practice": [
+    "What bank guides a country's money and credit?",
+    "Which bank sets a key interest rate and lends to banks in trouble?"
+   ],
+   "sealed": [
+    [
+     "Which bank looks after a nation's money supply and credit?",
+     "Which bank decides a key interest rate for the country?"
+    ],
+    [
+     "A key interest rate is set by what?",
+     "A bank runs short of money. Which bank can lend it some?"
+    ],
+    [
+     "Who can step in and lend to banks that are struggling?",
+     "What institution helps steer a country's money?"
+    ],
+    [
+     "A country's money and lending are guided by what bank?",
+     "Who raises the key interest rate to cool the economy?"
+    ],
+    [
+     "What bank cuts a key interest rate to help borrowing?",
+     "Which bank acts as a lender to other banks in hard times?"
+    ],
+    [
+     "Banks in trouble can borrow from what?",
+     "Which special bank manages money and credit for a whole country?"
+    ],
+    [
+     "What do we call a nation's main bank that guides its money?",
+     "Which bank sets the main interest rate other banks follow?"
+    ],
+    [
+     "Key interest rates are usually chosen by which bank?",
+     "What bank helps other banks by lending to them in a crisis?"
+    ],
+    [
+     "When banks need help, which bank can give them loans?",
+     "Name the bank in charge of guiding money and credit for a country."
+    ]
+   ]
+  },
+  {
+   "id": "monetary_policy",
+   "term": "monetary policy",
+   "forms": [
+    "monetary policy",
+    "monetary policies"
+   ],
+   "rivals": [
+    "fiscal policy",
+    "central bank",
+    "exchange rate"
+   ],
+   "meaning": "What guides money and borrowing conditions?",
+   "statements": [
+    "What guides money and borrowing conditions?",
+    "Central banks can use interest rates in what?",
+    "What can aim to keep prices stable?"
+   ],
+   "teach": [
+    [
+     "What guides money and borrowing conditions?",
+     "Which policy guides money and borrowing conditions?",
+     "Name the policy that guides money and borrowing conditions."
+    ],
+    [
+     "Central banks can use interest rates in what?",
+     "In which policy can central banks use interest rates?",
+     "Name the policy where central banks use interest rates."
+    ],
+    [
+     "What can aim to keep prices stable?",
+     "Which policy can aim to keep prices stable?",
+     "Name the policy that can aim to keep prices stable."
+    ]
+   ],
+   "lessons": [
+    [
+     "The country's money bank lowers interest rates so families borrow and spend more. What is this action called?",
+     "Changing interest rates and the money supply to steer the economy is called what?",
+     "What is it called when the central bank controls money and interest rates?"
+    ],
+    [
+     "Prices are rising too fast, so the central bank raises interest rates. What kind of policy is that?",
+     "Making borrowing cost more to slow prices is a tool of what?",
+     "What do we call the central bank's plan for money and interest?"
+    ],
+    [
+     "In a recession, the central bank adds more money to help businesses. What is that called?",
+     "Using money and interest rates to help the economy is called what?",
+     "What is policy about the money supply called?"
+    ],
+    [
+     "Fiscal policy uses taxes and spending. Using interest rates and money supply is called what?",
+     "The government changes taxes. The central bank changes interest rates. What is the central bank's action called?",
+     "The central bank is who does it. What is the policy it runs called?"
+    ]
+   ],
+   "practice": [
+    "What policy guides money and borrowing conditions in a country?",
+    "Which policy uses interest rates to keep prices stable?"
+   ],
+   "sealed": [
+    [
+     "Which policy shapes how easy it is to borrow money?",
+     "A central bank raises interest rates. What policy is it using?"
+    ],
+    [
+     "Which policy uses interest rate changes by the central bank?",
+     "Which policy tries to stop prices from rising too fast?"
+    ],
+    [
+     "Keeping prices steady is a goal of what?",
+     "What do we call steps that guide money and borrowing?"
+    ],
+    [
+     "How easy loans are to get is guided by which policy?",
+     "Cutting interest rates is a tool of which policy?"
+    ],
+    [
+     "What policy does a central bank carry out with interest rates?",
+     "What policy aims for stable prices through money and loans?"
+    ],
+    [
+     "Which policy works to hold prices steady over time?",
+     "What policy deals with money and borrowing conditions?"
+    ],
+    [
+     "Which policy is about the supply of money and the cost of loans?",
+     "Interest rate moves by central banks are part of what?"
+    ],
+    [
+     "Which policy works through the interest rates central banks set?",
+     "A goal of steady prices guides which policy?"
+    ],
+    [
+     "What policy can fight inflation using money and interest rates?",
+     "Name the policy that steers money and borrowing."
+    ]
+   ]
+  },
+  {
+   "id": "fiscal_policy",
+   "term": "fiscal policy",
+   "forms": [
+    "fiscal policy",
+    "fiscal policies"
+   ],
+   "rivals": [
+    "monetary policy",
+    "budget deficit",
+    "national debt"
+   ],
+   "meaning": "What uses public spending and taxes to affect the economy?",
+   "statements": [
+    "What uses public spending and taxes to affect the economy?",
+    "Lawmakers can change taxes as part of what?",
+    "A road building plan to lift demand is one use of what?"
+   ],
+   "teach": [
+    [
+     "What uses public spending and taxes to affect the economy?",
+     "Which policy uses government spending and taxes to affect the economy?",
+     "Name the policy that uses public spending and taxes to affect the economy."
+    ],
+    [
+     "Lawmakers can change taxes as part of what?",
+     "Which policy lets lawmakers change taxes?",
+     "Name the policy in which lawmakers change taxes."
+    ],
+    [
+     "A road building plan to lift demand is one use of what?",
+     "Which policy can use a road building plan to lift demand?",
+     "Name the policy behind a road building plan to lift demand."
+    ]
+   ],
+   "lessons": [
+    [
+     "The government builds new roads and cuts taxes to help the economy. What is this called?",
+     "Changing government spending and taxes to steer the economy is called what?",
+     "What is policy about government spending and taxes called?"
+    ],
+    [
+     "Lawmakers send families a tax refund to help them spend more. What kind of policy is that?",
+     "Using taxes to help the economy is part of what?",
+     "What do we call the government's plan for taxes and spending?"
+    ],
+    [
+     "In a recession, the government pays for new schools and bridges. What policy is that?",
+     "Using public spending to boost jobs is called what?",
+     "What is the government's budget policy called?"
+    ],
+    [
+     "Monetary policy uses interest rates. Using taxes and government spending is called what?",
+     "The central bank runs monetary policy. What does the government run with its budget?",
+     "A budget deficit can come from it. What is the policy of taxes and spending called?"
+    ]
+   ],
+   "practice": [
+    "What policy uses government spending and taxes?",
+    "Lawmakers cut taxes to lift demand. What policy is that?"
+   ],
+   "sealed": [
+    [
+     "The government spends more and changes taxes to help the economy. What policy is that?",
+     "Lawmakers vote to cut taxes. Which policy is that?"
+    ],
+    [
+     "A new tax law passed by lawmakers is part of what?",
+     "The government builds roads to boost spending. What policy is this?"
+    ],
+    [
+     "Which policy includes paying for bridges to lift demand?",
+     "Which policy works through taxes and government spending?"
+    ],
+    [
+     "What policy is about how the government spends and taxes?",
+     "Which policy includes lawmakers raising taxes?"
+    ],
+    [
+     "Tax changes made by lawmakers belong to which policy?",
+     "New public building projects to help the economy are part of what?"
+    ],
+    [
+     "What policy uses road projects to raise demand?",
+     "Taxes and public spending are the tools of which policy?"
+    ],
+    [
+     "What do we call using the budget to steer the economy?",
+     "What policy is used when lawmakers lower taxes?"
+    ],
+    [
+     "When lawmakers change the tax rules, what policy are they using?",
+     "Spending on highways to lift demand is which policy?"
+    ],
+    [
+     "A plan to build schools and roads to boost the economy is what policy?",
+     "Name the policy that affects the economy with spending and taxes."
+    ]
+   ]
+  },
+  {
+   "id": "budget_deficit",
+   "term": "budget deficit",
+   "forms": [
+    "budget deficit",
+    "budget deficits",
+    "deficit",
+    "deficits"
+   ],
+   "rivals": [
+    "national debt",
+    "net exports",
+    "recession"
+   ],
+   "meaning": "What occurs when spending exceeds income in a period?",
+   "statements": [
+    "What occurs when spending exceeds income in a period?",
+    "Governments can borrow to cover what?",
+    "Which budget gap is measured for a period such as a year?"
+   ],
+   "teach": [
+    [
+     "What occurs when spending exceeds income in a period?",
+     "Which gap happens when spending is more than income in a period?",
+     "Name the gap when spending is greater than income in a period."
+    ],
+    [
+     "Governments can borrow to cover what?",
+     "What can governments borrow money to cover?",
+     "Name what governments can borrow to cover."
+    ],
+    [
+     "Which budget gap is measured for a period such as a year?",
+     "What budget gap is counted for a period such as a year?",
+     "Name the budget gap counted over a period like one year."
+    ]
+   ],
+   "lessons": [
+    [
+     "A government spends 100 dollars this year but takes in only 80 in taxes. What is the 20 dollar gap called?",
+     "Spending more than you collect in one year makes what?",
+     "What is it called when a government spends more than it takes in during a year?"
+    ],
+    [
+     "A kid's allowance is 5 dollars, but the kid spends 7 this week. For a government, the gap is called what?",
+     "One year's spending minus one year's taxes, when spending is bigger, is called what?",
+     "What do we call the yearly shortfall in a government's budget?"
+    ],
+    [
+     "The city spends more on parks and roads than it collects in a year. What is that called?",
+     "A yearly gap where spending beats income is called what?",
+     "What is the government's yearly overspending called?"
+    ],
+    [
+     "The national debt is the total owed over many years. One year's overspending is called what?",
+     "A surplus is taking in more than you spend. Spending more than you take in is called what?",
+     "Fiscal policy sets spending and taxes. When spending is bigger than taxes in a year, it makes what?"
+    ]
+   ],
+   "practice": [
+    "What do we call it when spending is more than income in a year?",
+    "Governments borrow to cover what yearly gap?"
+   ],
+   "sealed": [
+    [
+     "A government spends more than it takes in this year. What is that called?",
+     "Why might a government borrow money this year? To cover its what?"
+    ],
+    [
+     "Borrowing can fill which kind of budget gap?",
+     "This year's gap between spending and income is called what?"
+    ],
+    [
+     "Which budget gap is figured one year at a time?",
+     "What do we call spending that goes beyond income for a year?"
+    ],
+    [
+     "Income is less than spending. What is the shortfall called?",
+     "A government sells bonds to cover what?"
+    ],
+    [
+     "What gap in the budget can loans pay for?",
+     "What yearly gap shows spending above income?"
+    ],
+    [
+     "For one year, spending minus income can be what?",
+     "Which gap shows up when outflows top income in a period?"
+    ],
+    [
+     "What happens to a budget when spending is bigger than income?",
+     "Which shortfall do governments often borrow to cover?"
+    ],
+    [
+     "To pay for spending above income, what does a government borrow to cover?",
+     "Which shortfall is measured for a single period?"
+    ],
+    [
+     "What do we call one year's budget gap?",
+     "Name the shortfall when a budget spends more than it earns."
+    ]
+   ]
+  },
+  {
+   "id": "national_debt",
+   "term": "national debt",
+   "forms": [
+    "national debt",
+    "government debt",
+    "public debt",
+    "debt"
+   ],
+   "rivals": [
+    "budget deficit",
+    "GDP",
+    "exchange rate"
+   ],
+   "meaning": "What is the amount a national government owes?",
+   "statements": [
+    "What is the amount a national government owes?",
+    "Past borrowing can add to what?",
+    "Paying back loans can reduce what?"
+   ],
+   "teach": [
+    [
+     "What is the amount a national government owes?",
+     "Which amount is what a national government owes?",
+     "Name the amount a national government owes."
+    ],
+    [
+     "Past borrowing can add to what?",
+     "What can past borrowing add to?",
+     "Name what past borrowing can add to."
+    ],
+    [
+     "Paying back loans can reduce what?",
+     "What can paying back loans make smaller?",
+     "Name what paying back loans can reduce."
+    ]
+   ],
+   "lessons": [
+    [
+     "A government overspent year after year and borrowed to cover it. The total it owes now is called what?",
+     "All the money a country's government owes, added up over many years, is called what?",
+     "What is the total amount a national government owes called?"
+    ],
+    [
+     "Each year the government borrows to fill a gap, and the total owed grows. What is that total called?",
+     "Adding up every year's borrowing gives what?",
+     "What do we call the pile of money a government has borrowed and not paid back?"
+    ],
+    [
+     "A news story says the country owes trillions of dollars to lenders. What is that called?",
+     "The big total owed by the government is called what?",
+     "What is the government's total borrowing still owed called?"
+    ],
+    [
+     "A budget deficit is one year's gap. The total owed from all the years is called what?",
+     "The deficit is like spending too much this week. The total you owe from all weeks is like the what?",
+     "One year's overspending is the deficit. The running total owed is called what?"
+    ]
+   ],
+   "practice": [
+    "What do we call the total amount a national government owes?",
+    "Past borrowing adds to it and repaying loans lowers it. What is it?"
+   ],
+   "sealed": [
+    [
+     "All the money a country's government owes adds up to what?",
+     "Each year of borrowing makes which total grow?"
+    ],
+    [
+     "Old loans the government took add up to what?",
+     "The government pays off some loans. What total shrinks?"
+    ],
+    [
+     "Which total goes down when a nation repays what it borrowed?",
+     "What do we call the total a nation's government has borrowed and not paid back?"
+    ],
+    [
+     "The government owes lenders money. What is the total called?",
+     "Borrowing year after year piles up into what?"
+    ],
+    [
+     "Which total gets bigger with past government borrowing?",
+     "Repaying lenders lowers what?"
+    ],
+    [
+     "What gets smaller as the government pays back loans?",
+     "Which total shows how much a national government owes?"
+    ],
+    [
+     "What is the sum a nation owes to people who lent it money?",
+     "What grows when a government keeps borrowing?"
+    ],
+    [
+     "Years of borrowing build up which government total?",
+     "Paying off old loans cuts which government total?"
+    ],
+    [
+     "Which total drops when loans are paid back?",
+     "Name the total owed by a country's government."
+    ]
+   ]
+  },
+  {
+   "id": "exchange_rate",
+   "term": "exchange rate",
+   "forms": [
+    "exchange rate",
+    "exchange rates",
+    "foreign exchange rate"
+   ],
+   "rivals": [
+    "interest rate",
+    "CPI",
+    "net exports"
+   ],
+   "meaning": "What tells what one money unit is worth in another currency?",
+   "statements": [
+    "What tells what one money unit is worth in another currency?",
+    "What can change from day to day between currencies?",
+    "Travelers use what when changing money?"
+   ],
+   "teach": [
+    [
+     "What tells what one money unit is worth in another currency?",
+     "Which rate shows the worth of one money unit in another currency?",
+     "Name the rate that tells what one money unit is worth in another currency."
+    ],
+    [
+     "What can change from day to day between currencies?",
+     "Which rate between currencies can change from day to day?",
+     "Name the currency rate that can change from day to day."
+    ],
+    [
+     "Travelers use what when changing money?",
+     "What do travelers use when they change money?",
+     "Name what travelers use when changing money."
+    ]
+   ],
+   "lessons": [
+    [
+     "A family travels from the US to Mexico and trades 1 dollar for about 17 pesos. What is that trade number called?",
+     "How many pesos you get for one dollar is called what?",
+     "What is the price of one country's money in another country's money called?"
+    ],
+    [
+     "At the airport a sign says 1 euro = 1.10 dollars. What is that number called?",
+     "The rate for swapping euros and dollars is called what?",
+     "What do we call the rate at which two currencies trade?"
+    ],
+    [
+     "A kid with yen wants dollars and checks how many yen one dollar costs. What is that called?",
+     "The number used to change money from one country to another is called what?",
+     "What is the value of a currency compared with another currency called?"
+    ],
+    [
+     "Net exports compare what a country sells and buys abroad. The price of one currency in another is called what?",
+     "The CPI tracks prices at home. What tracks the price of money from another country?",
+     "The central bank controls money at home. What tells how much foreign money your money can buy?"
+    ]
+   ],
+   "practice": [
+    "What tells how much one currency is worth in another?",
+    "Which rate do travelers use when they change money?"
+   ],
+   "sealed": [
+    [
+     "One dollar buys a certain number of euros. What tells us how many?",
+     "Yesterday a dollar bought more pesos than today. What changed?"
+    ],
+    [
+     "Which rate between two currencies can move every day?",
+     "A traveler swaps dollars for euros at the airport. What do they check?"
+    ],
+    [
+     "What tells a tourist how much foreign money to expect?",
+     "What do we call the price of one currency in another?"
+    ],
+    [
+     "Which rate compares the value of two kinds of money?",
+     "What rate for money goes up and down from day to day?"
+    ],
+    [
+     "Currency values shift daily. What rate shows this?",
+     "Before a trip abroad, which rate do people look up?"
+    ],
+    [
+     "Which rate does a traveler need to turn dollars into pounds?",
+     "How many yen a dollar is worth is shown by what?"
+    ],
+    [
+     "What rate tells how much foreign money one unit of yours gets?",
+     "Which rate might be different tomorrow than today, for trading money?"
+    ],
+    [
+     "What changes daily and tells the value of one currency in another?",
+     "Tourists changing money at a booth use what?"
+    ],
+    [
+     "What rate decides how much local money a traveler gets?",
+     "Name the rate between two currencies."
+    ]
+   ]
+  },
+  {
+   "id": "net_exports",
+   "term": "net exports",
+   "forms": [
+    "net exports",
+    "trade balance",
+    "balance of trade"
+   ],
+   "rivals": [
+    "exports",
+    "imports",
+    "GDP",
+    "exchange rate"
+   ],
+   "meaning": "What are exports minus imports of goods and services?",
+   "statements": [
+    "What are exports minus imports of goods and services?",
+    "What is positive when sales abroad exceed purchases from abroad?",
+    "Equal exports and imports give zero what?"
+   ],
+   "teach": [
+    [
+     "What are exports minus imports of goods and services?",
+     "Which amount is exports minus imports?",
+     "Name what you get from exports minus imports."
+    ],
+    [
+     "What is positive when sales abroad exceed purchases from abroad?",
+     "Which amount is positive when a country sells abroad more than it buys from abroad?",
+     "Name what is positive when sales abroad are more than purchases from abroad."
+    ],
+    [
+     "Equal exports and imports give zero what?",
+     "What is zero when exports and imports are equal?",
+     "Name what equals zero when exports match imports."
+    ]
+   ],
+   "lessons": [
+    [
+     "A country sells 100 dollars of goods to other countries and buys 70 from them. The 30 left over is called what?",
+     "Exports minus imports gives what?",
+     "What is the value of exports minus the value of imports called?"
+    ],
+    [
+     "A farm country sells lots of corn abroad but buys few phones from abroad. What is the sell-minus-buy number called?",
+     "What a country sells abroad, take away what it buys from abroad, is called what?",
+     "What do we call the difference between a country's exports and imports?"
+    ],
+    [
+     "If a country buys more from other countries than it sells to them, which number turns negative?",
+     "The part of GDP that is exports minus imports is called what?",
+     "What is the X minus M part of GDP called?"
+    ],
+    [
+     "Exports are goods sold abroad. Exports minus imports is called what?",
+     "The exchange rate is the price of foreign money. Selling abroad minus buying from abroad is called what?",
+     "GDP is all output. What is the part that shows sales abroad minus purchases from abroad called?"
+    ]
+   ],
+   "practice": [
+    "What do we call exports minus imports?",
+    "When exports are larger than imports, what is positive?"
+   ],
+   "sealed": [
+    [
+     "Take what a country sells abroad and subtract what it buys from abroad. What is that?",
+     "A country sells more abroad than it buys from abroad. What is positive?"
+    ],
+    [
+     "What turns positive when exports are bigger than imports?",
+     "A country exports and imports the same amount. What is zero?"
+    ],
+    [
+     "What is zero when sales abroad equal purchases from abroad?",
+     "Exports take away imports equals what?"
+    ],
+    [
+     "What do we call sales abroad minus purchases from abroad?",
+     "Which number is above zero when foreign sales top foreign purchases?"
+    ],
+    [
+     "Exports beat imports. What is greater than zero?",
+     "Exports of 5 and imports of 5 make what equal zero?"
+    ],
+    [
+     "Which number is zero when trade in and out is the same?",
+     "Which number subtracts imports from exports?"
+    ],
+    [
+     "A country exports 10 and imports 7. What is the 3?",
+     "What is positive for a country that ships out more than it brings in?"
+    ],
+    [
+     "When a nation sells more to other countries than it buys, what is positive?",
+     "When imports match exports exactly, what comes out to zero?"
+    ],
+    [
+     "What measure is zero for a country whose exports equal imports?",
+     "What measure is goods and services sold abroad minus those bought abroad?"
+    ]
+   ]
+  }
+ ]
+}

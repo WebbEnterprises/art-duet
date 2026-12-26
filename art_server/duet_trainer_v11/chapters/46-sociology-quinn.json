@@ -1,0 +1,1622 @@
+{
+ "title": "MMLU 46: Sociology",
+ "level": "second grade",
+ "concepts": [
+  {
+   "id": "culture",
+   "term": "culture",
+   "forms": [
+    "culture",
+    "cultural"
+   ],
+   "rivals": [
+    "social norm",
+    "socialization",
+    "social institution",
+    "symbol"
+   ],
+   "meaning": "What word names a group's shared way of life?",
+   "statements": [
+    "What word names a group's shared way of life?",
+    "Traditions we learn from others are part of our what?",
+    "Food, music and stories can hold meaning for a group. They are part of its what?"
+   ],
+   "teach": [
+    [
+     "What word names a group's shared way of life?",
+     "A group has its own shared way of living. What do we call it?",
+     "Name what includes the way of life a group shares."
+    ],
+    [
+     "Traditions we learn from others are part of our what?",
+     "People pick up traditions from those around them. What are these traditions part of?",
+     "Name what we take in when we learn traditions from other people."
+    ],
+    [
+     "Food, music and stories can hold meaning for a group. They are part of its what?",
+     "Songs and stories that mean something to a group belong to its what?",
+     "Name what shared foods, songs and tales are part of."
+    ]
+   ],
+   "lessons": [
+    [
+     "A town shares the same foods, songs, holidays, and language. What is this whole shared way of life called?",
+     "The foods, songs, holidays, and language a group shares make up its what?",
+     "What is the shared way of life of a group of people called?"
+    ],
+    [
+     "In one country people eat rice with chopsticks, and in another they use a fork. These ways of living are part of a group's what?",
+     "Using chopsticks or a fork, and other shared ways of living, are part of a group's what?",
+     "What do we call the beliefs, customs, and arts a group shares?"
+    ],
+    [
+     "A new kid shows the class the dances, clothes, and stories from her home country. What is she sharing?",
+     "Dances, clothes, and stories passed down in a people are part of their what?",
+     "What is the set of customs and values that people learn from their group?"
+    ],
+    [
+     "A norm is one rule for how to act. The whole way of life of a group is called what?",
+     "A symbol is one sign, like a flag. All the shared ways, foods, and beliefs of a group are called what?",
+     "Not a single rule, but the whole shared way of life, is called what?"
+    ]
+   ],
+   "practice": [
+    "What do we call the way of life that a group shares?",
+    "Learning traditions from others passes on what?"
+   ],
+   "sealed": [
+    [
+     "A group's favorite foods and songs hold shared meaning. They are part of what?",
+     "A whole group lives in a shared way. What is that called?"
+    ],
+    [
+     "Kids learn traditions from older people. What is being handed down?",
+     "Stories a people tell carry meaning for them. What are the stories part of?"
+    ],
+    [
+     "Which word means the shared way of life of a people?",
+     "Holiday traditions you learn from family are part of your what?"
+    ],
+    [
+     "Music with special meaning for a group is part of the group's what?",
+     "The way a group lives together is part of its what?"
+    ],
+    [
+     "What is passed along when people teach traditions to others?",
+     "Special dishes can mean a lot to a group. They show the group's what?"
+    ],
+    [
+     "Name the shared way of living of a group of people.",
+     "You learn a tradition from a neighbor. It belongs to the group's what?"
+    ],
+    [
+     "Tales and tunes shared by a people are part of their what?",
+     "Each group has a way of life it shares. What is that called?"
+    ],
+    [
+     "Traditions taught from person to person make up what?",
+     "Which word covers a group's food, music and stories?"
+    ],
+    [
+     "What is a people's shared way of life called?",
+     "Which word names the traditions a group passes on to new members?"
+    ]
+   ]
+  },
+  {
+   "id": "social_norm",
+   "term": "social norm",
+   "forms": [
+    "social norm",
+    "norm",
+    "social rule"
+   ],
+   "rivals": [
+    "social role",
+    "culture",
+    "stereotype",
+    "social institution"
+   ],
+   "meaning": "What is a shared rule for how to behave called?",
+   "statements": [
+    "What is a shared rule for how to behave called?",
+    "A group follows a rule that no one wrote down. What is it called?",
+    "In different places, people expect different behavior. What is each expected rule called?"
+   ],
+   "teach": [
+    [
+     "What is a shared rule for how to behave called?",
+     "A group shares a rule about how to act. What is that rule called?",
+     "Name the shared rule people follow for behavior."
+    ],
+    [
+     "A group follows a rule that no one wrote down. What is it called?",
+     "Which term names an unwritten rule a group follows?",
+     "Name a rule a group follows even though it is not written."
+    ],
+    [
+     "In different places, people expect different behavior. What is each expected rule called?",
+     "What do we call the expected behavior that changes from place to place?",
+     "Name the rule for behavior that can be different in each place."
+    ]
+   ],
+   "lessons": [
+    [
+     "At a library, everyone talks in a whisper. No sign says so, but people just know. What is this expected way to act called?",
+     "An unwritten expectation everyone follows, like whispering in a library, is called what?",
+     "What is an expected way of acting in a group called in sociology?"
+    ],
+    [
+     "People stand in line at the shop and wait their turn. What is this shared expectation called?",
+     "Waiting your turn in line is an example of a shared expectation called what?",
+     "What do we call the expected behavior that people in a group follow?"
+    ],
+    [
+     "Kids shake hands after a soccer game. It is just what people expect. What is this called?",
+     "Shaking hands after a game because everyone expects it is called what?",
+     "In sociology, what is a standard for how people should act?"
+    ],
+    [
+     "Culture is the whole way of life. One expected way of acting, like saying thank you, is called what?",
+     "A law is written down by the government. An unwritten expectation like holding the door is called what?",
+     "Not the whole culture, but one expected way to behave, is called what?"
+    ]
+   ],
+   "practice": [
+    "Saying please is a shared rule for how to act. What is such a rule called?",
+    "No one wrote it down, but the group follows it. What is it?"
+   ],
+   "sealed": [
+    [
+     "Shouting is fine at a game but not in a library. Different places have different what?",
+     "What do we call a rule that a group shares about behavior?"
+    ],
+    [
+     "Being quiet in a library is an unwritten rule. What is it called?",
+     "Quiet at a funeral, loud at a party. These expected behaviors are called what?"
+    ],
+    [
+     "Which term names a common rule for how people should act?",
+     "What is an unwritten rule that people in a group obey called?"
+    ],
+    [
+     "Each country may have its own expected manners. What are these called?",
+     "Most people wait in line. That shared rule of behavior is called what?"
+    ],
+    [
+     "An unspoken group rule about how to act is called a what?",
+     "How people should act at home may differ from school. What are those expected rules called?"
+    ],
+    [
+     "Name a rule for behavior that most of a group agrees on.",
+     "A rule is never written, yet the class keeps it. What is it?"
+    ],
+    [
+     "Taking off shoes indoors is expected in some homes. What is that expectation called?",
+     "A rule about behavior that everyone shares is called a what?"
+    ],
+    [
+     "What is a group rule kept by habit instead of writing?",
+     "Rules about behavior that differ by place are called what?"
+    ],
+    [
+     "Shaking hands when you meet is an example of what?",
+     "What do we call a rule kept by habit, not by writing?"
+    ]
+   ]
+  },
+  {
+   "id": "symbol",
+   "term": "symbol",
+   "forms": [
+    "symbol",
+    "symbolic"
+   ],
+   "rivals": [
+    "culture",
+    "social norm",
+    "stereotype"
+   ],
+   "meaning": "What do we call something that stands for an idea people know?",
+   "statements": [
+    "What do we call something that stands for an idea people know?",
+    "What is a country's flag, since it stands for that country?",
+    "One sign can mean different things in different places. What is that sign?"
+   ],
+   "teach": [
+    [
+     "What do we call something that stands for an idea people know?",
+     "A picture stands for an idea everyone recognizes. What is it?",
+     "Name a thing that represents an idea people recognize."
+    ],
+    [
+     "What is a country's flag, since it stands for that country?",
+     "A nation's flag represents the nation. What is the flag?",
+     "Name what a flag is when it stands for a whole country."
+    ],
+    [
+     "One sign can mean different things in different places. What is that sign?",
+     "The same mark may mean one thing here and another there. What is it?",
+     "Name the thing whose meaning can change from place to place."
+    ]
+   ],
+   "lessons": [
+    [
+     "A country's flag stands for the whole country. What do we call something that stands for something else?",
+     "A heart drawing stands for love. What is something that stands for an idea called?",
+     "What is an object or sign that stands for something else called?"
+    ],
+    [
+     "A red light means stop. In sociology, what is a sign that has a meaning people agree on?",
+     "A red light standing for stop is an example of what?",
+     "What do we call a sign whose meaning people in a group share?"
+    ],
+    [
+     "A wedding ring stands for being married. What is the ring in this case?",
+     "A ring that stands for marriage is called what?",
+     "In sociology, what is a thing that carries a shared meaning?"
+    ],
+    [
+     "A norm is an expected way of acting. A picture or object that stands for an idea is called what?",
+     "Culture is the whole way of life. A flag that stands for a nation is called what?",
+     "Not a norm, but a sign that stands for something, is called what?"
+    ]
+   ],
+   "practice": [
+    "A heart shape means love. What is the heart shape?",
+    "The stars and stripes stand for the United States. What are they?"
+   ],
+   "sealed": [
+    [
+     "A thumbs-up means good in one land and rude in another. What is it?",
+     "Something that represents an idea we all know is called a what?"
+    ],
+    [
+     "A country picks a flag to stand for it. The flag is a what?",
+     "The meaning of this can change from country to country. What is it?"
+    ],
+    [
+     "A red light means stop. What kind of thing is the red light?",
+     "What is a flag that represents a nation?"
+    ],
+    [
+     "A hand sign means different things in different places. What is the hand sign?",
+     "What is an object or mark that stands for an idea?"
+    ],
+    [
+     "People salute a flag because it stands for their land. What is it?",
+     "What can have one meaning in one place and a different one elsewhere?"
+    ],
+    [
+     "A dove can stand for peace. What do we call the dove here?",
+     "Each country has a flag that represents it. What kind of thing is that flag?"
+    ],
+    [
+     "A color means joy in one land and sadness in another. The color is a what?",
+     "A plus sign stands for adding. What is the plus sign?"
+    ],
+    [
+     "A flag on a pole stands for a nation. Name what the flag is.",
+     "Which thing can mean different ideas in different places?"
+    ],
+    [
+     "Which word names a mark that people read as an idea?",
+     "What do we call a flag when it represents a country?"
+    ]
+   ]
+  },
+  {
+   "id": "socialization",
+   "term": "socialization",
+   "forms": [
+    "socialization",
+    "socialisation",
+    "socializing",
+    "socialized"
+   ],
+   "rivals": [
+    "culture",
+    "peer group",
+    "social mobility",
+    "social role"
+   ],
+   "meaning": "What teaches us how to live with other people?",
+   "statements": [
+    "What teaches us how to live with other people?",
+    "Parents teach children the customs of the family. What process is this?",
+    "People keep learning new group rules all their lives. What is this called?"
+   ],
+   "teach": [
+    [
+     "What teaches us how to live with other people?",
+     "Learning how to get along in a group is called what?",
+     "Name the process that teaches us to live with others."
+    ],
+    [
+     "Parents teach children the customs of the family. What process is this?",
+     "What process happens when families teach kids customs?",
+     "Name the process where a family teaches a child its customs."
+    ],
+    [
+     "People keep learning new group rules all their lives. What is this called?",
+     "Learning new group rules at any age is part of what process?",
+     "Name the process that goes on through all of life as we learn new rules."
+    ]
+   ],
+   "lessons": [
+    [
+     "A baby learns to say please, share toys, and wave hello from family and friends. What is this learning how to live in a group called?",
+     "Learning the ways of your group from family, school, and friends is called what?",
+     "What is the lifelong process of learning how to act in society called?"
+    ],
+    [
+     "At school, kids learn to raise hands and line up. What process are they going through?",
+     "Kids learning to raise hands and line up at school is part of what process?",
+     "What do we call the way people learn the norms and values of their group?"
+    ],
+    [
+     "A new kid from another town slowly learns how things are done at her new school. What is happening?",
+     "Slowly learning how things are done in a new group is called what?",
+     "In sociology, what is learning to fit into a group called?"
+    ],
+    [
+     "A peer group is a group of friends your age. The process of learning how to act in society is called what?",
+     "Culture is the way of life. Learning that way of life as you grow up is called what?",
+     "Not the group itself, but the learning of a group's ways, is called what?"
+    ]
+   ],
+   "practice": [
+    "How do we learn to live alongside other people? Name the process.",
+    "A parent shows a child how to greet guests. What process is this?"
+   ],
+   "sealed": [
+    [
+     "A new worker learns the rules of the office. What process is this?",
+     "What is the process of learning to fit in with others called?"
+    ],
+    [
+     "Kids learn customs from their families. What is this learning called?",
+     "Adults learn the rules of new groups too. What is this called?"
+    ],
+    [
+     "Which process shows a child how to live in a group?",
+     "Learning customs at home from parents is part of what?"
+    ],
+    [
+     "Which process keeps going from childhood to old age?",
+     "Learning to get along in society is called what?"
+    ],
+    [
+     "What process begins when a family teaches a baby its customs?",
+     "Joining a team and learning its rules is part of what?"
+    ],
+    [
+     "Name the learning that helps people live together.",
+     "Grandparents teach a child family customs. What process is happening?"
+    ],
+    [
+     "What lifelong process teaches us the rules of new groups?",
+     "What do we call learning the ways of living with others?"
+    ],
+    [
+     "Home is where children first learn customs. What is this learning?",
+     "Moving to a new town means learning new rules. What process is that?"
+    ],
+    [
+     "Through what process do we learn to share life with others?",
+     "Which process includes children learning customs from family?"
+    ]
+   ]
+  },
+  {
+   "id": "peer_group",
+   "term": "peer group",
+   "forms": [
+    "peer group",
+    "peers",
+    "peer"
+   ],
+   "rivals": [
+    "family",
+    "social institution",
+    "social status",
+    "culture"
+   ],
+   "meaning": "What group is made of people of about the same age?",
+   "statements": [
+    "What group is made of people of about the same age?",
+    "The kids in your class can make up what kind of group?",
+    "Friends your age can change what you choose. What group are they?"
+   ],
+   "teach": [
+    [
+     "What group is made of people of about the same age?",
+     "People of similar age or standing form what kind of group?",
+     "Name a group of people who are alike in age or standing."
+    ],
+    [
+     "The kids in your class can make up what kind of group?",
+     "Students in the same grade form what group?",
+     "Name the group your classmates can form."
+    ],
+    [
+     "Friends your age can change what you choose. What group are they?",
+     "Same-age friends shape each other's choices. What group is this?",
+     "Name the group of same-age friends who influence choices."
+    ]
+   ],
+   "lessons": [
+    [
+     "A group of kids the same age plays tag at recess every day. What is a group of friends of about the same age called?",
+     "Kids of the same age who hang out together form what kind of group?",
+     "What is a group of people of about the same age and status called?"
+    ],
+    [
+     "Teens in the same grade start wearing the same style of shoes because their friends do. Which group is shaping them?",
+     "Friends of the same age who shape what a teen likes are called what?",
+     "In sociology, what group of equals often influences young people?"
+    ],
+    [
+     "A girl joins a chess club with other kids her age. What kind of group is this?",
+     "A club of kids the same age is what kind of group?",
+     "What do we call a social group of equals, like classmates?"
+    ],
+    [
+     "Family is the people you live with and are related to. Friends your own age are called what?",
+     "Parents teach you at home. The kids your age who also shape you are called what?",
+     "Not the family, but the group of friends your age, is called what?"
+    ]
+   ],
+   "practice": [
+    "A group of kids all about ten years old is called a what?",
+    "What group do the children in one class form?"
+   ],
+   "sealed": [
+    [
+     "Your friends of the same age push you to try a game. What group pushed you?",
+     "What kind of group has members of similar age?"
+    ],
+    [
+     "A room of third graders makes what kind of group?",
+     "Which group of same-age friends can sway what you do?"
+    ],
+    [
+     "Which group is made of people with similar standing?",
+     "Students who share a classroom are part of your what?"
+    ],
+    [
+     "Friends your age affect your choices. They are your what?",
+     "Teens of about the same age form what kind of group?"
+    ],
+    [
+     "Kids sitting in the same class together form a what?",
+     "Pressure from same-age friends comes from your what?"
+    ],
+    [
+     "Name the group of people who share an age level.",
+     "Which group can be made of your schoolmates in one grade?"
+    ],
+    [
+     "Kids your age who shape your choices form what group?",
+     "Equals in age or rank make up what kind of group?"
+    ],
+    [
+     "Classmates together make up what kind of group?",
+     "What group of friends your own age can guide your decisions?"
+    ],
+    [
+     "What group do people close to your own age form?",
+     "Name the group made by kids who learn in the same room."
+    ]
+   ]
+  },
+  {
+   "id": "family",
+   "term": "family",
+   "forms": [
+    "family",
+    "families"
+   ],
+   "rivals": [
+    "peer group",
+    "social institution",
+    "culture"
+   ],
+   "meaning": "People linked by birth, adoption or marriage form what group?",
+   "statements": [
+    "People linked by birth, adoption or marriage form what group?",
+    "Grandma lives in another town but is still in your what?",
+    "Relatives often take care of each other. What group are they?"
+   ],
+   "teach": [
+    [
+     "People linked by birth, adoption or marriage form what group?",
+     "What group can be joined through marriage or adoption?",
+     "Name the group tied together by birth, adoption or marriage."
+    ],
+    [
+     "Grandma lives in another town but is still in your what?",
+     "What group can have its members living in separate homes?",
+     "Name the group whose members may live apart in different houses."
+    ],
+    [
+     "Relatives often take care of each other. What group are they?",
+     "What group has members who often look after one another?",
+     "Name the group where relatives look after each other."
+    ]
+   ],
+   "lessons": [
+    [
+     "A mom, a dad, and two kids live in one home and care for each other. What is this group called?",
+     "A group of parents, children, and relatives who care for each other is called what?",
+     "What is the group of people related by birth, marriage, or adoption called?"
+    ],
+    [
+     "Grandma, Grandpa, an aunt, and cousins all come over for a holiday dinner. What group are they?",
+     "Grandparents, aunts, and cousins together make up what group?",
+     "In sociology, what is the first group most children belong to?"
+    ],
+    [
+     "A child is adopted by two parents who love and raise him. What group is he now part of?",
+     "Two parents and an adopted child who live together form what group?",
+     "What social institution raises children and gives them their first lessons?"
+    ],
+    [
+     "A peer group is friends your age. The group of parents and relatives who raise you is called what?",
+     "A school teaches many kids. The small group at home that raises a child is called what?",
+     "Not friends at school, but relatives who live and care together, is called what?"
+    ]
+   ],
+   "practice": [
+    "A child adopted by parents joins their what?",
+    "Your aunt lives far away but is still part of your what?"
+   ],
+   "sealed": [
+    [
+     "An uncle helps care for his sick sister. What group are they part of?",
+     "Marriage can join two people into one what?"
+    ],
+    [
+     "Some members live in other houses. They are still your what?",
+     "Relatives who help each other belong to the same what?"
+    ],
+    [
+     "Being born to parents makes you part of their what?",
+     "A dad who lives in another home is still part of the child's what?"
+    ],
+    [
+     "Who often cares for a grandparent? Name the group.",
+     "What group is linked by marriage, birth or adoption?"
+    ],
+    [
+     "Which group stays together even when its members live apart?",
+     "Which group's members often look out for each other?"
+    ],
+    [
+     "Which group can grow when a baby is adopted?",
+     "Cousins in another city are part of your what?"
+    ],
+    [
+     "Brothers and sisters caring for one another show the love of a what?",
+     "A wedding joins two people into a new what?"
+    ],
+    [
+     "Living in different homes does not end membership in which group?",
+     "People related to you who care for you make up your what?"
+    ],
+    [
+     "Ties of birth link people into which group?",
+     "What group can be spread across many homes?"
+    ]
+   ]
+  },
+  {
+   "id": "social_role",
+   "term": "social role",
+   "forms": [
+    "social role",
+    "role"
+   ],
+   "rivals": [
+    "social status",
+    "social norm",
+    "social institution"
+   ],
+   "meaning": "What is the behavior expected of someone in a position called?",
+   "statements": [
+    "What is the behavior expected of someone in a position called?",
+    "Helping students learn is expected of a teacher. What is that called?",
+    "One person has duties at home and different duties at work. Each set of duties goes with a what?"
+   ],
+   "teach": [
+    [
+     "What is the behavior expected of someone in a position called?",
+     "A position comes with expected behavior. What is that behavior called?",
+     "Name the expected behavior that goes with a position."
+    ],
+    [
+     "Helping students learn is expected of a teacher. What is that called?",
+     "What is a teacher's expected job of helping kids learn called?",
+     "Name what we call a teacher's expected duty to help students learn."
+    ],
+    [
+     "One person has duties at home and different duties at work. Each set of duties goes with a what?",
+     "What can change for a person between home and work?",
+     "Name what one person may have many of, at home and at work."
+    ]
+   ],
+   "lessons": [
+    [
+     "At school, a woman acts as a teacher. At home she acts as a mom. Each set of expected actions is called what?",
+     "The set of actions people expect from a teacher, a mom, or a coach is called what?",
+     "What is the expected behavior that goes with a position in society?"
+    ],
+    [
+     "A boy is a student at school and a big brother at home. Each part he plays is called his what?",
+     "Being a student and being a big brother are two parts a person plays. What are they called?",
+     "In sociology, what is the part a person plays in a group?"
+    ],
+    [
+     "People expect a doctor to help sick people and a cashier to ring up items. What are these expected jobs in society called?",
+     "A doctor is expected to help the sick. What is that expected behavior called?",
+     "What do we call the duties and behaviors expected of a person in a position?"
+    ],
+    [
+     "Status is a position, like being a doctor. The actions people expect from that position are called what?",
+     "A norm is a rule for everyone. Actions expected from one position, like a coach, are called what?",
+     "Not the position itself, but what people expect you to do in it, is called what?"
+    ]
+   ],
+   "practice": [
+    "What do we call the way a person in a position is expected to act?",
+    "A teacher should help children learn. That expected behavior is a what?"
+   ],
+   "sealed": [
+    [
+     "At home a person is a parent, at work a nurse. Each is a what?",
+     "A coach is expected to act a certain way. That expected behavior is the coach's what?"
+    ],
+    [
+     "Helping a class learn is part of a teacher's what?",
+     "A person has one set of duties at home and another at work. Each set is a what?"
+    ],
+    [
+     "Which term names the actions expected from someone in a certain spot?",
+     "What do we call the expected duty of a teacher in class?"
+    ],
+    [
+     "Father at home and pilot at work are two of a person's what?",
+     "Expected behavior tied to a position is called a what?"
+    ],
+    [
+     "People expect a teacher to help kids learn. That is the teacher's what?",
+     "Which can differ for one person at home and on the job?"
+    ],
+    [
+     "A doctor is expected to care for patients. That is the doctor's what?",
+     "Which term fits what a teacher is expected to do for students?"
+    ],
+    [
+     "Being a brother and being a cook are two of one person's what?",
+     "The part a person is expected to play in a group is called what?"
+    ],
+    [
+     "A teacher's expected part in school is called a what?",
+     "What may a person switch between when going from home to work?"
+    ],
+    [
+     "Name what tells how someone in a position should behave.",
+     "Name the expected behavior of a teacher toward learners."
+    ]
+   ]
+  },
+  {
+   "id": "social_status",
+   "term": "social status",
+   "forms": [
+    "social status",
+    "status"
+   ],
+   "rivals": [
+    "social role",
+    "social mobility",
+    "social institution"
+   ],
+   "meaning": "What is the position a person holds in a group called?",
+   "statements": [
+    "What is the position a person holds in a group called?",
+    "Being a student is your place at school. What is that place called?",
+    "One person can be a daughter, student and swimmer at once. What does the person hold many of?"
+   ],
+   "teach": [
+    [
+     "What is the position a person holds in a group called?",
+     "Which term means the place a person has in a group?",
+     "Name the position someone holds within a group."
+    ],
+    [
+     "Being a student is your place at school. What is that place called?",
+     "At school, student is one position. What term names it?",
+     "Name what being a student is at a school."
+    ],
+    [
+     "One person can be a daughter, student and swimmer at once. What does the person hold many of?",
+     "Which term names the many positions a person holds at the same time?",
+     "Name what a person can hold many of all at once."
+    ]
+   ],
+   "lessons": [
+    [
+     "In a class, one person is the teacher and others are students. Each position in the group is called what?",
+     "Being a student, a parent, or a doctor is a position in society. What is it called?",
+     "What is a person's position or rank in a group called?"
+    ],
+    [
+     "People often look up to a doctor and give her honor. What is her position in society called?",
+     "The rank or position a doctor holds in society is called what?",
+     "In sociology, what is the place a person holds in a social group?"
+    ],
+    [
+     "A boy becomes team captain and now has a higher position on the team. What changed?",
+     "The boy's higher position on the team is called his what?",
+     "What do we call the standing a person has in society?"
+    ],
+    [
+     "A role is what you are expected to do. The position itself, like being a coach, is called what?",
+     "Social mobility is moving up or down. The place you hold right now is called what?",
+     "Not the expected actions, but the position or rank, is called what?"
+    ]
+   ],
+   "practice": [
+    "Your place in a group is called your what?",
+    "At school you hold the position of student. What term names it?"
+   ],
+   "sealed": [
+    [
+     "A person is a sister, a student and a scout at the same time. These are the person's what?",
+     "What do we call a person's standing in a group?"
+    ],
+    [
+     "Principal, teacher and student are all what at a school?",
+     "Someone is a dad and a doctor at once. Each is a what?"
+    ],
+    [
+     "Being the leader is a place in a group. What term names such a place?",
+     "Which term fits being a pupil at school?"
+    ],
+    [
+     "Being a son, a player and a pupil at once gives a person many what?",
+     "Which word means a person's spot or rank in a group?"
+    ],
+    [
+     "A kid's place at school as a student is called what?",
+     "Which can a person have more than one of at a time?"
+    ],
+    [
+     "The position you have in your club is your what?",
+     "What is being a student an example of?"
+    ],
+    [
+     "Mom, boss and neighbor can all be one person's what?",
+     "Name a person's position among the members of a group."
+    ],
+    [
+     "Name what the position of student at school is.",
+     "A person holds several places in groups at once. What term names each place?"
+    ],
+    [
+     "What term names where someone stands in a group?",
+     "In school, you are a student. That is your what?"
+    ]
+   ]
+  },
+  {
+   "id": "cooperation",
+   "term": "cooperation",
+   "forms": [
+    "cooperation",
+    "cooperate",
+    "cooperating",
+    "teamwork",
+    "collaboration"
+   ],
+   "rivals": [
+    "conflict",
+    "socialization",
+    "social institution"
+   ],
+   "meaning": "What is working together toward a shared goal called?",
+   "statements": [
+    "What is working together toward a shared goal called?",
+    "A group splits a job into parts so each does one. What is this?",
+    "Helpers with different skills join together to finish a task. What is it?"
+   ],
+   "teach": [
+    [
+     "What is working together toward a shared goal called?",
+     "People work as one toward a common goal. What is this?",
+     "Name the act of working together for a shared goal."
+    ],
+    [
+     "A group splits a job into parts so each does one. What is this?",
+     "People share a big job by dividing it into parts. What is it called?",
+     "Name what people do when they divide a job into pieces."
+    ],
+    [
+     "Helpers with different skills join together to finish a task. What is it?",
+     "What is it when people combine their skills to get a job done?",
+     "Name what helpers show when they mix their skills to finish work."
+    ]
+   ],
+   "lessons": [
+    [
+     "Kids at recess work together to build a big sand castle. What is working together toward a shared goal called?",
+     "People working together to reach the same goal is called what?",
+     "What is it called when people work together for a common goal?"
+    ],
+    [
+     "Neighbors all help clean the park on Saturday. What are they showing?",
+     "Neighbors joining up to clean the park are showing what?",
+     "In sociology, what is joint effort toward a shared aim called?"
+    ],
+    [
+     "A class splits jobs so one kid paints, one cuts, and one glues to make a poster. What are they using?",
+     "Splitting jobs to make one poster together is an example of what?",
+     "What do we call people helping each other to get a job done?"
+    ],
+    [
+     "Conflict is when people fight over something. When they work together instead, it is called what?",
+     "Competition is trying to win against others. Working with others toward one goal is called what?",
+     "Not conflict, but working together, is called what?"
+    ]
+   ],
+   "practice": [
+    "Two kids build a fort together. What are they showing?",
+    "One kid sweeps and one kid dusts to clean the room. What is this?"
+   ],
+   "sealed": [
+    [
+     "One friend draws and one writes to finish a book. What is this?",
+     "What word means people working together for a goal they share?"
+    ],
+    [
+     "Splitting a chore into parts for each person shows what?",
+     "Mixing different skills to complete a task is called what?"
+    ],
+    [
+     "A team pulls a rope as one to win. What is this?",
+     "Each worker does one part of the job. What is this called?"
+    ],
+    [
+     "A cook and a server work together to serve dinner. What is it?",
+     "Working side by side for the same goal is called what?"
+    ],
+    [
+     "A family divides up the dishes. What are they practicing?",
+     "Helpers put their talents together to finish. What does that show?"
+    ],
+    [
+     "Which term names joining together to reach a common aim?",
+     "Which term fits sharing out parts of a task among people?"
+    ],
+    [
+     "Which term names people using different skills to finish one job?",
+     "A class works together to plant a garden. What is it showing?"
+    ],
+    [
+     "Dividing a big project among friends is an example of what?",
+     "Builders and painters join skills to finish a house. What is this?"
+    ],
+    [
+     "Name the act of people joining efforts for one goal.",
+     "Name what happens when a job is split among several people."
+    ]
+   ]
+  },
+  {
+   "id": "conflict",
+   "term": "conflict",
+   "forms": [
+    "conflict"
+   ],
+   "rivals": [
+    "cooperation",
+    "discrimination",
+    "prejudice"
+   ],
+   "meaning": "What happens when people's goals clash?",
+   "statements": [
+    "What happens when people's goals clash?",
+    "Two groups want to use the same park in different ways. What is this?",
+    "Talking it out can settle what?"
+   ],
+   "teach": [
+    [
+     "What happens when people's goals clash?",
+     "People want things that clash. What is that called?",
+     "Name what occurs when goals of people clash."
+    ],
+    [
+     "Two groups want to use the same park in different ways. What is this?",
+     "One space, but groups want different uses for it. What results?",
+     "Name what happens when groups want one space for different things."
+    ],
+    [
+     "Talking it out can settle what?",
+     "What kind of clash can people end by talking?",
+     "Name the clash that two friends can solve by talking."
+    ]
+   ],
+   "lessons": [
+    [
+     "Two kids both want the same swing and start to argue. What is this clash called?",
+     "When people or groups clash over something they both want, it is called what?",
+     "What is a struggle or disagreement between people or groups called?"
+    ],
+    [
+     "Two teams argue about whose turn it is to use the field. What is happening?",
+     "Teams arguing over who gets the field is called what?",
+     "In sociology, what is the clash between groups with different goals called?"
+    ],
+    [
+     "Two neighbors argue for weeks about a tall tree that blocks the sun. What is this called?",
+     "A long argument between neighbors about a tree is called what?",
+     "What do we call a serious disagreement or fight?"
+    ],
+    [
+     "Cooperation is working together. When people clash and argue, it is called what?",
+     "Teamwork means helping each other. Fighting over the same thing is called what?",
+     "Not cooperation, but a clash between people, is called what?"
+    ]
+   ],
+   "practice": [
+    "Two kids want the same swing at once. What is this?",
+    "Soccer players and picnic families both want the field. What is this?"
+   ],
+   "sealed": [
+    [
+     "Two kids talk calmly and solve their fight. What did they settle?",
+     "What do we call a clash between people's goals?"
+    ],
+    [
+     "A town argues over a park or a parking lot. What is this?",
+     "What can be fixed when people sit down and talk?"
+    ],
+    [
+     "Goals that go against each other lead to what?",
+     "Two clubs want the same room for different uses. What is it?"
+    ],
+    [
+     "A mediator helps people talk to end what?",
+     "Which term names a struggle when people want opposite things?"
+    ],
+    [
+     "Neighbors disagree about how to use one empty lot. What is this?",
+     "Talking things over is one way to end a what?"
+    ],
+    [
+     "Two teams both want to win the same prize. This clash is called what?",
+     "Different plans for one space can cause what?"
+    ],
+    [
+     "Which clash can end when both sides discuss it?",
+     "When wants collide between people, what happens?"
+    ],
+    [
+     "Skaters and walkers both want the same path. What do they have?",
+     "Friends settled an argument by talking. What did they end?"
+    ],
+    [
+     "Name the clash that comes from goals that do not match.",
+     "Name what arises when groups fight over the use of a space."
+    ]
+   ]
+  },
+  {
+   "id": "stereotype",
+   "term": "stereotype",
+   "forms": [
+    "stereotype",
+    "stereotypes",
+    "stereotyping"
+   ],
+   "rivals": [
+    "prejudice",
+    "discrimination",
+    "social norm"
+   ],
+   "meaning": "What is a fixed idea about a whole group called?",
+   "statements": [
+    "What is a fixed idea about a whole group called?",
+    "Which idea overlooks the differences among group members?",
+    "Even a nice-sounding claim about a group can ignore differences. What is it?"
+   ],
+   "teach": [
+    [
+     "What is a fixed idea about a whole group called?",
+     "Someone holds one set idea about every person in a group. What is it?",
+     "Name a fixed belief about an entire group."
+    ],
+    [
+     "Which idea overlooks the differences among group members?",
+     "What ignores how members of a group differ?",
+     "Name the fixed idea that misses differences between members."
+    ],
+    [
+     "Even a nice-sounding claim about a group can ignore differences. What is it?",
+     "Saying all of a group are smart still ignores differences. What is that?",
+     "Name the flattering idea that still ignores individual differences."
+    ]
+   ],
+   "lessons": [
+    [
+     "A boy thinks, \"All tall people are good at basketball.\" What is this fixed idea about a whole group called?",
+     "A simple, fixed idea that everyone in a group is the same is called what?",
+     "What is an oversimplified belief about all members of a group?"
+    ],
+    [
+     "Someone says, \"All grandmas love to knit.\" This is a fixed idea about a whole group. What is it called?",
+     "\"All grandmas love to knit\" is an example of what?",
+     "In sociology, what is a broad, simple belief about a group of people?"
+    ],
+    [
+     "A kid thinks all people who wear glasses are smart. What is this kind of idea called?",
+     "Thinking all people with glasses are smart is an example of what?",
+     "What do we call a fixed picture in the mind about a whole group?"
+    ],
+    [
+     "Prejudice is a feeling against a group. The fixed idea that everyone in a group is the same is called what?",
+     "Discrimination is an unfair action. A simple, fixed belief about a group is called what?",
+     "Not the feeling or the action, but the fixed idea about a group, is called what?"
+    ]
+   ],
+   "practice": [
+    "Thinking all old people are slow is an example of what?",
+    "It acts as if everyone in a group is the same. What is it?"
+   ],
+   "sealed": [
+    [
+     "All tall kids are good at sports, someone says. It sounds nice, but what is it?",
+     "What do we call a set idea about everyone in a group?"
+    ],
+    [
+     "What forgets that people in a group are all different?",
+     "A kind claim about a whole group can still be a what?"
+    ],
+    [
+     "Which term names one fixed picture of a whole group?",
+     "Which idea skips over how each member is unique?"
+    ],
+    [
+     "Which flattering idea still treats everyone in a group the same?",
+     "Believing all kids from one town act alike is what?"
+    ],
+    [
+     "Treating group members as all alike comes from what?",
+     "Praise for a whole group that ignores each person is called what?"
+    ],
+    [
+     "A rigid idea that covers a whole group is called what?",
+     "Members of a group differ, but this idea ignores that. What is it?"
+    ],
+    [
+     "Saying everyone in a group is good at math is what?",
+     "Name the fixed idea some people hold about all members of a group."
+    ],
+    [
+     "A fixed idea that hides differences among people is a what?",
+     "Even a compliment about a group can be what fixed idea?"
+    ],
+    [
+     "An unchanging idea about a whole group of people is a what?",
+     "What overlooks how one group member can differ from another?"
+    ]
+   ]
+  },
+  {
+   "id": "prejudice",
+   "term": "prejudice",
+   "forms": [
+    "prejudice",
+    "prejudiced",
+    "bias"
+   ],
+   "rivals": [
+    "discrimination",
+    "stereotype",
+    "conflict"
+   ],
+   "meaning": "What is judging people unfairly before you know them?",
+   "statements": [
+    "What is judging people unfairly before you know them?",
+    "Disliking people because of their group is called what?",
+    "An unfair attitude held before anyone does anything is what?"
+   ],
+   "teach": [
+    [
+     "What is judging people unfairly before you know them?",
+     "Someone judges a new kid unfairly without knowing them. What is this?",
+     "Name the unfair judging of people before getting to know them."
+    ],
+    [
+     "Disliking people because of their group is called what?",
+     "What can involve dislike based on someone's group?",
+     "Name the dislike of people just for the group they belong to."
+    ],
+    [
+     "An unfair attitude held before anyone does anything is what?",
+     "What unfair feeling can be there before any action?",
+     "Name the unfair attitude that comes before any act."
+    ]
+   ],
+   "lessons": [
+    [
+     "A girl decides she does not like the new kid before even meeting him, just because of where he is from. What is this unfair feeling called?",
+     "Disliking someone before you know them, just because of their group, is called what?",
+     "What is an unfair negative feeling about people because of their group?"
+    ],
+    [
+     "A man thinks badly of a whole town's people without ever meeting them. What is this called?",
+     "Judging a whole town's people badly without knowing them is called what?",
+     "In sociology, what is a prejudgment or unfair attitude toward a group?"
+    ],
+    [
+     "A kid says, \"I won't like her, she's from the other school,\" before saying hello. What is the kid showing?",
+     "Deciding not to like someone from another school before meeting them shows what?",
+     "What do we call an opinion formed without facts, often unfair, about a group?"
+    ],
+    [
+     "A boy believes all kids from one street are rude. When he also feels dislike for them, what is that dislike called?",
+     "Discrimination is treating people unfairly. The unfair feeling inside a person is called what?",
+     "Which word means a bad feeling held inside, before knowing a person, because of their group?"
+    ]
+   ],
+   "practice": [
+    "Deciding you do not like someone before meeting them is what?",
+    "Someone dislikes a person only for being in a certain group. What is this?"
+   ],
+   "sealed": [
+    [
+     "It is an unfair attitude, not an action yet. What is it?",
+     "What do we call an unfair judgment made before knowing a person?"
+    ],
+    [
+     "Not liking people because of their group is an example of what?",
+     "What lives in someone's mind as an unfair attitude before they act?"
+    ],
+    [
+     "Which term means judging people too soon and unfairly?",
+     "What unfair feeling is based on group membership?"
+    ],
+    [
+     "Which unfair attitude may exist even if nobody acts on it?",
+     "Thinking badly of a stranger without a reason shows what?"
+    ],
+    [
+     "Which term names a bad feeling toward people of a group?",
+     "An unfair way of thinking that has not turned into action is what?"
+    ],
+    [
+     "Unfair opinions formed before knowing someone are called what?",
+     "Disliking a team's fans just for being fans can be what?"
+    ],
+    [
+     "Before any unfair act, there may already be what attitude?",
+     "Name the unfair judgment made ahead of time."
+    ],
+    [
+     "An unfair dislike tied to someone's group is called what?",
+     "Name the unfair attitude that can be present before actions."
+    ],
+    [
+     "Judging before you know a person is called what?",
+     "Name the feeling of dislike for a group's members."
+    ]
+   ]
+  },
+  {
+   "id": "discrimination",
+   "term": "discrimination",
+   "forms": [
+    "discrimination",
+    "discriminate",
+    "discriminating",
+    "discriminated"
+   ],
+   "rivals": [
+    "prejudice",
+    "stereotype",
+    "conflict"
+   ],
+   "meaning": "What is treating people unfairly because of their group called?",
+   "statements": [
+    "What is treating people unfairly because of their group called?",
+    "A boss will not hire someone because of their group. What is this?",
+    "Leaving someone out turns an unfair belief into action. What is that action?"
+   ],
+   "teach": [
+    [
+     "What is treating people unfairly because of their group called?",
+     "Someone is treated unfairly for belonging to a group. What is that?",
+     "Name the unfair treatment of people because of their group."
+    ],
+    [
+     "A boss will not hire someone because of their group. What is this?",
+     "An unfair choice about who gets hired can be an example of what?",
+     "Name what an unfair hiring choice can show."
+    ],
+    [
+     "Leaving someone out turns an unfair belief into action. What is that action?",
+     "What is it when an unfair belief becomes the act of excluding someone?",
+     "Name the action of excluding someone because of an unfair belief."
+    ]
+   ],
+   "lessons": [
+    [
+     "A shop will not let some kids in just because of their skin color. What is this unfair treatment called?",
+     "Treating people unfairly because of their group is called what?",
+     "What is unfair treatment of people because of who they are?"
+    ],
+    [
+     "A team refuses to let a girl play just because she is a girl. What is this unfair action called?",
+     "Not letting a girl play only because she is a girl is called what?",
+     "In sociology, what is acting unfairly toward someone because of their group?"
+    ],
+    [
+     "A boss will not hire a man only because of his religion. What is this called?",
+     "Refusing to hire a man only because of his religion is called what?",
+     "What do we call actions that treat a group of people worse than others?"
+    ],
+    [
+     "Prejudice is an unfair feeling. Actually treating people unfairly because of their group is called what?",
+     "A stereotype is a fixed idea. Unfair actions against a group are called what?",
+     "Not the feeling, but the unfair action against a group, is called what?"
+    ]
+   ],
+   "practice": [
+    "A store will not serve people from one group. What is this?",
+    "Turning down a job seeker because of their group is what?"
+   ],
+   "sealed": [
+    [
+     "Kids keep a child out of a game because of an unfair belief. What is this?",
+     "What do we call unfair treatment based on someone's group?"
+    ],
+    [
+     "What unfair act can happen when hiring workers?",
+     "When an unfair belief becomes an action, what is it called?"
+    ],
+    [
+     "Which term names treating group members worse than others?",
+     "A company hires only one group of people. What is this?"
+    ],
+    [
+     "Shutting someone out because of their group is what?",
+     "Treating a person badly for their group is called what?"
+    ],
+    [
+     "Unfair choices about jobs can be a form of what?",
+     "Which term names unfair ideas put into action by excluding people?"
+    ],
+    [
+     "Name the act of treating people unfairly for their group.",
+     "Which term fits refusing a job for an unfair group reason?"
+    ],
+    [
+     "Keeping a group out of a club is an example of what?",
+     "Unfair actions against people of one group are called what?"
+    ],
+    [
+     "An unfair decision about who gets a job is an example of what?",
+     "Acting on an unfair belief by leaving people out is called what?"
+    ],
+    [
+     "What is it when people get worse treatment just for their group?",
+     "Name the unfair act seen in a biased hiring choice."
+    ]
+   ]
+  },
+  {
+   "id": "social_mobility",
+   "term": "social mobility",
+   "forms": [
+    "social mobility",
+    "mobility",
+    "class mobility"
+   ],
+   "rivals": [
+    "social status",
+    "socialization",
+    "social role"
+   ],
+   "meaning": "What is a change in a person's social standing called?",
+   "statements": [
+    "What is a change in a person's social standing called?",
+    "Moving up or down in social class is called what?",
+    "Children end up in a different class than their parents. What is this?"
+   ],
+   "teach": [
+    [
+     "What is a change in a person's social standing called?",
+     "A person's place in society changes. What is this change?",
+     "Name the change in someone's standing in society."
+    ],
+    [
+     "Moving up or down in social class is called what?",
+     "Someone goes from working class to middle class. What is this?",
+     "Name the movement up or down between social classes."
+    ],
+    [
+     "Children end up in a different class than their parents. What is this?",
+     "A child grows up to reach a different class from the parents. What does this show?",
+     "Name the change when kids land in another class than their parents."
+    ]
+   ],
+   "lessons": [
+    [
+     "A girl grows up in a poor family, goes to college, and becomes a doctor with a good income. What is this movement called?",
+     "Moving from a lower position in society to a higher one is called what?",
+     "What is the movement of people up or down the social ladder called?"
+    ],
+    [
+     "A family's grandpa worked on a farm, and the grandkid owns a big company. What is this change across generations called?",
+     "Going from farm worker to company owner across generations is called what?",
+     "In sociology, what is a change in a person's social or economic position?"
+    ],
+    [
+     "A man loses his job and moves to a lower income level. What kind of change is this?",
+     "Moving down to a lower income level is an example of what?",
+     "What do we call people moving between social classes?"
+    ],
+    [
+     "Social status is your position. Moving to a higher or lower position is called what?",
+     "A role is the part you play. Moving up or down the social ladder is called what?",
+     "Not the position itself, but moving between positions, is called what?"
+    ]
+   ],
+   "practice": [
+    "What do we call moving to a new place in society's ranks?",
+    "A family moves from a low class to a higher one. What is this?"
+   ],
+   "sealed": [
+    [
+     "A farmer's child becomes a doctor in a higher class. What is this?",
+     "Which term names changes in a person's social standing?"
+    ],
+    [
+     "What term names going down to a lower social class?",
+     "Kids reaching a different class than their parents shows what?"
+    ],
+    [
+     "A poor worker becomes rich. What has happened?",
+     "Climbing to a higher class shows what?"
+    ],
+    [
+     "What term names a class change from one generation to the next?",
+     "Name the shift in a person's position in society."
+    ],
+    [
+     "Which term covers moves between social classes?",
+     "Parents were poor, but their grown child is rich. What happened?"
+    ],
+    [
+     "Changing your social standing over time is called what?",
+     "Rising or falling in class is an example of what?"
+    ],
+    [
+     "Which term fits children ending up in a new class?",
+     "What is it when someone's rank in society goes up or down?"
+    ],
+    [
+     "Someone drops to a lower class after losing a job. What is this?",
+     "A child lands in a lower class than the parents. What is this?"
+    ],
+    [
+     "A person rises in society. What term names that change?",
+     "Name the movement of people between classes."
+    ]
+   ]
+  },
+  {
+   "id": "census",
+   "term": "census",
+   "forms": [
+    "census",
+    "population count",
+    "head count"
+   ],
+   "rivals": [
+    "survey",
+    "social institution",
+    "social mobility"
+   ],
+   "meaning": "What tries to count every member of a population?",
+   "statements": [
+    "What tries to count every member of a population?",
+    "What count asks questions about every household?",
+    "Towns use the totals from this count to plan schools. What count is it?"
+   ],
+   "teach": [
+    [
+     "What tries to count every member of a population?",
+     "A country counts all its people. What is this count called?",
+     "Name the count that aims to include every person."
+    ],
+    [
+     "What count asks questions about every household?",
+     "Every home answers questions for a national count. What is the count?",
+     "Name the country-wide count that asks about each household."
+    ],
+    [
+     "Towns use the totals from this count to plan schools. What count is it?",
+     "What count gives totals that help a town plan schools?",
+     "Name the count whose numbers help towns plan schools."
+    ]
+   ],
+   "lessons": [
+    [
+     "Every ten years, the government counts every person living in the country. What is this count called?",
+     "An official count of all the people in a country is called what?",
+     "What is the official count of a country's people called?"
+    ],
+    [
+     "A worker comes to the door and asks how many people live in the house, for the national count. What is this called?",
+     "The national count where workers ask how many people live in each house is called what?",
+     "In sociology, what is the survey of everyone living in a country?"
+    ],
+    [
+     "A family fills in an online form for the government that lists everyone living at home. What is this form part of?",
+     "Listing everyone at home for the government's count is part of what?",
+     "What do we call a full count of a population, done by the government?"
+    ],
+    [
+     "A questionnaire can go to a few people. The official count of every person in a country is called what?",
+     "Social mobility is moving between classes. Counting all the people in the country is called what?",
+     "Not a small survey, but the count of everyone in the nation, is called what?"
+    ]
+   ],
+   "practice": [
+    "What official count tries to include everyone living in a country?",
+    "A form comes to each home asking who lives there. What count is this?"
+   ],
+   "sealed": [
+    [
+     "A town plans new schools using numbers from what count?",
+     "Counting every person in a nation is called what?"
+    ],
+    [
+     "What national count asks about every home?",
+     "Which count helps leaders know how many schools to build?"
+    ],
+    [
+     "Which count aims to miss no one in a population?",
+     "Which count gathers facts on each household in a country?"
+    ],
+    [
+     "Its totals help towns plan for schools. What is it?",
+     "The government counts all its people. What is this?"
+    ],
+    [
+     "Each family fills out a form for a national count. What is it?",
+     "City planners use totals from what to decide on schools?"
+    ],
+    [
+     "Name the full count of a population.",
+     "A count asks how many people live in each home. What is it?"
+    ],
+    [
+     "Knowing how many kids live in a town comes from what count?",
+     "What do we call a count of all the people in a place?"
+    ],
+    [
+     "Name the count that collects details from every household.",
+     "What count's numbers can show a town needs more schools?"
+    ],
+    [
+     "Every ten years, some nations count everyone. What is this?",
+     "What is a nation's count of homes and people called?"
+    ]
+   ]
+  },
+  {
+   "id": "social_institution",
+   "term": "social institution",
+   "forms": [
+    "social institution",
+    "institution"
+   ],
+   "rivals": [
+    "culture",
+    "social norm",
+    "social role"
+   ],
+   "meaning": "What is a lasting system that meets a shared need called?",
+   "statements": [
+    "What is a lasting system that meets a shared need called?",
+    "Schools help a society hand down knowledge. What kind of system are they?",
+    "A system keeps going even as its people change. What is it?"
+   ],
+   "teach": [
+    [
+     "What is a lasting system that meets a shared need called?",
+     "Society builds a long-lasting system to meet a need everyone has. What is it?",
+     "Name a lasting system for meeting a need people share."
+    ],
+    [
+     "Schools help a society hand down knowledge. What kind of system are they?",
+     "Education passes knowledge to new people. What is education an example of?",
+     "Name what education is, as a system that passes on knowledge."
+    ],
+    [
+     "A system keeps going even as its people change. What is it?",
+     "Members come and go, but the system stays. What is it called?",
+     "Name the system that continues while its people change."
+    ]
+   ],
+   "lessons": [
+    [
+     "Schools, families, and hospitals are big, lasting systems that meet needs in society. What is each one called?",
+     "A big, lasting system like school or the government that meets a need is called what?",
+     "What is a lasting structure in society that meets basic needs?"
+    ],
+    [
+     "Schools teach kids in every town for many years. In sociology, schools are an example of what?",
+     "Schools that teach in every town for many years are an example of what?",
+     "In sociology, what do we call education, government, or religion as big systems?"
+    ],
+    [
+     "The government makes laws and keeps order for everyone. What kind of system is it in sociology?",
+     "The government that makes laws for everyone is what kind of system in sociology?",
+     "What is an organized system in society, like the economy or the family?"
+    ],
+    [
+     "A peer group is a small group of friends. A big lasting system like education is called what?",
+     "A norm is one rule. A big system like the government or schools is called what?",
+     "Not a small group, but a lasting system of society, is called what?"
+    ]
+   ],
+   "practice": [
+    "What do we call a long-lasting system that serves a common need?",
+    "Education is one lasting system that teaches the young. What is it called?"
+   ],
+   "sealed": [
+    [
+     "Teachers retire, but the school system goes on. What is the school system?",
+     "Schools, families and governments are examples of what?"
+    ],
+    [
+     "Education is an example of what lasting system?",
+     "What lasts even after the people in it are replaced?"
+    ],
+    [
+     "Which term names a lasting system in society that meets a need?",
+     "Passing knowledge to the young is done by which kind of system?"
+    ],
+    [
+     "Which system goes on as new people take the old ones' places?",
+     "A system that lasts for years to meet people's needs is a what?"
+    ],
+    [
+     "What is education, since it lasts and passes on what we know?",
+     "Leaders change, but government keeps going. What is government?"
+    ],
+    [
+     "Name the kind of lasting system that serves a whole society.",
+     "Schools keep passing on knowledge year after year. What are they?"
+    ],
+    [
+     "People in it change, yet it lasts. What is it?",
+     "Religion and government are each an example of what?"
+    ],
+    [
+     "Education is one. Government is another. What are they?",
+     "What keeps working even as its members change over time?"
+    ],
+    [
+     "What is a system built to meet a need shared by society?",
+     "Name the kind of system that education is."
+    ]
+   ]
+  }
+ ]
+}

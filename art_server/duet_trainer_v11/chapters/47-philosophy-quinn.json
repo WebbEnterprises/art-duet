@@ -1,0 +1,1621 @@
+{
+ "title": "MMLU 47: Philosophy",
+ "level": "second grade",
+ "concepts": [
+  {
+   "id": "premise",
+   "term": "premise",
+   "forms": [
+    "premise"
+   ],
+   "rivals": [
+    "conclusion",
+    "argument",
+    "evidence"
+   ],
+   "meaning": "What is a statement used to support a claim called?",
+   "statements": [
+    "What is a statement used to support a claim called?",
+    "One reason can support a conclusion. What is that reason called?",
+    "An argument can begin with several supporting statements. What is each called?"
+   ],
+   "teach": [
+    [
+     "What is a statement used to support a claim called?",
+     "A statement backs up a claim. What is that statement called?",
+     "Name a statement that is used to support a claim."
+    ],
+    [
+     "One reason can support a conclusion. What is that reason called?",
+     "What is a single reason that supports a conclusion?",
+     "Name the reason that supports a conclusion."
+    ],
+    [
+     "An argument can begin with several supporting statements. What is each called?",
+     "What are the supporting statements at the start of an argument?",
+     "Name the statements an argument can start with."
+    ]
+   ],
+   "lessons": [
+    [
+     "\"All dogs bark. Rex is a dog. So Rex barks.\" The first two sentences are the starting reasons. What is each one called?",
+     "In \"All dogs bark, Rex is a dog, so Rex barks,\" what is \"All dogs bark\" called?",
+     "What is a starting statement given as a reason in an argument called?"
+    ],
+    [
+     "Mom says, \"It is raining, and you need a coat in the rain, so wear your coat.\" What is \"It is raining\" in her reasoning?",
+     "\"It is raining\" is a reason Mom gives before she says \"wear your coat.\" What is that reason called?",
+     "What do we call a statement that supports the final point of an argument?"
+    ],
+    [
+     "A boy says, \"The shop closes at five. It is six now. So the shop is closed.\" What is \"The shop closes at five\"?",
+     "\"The shop closes at five\" is one of the reasons the boy starts with. What is it called?",
+     "In philosophy, what is a reason that an argument starts from?"
+    ],
+    [
+     "The conclusion is what an argument ends with. A reason the argument starts from is called what?",
+     "In \"Cats have fur, Tom is a cat, so Tom has fur,\" the last part is the conclusion. What is \"Cats have fur\"?",
+     "Not the conclusion, but a supporting reason in an argument, is called what?"
+    ]
+   ],
+   "practice": [
+    "What do we call a statement that gives support to a claim?",
+    "A conclusion rests on one reason. What is the reason called?"
+   ],
+   "sealed": [
+    [
+     "Arguments often begin with several of these. What are they?",
+     "Which statement holds up a claim in an argument?"
+    ],
+    [
+     "What can a single reason for a conclusion be called?",
+     "Each supporting statement at the start of an argument is a what?"
+    ],
+    [
+     "A sentence that backs a claim is called a what?",
+     "The reason given for a conclusion is a what?"
+    ],
+    [
+     "What does an argument start with before its claim?",
+     "Name a statement offered to support what someone claims."
+    ],
+    [
+     "Which part of an argument gives a reason for the conclusion?",
+     "Several statements open an argument to support it. What are they?"
+    ],
+    [
+     "In an argument, what supports the claim?",
+     "A conclusion can be backed by just one what?"
+    ],
+    [
+     "Which supporting statements can come first in an argument?",
+     "What is a supporting statement for a claim called?"
+    ],
+    [
+     "Name one reason that leads to a conclusion.",
+     "An argument begins with a few supporting what?"
+    ],
+    [
+     "Which term names a statement that helps support a claim?",
+     "What do we call the reason a conclusion is built on?"
+    ]
+   ]
+  },
+  {
+   "id": "conclusion",
+   "term": "conclusion",
+   "forms": [
+    "conclusion"
+   ],
+   "rivals": [
+    "premise",
+    "argument",
+    "evidence"
+   ],
+   "meaning": "What is the claim that reasons support called?",
+   "statements": [
+    "What is the claim that reasons support called?",
+    "What part of an argument may come after the word therefore?",
+    "Checking the reasons helps us judge what final claim?"
+   ],
+   "teach": [
+    [
+     "What is the claim that reasons support called?",
+     "Reasons are given to back up a claim. What is that claim?",
+     "Name the claim that the reasons support."
+    ],
+    [
+     "What part of an argument may come after the word therefore?",
+     "The word therefore often comes just before what?",
+     "Name what may follow the word therefore."
+    ],
+    [
+     "Checking the reasons helps us judge what final claim?",
+     "What final claim can we judge by checking its reasons?",
+     "Name the final claim we judge by checking reasons."
+    ]
+   ],
+   "lessons": [
+    [
+     "\"All birds have feathers. A robin is a bird. So a robin has feathers.\" What is the last sentence called?",
+     "In an argument, the point that follows from the reasons is called what?",
+     "What is the final statement that an argument tries to show?"
+    ],
+    [
+     "A girl says, \"The milk smells bad, so it has gone sour.\" What is \"it has gone sour\" in her reasoning?",
+     "\"It has gone sour\" is the point the girl reaches from her reason. What is it called?",
+     "What do we call the end point that the reasons lead to?"
+    ],
+    [
+     "A detective says, \"The mud matches his boots, so he was in the garden.\" What is \"he was in the garden\"?",
+     "The detective reaches \"he was in the garden\" from the clue. What is that end point called?",
+     "In philosophy, what is the claim at the end of an argument called?"
+    ],
+    [
+     "A premise is a starting reason. The point the reasons lead to is called what?",
+     "In \"It is cold, so wear a hat,\" \"It is cold\" is the premise. What is \"wear a hat\" called?",
+     "Not a premise, but the end point of an argument, is called what?"
+    ]
+   ],
+   "practice": [
+    "In an argument, which claim do the reasons hold up?",
+    "After the word therefore, what usually comes?"
+   ],
+   "sealed": [
+    [
+     "To judge the final claim, we check the reasons. What is the final claim?",
+     "What do we call the main claim backed by reasons?"
+    ],
+    [
+     "Therefore, it will rain. What is the part about rain here?",
+     "What is the last claim of an argument called?"
+    ],
+    [
+     "Reasons point to one claim. What is that claim called?",
+     "Which claim often comes right after therefore?"
+    ],
+    [
+     "Which claim do we test by looking at its reasons?",
+     "Which part of an argument is supported by the reasons?"
+    ],
+    [
+     "The word therefore can introduce what?",
+     "Good reasons help us trust the final what?"
+    ],
+    [
+     "Name the claim an argument's reasons are meant to prove.",
+     "What does therefore often signal in an argument?"
+    ],
+    [
+     "We look at the reasons to see if we accept what?",
+     "The reasons lead to what part of an argument?"
+    ],
+    [
+     "Name the claim that may be marked by therefore.",
+     "Name the final claim an argument ends with."
+    ],
+    [
+     "What is the supported claim in an argument called?",
+     "What comes after therefore at the end of an argument?"
+    ]
+   ]
+  },
+  {
+   "id": "argument",
+   "term": "argument",
+   "forms": [
+    "argument"
+   ],
+   "rivals": [
+    "premise",
+    "conclusion",
+    "logic",
+    "analogy"
+   ],
+   "meaning": "What gives reasons for a claim?",
+   "statements": [
+    "What gives reasons for a claim?",
+    "This can be written calmly, without yelling. What is it?",
+    "What has premises and a conclusion as its parts?"
+   ],
+   "teach": [
+    [
+     "What gives reasons for a claim?",
+     "A set of reasons for a claim is called a what?",
+     "Name what gives reasons to support a claim."
+    ],
+    [
+     "This can be written calmly, without yelling. What is it?",
+     "Giving reasons calmly in writing is a kind of what?",
+     "Name what can be written in a calm way to give reasons."
+    ],
+    [
+     "What has premises and a conclusion as its parts?",
+     "Premises and a conclusion are parts of what?",
+     "Name the thing built from premises and a conclusion."
+    ]
+   ],
+   "lessons": [
+    [
+     "A boy gives reasons why he should stay up late: \"It is Friday, and I finished my homework, so I can stay up.\" What is this set of reasons leading to a point called?",
+     "A set of reasons given to support a point is called what in philosophy?",
+     "What is a group of statements where some give reasons for another?"
+    ],
+    [
+     "Two friends do not yell. One says, \"Dogs are good pets because they are loyal and friendly.\" What has she given in philosophy?",
+     "Giving reasons, like \"Dogs are loyal and friendly,\" to show dogs are good pets makes what?",
+     "In philosophy, what is a chain of reasons that leads to a conclusion?"
+    ],
+    [
+     "A girl writes: \"Plants need light. The closet has no light. So the plant should not be in the closet.\" What did she write?",
+     "Reasons that lead to \"the plant should not be in the closet\" make up what?",
+     "What do we call premises together with a conclusion?"
+    ],
+    [
+     "A premise is one reason. The whole set of reasons plus the conclusion is called what?",
+     "A conclusion is just the end. The whole chain from reasons to the end is called what?",
+     "Not just a premise or a conclusion, but the full set of reasons and point, is called what?"
+    ]
+   ],
+   "practice": [
+    "What do we call reasons offered for a claim?",
+    "A calm essay giving reasons is a kind of what?"
+   ],
+   "sealed": [
+    [
+     "Which thing is made of premises plus a conclusion?",
+     "Someone gives reasons to show a claim is true. What is this?"
+    ],
+    [
+     "It does not need shouting and can be written quietly. What is it?",
+     "A conclusion and its premises together form what?"
+    ],
+    [
+     "Which word means giving reasons for a claim?",
+     "What can be calmly written to support a claim?"
+    ],
+    [
+     "What contains both premises and a conclusion?",
+     "Name a set of reasons for a claim."
+    ],
+    [
+     "A peaceful, written set of reasons is called a what?",
+     "Premises lead to a conclusion inside a what?"
+    ],
+    [
+     "A writer backs a claim with reasons. What has the writer made?",
+     "Which reason-giving thing can be written calmly?"
+    ],
+    [
+     "What is built with premises and ends with a conclusion?",
+     "Reasons plus a claim make up a what?"
+    ],
+    [
+     "In philosophy, this is not a fight and may be calmly written. What is it?",
+     "Name the whole made up of premises and a conclusion."
+    ],
+    [
+     "What do you make when you give reasons for what you claim?",
+     "Name the calm written reasoning for a claim."
+    ]
+   ]
+  },
+  {
+   "id": "logic",
+   "term": "logic",
+   "forms": [
+    "logic",
+    "logical"
+   ],
+   "rivals": [
+    "ethics",
+    "epistemology",
+    "metaphysics",
+    "argument"
+   ],
+   "meaning": "What studies how good reasoning works?",
+   "statements": [
+    "What studies how good reasoning works?",
+    "What asks whether a conclusion follows from its premises?",
+    "What gives rules for checking arguments?"
+   ],
+   "teach": [
+    [
+     "What studies how good reasoning works?",
+     "Which study looks at how to reason well?",
+     "Name the study of good reasoning."
+    ],
+    [
+     "What asks whether a conclusion follows from its premises?",
+     "Which study checks if a conclusion follows from premises?",
+     "Name the study that asks if conclusions follow from premises."
+    ],
+    [
+     "What gives rules for checking arguments?",
+     "Which study offers rules to check an argument?",
+     "Name the study that provides rules for testing arguments."
+    ]
+   ],
+   "lessons": [
+    [
+     "A teacher shows how to tell if reasons really lead to a conclusion. What is the study of good reasoning called?",
+     "The study of how to reason well and spot bad reasoning is called what?",
+     "What is the part of philosophy that studies correct reasoning?"
+    ],
+    [
+     "\"If it rains the grass gets wet. It rained. So the grass is wet.\" The rules that make this reasoning work are part of what?",
+     "The rules that show why \"It rained, so the grass is wet\" works belong to what study?",
+     "What is the study of the rules of valid reasoning called?"
+    ],
+    [
+     "A puzzle book asks kids to figure out which answer must be true from clues. What subject are they practicing?",
+     "Working out what must be true from clues is practice in what subject?",
+     "In philosophy, what is the study of how one idea follows from another?"
+    ],
+    [
+     "Ethics studies right and wrong. The study of good reasoning is called what?",
+     "Aesthetics studies beauty. The study of correct thinking and reasoning is called what?",
+     "Which subject checks whether reasons truly lead to a conclusion, unlike ethics, which asks what is right?"
+    ]
+   ],
+   "practice": [
+    "What field studies how good thinking works?",
+    "Does the conclusion follow from the premises? Which study asks this?"
+   ],
+   "sealed": [
+    [
+     "Rules for checking arguments come from what study?",
+     "The study of correct reasoning is called what?"
+    ],
+    [
+     "What field tests whether premises lead to a conclusion?",
+     "What field gives us rules to test arguments?"
+    ],
+    [
+     "Which study explains how good reasons work?",
+     "Which study looks at whether premises really support a conclusion?"
+    ],
+    [
+     "Which study has rules for judging if an argument works?",
+     "Name the field that looks at how reasoning works."
+    ],
+    [
+     "Checking that a conclusion follows from its premises is the job of what?",
+     "What helps us check arguments with clear rules?"
+    ],
+    [
+     "What do we call the study of sound reasoning?",
+     "Name the field asking if premises lead to their conclusion."
+    ],
+    [
+     "Name the study that sets rules for good arguments.",
+     "Which part of philosophy studies good reasoning?"
+    ],
+    [
+     "Which study asks if one claim follows from others?",
+     "To check an argument by rules, which study do we use?"
+    ],
+    [
+     "Learning how good reasoning works is the study of what?",
+     "What studies whether premises give a real reason for a conclusion?"
+    ]
+   ]
+  },
+  {
+   "id": "evidence",
+   "term": "evidence",
+   "forms": [
+    "evidence"
+   ],
+   "rivals": [
+    "premise",
+    "conclusion",
+    "definition",
+    "counterexample"
+   ],
+   "meaning": "What is information that backs up or challenges a claim?",
+   "statements": [
+    "What is information that backs up or challenges a claim?",
+    "A picture backs up someone's story. What is the picture?",
+    "New facts can change our beliefs. What are they?"
+   ],
+   "teach": [
+    [
+     "What is information that backs up or challenges a claim?",
+     "Which word names facts that support or go against a claim?",
+     "Name the information that can back up a claim or challenge it."
+    ],
+    [
+     "A picture backs up someone's story. What is the picture?",
+     "What can a photo be when it supports a story?",
+     "Name what a photo is when it backs up a story."
+    ],
+    [
+     "New facts can change our beliefs. What are they?",
+     "What kind of information may change what we believe?",
+     "Name the new information that can change a belief."
+    ]
+   ],
+   "lessons": [
+    [
+     "A girl says it rained last night. She points to puddles and wet grass. What are the puddles for her claim?",
+     "Facts or clues that support a claim, like puddles after rain, are called what?",
+     "What is information that shows a belief is likely true?"
+    ],
+    [
+     "A boy says a cat ate the fish. He shows the fish bones and paw prints. What are these?",
+     "Fish bones and paw prints that support the claim are called what?",
+     "In philosophy, what are the facts that support a belief called?"
+    ],
+    [
+     "A scientist says plants grow toward light and shows photos of plants bending to a window. What are the photos?",
+     "Photos that support the claim that plants grow toward light are called what?",
+     "What do we call the reasons or facts we use to back up a belief?"
+    ],
+    [
+     "A guess has nothing behind it. Facts that back up a claim are called what?",
+     "A definition tells what a word means. Facts that support a claim are called what?",
+     "Not a guess, but the facts that support a belief, is called what?"
+    ]
+   ],
+   "practice": [
+    "What do we call information that supports a claim?",
+    "A snapshot proves your story about the trip. What is the snapshot?"
+   ],
+   "sealed": [
+    [
+     "Fresh facts make you change your mind. What are they?",
+     "Facts that challenge a claim are called what?"
+    ],
+    [
+     "Pictures that back up what happened are called what?",
+     "What can lead a person to believe something new?"
+    ],
+    [
+     "Which term names information used to test a claim?",
+     "A video shows the dog really ate the cake. What is the video?"
+    ],
+    [
+     "New information that changes a belief is called what?",
+     "A detective collects information that backs a claim. What is it?"
+    ],
+    [
+     "What is a photo that helps prove a story true?",
+     "Scientists change their ideas when they find new what?"
+    ],
+    [
+     "Name the information that can back up what someone says.",
+     "Which word fits a picture used to back up a story?"
+    ],
+    [
+     "Which information can make us drop an old belief?",
+     "Information that argues against a claim is called what?"
+    ],
+    [
+     "A camera picture supports what a friend said. It is what?",
+     "What do new facts count as when they change a belief?"
+    ],
+    [
+     "What is information for testing whether a claim is true?",
+     "Name what a photo becomes when it supports a story."
+    ]
+   ]
+  },
+  {
+   "id": "counterexample",
+   "term": "counterexample",
+   "forms": [
+    "counterexample",
+    "counter example"
+   ],
+   "rivals": [
+    "contradiction",
+    "evidence",
+    "analogy"
+   ],
+   "meaning": "What is a case that shows a general claim is false?",
+   "statements": [
+    "What is a case that shows a general claim is false?",
+    "A single exception knocks down a claim about all cases. What is it?",
+    "One black swan shows that not all swans are white. What is it?"
+   ],
+   "teach": [
+    [
+     "What is a case that shows a general claim is false?",
+     "One case proves a general claim wrong. What is it?",
+     "Name a case that shows a general claim to be false."
+    ],
+    [
+     "A single exception knocks down a claim about all cases. What is it?",
+     "What is one exception that defeats a claim about every case?",
+     "Name the exception that beats a claim about all cases."
+    ],
+    [
+     "One black swan shows that not all swans are white. What is it?",
+     "Someone says all swans are white. A black swan is a what?",
+     "Name what a black swan is to the idea that every swan is white."
+    ]
+   ],
+   "lessons": [
+    [
+     "Sam says, \"All birds can fly.\" Mia says, \"A penguin is a bird and it can't fly.\" What is the penguin in this talk?",
+     "One case that shows an \"all\" claim is false is called what?",
+     "What is an example that proves a general claim wrong?"
+    ],
+    [
+     "A boy says, \"All fruits are sweet.\" His sister holds up a lemon. What is the lemon here?",
+     "A sour lemon that shows \"all fruits are sweet\" is wrong is called what?",
+     "In philosophy, what is a single case that breaks a rule someone claimed?"
+    ],
+    [
+     "Someone says, \"Every dog is big.\" A girl shows a tiny puppy breed. What is the tiny dog?",
+     "A tiny dog that disproves \"every dog is big\" is called what?",
+     "What do we call an example against a claim that something is always true?"
+    ],
+    [
+     "An analogy compares two things. A case that shows a general claim is false is called what?",
+     "A premise supports an argument. An example that knocks down a claim is called what?",
+     "Not an analogy, but one case that disproves an \"all\" claim, is called what?"
+    ]
+   ],
+   "practice": [
+    "What do we call a case that proves a general claim wrong?",
+    "A claim says all cases work. One that does not is a what?"
+   ],
+   "sealed": [
+    [
+     "What is a black swan to the claim that every swan is white?",
+     "Which case shows that a broad claim is not true?"
+    ],
+    [
+     "Which exception can knock out a claim about everything?",
+     "Finding one black swan gives what against the white swan claim?"
+    ],
+    [
+     "A penguin is a what to the claim that every bird flies?",
+     "One case that does not fit an every claim is called what?"
+    ],
+    [
+     "A dark swan proves the white swan claim wrong. It is a what?",
+     "Name a case that breaks a general rule."
+    ],
+    [
+     "What single exception ruins a claim about all cases?",
+     "Which term names the black swan in the swan claim?"
+    ],
+    [
+     "What is an example that disproves a general claim?",
+     "A claim about every case falls to just one what?"
+    ],
+    [
+     "The claim that swans are all white meets a black swan. What is the black swan?",
+     "A single case that makes an all claim false is a what?"
+    ],
+    [
+     "Name one exception that proves an every claim false.",
+     "A single black swan is what kind of case?"
+    ],
+    [
+     "Which term names a case against a general claim?",
+     "What is an exception that defeats a claim about all things?"
+    ]
+   ]
+  },
+  {
+   "id": "contradiction",
+   "term": "contradiction",
+   "forms": [
+    "contradiction",
+    "contradictory",
+    "contradict",
+    "contradicts"
+   ],
+   "rivals": [
+    "counterexample",
+    "analogy",
+    "definition"
+   ],
+   "meaning": "What says something and its opposite in the same sense?",
+   "statements": [
+    "What says something and its opposite in the same sense?",
+    "Its two parts can never both be true together. What is it?",
+    "For it to count, time and meaning must stay the same. What is it?"
+   ],
+   "teach": [
+    [
+     "What says something and its opposite in the same sense?",
+     "Saying a thing and its opposite in the same way is called what?",
+     "Name what states something and also its opposite."
+    ],
+    [
+     "Its two parts can never both be true together. What is it?",
+     "What has two parts that cannot both be true at the same time?",
+     "Name the claim whose two parts cannot be true together."
+    ],
+    [
+     "For it to count, time and meaning must stay the same. What is it?",
+     "What clash only counts when the time and meaning stay the same?",
+     "Name the clash that needs the same time and meaning to count."
+    ]
+   ],
+   "lessons": [
+    [
+     "Tom says, \"I am at home,\" and then, \"I am not at home,\" about the same moment. What is it when two claims cannot both be true?",
+     "Saying both \"It is raining\" and \"It is not raining\" at the same time and place is called what?",
+     "What is it called when two statements cannot both be true together?"
+    ],
+    [
+     "A sign says, \"This shop is always open,\" and under it, \"Closed on Sundays.\" What problem do the two signs have?",
+     "\"Always open\" and \"Closed on Sundays\" clash. What is that clash called?",
+     "In logic, what is a pair of claims that cancel each other out?"
+    ],
+    [
+     "A girl says, \"The box is empty,\" and then, \"The box has a toy in it.\" What has she said?",
+     "\"The box is empty\" and \"The box has a toy\" said together make what?",
+     "What do we call a statement that is both claimed and denied?"
+    ],
+    [
+     "A counterexample shows an \"all\" claim is false. Two claims that cannot both be true are called what?",
+     "An analogy finds things alike. Two claims that clash so both cannot be true are called what?",
+     "Not a counterexample, but two claims that cannot both be true, is called what?"
+    ]
+   ],
+   "practice": [
+    "It is raining and it is not raining. What is this an example of?",
+    "Which claim has parts that cannot be true at the same time?"
+   ],
+   "sealed": [
+    [
+     "Hot now and cold later is not one of these, because the time changes. What is it?",
+     "What do we call saying a thing and its opposite together?"
+    ],
+    [
+     "If both parts can never be true together, what is it?",
+     "Which clash needs the same time and the same meaning?"
+    ],
+    [
+     "Which term names a claim paired with its own opposite?",
+     "What is a pair of statements that cannot both be true?"
+    ],
+    [
+     "If the meaning shifts, the clash is not a real what?",
+     "A box is full and empty in the same sense. What is this?"
+    ],
+    [
+     "The cat is alive and not alive. That cannot be true. It is a what?",
+     "What only counts when both parts use the same time?"
+    ],
+    [
+     "Name the statement that asserts something and its opposite.",
+     "A light is on and off in the same way. This is impossible. What is it?"
+    ],
+    [
+     "Two words with different meanings do not make a true what?",
+     "Saying yes and no to the same thing in the same sense is what?"
+    ],
+    [
+     "Name a statement with two parts that rule each other out.",
+     "Name the clash that fails if time or meaning changes."
+    ],
+    [
+     "What is it when someone states a fact and its opposite at once?",
+     "What do we call two claims that cannot both hold?"
+    ]
+   ]
+  },
+  {
+   "id": "analogy",
+   "term": "analogy",
+   "forms": [
+    "analogy",
+    "analogies",
+    "comparison"
+   ],
+   "rivals": [
+    "definition",
+    "contradiction",
+    "counterexample",
+    "thought experiment"
+   ],
+   "meaning": "What explains one thing by comparing it with another?",
+   "statements": [
+    "What explains one thing by comparing it with another?",
+    "What points to a pattern two things share?",
+    "Two compared things can still differ in other ways. What compared them?"
+   ],
+   "teach": [
+    [
+     "What explains one thing by comparing it with another?",
+     "Explaining a heart by comparing it to a pump is what?",
+     "Name the way of explaining something by comparing it to something else."
+    ],
+    [
+     "What points to a pattern two things share?",
+     "It shows a pattern shared by two things. What is it?",
+     "Name what points out a shared pattern."
+    ],
+    [
+     "Two compared things can still differ in other ways. What compared them?",
+     "What compares two things that may still be different in other ways?",
+     "Name what compares things that still differ in some ways."
+    ]
+   ],
+   "lessons": [
+    [
+     "A teacher says, \"The heart is like a pump. It pushes blood the way a pump pushes water.\" What is this way of explaining called?",
+     "Explaining something by showing how it is like something else is called what?",
+     "What is a way of reasoning that shows two things are alike in some way?"
+    ],
+    [
+     "Dad says, \"Learning to read is like learning to ride a bike. It is hard, then it gets easy.\" What is Dad using?",
+     "Saying reading is like riding a bike to explain it is using what?",
+     "In philosophy, what is reasoning from how two things are similar?"
+    ],
+    [
+     "A girl explains, \"The brain is like a computer. It stores and uses information.\" What did she make?",
+     "Saying the brain is like a computer to explain it makes what?",
+     "What do we call explaining one thing by pointing to a similar thing?"
+    ],
+    [
+     "A definition says what a word means. Explaining by showing two things are alike is called what?",
+     "A counterexample shows a claim is false. Showing that two things are alike is called what?",
+     "Not a definition, but explaining by likeness, is called what?"
+    ]
+   ],
+   "practice": [
+    "Saying the eye works like a camera explains by comparing. What is it?",
+    "Which way of explaining shows a pattern two things have in common?"
+   ],
+   "sealed": [
+    [
+     "A brain is not really a computer in every way. What links them anyway?",
+     "What do we call explaining one thing using another like it?"
+    ],
+    [
+     "A heart and a pump share a pattern. Pointing this out makes a what?",
+     "Which way of explaining can link two things that still differ?"
+    ],
+    [
+     "Which term names explaining by comparing two things?",
+     "What highlights a shared pattern between two things?"
+    ],
+    [
+     "Even if two things differ, we can link them with a what?",
+     "A teacher says the brain is like a computer. What is the teacher using?"
+    ],
+    [
+     "Two things work in a similar way. Showing that is a what?",
+     "What compares two things without saying they are the same?"
+    ],
+    [
+     "Name what explains an idea by comparing it to another.",
+     "What do we call pointing to a pattern two things share?"
+    ],
+    [
+     "The things in this can still be unlike in many ways. What is it?",
+     "Explaining electricity by comparing it to water flow is a what?"
+    ],
+    [
+     "Name the explanation that shows two things follow the same pattern.",
+     "Name what joins two different things by a shared pattern."
+    ],
+    [
+     "What helps explain something new by comparing it to something known?",
+     "Which term means showing a common pattern in two things?"
+    ]
+   ]
+  },
+  {
+   "id": "definition",
+   "term": "definition",
+   "forms": [
+    "definition",
+    "define",
+    "defined",
+    "defining"
+   ],
+   "rivals": [
+    "analogy",
+    "evidence",
+    "premise"
+   ],
+   "meaning": "What tells what a word means?",
+   "statements": [
+    "What tells what a word means?",
+    "What shows which things fit a term?",
+    "Clear meanings stop confusion in a debate. What gives them?"
+   ],
+   "teach": [
+    [
+     "What tells what a word means?",
+     "A dictionary gives the meaning of a word. What is that meaning called?",
+     "Name what explains the meaning of a word."
+    ],
+    [
+     "What shows which things fit a term?",
+     "Which thing tells us what belongs under a term?",
+     "Name what shows which things fit a word."
+    ],
+    [
+     "Clear meanings stop confusion in a debate. What gives them?",
+     "What can keep a debate from getting confused about words?",
+     "Name what makes word meanings clear in a debate."
+    ]
+   ],
+   "lessons": [
+    [
+     "A dictionary says, \"A puppy is a young dog.\" What is this statement of what a word means called?",
+     "A statement that tells what a word means is called what?",
+     "What is an explanation of the exact meaning of a word or idea?"
+    ],
+    [
+     "Before a game, kids agree, \"Out means you stepped over the line.\" What did they give for the word out?",
+     "Agreeing that \"out\" means stepping over the line gives the word a what?",
+     "In philosophy, what is a clear statement of what a term means?"
+    ],
+    [
+     "A teacher writes, \"A triangle is a shape with three sides.\" What did the teacher write?",
+     "\"A triangle is a shape with three sides\" is what kind of statement?",
+     "What do we call the meaning of a word put into words?"
+    ],
+    [
+     "An analogy compares two things. A statement that tells exactly what a word means is called what?",
+     "Evidence supports a claim. Telling what a word means is called giving a what?",
+     "Not an analogy, but the exact meaning of a word, is called what?"
+    ]
+   ],
+   "practice": [
+    "What do we call the meaning of a word written out?",
+    "Does a tomato count as a fruit? Check the word's what."
+   ],
+   "sealed": [
+    [
+     "Two people argue because they mean different things by a word. What would help?",
+     "A dictionary lists these for each word. What are they?"
+    ],
+    [
+     "What tells which things belong under a word?",
+     "Before a debate, people agree on each word's what?"
+    ],
+    [
+     "Which term names a statement of what a word means?",
+     "A term's what shows which things it covers?"
+    ],
+    [
+     "Which statement makes a word clear so a debate is not confused?",
+     "Name what you look up to learn a word's meaning."
+    ],
+    [
+     "Which statement sorts things that fit a term from things that do not?",
+     "What stops confusion about word meanings in a debate?"
+    ],
+    [
+     "What explains the meaning of a new word?",
+     "What can tell us whether a thing fits a word?"
+    ],
+    [
+     "A clear what for each key word helps a debate go well?",
+     "The meaning of a word, given clearly, is its what?"
+    ],
+    [
+     "Name what decides which things a term includes.",
+     "Name what you give a word so nobody is confused."
+    ],
+    [
+     "What tells you what a word is supposed to mean?",
+     "To see what counts as a bird, look at the word's what?"
+    ]
+   ]
+  },
+  {
+   "id": "thought_experiment",
+   "term": "thought experiment",
+   "forms": [
+    "thought experiment"
+   ],
+   "rivals": [
+    "analogy",
+    "counterexample",
+    "argument"
+   ],
+   "meaning": "What tests an idea with an imagined case?",
+   "statements": [
+    "What tests an idea with an imagined case?",
+    "We picture a situation too hard to build. What is this?",
+    "Imagined changes make us question beliefs. What uses them?"
+   ],
+   "teach": [
+    [
+     "What tests an idea with an imagined case?",
+     "We test an idea by imagining a case. What is this called?",
+     "Name the way of testing an idea with an imagined case."
+    ],
+    [
+     "We picture a situation too hard to build. What is this?",
+     "What lets us picture a situation that would be hard to build?",
+     "Name what we do when we imagine a setup too hard to make."
+    ],
+    [
+     "Imagined changes make us question beliefs. What uses them?",
+     "What can make us question our beliefs by imagining changes?",
+     "Name what uses pretend changes to make us rethink beliefs."
+    ]
+   ],
+   "lessons": [
+    [
+     "A teacher says, \"Imagine you could become invisible. Would you still follow the rules?\" What is this kind of imagined test called?",
+     "Imagining a made-up case to think about a big question is called what?",
+     "What is a test done only in the mind, by imagining a situation?"
+    ],
+    [
+     "A girl asks, \"What if everyone told the truth all the time? What would happen?\" What is she doing in philosophy?",
+     "Asking \"What if everyone told the truth all the time?\" and thinking it through is called what?",
+     "In philosophy, what is an imagined scenario used to test an idea?"
+    ],
+    [
+     "A philosopher says, \"Imagine a ship whose boards are all replaced one by one. Is it the same ship?\" What is this?",
+     "The ship whose boards are replaced one by one is a famous what?",
+     "What do we call a made-up story used to explore an idea without doing a real test?"
+    ],
+    [
+     "A counterexample is a real case that breaks a claim. An imagined case you think through in your head is called what?",
+     "An analogy compares two real things. An imagined \"what if\" used to test an idea is called what?",
+     "Not a real test, but a test done only by imagining, is called what?"
+    ]
+   ],
+   "practice": [
+    "What do we call testing an idea in your mind with a made-up case?",
+    "You cannot build it, so you imagine it. What is that?"
+   ],
+   "sealed": [
+    [
+     "Imagining a world without gravity makes you rethink things. What is this?",
+     "Which test uses an imagined case instead of a lab?"
+    ],
+    [
+     "Imagining a machine nobody could build is a kind of what?",
+     "Which imagined test can make you doubt what you believe?"
+    ],
+    [
+     "Name a test of an idea done by imagining.",
+     "What lets you study a situation you could never make for real?"
+    ],
+    [
+     "What makes us question our beliefs with pretend changes?",
+     "A philosopher imagines a case to test an idea. What is this?"
+    ],
+    [
+     "Which tool pictures a setup too hard to create?",
+     "Picture a change, then rethink your views. What is this?"
+    ],
+    [
+     "What uses a pretend case to check an idea?",
+     "Riding on a beam of light can only be imagined. This is a what?"
+    ],
+    [
+     "A made-up change that shakes our beliefs comes from what?",
+     "Testing an idea only in your imagination is called what?"
+    ],
+    [
+     "Name the imagined setup we use when building it is too hard.",
+     "Name the imagined test that can change your mind."
+    ],
+    [
+     "Which term names an imagined test of an idea?",
+     "What do we use to picture what we cannot build?"
+    ]
+   ]
+  },
+  {
+   "id": "free_will",
+   "term": "free will",
+   "forms": [
+    "free will",
+    "freedom of will",
+    "free choice"
+   ],
+   "rivals": [
+    "ethics",
+    "metaphysics",
+    "skepticism"
+   ],
+   "meaning": "What concerns our ability to choose our actions?",
+   "statements": [
+    "What concerns our ability to choose our actions?",
+    "How much control do we have over our decisions? Which topic asks this?",
+    "This question matters when we talk about responsibility. What is it?"
+   ],
+   "teach": [
+    [
+     "What concerns our ability to choose our actions?",
+     "Our power to choose what we do is called what?",
+     "Name the ability to choose our own actions."
+    ],
+    [
+     "How much control do we have over our decisions? Which topic asks this?",
+     "What topic asks how much we control our choices?",
+     "Name the topic about how much control we have when deciding."
+    ],
+    [
+     "This question matters when we talk about responsibility. What is it?",
+     "What question is important when we discuss responsibility?",
+     "Name the topic that matters when we discuss who is responsible."
+    ]
+   ],
+   "lessons": [
+    [
+     "At lunch, Mia can pick an apple or a banana. She feels the choice is truly hers. What is the power to choose for yourself called?",
+     "The idea that people can truly choose what they do is called what?",
+     "What is the ability to make your own choices called in philosophy?"
+    ],
+    [
+     "A boy wonders, \"Did I choose to play soccer, or was it already decided for me?\" What big question is he asking about?",
+     "Wondering whether you really choose or it was decided for you is a question about what?",
+     "In philosophy, what is the power of a person to choose their own actions?"
+    ],
+    [
+     "A girl decides to help her friend instead of watching TV. If she really could have done either, what does she have?",
+     "If she could truly have picked either thing, what does she have?",
+     "What do we call the ability to act by your own choice, not forced?"
+    ],
+    [
+     "Ethics asks what is right. The question of whether we really choose our actions is about what?",
+     "Metaphysics asks big questions about what is real. One of them asks if our choices are truly ours. What is that called?",
+     "Not ethics, but our power to truly choose, is called what?"
+    ]
+   ],
+   "practice": [
+    "Can we really pick what we do? This is the question of what?",
+    "Are our decisions really up to us? What topic is this?"
+   ],
+   "sealed": [
+    [
+     "Is a person to blame for an act? That depends on what topic?",
+     "What do we call the power to choose our own actions?"
+    ],
+    [
+     "Which question asks how much we control our decisions?",
+     "Which topic comes up when people discuss responsibility?"
+    ],
+    [
+     "Which idea is about being able to choose what we do?",
+     "Philosophers ask if we control our choices. What topic is that?"
+    ],
+    [
+     "Blame and praise depend on whether we have what?",
+     "Name the topic about our ability to choose actions."
+    ],
+    [
+     "What topic is about control over what we decide?",
+     "To talk about responsibility, we must ask about what?"
+    ],
+    [
+     "Choosing your own actions depends on what?",
+     "Name the debate about how much we control decisions."
+    ],
+    [
+     "What topic matters for deciding who is responsible?",
+     "What is the ability to make our own choices called?"
+    ],
+    [
+     "Do we steer our own decisions? This asks about what?",
+     "Name the question tied to responsibility for our actions."
+    ],
+    [
+     "The power to decide our actions for ourselves is called what?",
+     "Which topic studies how much our decisions are up to us?"
+    ]
+   ]
+  },
+  {
+   "id": "ethics",
+   "term": "ethics",
+   "forms": [
+    "ethics",
+    "ethical",
+    "moral philosophy",
+    "morality"
+   ],
+   "rivals": [
+    "aesthetics",
+    "epistemology",
+    "metaphysics",
+    "logic"
+   ],
+   "meaning": "What studies what is right and wrong?",
+   "statements": [
+    "What studies what is right and wrong?",
+    "What asks how people should treat one another?",
+    "What explores what makes an action good?"
+   ],
+   "teach": [
+    [
+     "What studies what is right and wrong?",
+     "Which study is about right and wrong?",
+     "Name the study of right and wrong."
+    ],
+    [
+     "What asks how people should treat one another?",
+     "Which study is about how we should treat each other?",
+     "Name the study asking how people should treat others."
+    ],
+    [
+     "What explores what makes an action good?",
+     "Which study looks at what makes an act good?",
+     "Name the study of what makes actions good."
+    ]
+   ],
+   "lessons": [
+    [
+     "A class talks about whether it is right to keep a wallet you found. What part of philosophy studies right and wrong?",
+     "The study of right and wrong and how we should act is called what?",
+     "What is the branch of philosophy about good and bad actions?"
+    ],
+    [
+     "A boy asks, \"Is it ever okay to tell a lie?\" What part of philosophy is he asking about?",
+     "\"Is it ever okay to tell a lie?\" is a question from what part of philosophy?",
+     "In philosophy, what is the study of how people ought to behave?"
+    ],
+    [
+     "Kids debate if it is fair to let one person have the most cookies. What field asks questions like this?",
+     "Debating if it is fair for one person to get the most cookies belongs to what field?",
+     "What do we call thinking carefully about what is right to do?"
+    ],
+    [
+     "Aesthetics asks what is beautiful. The study of what is right and wrong is called what?",
+     "Epistemology asks how we know things. The study of how we should act is called what?",
+     "Not aesthetics, but the study of right and wrong, is called what?"
+    ]
+   ],
+   "practice": [
+    "What field asks what is right and what is wrong?",
+    "How should we treat each other? Which study asks this?"
+   ],
+   "sealed": [
+    [
+     "What makes helping someone a good act? Which study asks this?",
+     "The study of right versus wrong is called what?"
+    ],
+    [
+     "Being kind and fair to others is a topic in what?",
+     "Which field explores why some actions are good?"
+    ],
+    [
+     "Which part of philosophy studies right and wrong?",
+     "Which field asks how we ought to treat other people?"
+    ],
+    [
+     "What study asks what makes a deed good?",
+     "Deciding what is right is part of which study?"
+    ],
+    [
+     "What study looks at how people should act toward each other?",
+     "Name the field looking at good and bad actions."
+    ],
+    [
+     "Name the field that studies right and wrong actions.",
+     "Name the field about treating others the right way."
+    ],
+    [
+     "Why is lying bad? Which study asks this?",
+     "What do we call the study of good and bad conduct?"
+    ],
+    [
+     "Questions about fair treatment of people belong to what?",
+     "What part of philosophy explores good actions?"
+    ],
+    [
+     "Which study helps us tell right from wrong?",
+     "Which study asks what we owe one another?"
+    ]
+   ]
+  },
+  {
+   "id": "epistemology",
+   "term": "epistemology",
+   "forms": [
+    "epistemology",
+    "theory of knowledge"
+   ],
+   "rivals": [
+    "metaphysics",
+    "logic",
+    "ethics",
+    "skepticism"
+   ],
+   "meaning": "What is the study of knowledge called?",
+   "statements": [
+    "What is the study of knowledge called?",
+    "What asks how we know a belief is true?",
+    "Which field asks when we can trust our senses?"
+   ],
+   "teach": [
+    [
+     "What is the study of knowledge called?",
+     "Which part of philosophy studies knowledge?",
+     "Name the study of knowledge."
+    ],
+    [
+     "What asks how we know a belief is true?",
+     "Which study asks how we can tell a belief is true?",
+     "Name the field asking how we know beliefs are true."
+    ],
+    [
+     "Which field asks when we can trust our senses?",
+     "When can we believe our eyes? Which field asks this?",
+     "Name the field that asks if our senses can be trusted."
+    ]
+   ],
+   "lessons": [
+    [
+     "A girl asks, \"How do I know my eyes are telling me the truth?\" What part of philosophy studies how we know things?",
+     "The study of knowledge and how we know what we know is called what?",
+     "What is the branch of philosophy about knowledge?"
+    ],
+    [
+     "A boy asks, \"What is the difference between believing something and knowing it?\" What field asks this?",
+     "\"What is the difference between believing and knowing?\" belongs to what field?",
+     "In philosophy, what is the study of belief, truth, and knowledge?"
+    ],
+    [
+     "A class asks, \"Can we be sure the sun will rise tomorrow?\" What part of philosophy is this?",
+     "\"Can we be sure the sun will rise tomorrow?\" is a question in what part of philosophy?",
+     "What do we call the study of what we can know and how?"
+    ],
+    [
+     "Ethics studies right and wrong. The study of how we know things is called what?",
+     "Metaphysics asks what is real. The study of how we know what is real is called what?",
+     "Which branch of philosophy asks \"How do you know that?\" instead of \"Is that right to do?\""
+    ]
+   ],
+   "practice": [
+    "What field studies what knowledge is?",
+    "How do you know you are right? Which field asks this?"
+   ],
+   "sealed": [
+    [
+     "Can you trust what you see and hear? Which field asks this?",
+     "The study of knowing is called what?"
+    ],
+    [
+     "Which study checks how we know our beliefs are true?",
+     "What study asks whether our senses tell the truth?"
+    ],
+    [
+     "Which branch of philosophy is about knowledge?",
+     "What field asks what makes a belief count as known?"
+    ],
+    [
+     "Which field questions how far we can trust our senses?",
+     "Name the field that asks what it means to know."
+    ],
+    [
+     "Name the study about showing our beliefs are true.",
+     "Thinkers who ask about trusting the senses work in what field?"
+    ],
+    [
+     "What do we call the philosophy of knowledge?",
+     "Which field asks how a belief can be known to be true?"
+    ],
+    [
+     "What branch of philosophy asks when the senses are reliable?",
+     "What studies knowledge and how we get it?"
+    ],
+    [
+     "How can we be sure a belief is true? Which study asks?",
+     "Name the field that studies trust in our five senses."
+    ],
+    [
+     "Which study looks at what we can know?",
+     "What study asks how beliefs become knowledge?"
+    ]
+   ]
+  },
+  {
+   "id": "aesthetics",
+   "term": "aesthetics",
+   "forms": [
+    "aesthetics",
+    "esthetics",
+    "aesthetic",
+    "philosophy of art"
+   ],
+   "rivals": [
+    "ethics",
+    "metaphysics",
+    "epistemology"
+   ],
+   "meaning": "What explores art and beauty?",
+   "statements": [
+    "What explores art and beauty?",
+    "What asks what makes a painting beautiful?",
+    "Which field discusses what counts as art?"
+   ],
+   "teach": [
+    [
+     "What explores art and beauty?",
+     "Which study is about art and beauty?",
+     "Name the study of art and beauty."
+    ],
+    [
+     "What asks what makes a painting beautiful?",
+     "Which study asks why a painting is beautiful?",
+     "Name the field asking what makes a picture beautiful."
+    ],
+    [
+     "Which field discusses what counts as art?",
+     "What field asks whether something counts as art?",
+     "Name the field where people discuss what art is."
+    ]
+   ],
+   "lessons": [
+    [
+     "Kids look at a painting and ask, \"What makes this beautiful?\" What part of philosophy studies beauty and art?",
+     "The study of beauty and art is called what?",
+     "What is the branch of philosophy about beauty, art, and taste?"
+    ],
+    [
+     "A girl wonders why one song sounds lovely and another does not. What field asks this kind of question?",
+     "Wondering why one song sounds lovely belongs to what field of philosophy?",
+     "In philosophy, what is the study of what makes things beautiful?"
+    ],
+    [
+     "A class asks, \"Is a sunset art? What makes art good?\" What part of philosophy is this?",
+     "\"What makes art good?\" is a question from what part of philosophy?",
+     "What do we call the study of art and beauty?"
+    ],
+    [
+     "Ethics asks what is good to do. The study of what is beautiful is called what?",
+     "Epistemology asks how we know. The study of art and beauty is called what?",
+     "\"Is it right to sing loudly at night?\" and \"Is this song lovely?\" Which branch of philosophy studies the second question?"
+    ]
+   ],
+   "practice": [
+    "What field looks at beauty and art?",
+    "Why is a painting beautiful? Which field asks?"
+   ],
+   "sealed": [
+    [
+     "Is a pile of bricks art? Which field asks this?",
+     "The study of beauty is called what?"
+    ],
+    [
+     "Which study asks what gives a painting its beauty?",
+     "What study asks what counts as a work of art?"
+    ],
+    [
+     "Which part of philosophy explores art?",
+     "What field explores the beauty of paintings?"
+    ],
+    [
+     "Which field debates what should be called art?",
+     "Name the field that explores beauty."
+    ],
+    [
+     "Name the study about why some paintings are lovely.",
+     "Name the study that asks what makes something art."
+    ],
+    [
+     "What do we call the study of art and what is beautiful?",
+     "What makes a picture pretty? Which study asks this?"
+    ],
+    [
+     "People argue about whether a doodle is art. What field is this?",
+     "Which branch of philosophy is about beauty?"
+    ],
+    [
+     "Which branch asks what beauty in a painting is?",
+     "What branch of philosophy discusses what art is?"
+    ],
+    [
+     "What study looks at art and why we enjoy it?",
+     "Asking what makes art beautiful belongs to what field?"
+    ]
+   ]
+  },
+  {
+   "id": "metaphysics",
+   "term": "metaphysics",
+   "forms": [
+    "metaphysics",
+    "metaphysical"
+   ],
+   "rivals": [
+    "epistemology",
+    "ethics",
+    "aesthetics",
+    "logic"
+   ],
+   "meaning": "What studies the basic nature of reality?",
+   "statements": [
+    "What studies the basic nature of reality?",
+    "What asks what kinds of things exist?",
+    "Questions about the nature of time belong to which field?"
+   ],
+   "teach": [
+    [
+     "What studies the basic nature of reality?",
+     "Which study is about what reality really is?",
+     "Name the study of the basic nature of reality."
+    ],
+    [
+     "What asks what kinds of things exist?",
+     "Which study asks what sorts of things are real?",
+     "Name the field that asks what kinds of things exist."
+    ],
+    [
+     "Questions about the nature of time belong to which field?",
+     "What field asks what time really is?",
+     "Name the field where questions about the nature of time belong."
+    ]
+   ],
+   "lessons": [
+    [
+     "A boy asks, \"What is time? Is it a real thing?\" What part of philosophy studies what is real?",
+     "The study of what is real and what exists is called what?",
+     "What is the branch of philosophy about the nature of reality?"
+    ],
+    [
+     "A girl asks, \"Are my thoughts made of the same stuff as my body?\" What field asks this?",
+     "\"Are my thoughts made of the same stuff as my body?\" belongs to what field?",
+     "In philosophy, what is the study of being and existence?"
+    ],
+    [
+     "A class asks, \"Why is there something instead of nothing?\" What part of philosophy is this?",
+     "\"Why is there something instead of nothing?\" is a question in what part of philosophy?",
+     "What do we call the study of the basic nature of things?"
+    ],
+    [
+     "One branch asks how we can know about time. Which branch asks whether time itself is real?",
+     "Aesthetics asks what is beautiful. The study of what exists is called what?",
+     "Not epistemology, but the study of reality, is called what?"
+    ]
+   ],
+   "practice": [
+    "What field asks what reality is at bottom?",
+    "Do numbers exist? Which field asks this?"
+   ],
+   "sealed": [
+    [
+     "What is time? Which branch of philosophy asks this?",
+     "The study of the nature of reality is called what?"
+    ],
+    [
+     "Which study lists the kinds of things that exist?",
+     "Which study asks about the nature of time?"
+    ],
+    [
+     "Which part of philosophy studies what is real?",
+     "What field asks whether minds or souls exist?"
+    ],
+    [
+     "Is time real? Which field takes on this question?",
+     "Name the field about the deepest nature of reality."
+    ],
+    [
+     "Name the study of what kinds of things there are.",
+     "Questions about what time is belong to what study?"
+    ],
+    [
+     "What do we call the study of what reality is made of?",
+     "What asks which things are real and which are not?"
+    ],
+    [
+     "What field asks whether the past still exists?",
+     "What branch of philosophy asks what is truly real?"
+    ],
+    [
+     "Which branch asks what types of things are in the world?",
+     "Name the study that explores what time truly is."
+    ],
+    [
+     "Which study looks at reality at its most basic?",
+     "What field studies what exists?"
+    ]
+   ]
+  },
+  {
+   "id": "skepticism",
+   "term": "skepticism",
+   "forms": [
+    "skepticism",
+    "scepticism",
+    "skeptic",
+    "sceptic",
+    "skeptical"
+   ],
+   "rivals": [
+    "epistemology",
+    "free will",
+    "logic"
+   ],
+   "meaning": "What questions claims that seem certain?",
+   "statements": [
+    "What questions claims that seem certain?",
+    "A doubter asks for stronger reasons. What attitude is this?",
+    "Some thinkers doubt that certain knowledge is possible. What view is this?"
+   ],
+   "teach": [
+    [
+     "What questions claims that seem certain?",
+     "Which attitude doubts claims that look sure?",
+     "Name the attitude of questioning claims that seem certain."
+    ],
+    [
+     "A doubter asks for stronger reasons. What attitude is this?",
+     "What attitude asks for better reasons before believing?",
+     "Name the attitude of a doubter who wants stronger reasons."
+    ],
+    [
+     "Some thinkers doubt that certain knowledge is possible. What view is this?",
+     "What view questions whether we can ever know anything for sure?",
+     "Name the view that asks if certain knowledge is possible."
+    ]
+   ],
+   "lessons": [
+    [
+     "A boy hears a story that a cat can talk. He says, \"I doubt it. Show me.\" What is this doubting attitude called?",
+     "An attitude of doubting claims until there is good reason is called what?",
+     "What is the philosophy view that questions whether we can be sure of things?"
+    ],
+    [
+     "A girl reads an ad that says a cream makes you fly. She does not believe it. What is she showing?",
+     "Not believing an ad until there is good reason shows what attitude?",
+     "In philosophy, what is the habit of doubting and questioning claims called?"
+    ],
+    [
+     "A philosopher asks, \"Can I be sure I am not dreaming right now?\" What kind of view is this?",
+     "Asking \"Can I be sure I am not dreaming?\" is a kind of what?",
+     "What do we call doubting whether real knowledge is possible?"
+    ],
+    [
+     "Epistemology studies knowledge. Doubting that we can be sure of things is called what?",
+     "Evidence supports a claim. Questioning a claim until you see good reasons is called what?",
+     "Not epistemology itself, but the attitude of doubt, is called what?"
+    ]
+   ],
+   "practice": [
+    "What do we call doubting things people say are sure?",
+    "Someone says to show them better proof. What attitude is this?"
+   ],
+   "sealed": [
+    [
+     "Can we know anything for certain? Which view doubts it?",
+     "Which way of thinking questions claims that look certain?"
+    ],
+    [
+     "Wanting stronger reasons before you believe shows what?",
+     "Which view says sure knowledge may not be possible?"
+    ],
+    [
+     "Name the habit of questioning sure-sounding claims.",
+     "Which attitude asks for more support for a claim?"
+    ],
+    [
+     "Thinkers who doubt we can be certain hold what view?",
+     "Asking if someone is really sure about a claim shows what?"
+    ],
+    [
+     "A doubter who wants more proof shows what?",
+     "What view questions if any knowledge is certain?"
+    ],
+    [
+     "What attitude does not accept a claim just because it seems certain?",
+     "What attitude demands stronger reasons?"
+    ],
+    [
+     "Doubting that we can be fully sure of anything is what?",
+     "Which term means questioning things that seem sure?"
+    ],
+    [
+     "Name the attitude of asking for better reasons.",
+     "Name the view that challenges certain knowledge."
+    ],
+    [
+     "What is the habit of doubting claims called?",
+     "Which way of thinking keeps asking for stronger reasons?"
+    ]
+   ]
+  }
+ ]
+}

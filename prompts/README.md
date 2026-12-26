@@ -1,7 +1,7 @@
 # Helper prompts
 
 What each helper of the original loop and of "From files" is told. `art_server/roles.py` reads them from this
-folder. The trainer in `art_server/duet_trainer_v10/` carries its own prompts in `agents.py`.
+folder. The trainer in `art_server/duet_trainer_v11/` carries its own prompts in `agents.py`, `stories.py` and `echo.py`.
 
 | File | Used by |
 |---|---|

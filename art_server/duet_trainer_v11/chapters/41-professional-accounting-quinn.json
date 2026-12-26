@@ -1,0 +1,1630 @@
+{
+ "title": "MMLU 41: Professional Accounting",
+ "level": "second grade",
+ "concepts": [
+  {
+   "id": "asset",
+   "term": "asset",
+   "forms": [
+    "asset",
+    "assets"
+   ],
+   "rivals": [
+    "liability",
+    "equity",
+    "inventory"
+   ],
+   "meaning": "What is a resource a business controls that has value?",
+   "statements": [
+    "What is a resource a business controls that has value?",
+    "A shop owns a delivery van. What is the van to the shop?",
+    "What is something useful and valuable that a business controls?"
+   ],
+   "teach": [
+    [
+     "What is a resource a business controls that has value?",
+     "A business controls a resource with value. What is that resource called?",
+     "Name a valuable resource that a business controls."
+    ],
+    [
+     "A shop owns a delivery van. What is the van to the shop?",
+     "What is a delivery van that a shop owns?",
+     "The shop's delivery van belongs to the shop. Name what the van is."
+    ],
+    [
+     "What is something useful and valuable that a business controls?",
+     "A business controls something useful that has value. What is it called?",
+     "Name the useful thing of value a business controls."
+    ]
+   ],
+   "lessons": [
+    [
+     "A lemonade stand owns a table, a pitcher and $20 in cash. In accounting, what is each of these things called?",
+     "The stand owns the pitcher and it has value. What is a useful thing a business owns called?",
+     "What is something of value that a business owns called?"
+    ],
+    [
+     "A bakery owns two ovens and a delivery van. What are the ovens and the van in accounting?",
+     "The ovens and van belong to the bakery and help it earn money. What do we call them?",
+     "In accounting, things a company owns that are worth money are called what?"
+    ],
+    [
+     "A shop has money in the bank and shelves full of toys to sell. What is each of these in accounting?",
+     "The bank money and the toys belong to the shop and have value. What are they called?",
+     "What do we call a valuable thing a business owns?"
+    ],
+    [
+     "A liability is something the business owes. Something the business owns that has value is called what?",
+     "The bakery owes the bank money, and it owns an oven. What is the oven called in accounting?",
+     "One is what you owe. The other is what you own. What is the thing you own called?"
+    ]
+   ],
+   "practice": [
+    "What do we call anything of value a company has control of?",
+    "A bakery owns a big oven. What is the oven to the bakery?"
+   ],
+   "sealed": [
+    [
+     "Which word names a valuable thing a business controls?",
+     "A farm owns a tractor. What is the tractor for the farm?"
+    ],
+    [
+     "What is a resource of value under a business's control?",
+     "A store's computer belongs to the store. What is it?"
+    ],
+    [
+     "A shop's van is worth money and the shop controls it. What is the van?",
+     "Name something with value that a company controls."
+    ],
+    [
+     "What do we call a useful item of value a company owns?",
+     "The building a company owns is one of its what?"
+    ],
+    [
+     "What is a delivery truck owned by a business?",
+     "Which word names a resource that is worth something to a business?"
+    ],
+    [
+     "A restaurant owns its tables and chairs. What are they?",
+     "What is anything useful with value that a business controls?"
+    ],
+    [
+     "Name what a valuable van owned by a shop is.",
+     "A business controls cash. What is the cash?"
+    ],
+    [
+     "What is the word for something a business owns that has value?",
+     "A bike shop owns its repair tools. What are the tools?"
+    ],
+    [
+     "What are useful, valuable things a business controls called?",
+     "A shop owns a van for deliveries. Name what that van is."
+    ]
+   ]
+  },
+  {
+   "id": "liability",
+   "term": "liability",
+   "forms": [
+    "liability",
+    "liabilities",
+    "debt",
+    "debts"
+   ],
+   "rivals": [
+    "asset",
+    "expense",
+    "equity"
+   ],
+   "meaning": "What is a duty a business owes to another party?",
+   "statements": [
+    "What is a duty a business owes to another party?",
+    "A business must repay a bank loan. What is the loan?",
+    "What is a business obligation, like an unpaid bill?"
+   ],
+   "teach": [
+    [
+     "What is a duty a business owes to another party?",
+     "A business owes a duty to someone else. What is that duty called?",
+     "Name the duty that a business owes another party."
+    ],
+    [
+     "A business must repay a bank loan. What is the loan?",
+     "What is a bank loan that a business has to pay back?",
+     "The business has to pay back a loan from the bank. Name what the loan is."
+    ],
+    [
+     "What is a business obligation, like an unpaid bill?",
+     "An unpaid bill is a business obligation. What is it called?",
+     "Name the business obligation that an unpaid bill is."
+    ]
+   ],
+   "lessons": [
+    [
+     "A bakery borrowed $500 from the bank and must pay it back. In accounting, what is the $500 owed called?",
+     "The bakery still owes the bank. What do we call money a business owes?",
+     "What is something a business owes to others called?"
+    ],
+    [
+     "A shop got flour but has not paid the flour seller yet. What is the money it owes the seller called?",
+     "The unpaid flour money must be paid later. In accounting, what is it?",
+     "Money a company must pay to someone else in the future is called what?"
+    ],
+    [
+     "A lemonade stand borrowed $10 from Mom to buy lemons. What is the $10 owed to Mom called?",
+     "The stand has to pay Mom back. What do we call that amount owed?",
+     "What do we call an amount a business owes and must pay back?"
+    ],
+    [
+     "An asset is something you own. Something you owe is called what?",
+     "Equity is the owner's share. Money owed to a bank or seller is called what?",
+     "One is what the business owns. The other is what it owes. What is the owed part called?"
+    ]
+   ],
+   "practice": [
+    "What do we call something a business owes to others?",
+    "A shop has not paid its electric bill yet. What is that bill?"
+   ],
+   "sealed": [
+    [
+     "Which word names what a business owes someone else?",
+     "A company borrowed money from a bank and must pay it back. What is that?"
+    ],
+    [
+     "What is an unpaid bill to a business?",
+     "Name a duty a company has to pay another party."
+    ],
+    [
+     "A store owes money to a supplier. What is that money owed?",
+     "What is a business obligation to another party called?"
+    ],
+    [
+     "A loan the business must pay back is a what?",
+     "What do we call a bill a business has not paid?"
+    ],
+    [
+     "What is something a business is bound to pay to others?",
+     "A cafe still owes for its coffee beans. What is that amount owed?"
+    ],
+    [
+     "Name an obligation like a bank loan to be repaid.",
+     "Which word means a duty owed by a business?"
+    ],
+    [
+     "What is money a business owes to a bank?",
+     "A shop must pay a bill it got last month. What is the bill?"
+    ],
+    [
+     "What do we call what a company must still pay out to others?",
+     "A bakery borrowed from the bank. What is the loan for the bakery?"
+    ],
+    [
+     "What is a business duty to repay another party?",
+     "An unpaid bill shows up in the books as what?"
+    ]
+   ]
+  },
+  {
+   "id": "equity",
+   "term": "equity",
+   "forms": [
+    "equity",
+    "owner's equity",
+    "owners equity",
+    "net worth"
+   ],
+   "rivals": [
+    "asset",
+    "liability",
+    "profit"
+   ],
+   "meaning": "What is the owner's share after debts are taken away?",
+   "statements": [
+    "What is the owner's share after debts are taken away?",
+    "What is the value left for owners after all debts are paid?",
+    "What equals assets minus liabilities?"
+   ],
+   "teach": [
+    [
+     "What is the owner's share after debts are taken away?",
+     "Take away the debts, and the owner has a share left. What is it called?",
+     "Name the owner's share once debts are taken away."
+    ],
+    [
+     "What is the value left for owners after all debts are paid?",
+     "After paying all debts, value is left for the owners. What is it called?",
+     "Name the value owners keep after all debts are paid."
+    ],
+    [
+     "What equals assets minus liabilities?",
+     "Subtract liabilities from assets. What do you get?",
+     "Name what you get when liabilities are taken from assets."
+    ]
+   ],
+   "lessons": [
+    [
+     "A bike shop owns $1,000 of things and owes $300. The $700 left over belongs to the owner. What is that called?",
+     "After paying everything owed, the owner's share of the shop is $700. What is that share called?",
+     "What is the part of a business that belongs to the owner after all debts are paid?"
+    ],
+    [
+     "Kim puts $50 of Kim's own money into a cookie stand. That owner's stake is called what?",
+     "Kim's own money in the stand is Kim's part of the business. What do we call it?",
+     "In accounting, the owner's share of a business is called what?"
+    ],
+    [
+     "What the business owns, minus what it owes, equals what?",
+     "A stand owns $80 of stuff and owes $30. The $50 left is the owner's part. What is it called?",
+     "What do we call assets minus liabilities?"
+    ],
+    [
+     "A liability is owed to a lender. What the owner truly has in the business is called what?",
+     "An asset is the whole thing owned. The owner's share after debts is called what?",
+     "One is owed to others. The other belongs to the owner. What is the owner's part called?"
+    ]
+   ],
+   "practice": [
+    "What part of a business belongs to the owners after debts?",
+    "A shop has $100 in assets and $40 in liabilities. What is the $60?"
+   ],
+   "sealed": [
+    [
+     "Which word names what owners have left after debts?",
+     "Assets take away liabilities gives what?"
+    ],
+    [
+     "What is the owners' part of a business once debts are gone?",
+     "A store has $500 of assets and $200 of liabilities. What is the $300?"
+    ],
+    [
+     "Name what is left for owners after every debt is paid.",
+     "What is found by taking liabilities away from assets?"
+    ],
+    [
+     "What is an owner's share of the business after debts are taken out?",
+     "Liabilities subtracted from assets equals what?"
+    ],
+    [
+     "Pay off all the debts. What value is left for the owners?",
+     "What is the owners' claim on a business after its debts?"
+    ],
+    [
+     "What is assets minus liabilities called?",
+     "Name the owner's part once debts are subtracted."
+    ],
+    [
+     "A farm's assets are $90 and its liabilities $30. What is the $60?",
+     "What is the value that belongs to owners after debts?"
+    ],
+    [
+     "What do owners keep after the business pays what it owes?",
+     "Which word names assets less liabilities?"
+    ],
+    [
+     "Name the value for owners after all debts are taken away.",
+     "What do we call the owners' share after paying debts?"
+    ]
+   ]
+  },
+  {
+   "id": "revenue",
+   "term": "revenue",
+   "forms": [
+    "revenue",
+    "revenues",
+    "sales",
+    "income",
+    "sales revenue"
+   ],
+   "rivals": [
+    "profit",
+    "expense",
+    "receipt"
+   ],
+   "meaning": "What is money earned from selling goods before costs?",
+   "statements": [
+    "What is money earned from selling goods before costs?",
+    "A bookstore earns money from selling books. What is that money?",
+    "What is the amount earned from customers before expenses are taken away?"
+   ],
+   "teach": [
+    [
+     "What is money earned from selling goods before costs?",
+     "A business earns money by selling things, before costs. What is that money called?",
+     "Name the money earned from selling goods and services before costs."
+    ],
+    [
+     "A bookstore earns money from selling books. What is that money?",
+     "What are a bookstore's earnings from selling books called?",
+     "Money comes in when a bookstore sells books. Name that money."
+    ],
+    [
+     "What is the amount earned from customers before expenses are taken away?",
+     "Customers pay a business, and expenses are not taken out yet. What is that money?",
+     "Name the amounts earned from customers before expenses come out."
+    ]
+   ],
+   "lessons": [
+    [
+     "A lemonade stand sells 20 cups at $1 each and takes in $20. What is the $20 coming in called?",
+     "The stand earned $20 from selling cups. In accounting, what is money earned from selling called?",
+     "What is the money a business earns from selling goods or services, before costs are taken away?"
+    ],
+    [
+     "A haircut shop earns $300 from haircuts on Saturday. What is the $300 in accounting?",
+     "The money from all the haircuts is what the shop took in. What do we call it?",
+     "Money that comes in from a business's customers is called what?"
+    ],
+    [
+     "A bakery takes in $1,000 selling bread this week, before paying any bills. What is that $1,000 called?",
+     "The $1,000 is the total money from bread, before costs. What is it called?",
+     "What do we call the total money earned from selling, before subtracting costs?"
+    ],
+    [
+     "An expense is money going out. Money coming in from selling is called what?",
+     "Profit is what is left after costs. The full money taken in before costs is called what?",
+     "One is money spent. The other is money earned by selling. What is the money earned called?"
+    ]
+   ],
+   "practice": [
+    "What is all the money a shop takes in from selling, before costs?",
+    "A lemonade stand takes in $20 from customers. What is the $20?"
+   ],
+   "sealed": [
+    [
+     "Which word names money earned from customers before expenses?",
+     "A toy store earns money from selling toys. What is that money?"
+    ],
+    [
+     "What is earned by selling goods or services, before costs?",
+     "Name the money a bookstore makes from selling books."
+    ],
+    [
+     "Before any costs come out, what is the money from selling called?",
+     "What do customers' payments to a business add up to?"
+    ],
+    [
+     "A bakery takes in $300 from selling bread. What is the $300?",
+     "What are earnings from selling, before expenses, called?"
+    ],
+    [
+     "Name the money a business earns from customers before subtracting costs.",
+     "What is the money a shop brings in from selling things?"
+    ],
+    [
+     "What is money coming in from selling services?",
+     "A car wash earns $50 from customers. What is that $50?"
+    ],
+    [
+     "Which word means the money earned from selling, before costs?",
+     "What does a store earn from customers before paying expenses?"
+    ],
+    [
+     "A bookstore's earnings from selling are called what?",
+     "What is the total money earned from customers before expenses?"
+    ],
+    [
+     "Money from selling goods before costs are taken out is called what?",
+     "A farm stand earns money selling apples. What is that money?"
+    ]
+   ]
+  },
+  {
+   "id": "expense",
+   "term": "expense",
+   "forms": [
+    "expense",
+    "expenses"
+   ],
+   "rivals": [
+    "revenue",
+    "liability",
+    "loss"
+   ],
+   "meaning": "What is a cost of running a business?",
+   "statements": [
+    "What is a cost of running a business?",
+    "A shop pays rent this month. What is the rent?",
+    "What is a cost used up to earn income?"
+   ],
+   "teach": [
+    [
+     "What is a cost of running a business?",
+     "Running a business has costs. What is each cost called?",
+     "Name a cost that comes from running a business."
+    ],
+    [
+     "A shop pays rent this month. What is the rent?",
+     "What is a shop's rent for this month?",
+     "This month the shop pays its rent. Name what the rent is."
+    ],
+    [
+     "What is a cost used up to earn income?",
+     "A business uses up a cost to earn income. What is the cost called?",
+     "Name the cost that is used up to earn income."
+    ]
+   ],
+   "lessons": [
+    [
+     "A lemonade stand spends $5 on lemons and $2 on cups. What are those costs called in accounting?",
+     "The stand paid for lemons and cups to run the business. What do we call money spent like that?",
+     "What is money a business spends to run and earn money called?"
+    ],
+    [
+     "A bakery pays $200 for rent and $100 for electricity each month. What are these in accounting?",
+     "Rent and electricity are costs of running the bakery. What do we call them?",
+     "The costs of running a business are called what?"
+    ],
+    [
+     "A shop pays its workers $500 a week. In accounting, what is that pay?",
+     "Workers' pay is money the shop spends to stay open. What is it called?",
+     "What do we call a cost that a business pays out?"
+    ],
+    [
+     "Revenue is money coming in. Money going out to run the business is called what?",
+     "An asset is something owned. Money spent on rent or supplies is called what?",
+     "One is money earned. The other is money spent. What is the money spent called?"
+    ]
+   ],
+   "practice": [
+    "What do we call money spent to keep a business going?",
+    "A cafe pays its workers each week. What is that pay for the cafe?"
+   ],
+   "sealed": [
+    [
+     "Which word names a cost of running a company?",
+     "A store pays its electric bill. What is that for the store?"
+    ],
+    [
+     "What is a cost used to help earn income?",
+     "Name what a shop's monthly rent is."
+    ],
+    [
+     "A bakery buys flour to make bread to sell. What is the flour cost?",
+     "What do we call a cost of keeping a business running?"
+    ],
+    [
+     "What is a business cost that gets used up?",
+     "The rent a shop pays each month is a what?"
+    ],
+    [
+     "Name a cost of doing business.",
+     "A taxi company pays for gas. What is the gas cost?"
+    ],
+    [
+     "What is money spent to earn income called?",
+     "This month's rent for a store is called what?"
+    ],
+    [
+     "Which word means a cost of operating a business?",
+     "A shop pays for water and heat. What are these?"
+    ],
+    [
+     "What is the name for a cost a business uses up to make money?",
+     "A cafe's rent for May is what kind of cost?"
+    ],
+    [
+     "What is any cost of running a business?",
+     "A shop pays its monthly rent. Name what that is."
+    ]
+   ]
+  },
+  {
+   "id": "profit",
+   "term": "profit",
+   "forms": [
+    "profit",
+    "profits",
+    "net income",
+    "net profit"
+   ],
+   "rivals": [
+    "loss",
+    "revenue",
+    "equity"
+   ],
+   "meaning": "What is the gain when earnings are more than costs?",
+   "statements": [
+    "What is the gain when earnings are more than costs?",
+    "What is the extra money left after all costs are subtracted?",
+    "What is a positive result after expenses?"
+   ],
+   "teach": [
+    [
+     "What is the gain when earnings are more than costs?",
+     "Earnings are bigger than costs. What is the gain called?",
+     "Name the gain made when earnings exceed costs."
+    ],
+    [
+     "What is the extra money left after all costs are subtracted?",
+     "Subtract all the costs, and extra money is left. What is it called?",
+     "Name the extra money earned after all costs come out."
+    ],
+    [
+     "What is a positive result after expenses?",
+     "After expenses, the result is positive. What is it called?",
+     "Name the positive result left after expenses."
+    ]
+   ],
+   "lessons": [
+    [
+     "A lemonade stand earns $20 and spends $8. It has $12 left over. What is the $12 called?",
+     "After paying for lemons and cups, the stand keeps $12. What do we call that leftover money?",
+     "What is the money left after a business pays all its costs called?"
+    ],
+    [
+     "A bakery takes in $1,000 and spends $700. What is the $300 left over called?",
+     "The bakery earned more than it spent, so it has $300 extra. What is that?",
+     "When money earned is bigger than money spent, the difference is called what?"
+    ],
+    [
+     "A toy shop sells a toy for $10 that cost it $6. It gains $4. What is the $4 called?",
+     "The shop made $4 more than it paid. What do we call that gain?",
+     "What do we call the money a business gains after costs?"
+    ],
+    [
+     "A loss is when costs are bigger than money earned. When money earned is bigger, the extra is called what?",
+     "Revenue is all money taken in. What is left after costs are taken out is called what?",
+     "One means you spent more than you earned. The other means you earned more. What is the second called?"
+    ]
+   ],
+   "practice": [
+    "What does a business make when it earns more than it spends?",
+    "A lemonade stand earns $10 and spends $4. What is the $6?"
+   ],
+   "sealed": [
+    [
+     "Which word names money left over after all costs?",
+     "A shop earns $100 and its costs are $70. What is the $30?"
+    ],
+    [
+     "What does a business have when earnings beat costs?",
+     "Name the good result after paying expenses."
+    ],
+    [
+     "What is the extra money after costs are taken out?",
+     "A store earns more than it spends. What does it make?"
+    ],
+    [
+     "Earnings minus all costs, when above zero, is called what?",
+     "What is the positive amount left after expenses?"
+    ],
+    [
+     "A bakery takes in $200 and spends $150. What is the $50?",
+     "What is the gain from earning more than you spend?"
+    ],
+    [
+     "Name the extra money a business keeps after paying all costs.",
+     "What do we call a result above zero after expenses?"
+    ],
+    [
+     "What is it when a business earns more money than it spends?",
+     "A toy shop's earnings are bigger than its costs. Name what it made."
+    ],
+    [
+     "What is money earned beyond all costs?",
+     "Which word means a positive result after expenses?"
+    ],
+    [
+     "What does a company gain when its earnings exceed its costs?",
+     "Subtract every cost from earnings and get extra money. What is that money?"
+    ]
+   ]
+  },
+  {
+   "id": "loss",
+   "term": "loss",
+   "forms": [
+    "loss",
+    "losses",
+    "net loss"
+   ],
+   "rivals": [
+    "profit",
+    "expense",
+    "liability"
+   ],
+   "meaning": "What is the shortfall when costs are more than earnings?",
+   "statements": [
+    "What is the shortfall when costs are more than earnings?",
+    "A shop spends more than it earns. What does it have?",
+    "What is a negative result after expenses?"
+   ],
+   "teach": [
+    [
+     "What is the shortfall when costs are more than earnings?",
+     "Costs are bigger than earnings. What is the shortfall called?",
+     "Name the shortfall when costs exceed earnings."
+    ],
+    [
+     "A shop spends more than it earns. What does it have?",
+     "What does a shop have when it spends more than it takes in?",
+     "The shop spent more money than it earned. Name what that is."
+    ],
+    [
+     "What is a negative result after expenses?",
+     "After expenses, the result is negative. What is it called?",
+     "Name the negative result left after expenses."
+    ]
+   ],
+   "lessons": [
+    [
+     "A lemonade stand earns $5 but spends $9. It is $4 short. What is that called?",
+     "The stand spent more than it took in, so it is down $4. What do we call that?",
+     "A lemonade stand pays out more money than it takes in. What do we call that result?"
+    ],
+    [
+     "A bakery takes in $500 but spends $650. What is the $150 short called?",
+     "The bakery's costs were bigger than its earnings. What do we call the shortfall?",
+     "If a business pays out more than it brings in, what is the shortfall called?"
+    ],
+    [
+     "A toy shop pays $10 for a toy and can only sell it for $7. What is the $3 called?",
+     "The shop got back less than it paid. What do we call that money lost?",
+     "What do we call the result when spending is more than earning?"
+    ],
+    [
+     "Profit is money left over when you earn more. When you spend more than you earn, it is called what?",
+     "Revenue is money coming in. Being below zero after costs is called what?",
+     "One means the business gained. The other means it came up short. What is coming up short called?"
+    ]
+   ],
+   "practice": [
+    "What happens to a business when it spends more than it earns? Name it.",
+    "A stand earns $5 and spends $8. What is the $3 short?"
+   ],
+   "sealed": [
+    [
+     "Which word names a shortfall after costs?",
+     "A store earns $50 but spends $80. What does it have?"
+    ],
+    [
+     "What does a business have when costs beat earnings?",
+     "Name the bad result after paying expenses."
+    ],
+    [
+     "What is it called when costs are bigger than what is earned?",
+     "A cafe spends more than it brings in. What does it have?"
+    ],
+    [
+     "Earnings minus costs, when below zero, is called what?",
+     "What is the negative amount after expenses?"
+    ],
+    [
+     "A shop takes in $100 and spends $130. What is the $30 short?",
+     "What is the shortfall from spending more than you earn?"
+    ],
+    [
+     "Name what a business has when it spends more than it earns.",
+     "What do we call a result below zero after expenses?"
+    ],
+    [
+     "What is it when costs exceed earnings for a business?",
+     "A toy shop's costs are bigger than its earnings. Name what it has."
+    ],
+    [
+     "What is the money a business is short when costs are too high?",
+     "Which word means a negative result after expenses?"
+    ],
+    [
+     "What does a company have when its costs exceed its earnings?",
+     "A bakery spends more money than it makes. What does it have?"
+    ]
+   ]
+  },
+  {
+   "id": "inventory",
+   "term": "inventory",
+   "forms": [
+    "inventory",
+    "inventories",
+    "stock",
+    "merchandise"
+   ],
+   "rivals": [
+    "asset",
+    "receipt",
+    "ledger"
+   ],
+   "meaning": "What are goods a business holds for sale?",
+   "statements": [
+    "What are goods a business holds for sale?",
+    "Books on a shop's shelves wait for buyers. What are they?",
+    "What are items kept ready to sell?"
+   ],
+   "teach": [
+    [
+     "What are goods a business holds for sale?",
+     "A business holds goods to sell. What are those goods called?",
+     "Name the goods a business keeps for sale."
+    ],
+    [
+     "Books on a shop's shelves wait for buyers. What are they?",
+     "What are shelves of books waiting for buyers in a shop?",
+     "A shop has books on its shelves ready for buyers. Name what those books are."
+    ],
+    [
+     "What are items kept ready to sell?",
+     "A store keeps items ready to sell. What are they called?",
+     "Name the items a store keeps ready to be sold."
+    ]
+   ],
+   "lessons": [
+    [
+     "A toy shop has 200 toys on its shelves and in the back room, waiting to be sold. What are those toys called?",
+     "The toys the shop holds to sell later are counted in accounting. What do we call them?",
+     "What is the goods a business keeps on hand to sell called?"
+    ],
+    [
+     "A bakery keeps bags of flour and boxes of cookies ready to sell. What are these goods called?",
+     "The store counts the cookie boxes it has left. What are the goods on hand called?",
+     "The products a shop has ready for selling are called what?"
+    ],
+    [
+     "A shoe store counts every pair of shoes in the store at the end of the year. What is it counting?",
+     "The shoes waiting to be sold are part of what the store holds. What do we call them?",
+     "What do we call the supply of goods a business has to sell?"
+    ],
+    [
+     "An asset can be any valuable thing, like an oven. Goods kept on shelves to be sold are called what?",
+     "An expense is money spent. The toys waiting on shelves to sell are called what?",
+     "One is the oven used to bake. The other is the cookies waiting to be sold. What are the cookies called?"
+    ]
+   ],
+   "practice": [
+    "What do we call the things a store has waiting to sell?",
+    "A toy store has boxes of toys in the back room to sell. What are they?"
+   ],
+   "sealed": [
+    [
+     "Which word names goods kept for selling?",
+     "Shirts on a clothing store's racks wait for shoppers. What are they?"
+    ],
+    [
+     "What are the products a shop holds to sell?",
+     "Name the books on a bookstore's shelves waiting to be bought."
+    ],
+    [
+     "A grocery store has cans on shelves for customers. What are the cans?",
+     "What do we call items ready to be sold?"
+    ],
+    [
+     "What does a store keep on hand to sell?",
+     "Shelves full of books for buyers are a shop's what?"
+    ],
+    [
+     "Name the goods a business is holding to sell.",
+     "A bike shop has new bikes waiting for buyers. What are they?"
+    ],
+    [
+     "What are all the items waiting for buyers in a store?",
+     "Which word means goods a business has for sale?"
+    ],
+    [
+     "A shoe store has boxes of shoes ready to sell. What are they?",
+     "What are the things a business holds to sell later?"
+    ],
+    [
+     "What do we call a shop's goods kept ready for customers?",
+     "Books waiting on shelves for buyers are called what?"
+    ],
+    [
+     "What are goods held by a business until they are sold?",
+     "A farm store keeps jars of jam to sell. What are the jars?"
+    ]
+   ]
+  },
+  {
+   "id": "invoice",
+   "term": "invoice",
+   "forms": [
+    "invoice",
+    "invoices",
+    "bill"
+   ],
+   "rivals": [
+    "receipt",
+    "ledger",
+    "liability"
+   ],
+   "meaning": "What is a document asking for payment?",
+   "statements": [
+    "What is a document asking for payment?",
+    "A paper lists repairs and the money due. What is it?",
+    "What is a seller's written request for money?"
+   ],
+   "teach": [
+    [
+     "What is a document asking for payment?",
+     "A paper asks a customer to pay. What is that document called?",
+     "Name the document that asks for payment."
+    ],
+    [
+     "A paper lists repairs and the money due. What is it?",
+     "What is a list of repairs with the money owed?",
+     "A repair shop hands over a paper showing the work done and the money due. Name it."
+    ],
+    [
+     "What is a seller's written request for money?",
+     "A seller writes to ask for money. What is that request called?",
+     "Name the written request for money from a seller."
+    ]
+   ],
+   "lessons": [
+    [
+     "A painter paints a house and sends a paper saying, \"You owe $300. Please pay by May 1.\" What is that paper called?",
+     "The painter's paper lists the work and asks for payment. What do we call it?",
+     "What is a paper a seller sends to ask a buyer to pay?"
+    ],
+    [
+     "A flour seller sends the bakery a list of the flour delivered and the money due. What is that list called?",
+     "The bakery must pay the amount on the seller's list. What is it called?",
+     "A paper that shows what was sold and how much is owed is called what?"
+    ],
+    [
+     "A plumber fixes a sink and emails a page saying the price and asking for payment. What is that page called?",
+     "The plumber's page asks to be paid for the work. What is it?",
+     "What do we call a request for payment sent by a seller?"
+    ],
+    [
+     "A receipt shows you already paid. A paper asking you to pay is called what?",
+     "A ledger keeps records. A paper a seller sends asking to be paid is called what?",
+     "One comes after paying. The other comes before, asking for money. What is the second called?"
+    ]
+   ],
+   "practice": [
+    "What paper does a business send to ask to be paid?",
+    "A plumber sends a paper listing the work and the price owed. What is it?"
+   ],
+   "sealed": [
+    [
+     "Which document asks a customer to pay?",
+     "A mechanic gives a list of repairs and the amount due. What is that?"
+    ],
+    [
+     "What written request for money does a seller send?",
+     "Name the paper that shows money due for work done."
+    ],
+    [
+     "A seller asks in writing to be paid. What did the seller send?",
+     "What document requests payment?"
+    ],
+    [
+     "What do we call a paper that lists what is owed?",
+     "Which document comes from a seller asking for money?"
+    ],
+    [
+     "A painter sends a paper listing the job and the price due. What is it?",
+     "What is a written request to be paid?"
+    ],
+    [
+     "Name the document a business uses to ask for payment.",
+     "What does a seller send to request money in writing?"
+    ],
+    [
+     "What paper lists repairs and how much money is due?",
+     "Which word names a payment request from a seller?"
+    ],
+    [
+     "A shop mails a customer a paper asking for payment. What is it?",
+     "What is a document showing the money a buyer still owes?"
+    ],
+    [
+     "What written paper asks a buyer for money?",
+     "A repair person lists the work done and what to pay. Name that paper."
+    ]
+   ]
+  },
+  {
+   "id": "receipt",
+   "term": "receipt",
+   "forms": [
+    "receipt",
+    "receipts",
+    "sales slip"
+   ],
+   "rivals": [
+    "invoice",
+    "ledger",
+    "journal"
+   ],
+   "meaning": "What is a record showing a payment was made?",
+   "statements": [
+    "What is a record showing a payment was made?",
+    "A slip prints after a cash sale. What is the slip?",
+    "What is written proof of a purchase already paid for?"
+   ],
+   "teach": [
+    [
+     "What is a record showing a payment was made?",
+     "A record shows that a payment was made. What is it called?",
+     "Name the record that shows a payment was made."
+    ],
+    [
+     "A slip prints after a cash sale. What is the slip?",
+     "What is the slip printed after a cash sale?",
+     "After a cash sale, a little slip is printed. Name it."
+    ],
+    [
+     "What is written proof of a purchase already paid for?",
+     "You have written proof that you already paid. What is it called?",
+     "Name the written proof of a purchase that is paid for."
+    ]
+   ],
+   "lessons": [
+    [
+     "Dad buys milk and the cashier gives a slip that says \"Paid $3.\" What is that slip called?",
+     "The slip proves Dad paid for the milk. What do we call it?",
+     "What is a paper that proves you paid for something called?"
+    ],
+    [
+     "After buying shoes, Lily gets a paper showing the shoes and the amount paid. What is that paper?",
+     "Lily keeps the paper in case the shoes need to go back. What is it called?",
+     "A slip showing what was bought and paid for is called what?"
+    ],
+    [
+     "A shop emails a note saying \"Thank you, we got your $20 payment.\" What is the note called?",
+     "The note proves the payment was made. What do we call it?",
+     "What do we call proof of payment?"
+    ],
+    [
+     "An invoice asks you to pay. A paper that shows you already paid is called what?",
+     "A coupon gives money off. A paper that proves you paid is called what?",
+     "One is a request for money. The other is proof the money was paid. What is the proof called?"
+    ]
+   ],
+   "practice": [
+    "What paper proves you paid for something?",
+    "After buying a sandwich, you get a printed slip. What is it?"
+   ],
+   "sealed": [
+    [
+     "Which paper shows that a payment has been made?",
+     "A store prints a slip when you pay cash. What is it?"
+    ],
+    [
+     "What is proof in writing that something was paid for?",
+     "Name the slip you get after paying at a register."
+    ],
+    [
+     "You paid for shoes and got a paper to prove it. What is the paper?",
+     "What record shows money was paid?"
+    ],
+    [
+     "What do we call written proof of a paid purchase?",
+     "A cashier hands you a printed slip after the sale. What is that?"
+    ],
+    [
+     "Name the record proving a payment happened.",
+     "What paper do you keep to show you already paid?"
+    ],
+    [
+     "A shop gives a slip after a cash sale. Name the slip.",
+     "Which word names proof of a purchase already paid?"
+    ],
+    [
+     "What record shows that a buyer has paid?",
+     "After paying for groceries, you get a paper. What is it?"
+    ],
+    [
+     "What is a slip that proves a cash sale was paid?",
+     "What written record shows a payment was made?"
+    ],
+    [
+     "Which paper is proof that you paid for something?",
+     "You buy a book and the store prints a slip. What is it called?"
+    ]
+   ]
+  },
+  {
+   "id": "ledger",
+   "term": "ledger",
+   "forms": [
+    "ledger",
+    "ledgers",
+    "general ledger"
+   ],
+   "rivals": [
+    "journal",
+    "balance sheet",
+    "income statement"
+   ],
+   "meaning": "What is a book of accounts grouped by type?",
+   "statements": [
+    "What is a book of accounts grouped by type?",
+    "A record has separate sections for cash and sales. What is it?",
+    "What is a collection of accounts showing the changes in each?"
+   ],
+   "teach": [
+    [
+     "What is a book of accounts grouped by type?",
+     "A book groups accounts by type. What is the book called?",
+     "Name the book of accounts sorted by type."
+    ],
+    [
+     "A record has separate sections for cash and sales. What is it?",
+     "What record keeps cash and sales in separate sections?",
+     "Cash has one section and sales has another in this record. Name it."
+    ],
+    [
+     "What is a collection of accounts showing the changes in each?",
+     "A collection of accounts shows how each one changes. What is it called?",
+     "Name the collection of accounts that shows changes in each."
+    ]
+   ],
+   "lessons": [
+    [
+     "A shop keeps a big book with a page for cash, a page for rent and a page for each account. What is that book called?",
+     "Each account has its own page in the shop's big record book. What is that book called?",
+     "What is the main book of accounts where each account is kept separately?"
+    ],
+    [
+     "An accountant moves every money record into the right account page in a big book. What is this book called?",
+     "The big book shows how much is in each account. What do we call it?",
+     "A record book that sorts money records by account is called what?"
+    ],
+    [
+     "A business wants to see how much it has spent on rent all year. It looks at the rent page in which book?",
+     "The rent page shows every rent payment in one place. What book holds that page?",
+     "What do we call the book of all of a business's accounts?"
+    ],
+    [
+     "A journal lists records in date order first. The book that sorts them into each account is called what?",
+     "A receipt is one slip. The big book with a page for every account is called what?",
+     "One lists records day by day. The other sorts them by account. What is the sorting book called?"
+    ]
+   ],
+   "practice": [
+    "What accounting book sorts accounts into groups?",
+    "A book has one page for cash and another for sales. What is it?"
+   ],
+   "sealed": [
+    [
+     "Which book holds accounts grouped by kind?",
+     "A record keeps cash in one part and sales in another. What is it?"
+    ],
+    [
+     "What shows each account and how it changed?",
+     "Name the accounting book where accounts are sorted by type."
+    ],
+    [
+     "Cash and sales each get their own section in which record?",
+     "What is a set of accounts showing changes in each one?"
+    ],
+    [
+     "What do we call a book of accounts sorted into types?",
+     "Which record has a separate part for each account, like cash?"
+    ],
+    [
+     "Name the collection of accounts that tracks changes in each.",
+     "A book has sections for cash, sales and rent. What is it called?"
+    ],
+    [
+     "What book groups a business's accounts by type?",
+     "In what record does each account, like cash, get its own section?"
+    ],
+    [
+     "Which accounting record shows changes in every account?",
+     "A business sorts its accounts by kind in one book. What is it?"
+    ],
+    [
+     "What is a book where accounts are grouped by type?",
+     "Name the record with one section for cash and one for sales."
+    ],
+    [
+     "What collection shows each account's changes?",
+     "Which book of accounts keeps each type in its own place?"
+    ]
+   ]
+  },
+  {
+   "id": "journal",
+   "term": "journal",
+   "forms": [
+    "journal",
+    "journals",
+    "general journal"
+   ],
+   "rivals": [
+    "ledger",
+    "receipt",
+    "invoice"
+   ],
+   "meaning": "What is a record of transactions in date order?",
+   "statements": [
+    "What is a record of transactions in date order?",
+    "A first entry book lists sales as they happen. What is it?",
+    "What accounting book records events day by day?"
+   ],
+   "teach": [
+    [
+     "What is a record of transactions in date order?",
+     "Transactions are recorded in date order. What is that record called?",
+     "Name the record that lists transactions by date."
+    ],
+    [
+     "A first entry book lists sales as they happen. What is it?",
+     "What book lists sales right as they happen, as the first entry?",
+     "Sales are written down in a first entry book as they happen. Name that book."
+    ],
+    [
+     "What accounting book records events day by day?",
+     "An accounting book records what happens each day. What is it called?",
+     "Name the accounting book that records events day by day."
+    ]
+   ],
+   "lessons": [
+    [
+     "A shop writes down every sale and payment the moment it happens, day by day, in a book. What is the book called?",
+     "The shop's first record book lists everything in date order. What do we call it?",
+     "What is the book where each business money event is first written in date order?"
+    ],
+    [
+     "On Monday a bakery writes \"Bought flour, $50.\" On Tuesday it writes \"Sold bread, $80.\" Where are these first written?",
+     "The bakery's day-by-day record of money events is kept in what book?",
+     "In accounting, the book of first entry is called what?"
+    ],
+    [
+     "An accountant records each money event in date order before sorting it into accounts. What is that first record book called?",
+     "Each event goes in this book first, then into the account pages. What is this first book?",
+     "What do we call the day-by-day record of money events?"
+    ],
+    [
+     "A ledger sorts records by account. The book where records are first written in date order is called what?",
+     "A balance sheet is a summary. The day-by-day list of money events is called what?",
+     "One sorts records by account. The other lists them by date first. What is the date-order book called?"
+    ]
+   ],
+   "practice": [
+    "Which accounting book lists each transaction by its date?",
+    "A shop writes each sale down the moment it happens. In what book?"
+   ],
+   "sealed": [
+    [
+     "What record keeps transactions in order of date?",
+     "Name the first book where sales get written as they happen."
+    ],
+    [
+     "Which accounting book is kept day by day?",
+     "What is a list of transactions in the order they happened?"
+    ],
+    [
+     "A clerk writes down every sale as it happens, in date order. What book is it?",
+     "What do we call an accounting book that records each day's events?"
+    ],
+    [
+     "Name the book of transactions kept in date order.",
+     "Where are sales first written down as they happen?"
+    ],
+    [
+     "What accounting record goes day by day?",
+     "Sales are listed in the first entry book. Name the book."
+    ],
+    [
+     "Which record lists transactions from first date to last?",
+     "What do we call the book of first entries in accounting?"
+    ],
+    [
+     "What book shows events in the order they happened, day by day?",
+     "A business records sales right away, in order. What book does it use?"
+    ],
+    [
+     "What is the accounting book of daily events called?",
+     "Name the record that puts transactions in date order."
+    ],
+    [
+     "Where does a business first record its sales, one by one, as they happen?",
+     "Which accounting book records events in the order of their dates?"
+    ]
+   ]
+  },
+  {
+   "id": "balance_sheet",
+   "term": "balance sheet",
+   "forms": [
+    "balance sheet",
+    "balance sheets",
+    "statement of financial position"
+   ],
+   "rivals": [
+    "income statement",
+    "ledger",
+    "journal"
+   ],
+   "meaning": "What report shows assets, debts and owners' shares on one date?",
+   "statements": [
+    "What report shows assets, debts and owners' shares on one date?",
+    "What is a year-end snapshot of what a company owns and owes?",
+    "What report shows financial position at a point in time?"
+   ],
+   "teach": [
+    [
+     "What report shows assets, debts and owners' shares on one date?",
+     "A report lists assets, debts and owners' shares for one day. What is it?",
+     "Name the report of assets, debts and owners' shares on a single date."
+    ],
+    [
+     "What is a year-end snapshot of what a company owns and owes?",
+     "At year end, a report shows what a company owns and owes. What is that report?",
+     "Name the year-end snapshot of what a company owns and owes."
+    ],
+    [
+     "What report shows financial position at a point in time?",
+     "A report shows where a business stands with money at one point in time. What is it?",
+     "Name the report of financial position at one moment."
+    ]
+   ],
+   "lessons": [
+    [
+     "A shop makes a page showing what it owns, what it owes and the owner's share on December 31. What is the page called?",
+     "The page shows the shop's money picture on one day. What do we call it?",
+     "What is a report that shows a business's assets, liabilities and owner's equity on one date?"
+    ],
+    [
+     "A bakery's report lists ovens and cash on one side, and loans and the owner's share on the other. What is it?",
+     "The two sides of the report must be equal. What is this report called?",
+     "A report where assets equal liabilities plus equity is called what?"
+    ],
+    [
+     "At the end of the year, a toy store makes a snapshot of everything it owns and owes. What is that report called?",
+     "The snapshot shows the toy store's money position on one day. What do we call it?",
+     "What do we call the snapshot report of what a business owns and owes?"
+    ],
+    [
+     "An income statement shows earning and spending over time. A snapshot of what is owned and owed on one day is called what?",
+     "A ledger holds all the accounts. The one-day report of assets and liabilities is called what?",
+     "One shows a whole year of earnings. The other shows one day's owning and owing. What is the second called?"
+    ]
+   ],
+   "practice": [
+    "Which report shows what a business owns and owes on one day?",
+    "On December 31, a company lists everything it owns and owes. What report is that?"
+   ],
+   "sealed": [
+    [
+     "What report is like a picture of what a company owns and owes?",
+     "Name the report showing assets and debts on one date."
+    ],
+    [
+     "Which report shows a business's money position at one moment?",
+     "At the end of the year, a firm shows what it owns and owes. What report is this?"
+    ],
+    [
+     "What report lists owners' shares, assets and debts on a single day?",
+     "What do we call a snapshot of a company's money position?"
+    ],
+    [
+     "Name the report that shows what a company owns and owes right now.",
+     "Which report gives financial position at a point in time?"
+    ],
+    [
+     "A report shows a shop's assets and debts on June 30. What is it?",
+     "What report shows a firm's financial position on one date?"
+    ],
+    [
+     "What report shows owning and owing at year end?",
+     "Which report lists assets, debts and owner shares for one day only?"
+    ],
+    [
+     "What do we call a report of financial position on a certain date?",
+     "A company makes a one-day snapshot of what it owns and owes. Name it."
+    ],
+    [
+     "Name the report of a business's assets and debts at one moment.",
+     "What report is a snapshot taken at the end of the year?"
+    ],
+    [
+     "What report tells what a business owns, owes and the owners' part, on one date?",
+     "Which report shows where a company stands at one point in time?"
+    ]
+   ]
+  },
+  {
+   "id": "income_statement",
+   "term": "income statement",
+   "forms": [
+    "income statement",
+    "income statements",
+    "profit and loss statement",
+    "profit and loss",
+    "P&L"
+   ],
+   "rivals": [
+    "balance sheet",
+    "ledger",
+    "revenue"
+   ],
+   "meaning": "What report shows earnings and expenses over time?",
+   "statements": [
+    "What report shows earnings and expenses over time?",
+    "A monthly report shows sales, costs and profit. What is it?",
+    "What report shows whether a business made a profit during a period?"
+   ],
+   "teach": [
+    [
+     "What report shows earnings and expenses over time?",
+     "A report shows earnings and expenses over a span of time. What is it called?",
+     "Name the report of earnings and expenses over time."
+    ],
+    [
+     "A monthly report shows sales, costs and profit. What is it?",
+     "What report shows a month of sales, costs and profit?",
+     "Each month a shop makes a report of its sales, costs and profit. Name the report."
+    ],
+    [
+     "What report shows whether a business made a profit during a period?",
+     "A report tells if a business earned a profit during a period. What is it?",
+     "Name the report that shows if a business earned a profit over a period."
+    ]
+   ],
+   "lessons": [
+    [
+     "A shop makes a report showing all money earned and all money spent this year, and whether it made money. What is the report?",
+     "The report ends by showing if the shop gained or lost money over the year. What is it called?",
+     "What is a report that shows revenue and expenses over a time period?"
+    ],
+    [
+     "A bakery's report lists bread earnings, then rent and flour costs, and ends with what is left. What is that report called?",
+     "The bakery's report shows earning minus spending for the month. What do we call it?",
+     "A report that shows if a business made or lost money over a time is called what?"
+    ],
+    [
+     "A toy store wants to know if it made money in June. Which report shows June's earnings and costs?",
+     "The June report shows money in, money out, and the result. What is it called?",
+     "What do we call the report of a business's earnings and costs for a period?"
+    ],
+    [
+     "A balance sheet shows one day's owning and owing. A report of earnings and costs over a period is called what?",
+     "A receipt shows one payment. The report of a year's earnings minus costs is called what?",
+     "One is a snapshot on a single day. The other covers a whole period of earning and spending. What is the second?"
+    ]
+   ],
+   "practice": [
+    "Which report tells how much a business earned and spent this year?",
+    "A shop's report shows sales, costs and profit for March. What report is it?"
+   ],
+   "sealed": [
+    [
+     "What report covers earnings and expenses for a period?",
+     "Name the report that shows a month's sales, costs and profit."
+    ],
+    [
+     "Which report tells if a company made money this year?",
+     "What do we call a report of earnings and costs over time?"
+    ],
+    [
+     "A report shows a store's sales, costs and profit for one month. What is it?",
+     "Which report shows profit for a period of time?"
+    ],
+    [
+     "Name the report that tracks earnings and expenses over a span of time.",
+     "What report answers whether a business earned a profit this month?"
+    ],
+    [
+     "Which monthly report lists sales, costs and profit?",
+     "Which report covers earning and spending over a period?"
+    ],
+    [
+     "What do we call a report on whether a business earned a profit?",
+     "A business reports what it earned and spent over a year. Name the report."
+    ],
+    [
+     "Which report shows earnings and expenses across time?",
+     "What report shows a shop's profit during a period?"
+    ],
+    [
+     "A company shows how much it earned and spent last quarter. What report is that?",
+     "Name the report showing profit over a period."
+    ],
+    [
+     "What report shows money earned and money spent over time?",
+     "Which report tells if a business had profit during the month?"
+    ]
+   ]
+  },
+  {
+   "id": "depreciation",
+   "term": "depreciation",
+   "forms": [
+    "depreciation",
+    "depreciate",
+    "depreciating",
+    "depreciated"
+   ],
+   "rivals": [
+    "expense",
+    "asset",
+    "audit"
+   ],
+   "meaning": "What is spreading the cost of a lasting asset over its useful years?",
+   "statements": [
+    "What is spreading the cost of a lasting asset over its useful years?",
+    "A business counts part of a truck's cost each year it is used. What is this?",
+    "What is allocating the cost of equipment over time?"
+   ],
+   "teach": [
+    [
+     "What is spreading the cost of a lasting asset over its useful years?",
+     "The cost of a lasting asset is spread over its useful years. What is that called?",
+     "Name the spreading of a lasting asset's cost over its useful years."
+    ],
+    [
+     "A business counts part of a truck's cost each year it is used. What is this?",
+     "What is it called to count part of a truck's cost in each year of use?",
+     "Each year a truck is used, part of its cost is counted. Name this."
+    ],
+    [
+     "What is allocating the cost of equipment over time?",
+     "The cost of equipment is allocated over time. What is that called?",
+     "Name the allocating of equipment cost over time."
+    ]
+   ],
+   "lessons": [
+    [
+     "A bakery buys a $1,000 oven that will last 10 years. Each year it counts $100 of the oven as used up. What is that called?",
+     "The oven loses value bit by bit as it gets older. What do we call spreading its cost over the years?",
+     "What is spreading the cost of a long-lasting thing over the years it is used called?"
+    ],
+    [
+     "A delivery van is worth less each year as it wears out. What is this drop in value called in accounting?",
+     "The van's value goes down a little every year. What is that called?",
+     "In accounting, a long-lasting thing losing value over time is called what?"
+    ],
+    [
+     "A school buys computers. Each year the computers are counted as worth a bit less. What is that called?",
+     "The computers wear out and lose value year by year. What do we call it?",
+     "What do we call the yearly drop in value of equipment?"
+    ],
+    [
+     "An expense like rent is paid each month. Spreading an oven's cost over its useful years is called what?",
+     "An asset is the oven itself. The oven's value going down each year is called what?",
+     "One is the thing owned. The other is its value wearing down over time. What is the wearing down called?"
+    ]
+   ],
+   "practice": [
+    "What do we call splitting a machine's cost across the years it is used?",
+    "A bakery counts part of its oven's cost each year. What is this?"
+   ],
+   "sealed": [
+    [
+     "Which word names spreading a long-lasting asset's cost over its years of use?",
+     "A farm counts some of a tractor's cost each year. What is this called?"
+    ],
+    [
+     "What is it called to share out equipment cost over time?",
+     "Name the way a truck's cost is counted a bit each year it is used."
+    ],
+    [
+     "A company spreads a computer's cost over five years. What is that?",
+     "What do we call spreading the cost of a lasting asset?"
+    ],
+    [
+     "What is counting part of a machine's cost every year it works?",
+     "Which word means allocating equipment costs over the years?"
+    ],
+    [
+     "Name the spreading of an asset's cost across its useful life.",
+     "A shop counts a slice of its van's cost each year. What is that?"
+    ],
+    [
+     "What is it called when equipment cost is spread out over time?",
+     "A business counts part of a truck's price each year. Name this."
+    ],
+    [
+     "Which word names counting a lasting asset's cost bit by bit over the years?",
+     "What is spreading a truck's cost over the years it is used?"
+    ],
+    [
+     "A factory spreads the cost of a machine over ten years. What is this?",
+     "What do we call allocating the cost of tools over time?"
+    ],
+    [
+     "What is it when the cost of a lasting asset is split over useful years?",
+     "Each year of use, a part of the truck's cost is counted. What is this called?"
+    ]
+   ]
+  },
+  {
+   "id": "audit",
+   "term": "audit",
+   "forms": [
+    "audit",
+    "audits",
+    "auditing",
+    "audited"
+   ],
+   "rivals": [
+    "depreciation",
+    "ledger",
+    "balance sheet"
+   ],
+   "meaning": "What is a careful review of financial records?",
+   "statements": [
+    "What is a careful review of financial records?",
+    "An outside expert checks a firm's accounts. What is this?",
+    "What is an examination of reports and supporting records?"
+   ],
+   "teach": [
+    [
+     "What is a careful review of financial records?",
+     "Someone reviews financial records carefully. What is that called?",
+     "Name the careful review of financial records."
+    ],
+    [
+     "An outside expert checks a firm's accounts. What is this?",
+     "What is it called when an outside expert checks a firm's accounts?",
+     "A firm's accounts are checked by an outside expert. Name this check."
+    ],
+    [
+     "What is an examination of reports and supporting records?",
+     "Reports and supporting records are examined. What is that called?",
+     "Name the examination of reports and their supporting records."
+    ]
+   ],
+   "lessons": [
+    [
+     "An outside checker looks through a company's books to make sure the numbers are right. What is this check called?",
+     "The checker makes sure the company's records are true and correct. What do we call this?",
+     "What is a careful check of a business's money records called?"
+    ],
+    [
+     "Once a year, an accountant from another firm checks a toy store's records. What is that called?",
+     "The outside accountant checks every record at the toy store. What is this check?",
+     "A review of financial records by an independent expert is called what?"
+    ],
+    [
+     "The school club's money box is checked by a parent to be sure every dollar is counted right. What is that called?",
+     "The parent checks the club's money records for mistakes. What do we call this?",
+     "What do we call an official check of money records?"
+    ],
+    [
+     "A ledger is the record book. A careful outside check of those records is called what?",
+     "A correction fixes one mistake. A full careful check of all the money records is called what?",
+     "One is where records are kept. The other is checking them. What is the checking called?"
+    ]
+   ],
+   "practice": [
+    "What do we call a close check of a company's money records?",
+    "An expert from outside looks over a store's accounts. What is happening?"
+   ],
+   "sealed": [
+    [
+     "Which word names a close review of money records?",
+     "A firm hires an outside expert to check its accounts. What is that?"
+    ],
+    [
+     "What is an examination of financial reports and records?",
+     "Name the check an outside expert does on a company's accounts."
+    ],
+    [
+     "An expert carefully looks through a school's money records. What is this?",
+     "What do we call a careful look at financial records?"
+    ],
+    [
+     "What is it called when someone examines reports and the records behind them?",
+     "An outside checker reviews a firm's books. Name this."
+    ],
+    [
+     "Name the careful check of a business's financial records.",
+     "What is it when an outside expert looks over the accounts?"
+    ],
+    [
+     "What is a close examination of reports and supporting papers?",
+     "A business's accounts get checked by an outsider. What is that called?"
+    ],
+    [
+     "Which word means carefully reviewing financial records?",
+     "Experts from outside go through a company's accounts. What is this?"
+    ],
+    [
+     "What is a careful check that the money records are right?",
+     "Name the examination of reports and their backup records."
+    ],
+    [
+     "What review looks carefully at a firm's financial records?",
+     "An outside expert examines a firm's reports and records. What is it called?"
+    ]
+   ]
+  }
+ ]
+}

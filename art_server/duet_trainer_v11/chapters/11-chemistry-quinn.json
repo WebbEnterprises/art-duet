@@ -1,0 +1,1607 @@
+{
+ "title": "MMLU 11: Chemistry",
+ "level": "second grade",
+ "concepts": [
+  {
+   "id": "atom",
+   "term": "atom",
+   "forms": [
+    "atom",
+    "atoms"
+   ],
+   "rivals": [
+    "molecule",
+    "molecules",
+    "compound",
+    "cell"
+   ],
+   "meaning": "What is the smallest unit of an element that still has its identity?",
+   "statements": [
+    "What is the smallest unit of an element that still has its identity?",
+    "One what of gold is a tiny bit of gold?",
+    "What has a small center and electrons around it?"
+   ],
+   "teach": [
+    [
+     "What is the smallest unit of an element that still has its identity?",
+     "An element's smallest unit still has the element's identity. What is that unit called?",
+     "Name the smallest unit of an element that keeps the element's identity."
+    ],
+    [
+     "One what of gold is a tiny bit of gold?",
+     "A single tiny unit of gold is still a bit of gold. What is that unit called?",
+     "The smallest bit of gold that is still gold is one what?"
+    ],
+    [
+     "What has a small center and electrons around it?",
+     "A small center with electrons around it makes up what?",
+     "Which tiny unit has a small center with electrons around it?"
+    ]
+   ],
+   "lessons": [
+    [
+     "A gold ring is made of tiny pieces too small to see. What is the smallest piece of gold that is still gold?",
+     "If you cut gold into smaller and smaller pieces, what is the tiniest piece that is still gold?",
+     "Gold is built from very tiny units of gold. What is the smallest unit of an element called?"
+    ],
+    [
+     "The pencil lead in a kid's pencil is made of carbon. What is the smallest piece of carbon called?",
+     "Pencil lead is carbon. If you split it down as small as it can go and still be carbon, what is that piece called?",
+     "Carbon in a pencil is built from very tiny units. What is the smallest unit of carbon called?"
+    ],
+    [
+     "Aluminum foil in the kitchen is made of tiny pieces of aluminum. What is the smallest piece of aluminum called?",
+     "If you tear kitchen foil into the tiniest piece that is still aluminum, what is that piece?",
+     "The foil is built from very tiny units of aluminum. What do we call one of those smallest units?"
+    ],
+    [
+     "A water molecule is made of three small parts joined together. What is each of those small parts called?",
+     "A molecule of water has one oxygen piece and two hydrogen pieces. What is each tiny piece called?",
+     "Molecules are built from smaller pieces held together. What is each smallest piece called?"
+    ]
+   ],
+   "practice": [
+    "What do we call the smallest unit of an element that still has its identity?",
+    "Electrons go around a small center. What is this whole thing called?"
+   ],
+   "sealed": [
+    [
+     "Which word means the smallest unit of an element that keeps its identity?",
+     "Gold is made of tiny units, and each one is a tiny bit of gold. What is one unit called?"
+    ],
+    [
+     "Name the thing that has a small center and electrons around it.",
+     "Break an element down to its smallest unit that is still that element. What do you have?"
+    ],
+    [
+     "What do we call one of the tiny units of gold that is itself a bit of gold?",
+     "It has a small center, and electrons are around that center. What is it?"
+    ],
+    [
+     "Scientists have a name for the smallest unit of an element with its identity. What is it?",
+     "Name the tiny unit of gold that is still a tiny bit of gold."
+    ],
+    [
+     "Electrons are around its small center. What unit of matter is this?",
+     "The tiniest unit of an element that still has the element's identity is a what?"
+    ],
+    [
+     "A tiny bit of gold can be just one what?",
+     "What do we call a small center together with the electrons around it?"
+    ],
+    [
+     "Give the name for the smallest unit that still counts as a certain element.",
+     "Think of the smallest bit of gold there is. It is one gold what?"
+    ],
+    [
+     "Picture a small center with electrons all around it. What are you picturing?",
+     "What is the name of the smallest unit of an element that is still that same element?"
+    ],
+    [
+     "One single unit of gold is a tiny bit of gold. Which word names that unit?",
+     "Which word names a unit with a small center and electrons around it?"
+    ]
+   ]
+  },
+  {
+   "id": "molecule",
+   "term": "molecule",
+   "forms": [
+    "molecule",
+    "molecules"
+   ],
+   "rivals": [
+    "atom",
+    "element",
+    "mixture"
+   ],
+   "meaning": "What is a group of two or more atoms bonded into one unit with no overall charge?",
+   "statements": [
+    "What is a group of two or more atoms bonded into one unit with no overall charge?",
+    "Two oxygen atoms can join to make one oxygen what?",
+    "Two hydrogen atoms and one oxygen atom are in every water what?"
+   ],
+   "teach": [
+    [
+     "What is a group of two or more atoms bonded into one unit with no overall charge?",
+     "Two or more atoms bond into one unit with no overall charge. What is that unit called?",
+     "Name the unit made when two or more atoms bond together and have no overall charge."
+    ],
+    [
+     "Two oxygen atoms can join to make one oxygen what?",
+     "What do two oxygen atoms make when they join together?",
+     "When a pair of oxygen atoms join, what one thing do they make?"
+    ],
+    [
+     "Two hydrogen atoms and one oxygen atom are in every water what?",
+     "What unit of water has two hydrogen atoms and one oxygen atom?",
+     "Every water what has two hydrogen atoms and one oxygen atom?"
+    ]
+   ],
+   "lessons": [
+    [
+     "Water is two hydrogen atoms joined to one oxygen atom. What is this group of joined atoms called?",
+     "One oxygen atom bonds to two hydrogen atoms to make a tiny bit of water. What do we call that group?",
+     "Three atoms hold on to each other to make water. What is a group of bonded atoms called?"
+    ],
+    [
+     "The oxygen we breathe is two oxygen atoms stuck together. What is this pair of joined atoms called?",
+     "Two oxygen atoms bond to make the oxygen in the air. What do we call that bonded pair?",
+     "In the air, oxygen atoms go around in pairs that are joined. What is each joined pair called?"
+    ],
+    [
+     "A grain of sugar is made of tiny groups of carbon, hydrogen, and oxygen atoms bonded together. What is one such group called?",
+     "Sugar is built from many atoms joined into small groups. What do we call one bonded group?",
+     "Carbon, hydrogen, and oxygen atoms hold together to make sugar. What is that joined group of atoms called?"
+    ],
+    [
+     "An atom is one tiny piece. When two or more atoms hold on to each other, what do they make?",
+     "One atom is alone. What do we call two or more atoms bonded together?",
+     "Atoms are single pieces. When atoms join and stay together, what is the new group called?"
+    ]
+   ],
+   "practice": [
+    "A group of two or more bonded atoms with no overall charge is called what?",
+    "Two hydrogen atoms and one oxygen atom together make one water what?"
+   ],
+   "sealed": [
+    [
+     "Which word means two or more atoms bonded into one unit with no overall charge?",
+     "A pair of oxygen atoms joins up. What is the new unit of oxygen called?"
+    ],
+    [
+     "Name the unit of water that always has two hydrogen atoms and one oxygen atom.",
+     "Atoms can bond into a group that acts as one unit with no overall charge. What is the group?"
+    ],
+    [
+     "Name what you get when two oxygen atoms join into one unit.",
+     "It is a unit of water with two hydrogen atoms and one oxygen atom. What is it called?"
+    ],
+    [
+     "What do we call a bonded group of atoms that has no overall charge?",
+     "Two atoms of oxygen join. Together they are one oxygen what?"
+    ],
+    [
+     "What do two hydrogen atoms and one oxygen atom form in water?",
+     "Several atoms are bonded into a single unit, and the unit has no overall charge. Name the unit."
+    ],
+    [
+     "What is made when one oxygen atom joins with another oxygen atom?",
+     "In water, two hydrogen atoms are joined to one oxygen atom. What is this group called?"
+    ],
+    [
+     "When at least two atoms bond into one unit with no overall charge, they form a what?",
+     "Oxygen atoms can join two at a time. What does each joined pair make?"
+    ],
+    [
+     "Each tiny unit of water holds two hydrogen atoms and one oxygen atom. What is the unit?",
+     "Give the name for one unit of bonded atoms with no overall charge."
+    ],
+    [
+     "Join two oxygen atoms and you get a single oxygen what?",
+     "Which word names the water unit made of two hydrogen atoms and one oxygen atom?"
+    ]
+   ]
+  },
+  {
+   "id": "element",
+   "term": "element",
+   "forms": [
+    "element",
+    "elements"
+   ],
+   "rivals": [
+    "compound",
+    "mixture",
+    "molecule"
+   ],
+   "meaning": "What is a pure substance made of just one kind of atom?",
+   "statements": [
+    "What is a pure substance made of just one kind of atom?",
+    "All atoms of the same what have the same number of protons?",
+    "Each square on the periodic table stands for what?"
+   ],
+   "teach": [
+    [
+     "What is a pure substance made of just one kind of atom?",
+     "A pure substance has just one kind of atom in it. What is it called?",
+     "Name the kind of pure substance that is made of only one kind of atom."
+    ],
+    [
+     "All atoms of the same what have the same number of protons?",
+     "Atoms with the same number of protons all belong to the same what?",
+     "The number of protons is the same in all atoms of one what?"
+    ],
+    [
+     "Each square on the periodic table stands for what?",
+     "What does one square on the periodic table stand for?",
+     "On the periodic table, every square stands for one what?"
+    ]
+   ],
+   "lessons": [
+    [
+     "A gold ring is made of only gold atoms, just one kind. What is a substance like gold called?",
+     "Gold has only one kind of atom in it. What do we call a substance made of one kind of atom?",
+     "Pure gold cannot be split into other substances. It is all one kind of atom. What is gold?"
+    ],
+    [
+     "The oxygen in the air is made of only oxygen atoms. What is a substance like oxygen called?",
+     "Oxygen has only one kind of atom. What do we call a substance like that?",
+     "Oxygen gas is all oxygen atoms and nothing else. What kind of substance is it?"
+    ],
+    [
+     "Aluminum foil in the kitchen is made of only aluminum atoms. What is aluminum called?",
+     "Kitchen foil is made of just one kind of atom, aluminum. What do we call a substance like aluminum?",
+     "Aluminum has only aluminum atoms in it. What kind of substance is aluminum?"
+    ],
+    [
+     "Water is a compound because it has two kinds of atoms. Oxygen has only one kind of atom. What is oxygen?",
+     "A compound has different kinds of atoms joined. What do we call a substance like oxygen with only one kind?",
+     "Salt is a compound of sodium and chlorine joined. Gold is just gold atoms. What is gold?"
+    ]
+   ],
+   "practice": [
+    "A pure substance made of just one kind of atom is called what?",
+    "The squares on the periodic table each stand for a what?"
+   ],
+   "sealed": [
+    [
+     "Which word means a pure substance with only one kind of atom?",
+     "If two atoms have the same number of protons, they are atoms of the same what?"
+    ],
+    [
+     "Look at one square on the periodic table. What does it stand for?",
+     "Only one kind of atom makes up this pure substance. What is the substance?"
+    ],
+    [
+     "The proton count never differs among atoms of the same what?",
+     "Name the thing that each square of the periodic table stands for."
+    ],
+    [
+     "What do we call a pure substance when all of it is one kind of atom?",
+     "Atoms share one proton number when they are the same what?"
+    ],
+    [
+     "The periodic table is made of squares. Each one stands for a different what?",
+     "If a pure substance is made of just a single kind of atom, it is a what?"
+    ],
+    [
+     "What do atoms belong to together when they all have the same number of protons?",
+     "A square on the periodic table is there to stand for what?"
+    ],
+    [
+     "Give the science name for a pure substance built from one kind of atom.",
+     "All of its atoms have the same number of protons. What kind of substance is it?"
+    ],
+    [
+     "What is shown by a single square on the periodic table?",
+     "Just one kind of atom, and nothing else, makes this pure substance. Name it."
+    ],
+    [
+     "Same number of protons in every atom: this is true for all atoms of one what?",
+     "Pick any square on the periodic table. It stands for one what?"
+    ]
+   ]
+  },
+  {
+   "id": "compound",
+   "term": "compound",
+   "forms": [
+    "compound",
+    "compounds"
+   ],
+   "rivals": [
+    "mixture",
+    "element",
+    "solution"
+   ],
+   "meaning": "What is a substance made of two or more different elements joined by chemical bonds?",
+   "statements": [
+    "What is a substance made of two or more different elements joined by chemical bonds?",
+    "The elements join in a fixed ratio in a given what?",
+    "Table salt is a what of sodium and chlorine?"
+   ],
+   "teach": [
+    [
+     "What is a substance made of two or more different elements joined by chemical bonds?",
+     "Two or more different elements are joined by chemical bonds. What is that substance called?",
+     "Name the kind of substance in which different elements are joined by chemical bonds."
+    ],
+    [
+     "The elements join in a fixed ratio in a given what?",
+     "In what kind of substance do the elements join in a fixed ratio?",
+     "Elements always join in a fixed ratio to make a given what?"
+    ],
+    [
+     "Table salt is a what of sodium and chlorine?",
+     "Sodium and chlorine are joined in table salt. What kind of substance is table salt?",
+     "What kind of substance is table salt, which is made of sodium and chlorine?"
+    ]
+   ],
+   "lessons": [
+    [
+     "Water is made of hydrogen and oxygen chemically joined together. What is water called?",
+     "Two different elements, hydrogen and oxygen, bond to make water. What do we call a substance like water?",
+     "Water has two kinds of atoms joined together. What kind of substance is water?"
+    ],
+    [
+     "Table salt in the kitchen is made of sodium and chlorine chemically joined. What is salt called?",
+     "Sodium and chlorine bond together to make table salt. What do we call a substance like salt?",
+     "Salt has two different elements joined together. What kind of substance is salt?"
+    ],
+    [
+     "The air we breathe out has carbon dioxide, which is carbon and oxygen joined. What is carbon dioxide called?",
+     "Carbon and oxygen bond to make carbon dioxide. What do we call a substance made of different elements joined?",
+     "Carbon dioxide has two kinds of atoms chemically joined. What kind of substance is it?"
+    ],
+    [
+     "Gold is an element with one kind of atom. Table salt is two different elements joined together. What is salt?",
+     "An element has only one kind of atom. What do we call water, where hydrogen and oxygen are joined?",
+     "Oxygen alone is an element. When oxygen joins with hydrogen to make water, what is water?"
+    ]
+   ],
+   "practice": [
+    "A substance of two or more different elements joined by chemical bonds is called what?",
+    "Sodium and chlorine make table salt. Table salt is a what?"
+   ],
+   "sealed": [
+    [
+     "Which word means a substance of different elements joined by chemical bonds?",
+     "Its elements are joined in a fixed ratio. What kind of substance is it?"
+    ],
+    [
+     "Table salt is sodium joined with chlorine. So table salt is an example of a what?",
+     "Chemical bonds join two or more different elements into one substance. What is it?"
+    ],
+    [
+     "A fixed ratio of joined elements is found in each given what?",
+     "Name the kind of substance table salt is, since it is sodium and chlorine joined."
+    ],
+    [
+     "What do we call a substance when chemical bonds hold different elements together in it?",
+     "Name the kind of substance whose elements join in a fixed ratio."
+    ],
+    [
+     "Made of sodium and chlorine, table salt is an example of what?",
+     "When different elements are joined by chemical bonds, they form a what?"
+    ],
+    [
+     "The ratio of the joined elements stays fixed in a given what?",
+     "What do we call table salt because it is sodium and chlorine joined together?"
+    ],
+    [
+     "Different elements, held together by chemical bonds, make up this substance. Name it.",
+     "What do we call a substance where the elements are joined in a fixed ratio?"
+    ],
+    [
+     "Sodium and chlorine join to form table salt. That makes table salt a what?",
+     "Give the name for a substance made of at least two different elements bonded chemically."
+    ],
+    [
+     "Elements join in one set ratio, never a changing one, in a given what?",
+     "Which science word tells what table salt is, being made of sodium and chlorine?"
+    ]
+   ]
+  },
+  {
+   "id": "mixture",
+   "term": "mixture",
+   "forms": [
+    "mixture",
+    "mixtures",
+    "mix"
+   ],
+   "rivals": [
+    "compound",
+    "compounds",
+    "element"
+   ],
+   "meaning": "What is made by putting substances together without turning them into a new substance?",
+   "statements": [
+    "What is made by putting substances together without turning them into a new substance?",
+    "The parts of a what can be present in different amounts?",
+    "A pile of sand and pebbles that a sieve can sort is a what?"
+   ],
+   "teach": [
+    [
+     "What is made by putting substances together without turning them into a new substance?",
+     "Substances are put together but do not turn into a new substance. What is this called?",
+     "Name what you make when you put substances together and no new substance forms."
+    ],
+    [
+     "The parts of a what can be present in different amounts?",
+     "Substances are put together, and the parts can be in different amounts. What is this called?",
+     "Which kind of matter can have its parts present in different amounts?"
+    ],
+    [
+     "A pile of sand and pebbles that a sieve can sort is a what?",
+     "A sieve can sort a pile of sand and pebbles. What is the pile an example of?",
+     "What do we call a pile of sand and pebbles that can be sorted with a sieve?"
+    ]
+   ],
+   "lessons": [
+    [
+     "A salad has lettuce, tomato, and carrots tossed together. You can pick each one out. What is a salad?",
+     "Salad parts are mixed but not joined, and you can take them apart. What do we call that?",
+     "You can pull the tomato back out of a salad. What is it called when things are combined but can be separated?"
+    ],
+    [
+     "Sand and pebbles are mixed in the sandbox. A sieve can sort them apart. What is the sand and pebbles together?",
+     "In the sandbox, sand and pebbles are together but not joined. What do we call that?",
+     "A sieve separates sand from pebbles. What is it called when things are combined but can be taken apart?"
+    ],
+    [
+     "Salt is a compound with joined elements. Nuts and raisins in a bowl are not joined. What are they together?"
+    ]
+   ],
+   "practice": [
+    "Putting substances together without making a new substance gives you a what?",
+    "Sand and pebbles in one pile can be sorted by a sieve. What is the pile?"
+   ],
+   "sealed": [
+    [
+     "Which word means substances put together that do not become a new substance?",
+     "You can use more of one part and less of another and still have the same kind of what?"
+    ],
+    [
+     "Sand and pebbles sit together in a pile, and a sieve can sort them. Name what the pile is.",
+     "You put some substances together, and they do not turn into anything new. What have you made?"
+    ],
+    [
+     "Its parts do not have to come in set amounts. They can be in different amounts. What is it?",
+     "What is a pile of sand and pebbles an example of?"
+    ],
+    [
+     "What do we call substances that are put together but stay the same substances?",
+     "Name the thing whose parts can be present in different amounts."
+    ],
+    [
+     "You sort a pile of sand and pebbles with a sieve. What kind of matter is the pile?",
+     "No new substance forms when these substances are put together. What do they make?"
+    ],
+    [
+     "Different amounts of each part are fine in a what?",
+     "Sand and pebbles together in a pile make a what?"
+    ],
+    [
+     "When substances are put together and none turns into a new substance, the result is a what?",
+     "What do we call put-together substances whose parts can be in different amounts?"
+    ],
+    [
+     "A sieve can sort the sand from the pebbles in a pile. The pile is a what?",
+     "Give the name for substances put together without turning into a new substance."
+    ],
+    [
+     "A lot of one part and a little of another can be present in a what?",
+     "Which word names a pile of sand and pebbles that a sieve can sort?"
+    ]
+   ]
+  },
+  {
+   "id": "solution",
+   "term": "solution",
+   "forms": [
+    "solution",
+    "solutions"
+   ],
+   "rivals": [
+    "solute",
+    "solvent",
+    "compound"
+   ],
+   "meaning": "What is a mixture in which one substance dissolves evenly in another?",
+   "statements": [
+    "What is a mixture in which one substance dissolves evenly in another?",
+    "A clear glass of salt water is a what when all the salt has dissolved?",
+    "Each spoonful has the same share of dissolved material in a well mixed what?"
+   ],
+   "teach": [
+    [
+     "What is a mixture in which one substance dissolves evenly in another?",
+     "One substance dissolves evenly in another. What is this kind of mixture called?",
+     "Name the kind of mixture where one substance is dissolved evenly in another."
+    ],
+    [
+     "A clear glass of salt water is a what when all the salt has dissolved?",
+     "All the salt has dissolved in a clear glass of salt water. What is the salt water now?",
+     "What is clear salt water called once all of its salt has dissolved?"
+    ],
+    [
+     "Each spoonful has the same share of dissolved material in a well mixed what?",
+     "In a well mixed what does every spoonful have the same share of dissolved material?",
+     "Every spoonful holds the same share of dissolved material. What well mixed thing is this?"
+    ]
+   ],
+   "lessons": [
+    [
+     "Salt is stirred into water until you cannot see it. The salt spreads evenly. What is salt water called?",
+     "When salt dissolves all through water, what do we call that even mixture?",
+     "Salt disappears into water and every sip tastes salty. What kind of mixture is that?"
+    ],
+    [
+     "Sugar is stirred into tea until it disappears and every sip is sweet. What is the sweet tea called?",
+     "When sugar dissolves evenly in tea, what do we call that mixture?",
+     "The sugar spreads all through the tea and cannot be seen. What kind of mixture is that?"
+    ],
+    [
+     "Lemonade powder is stirred into water in the kitchen until it is gone. What is the lemonade called?",
+     "Drink powder dissolves evenly into the water. What do we call that mixture?",
+     "Every sip of the lemonade tastes the same because the powder dissolved. What kind of mixture is it?"
+    ],
+    [
+     "Trail mix is a mixture where you can see the parts. When sugar dissolves evenly into tea and disappears, what is the tea?",
+     "In trail mix the parts stay apart. What do we call a mixture like salt water, where the salt dissolves evenly?",
+     "A salad is a mixture you can pick apart. Salt dissolved evenly in water is a special mixture called what?"
+    ]
+   ],
+   "practice": [
+    "A mixture in which one substance dissolves evenly in another is called what?",
+    "If each spoonful has the same share of dissolved material, the liquid is a well mixed what?"
+   ],
+   "sealed": [
+    [
+     "Which word means a mixture with one substance dissolved evenly in another?",
+     "When all the salt has dissolved, a clear glass of salt water is an example of what?"
+    ],
+    [
+     "Take any spoonful and it has the same share of dissolved material. What is this well mixed liquid?",
+     "In this mixture, one substance has dissolved evenly in another. What is the mixture?"
+    ],
+    [
+     "The salt in a glass of water has all dissolved, and the water is clear. Name this kind of mixture.",
+     "What well mixed thing gives the same share of dissolved material in each spoonful?"
+    ],
+    [
+     "What do we call a mixture when one substance dissolves evenly in the other?",
+     "What kind of mixture is a clear glass of salt water with all the salt dissolved?"
+    ],
+    [
+     "Name the well mixed thing in which all spoonfuls have an equal share of dissolved material.",
+     "When one substance dissolves evenly in another, the mixture they form is a what?"
+    ],
+    [
+     "Every bit of salt has dissolved in a glass of water. The clear salt water is a what?",
+     "One spoonful has the same share of dissolved material as the next in a well mixed what?"
+    ],
+    [
+     "Give the name for an evenly dissolved mixture of one substance in another.",
+     "Salt water in a glass is clear because all the salt dissolved. What do we call it?"
+    ],
+    [
+     "The share of dissolved material is the same in every spoonful of a well mixed what?",
+     "A substance dissolves evenly all through another substance. Name this kind of mixture."
+    ],
+    [
+     "Once no undissolved salt is left, a clear glass of salt water is a what?",
+     "Spoonful after spoonful has the same share of dissolved material. Which word names this well mixed liquid?"
+    ]
+   ]
+  },
+  {
+   "id": "solute",
+   "term": "solute",
+   "forms": [
+    "solute",
+    "solutes"
+   ],
+   "rivals": [
+    "solvent",
+    "solvents"
+   ],
+   "meaning": "What is the substance that gets dissolved in a solution called?",
+   "statements": [
+    "What is the substance that gets dissolved in a solution called?",
+    "When a little salt dissolves in water, the salt is the what?",
+    "The carbon dioxide gas dissolved in fizzy water is a what?"
+   ],
+   "teach": [
+    [
+     "What is the substance that gets dissolved in a solution called?",
+     "In a solution, one substance gets dissolved. What is that substance called?",
+     "Name the substance in a solution that gets dissolved."
+    ],
+    [
+     "When a little salt dissolves in water, the salt is the what?",
+     "A little salt dissolves in water. Which part of the solution is the salt?",
+     "What is salt called in a solution when a little of it dissolves in water?"
+    ],
+    [
+     "The carbon dioxide gas dissolved in fizzy water is a what?",
+     "A gas can be dissolved, like the carbon dioxide in fizzy water. What is that dissolved gas called?",
+     "In fizzy water, what part of the solution is the dissolved carbon dioxide gas?"
+    ]
+   ],
+   "lessons": [
+    [
+     "Sugar is stirred into tea and dissolves. What is the sugar called?",
+     "In sweet tea, the sugar is the thing that gets dissolved. What do we call it?",
+     "The sugar disappears into the tea. What is the thing that gets dissolved called?"
+    ],
+    [
+     "Salt is stirred into a cup of water and dissolves. What is the salt called?",
+     "In salt water, the salt is the part that gets dissolved. What do we call it?",
+     "The salt disappears into the water. What is the substance that dissolves called?"
+    ],
+    [
+     "Drink powder is stirred into water and dissolves. What is the powder called?",
+     "In lemonade, the powder is what gets dissolved. What do we call it?",
+     "The lemonade powder vanishes into the water. What is the dissolved part called?"
+    ],
+    [
+     "In sugar water, the water is the solvent. What is the sugar called?",
+     "The water does the dissolving and is the solvent. What do we call the sugar that gets dissolved?",
+     "Water is the solvent in salt water. What is the salt?"
+    ]
+   ],
+   "practice": [
+    "The substance that gets dissolved in a solution is called the what?",
+    "In fizzy water, the dissolved carbon dioxide gas is the what?"
+   ],
+   "sealed": [
+    [
+     "Which word means the substance that is dissolved in a solution?",
+     "A little salt is dissolved in water. Name the salt's part in the solution."
+    ],
+    [
+     "Fizzy water has carbon dioxide gas dissolved in it. What is the gas called in this solution?",
+     "What do we call the part of a solution that gets dissolved?"
+    ],
+    [
+     "In salt water, a little salt has dissolved in the water. The salt is the what?",
+     "Name the part of fizzy water that the dissolved carbon dioxide is."
+    ],
+    [
+     "One part of a solution is the substance that gets dissolved. Give its name.",
+     "Stir a little salt into water until it dissolves. In this solution, what is the salt?"
+    ],
+    [
+     "Carbon dioxide is a gas that is dissolved in fizzy water. So the carbon dioxide is a what?",
+     "In any solution, the substance that gets dissolved is the what?"
+    ],
+    [
+     "Salt dissolves in water. What do we call the salt's role in that solution?",
+     "Even a gas can be this part of a solution, like carbon dioxide in fizzy water. What part?"
+    ],
+    [
+     "Something gets dissolved to make a solution. What is that something called?",
+     "Which word tells what salt is when a little of it dissolves in water?"
+    ],
+    [
+     "What do we call a gas, such as carbon dioxide, that is dissolved in fizzy water?",
+     "Scientists have a word for the dissolved substance in a solution. What is it?"
+    ],
+    [
+     "Water dissolves a little salt. The salt that got dissolved is called the what?",
+     "The gas dissolved in fizzy water is carbon dioxide. Which solution word names its role?"
+    ]
+   ]
+  },
+  {
+   "id": "solvent",
+   "term": "solvent",
+   "forms": [
+    "solvent",
+    "solvents"
+   ],
+   "rivals": [
+    "solute",
+    "solutes"
+   ],
+   "meaning": "What is the substance that does the dissolving in a solution called?",
+   "statements": [
+    "What is the substance that does the dissolving in a solution called?",
+    "Water acts as a what for sugar in a sweet drink?",
+    "What can dissolve some things and leave others behind?"
+   ],
+   "teach": [
+    [
+     "What is the substance that does the dissolving in a solution called?",
+     "In a solution, one substance does the dissolving. What is that substance called?",
+     "Name the substance in a solution that does the dissolving."
+    ],
+    [
+     "Water acts as a what for sugar in a sweet drink?",
+     "In a sweet drink, water dissolves the sugar. What is the water acting as?",
+     "What does water act as for the sugar in a sweet drink?"
+    ],
+    [
+     "What can dissolve some things and leave others behind?",
+     "It dissolves some things but leaves others behind. What part of a solution is it?",
+     "Which substance in a solution can dissolve some things and leave other things behind?"
+    ]
+   ],
+   "lessons": [
+    [
+     "Sugar dissolves in water. What is the water called?",
+     "In sugar water, the water is what does the dissolving. What do we call it?",
+     "The water makes the sugar disappear into it. What is the thing that does the dissolving called?"
+    ],
+    [
+     "Salt dissolves in a glass of water. What is the water called?",
+     "In salt water, the water dissolves the salt. What do we call the water?",
+     "The water takes in the salt until it is gone. What is the dissolving liquid called?"
+    ],
+    [
+     "Honey dissolves in hot tea. What is the tea called?",
+     "In honey tea, the tea does the dissolving. What do we call the tea?",
+     "The hot tea makes the honey disappear into it. What is the liquid that does the dissolving called?"
+    ],
+    [
+     "In salt water, the salt is the solute. What is the water called?",
+     "The salt is the solute that gets dissolved. What do we call the water that does the dissolving?",
+     "Sugar is the solute in sweet tea. What is the tea?"
+    ]
+   ],
+   "practice": [
+    "The substance that does the dissolving in a solution is called the what?",
+    "Some things dissolve in it and others are left behind. What is it called?"
+   ],
+   "sealed": [
+    [
+     "Which word means the substance that dissolves the other one in a solution?",
+     "A sweet drink has sugar dissolved in water. Name the water's part in the solution."
+    ],
+    [
+     "Name the kind of substance that dissolves some things and leaves others behind.",
+     "What do we call the part of a solution that does the dissolving?"
+    ],
+    [
+     "For the sugar in a sweet drink, water acts as the what?",
+     "Some things get dissolved by it, and some are left behind. What is this dissolving substance called?"
+    ],
+    [
+     "One part of a solution does the dissolving. Give its name.",
+     "Sugar dissolves in the water of a sweet drink. In this solution, what is the water?"
+    ],
+    [
+     "What do we call a substance that can dissolve certain things while leaving others behind?",
+     "In any solution, the substance doing the dissolving is the what?"
+    ],
+    [
+     "What do we call the role water plays for sugar in a sweet drink?",
+     "A dissolving substance takes in some things and leaves others behind. Which word names it?"
+    ],
+    [
+     "Something does the dissolving to make a solution. What is that something called?",
+     "Which word tells what water is when it dissolves sugar in a sweet drink?"
+    ],
+    [
+     "Not everything dissolves in it. It dissolves some things and leaves others behind. What is it?",
+     "Scientists have a word for the substance that dissolves another in a solution. What is it?"
+    ],
+    [
+     "The water in a sweet drink does the dissolving of the sugar. The water is the what?",
+     "Which solution word names the thing that can dissolve some materials and leave others behind?"
+    ]
+   ]
+  },
+  {
+   "id": "proton",
+   "term": "proton",
+   "forms": [
+    "proton",
+    "protons"
+   ],
+   "rivals": [
+    "neutron",
+    "neutrons",
+    "electron",
+    "electrons"
+   ],
+   "meaning": "What is a particle with a positive charge in an atom's nucleus called?",
+   "statements": [
+    "What is a particle with a positive charge in an atom's nucleus called?",
+    "The number of which particles tells which element an atom belongs to?",
+    "The nucleus of ordinary hydrogen has just one what?"
+   ],
+   "teach": [
+    [
+     "What is a particle with a positive charge in an atom's nucleus called?",
+     "A particle in an atom's nucleus has a positive charge. What is it called?",
+     "Name the particle in the nucleus of an atom that has a positive charge."
+    ],
+    [
+     "The number of which particles tells which element an atom belongs to?",
+     "You can tell which element an atom belongs to by counting which particles?",
+     "Which particles do you count to learn which element an atom belongs to?"
+    ],
+    [
+     "The nucleus of ordinary hydrogen has just one what?",
+     "What single particle is in the nucleus of ordinary hydrogen?",
+     "Ordinary hydrogen has just one particle in its nucleus. What is that particle?"
+    ]
+   ],
+   "lessons": [
+    [
+     "In the center of an atom there is a tiny particle with a positive charge. What is it called?",
+     "The nucleus holds a particle that has a plus charge. What do we call it?",
+     "A positive particle sits in the middle of every atom. What is that particle?"
+    ],
+    [
+     "An atom's nucleus has positive particles. Which particle carries the plus sign?",
+     "The plus particles packed in the nucleus are called what?",
+     "What is the positively charged particle found in an atom's nucleus?"
+    ],
+    [
+     "A hydrogen atom has just one particle in its center, and it is positive. What is that particle called?",
+     "The single positive particle in the middle of a hydrogen atom is called what?",
+     "Hydrogen's center holds one particle with a plus charge. What is it?"
+    ],
+    [
+     "A neutron has no charge. The other particle in the nucleus has a positive charge. What is it called?",
+     "In the nucleus, the neutron is neutral. What do we call the positive particle beside it?",
+     "An electron is negative and moves around outside. What is the positive particle in the nucleus?"
+    ]
+   ],
+   "practice": [
+    "The positively charged particle in an atom's nucleus is called a what?",
+    "Just one particle makes up the nucleus of ordinary hydrogen. What is it?"
+   ],
+   "sealed": [
+    [
+     "Which particle in an atom's nucleus has a positive charge?",
+     "An atom's element is told by its number of what?"
+    ],
+    [
+     "Name the one particle found in the nucleus of ordinary hydrogen.",
+     "Which word means a nucleus particle with a positive charge?"
+    ],
+    [
+     "What particle's number tells which element an atom belongs to?",
+     "In ordinary hydrogen, the nucleus is just one what?"
+    ],
+    [
+     "Inside an atom's nucleus is a particle with a positive charge. What is its name?",
+     "To know which element an atom belongs to, you need its number of what?"
+    ],
+    [
+     "Look inside the nucleus of ordinary hydrogen. What one particle is there?",
+     "What do we call the particle that carries a positive charge in the nucleus of an atom?"
+    ],
+    [
+     "Name the particles whose number shows which element an atom is part of.",
+     "What is the only particle in the nucleus of an ordinary hydrogen atom?"
+    ],
+    [
+     "It sits in an atom's nucleus and its charge is positive. What particle is it?",
+     "Count these particles in an atom and you know its element. What are they?"
+    ],
+    [
+     "An ordinary hydrogen nucleus holds one particle and nothing more. Which particle?",
+     "Give the name of the positive particle found in the nucleus of an atom."
+    ],
+    [
+     "The count of what in an atom tells which element the atom belongs to?",
+     "Which particle, just one of them, is the nucleus of ordinary hydrogen?"
+    ]
+   ]
+  },
+  {
+   "id": "neutron",
+   "term": "neutron",
+   "forms": [
+    "neutron",
+    "neutrons"
+   ],
+   "rivals": [
+    "proton",
+    "protons",
+    "electron",
+    "electrons"
+   ],
+   "meaning": "What is a particle in an atom's nucleus that has no electric charge called?",
+   "statements": [
+    "What is a particle in an atom's nucleus that has no electric charge called?",
+    "Which particle with no charge adds mass to the center of an atom?",
+    "Two atoms of the same element can have different numbers of what in their nuclei?"
+   ],
+   "teach": [
+    [
+     "What is a particle in an atom's nucleus that has no electric charge called?",
+     "A particle in an atom's nucleus has no electric charge. What is it called?",
+     "Name the particle in the nucleus of an atom that has no electric charge."
+    ],
+    [
+     "Which particle with no charge adds mass to the center of an atom?",
+     "A particle with no charge adds mass to an atom's center. What is it called?",
+     "Name the uncharged particle that adds mass to the center of an atom."
+    ],
+    [
+     "Two atoms of the same element can have different numbers of what in their nuclei?",
+     "Which particles can differ in number between two atoms of the same element?",
+     "Atoms of the same element can have different numbers of which nucleus particles?"
+    ]
+   ],
+   "lessons": [
+    [
+     "In the center of an atom there is a tiny particle with no charge. What is it called?",
+     "The nucleus holds a particle that is neither plus nor minus. What do we call it?",
+     "A particle with zero charge sits in the middle of the atom. What is that particle?"
+    ],
+    [
+     "Some particles in the nucleus are neutral. What are these no-charge particles called?",
+     "What do we call the particle in the nucleus that has no electric charge?",
+     "The nucleus has a particle that is not positive and not negative. What is it?"
+    ],
+    [
+     "A carbon atom's center has six positive particles and six particles with no charge. What are the no-charge ones called?",
+     "In carbon's nucleus, six particles carry no charge at all. What are they called?",
+     "Carbon's center holds some neutral particles. What is each neutral particle called?"
+    ],
+    [
+     "A proton is positive. The other particle in the nucleus has no charge. What is it called?",
+     "In the nucleus, the proton has a plus charge. What do we call the particle with no charge?",
+     "An electron is negative and a proton is positive. What is the neutral particle in the nucleus?"
+    ]
+   ],
+   "practice": [
+    "The particle with no electric charge in an atom's nucleus is called a what?",
+    "In two atoms of the same element, the number of which particles can be different?"
+   ],
+   "sealed": [
+    [
+     "Which particle in an atom's nucleus has no electric charge?",
+     "What uncharged particle adds mass to the center of an atom?"
+    ],
+    [
+     "Two atoms are the same element, yet their nuclei hold different numbers of what?",
+     "Which word means a nucleus particle with no electric charge?"
+    ],
+    [
+     "The center of an atom gets added mass from which particle that has no charge?",
+     "Name the particles whose number can differ in atoms of the same element."
+    ],
+    [
+     "Inside an atom's nucleus is a particle with no electric charge at all. What is its name?",
+     "Mass is added to an atom's center by a particle with no charge. Which particle?"
+    ],
+    [
+     "The nuclei of two atoms of one element can hold different numbers of these particles. Which particles?",
+     "What do we call the particle in the nucleus of an atom that carries no electric charge?"
+    ],
+    [
+     "Besides the proton, which particle adds mass to the center of an atom?",
+     "What can one atom have more of in its nucleus than another atom of the same element?"
+    ],
+    [
+     "It sits in an atom's nucleus and has no electric charge. What particle is it?",
+     "It has no charge, yet it adds mass to the center of an atom. What is it?"
+    ],
+    [
+     "Atoms of one element do not always match in their number of which particles?",
+     "Give the name of the nucleus particle that is without any electric charge."
+    ],
+    [
+     "An atom's center has more mass because of which particle with no charge?",
+     "One atom has more of them than another atom of the same element. Which particles are they?"
+    ]
+   ]
+  },
+  {
+   "id": "electron",
+   "term": "electron",
+   "forms": [
+    "electron",
+    "electrons"
+   ],
+   "rivals": [
+    "proton",
+    "protons",
+    "neutron",
+    "neutrons"
+   ],
+   "meaning": "What is a tiny particle with a negative charge called?",
+   "statements": [
+    "What is a tiny particle with a negative charge called?",
+    "Which particles are found around the nucleus of an atom?",
+    "A neutral atom becomes negatively charged when it gains a what?"
+   ],
+   "teach": [
+    [
+     "What is a tiny particle with a negative charge called?",
+     "A tiny particle has a negative charge. What is it called?",
+     "Name the tiny particle that has a negative charge."
+    ],
+    [
+     "Which particles are found around the nucleus of an atom?",
+     "What is found around the nucleus of an atom?",
+     "Around the nucleus of an atom you find which particles?"
+    ],
+    [
+     "A neutral atom becomes negatively charged when it gains a what?",
+     "What does a neutral atom gain to become negatively charged?",
+     "A neutral atom gains one particle and becomes negatively charged. Which particle did it gain?"
+    ]
+   ],
+   "lessons": [
+    [
+     "A tiny particle with a negative charge moves around the outside of an atom. What is it called?",
+     "Around the nucleus, a minus particle zooms in a cloud. What do we call it?",
+     "What is the negative particle that moves around an atom's center?"
+    ],
+    [
+     "When you rub a balloon on your hair, tiny negative particles jump to the balloon. What are they called?",
+     "Rubbing a balloon moves negative particles from your hair to the balloon. What are those particles?",
+     "Static makes a balloon stick to the wall because it picked up extra negative particles. What are they called?"
+    ],
+    [
+     "Electric current in a wire is made of tiny negative particles moving along. What are they called?",
+     "When a flashlight turns on, negative particles flow through the wire. What do we call them?",
+     "The tiny minus particles that move through wires are called what?"
+    ],
+    [
+     "A proton is positive and stays in the nucleus. What is the negative particle that moves around the outside?",
+     "Protons and neutrons sit in the middle. What do we call the minus particle outside the nucleus?",
+     "A neutron has no charge. What is the particle with a negative charge that circles the nucleus?"
+    ]
+   ],
+   "practice": [
+    "The tiny particle with a negative charge is called a what?",
+    "Gaining which particle makes a neutral atom negatively charged?"
+   ],
+   "sealed": [
+    [
+     "Which tiny particle has a negative charge?",
+     "Name the particles found around the nucleus of an atom."
+    ],
+    [
+     "Name the particle a neutral atom gains when it becomes negatively charged.",
+     "Which word means a tiny particle with a negative charge?"
+    ],
+    [
+     "These particles are not in the nucleus. They are found around it. What are they?",
+     "A neutral atom turns negatively charged. What did it gain?"
+    ],
+    [
+     "What do we call the tiny particle that carries a negative charge?",
+     "What do we call the particles found around an atom's nucleus?"
+    ],
+    [
+     "If a neutral atom gains one of these, it becomes negatively charged. One of what?",
+     "It is a tiny particle and its charge is negative. What is it?"
+    ],
+    [
+     "Look around the nucleus of an atom. Which particles are there?",
+     "What particle, when gained by a neutral atom, gives the atom a negative charge?"
+    ],
+    [
+     "Give the name of the tiny negative particle.",
+     "The space around an atom's nucleus is where you find which particles?"
+    ],
+    [
+     "An atom was neutral, then it gained a particle and became negatively charged. Name that particle.",
+     "One tiny particle of an atom is negatively charged. What is its name?"
+    ],
+    [
+     "Which particles of an atom are found around its nucleus, not inside it?",
+     "To become negatively charged, a neutral atom must gain a what?"
+    ]
+   ]
+  },
+  {
+   "id": "nucleus",
+   "term": "nucleus",
+   "forms": [
+    "nucleus",
+    "nuclei"
+   ],
+   "rivals": [
+    "electron",
+    "proton",
+    "neutron",
+    "shell"
+   ],
+   "meaning": "What is the tiny center of an atom called?",
+   "statements": [
+    "What is the tiny center of an atom called?",
+    "Where are the protons and neutrons of an atom packed?",
+    "Almost all the mass of an atom is in its what?"
+   ],
+   "teach": [
+    [
+     "What is the tiny center of an atom called?",
+     "An atom has a tiny center. What is that center called?",
+     "Name the tiny center of an atom."
+    ],
+    [
+     "Where are the protons and neutrons of an atom packed?",
+     "The protons and neutrons of an atom are packed in its what?",
+     "In which part of an atom are the protons and neutrons packed?"
+    ],
+    [
+     "Almost all the mass of an atom is in its what?",
+     "Where is almost all the mass of an atom?",
+     "Which part of an atom has almost all of the atom's mass?"
+    ]
+   ],
+   "lessons": [
+    [
+     "The center of an atom holds the protons and neutrons. What is the center called?",
+     "Protons and neutrons are packed in the middle of an atom. What do we call that middle part?",
+     "What is the tiny center of an atom where protons and neutrons are found?"
+    ],
+    [
+     "An atom is like a peach. The pit in the middle holds the protons and neutrons. What is that middle part called?",
+     "If an atom were a peach, the pit would be its center. What is the center of an atom called?",
+     "Like a pit in a peach, an atom has a small heavy middle. What is it called?"
+    ],
+    [
+     "Almost all of an atom's weight is in its tiny center. What is that center called?",
+     "The heavy part of an atom is in the middle, where the protons and neutrons are. What do we call it?",
+     "What is the small, heavy middle of an atom called?"
+    ],
+    [
+     "Electrons move around the outside of an atom. What is the center part that holds the protons and neutrons?",
+     "The electrons are outside. What do we call the middle part of the atom?",
+     "Electrons zoom around something in the middle. What is that middle part called?"
+    ]
+   ],
+   "practice": [
+    "The tiny center of an atom is called the what?",
+    "In which part of an atom is almost all of its mass?"
+   ],
+   "sealed": [
+    [
+     "Which word means the tiny center of an atom?",
+     "Name the part of an atom where its protons and neutrons are packed."
+    ],
+    [
+     "Name the part of an atom that holds almost all of its mass.",
+     "What do we call the tiny center part of an atom?"
+    ],
+    [
+     "An atom's protons and neutrons are packed together in one part. Which part?",
+     "Almost all of an atom's mass is in one part. Which part is it?"
+    ],
+    [
+     "At the center of an atom is a tiny part. What is its name?",
+     "What part of an atom holds its packed protons and neutrons?"
+    ],
+    [
+     "What part of an atom contains nearly all of the atom's mass?",
+     "Give the name for the tiny center of an atom."
+    ],
+    [
+     "Protons and neutrons are packed into which part of an atom?",
+     "Nearly all the mass of an atom is found where?"
+    ],
+    [
+     "The tiny part at the very center of an atom is its what?",
+     "To find an atom's protons and neutrons, where in the atom do you look?"
+    ],
+    [
+     "One part of an atom has almost all the mass. What is that part called?",
+     "Scientists have a name for the tiny center of an atom. What is it?"
+    ],
+    [
+     "Which part of the atom has the protons and neutrons packed in it?",
+     "An atom keeps almost all of its mass in which part?"
+    ]
+   ]
+  },
+  {
+   "id": "acid",
+   "term": "acid",
+   "forms": [
+    "acid",
+    "acids",
+    "acidic"
+   ],
+   "rivals": [
+    "base",
+    "bases",
+    "alkali"
+   ],
+   "meaning": "What kind of substance can give a proton to another substance?",
+   "statements": [
+    "What kind of substance can give a proton to another substance?",
+    "At room temperature, what in plain water makes the pH drop below seven?",
+    "What turns blue litmus paper red?"
+   ],
+   "teach": [
+    [
+     "What kind of substance can give a proton to another substance?",
+     "A substance can give a proton to another substance. What is it called?",
+     "Name the kind of substance that is able to give a proton to another substance."
+    ],
+    [
+     "At room temperature, what in plain water makes the pH drop below seven?",
+     "What kind of substance in plain water makes the pH drop below seven at room temperature?",
+     "The pH of plain water drops below seven at room temperature when you add what?"
+    ],
+    [
+     "What turns blue litmus paper red?",
+     "Blue litmus paper turns red. What kind of substance did that?",
+     "Which kind of substance turns blue litmus paper red?"
+    ]
+   ],
+   "lessons": [
+    [
+     "Lemon juice tastes very sour. Its pH is below 7. What kind of substance is lemon juice?",
+     "Lemon juice is sour and has a low pH. What do we call it?",
+     "A lemon makes your mouth pucker because it is sour. What kind of substance is it?"
+    ],
+    [
+     "Vinegar in the kitchen tastes sour and has a pH below 7. What kind of substance is vinegar?",
+     "Vinegar is sour with a low pH. What do we call substances like vinegar?",
+     "Vinegar's pH is less than 7. What kind of substance is it?"
+    ],
+    [
+     "Orange juice is sour and has a pH of about 4. What kind of substance is it?",
+     "A drink with a pH of 4 tastes sour. What do we call it?",
+     "Any substance with a pH below 7 is called what?"
+    ],
+    [
+     "Soap is a base and feels slippery. Lemon juice is sour with a pH below 7. What is lemon juice?",
+     "Baking soda is a base. What do we call sour vinegar with a pH below 7?",
+     "A base has a pH above 7. What is something sour with a pH below 7?"
+    ]
+   ],
+   "practice": [
+    "A substance that can give a proton to another substance is called what?",
+    "Blue litmus paper turns red when it touches what?"
+   ],
+   "sealed": [
+    [
+     "Which word means a substance that can give a proton to another substance?",
+     "Put it in plain water at room temperature and the pH drops below seven. What is it?"
+    ],
+    [
+     "Name the kind of substance that turns blue litmus paper red.",
+     "What do we call a substance that gives a proton away to another substance?"
+    ],
+    [
+     "Name the kind of substance that makes the pH of plain water drop below seven at room temperature.",
+     "A strip of blue litmus paper becomes red. What kind of substance touched it?"
+    ],
+    [
+     "It can hand a proton to another substance. What kind of substance is it?",
+     "At room temperature, the pH of plain water falls below seven. What kind of substance is in it?"
+    ],
+    [
+     "What do we call a substance that makes blue litmus paper turn red?",
+     "A proton giver: which kind of substance can give a proton to another?"
+    ],
+    [
+     "A pH below seven in plain water at room temperature comes from what kind of substance?",
+     "If blue litmus paper turns red, the substance on it is what?"
+    ],
+    [
+     "Some substances can give a proton to another substance. What are they called?",
+     "Which kind of substance lowers the pH of plain water to below seven at room temperature?"
+    ],
+    [
+     "Blue litmus paper goes red in this kind of substance. What kind?",
+     "If a substance can give one of its protons to another substance, it is what?"
+    ],
+    [
+     "Plain water at room temperature gets a pH under seven when it holds what?",
+     "A substance changes litmus paper from blue to red. What kind of substance is it?"
+    ]
+   ]
+  },
+  {
+   "id": "base",
+   "term": "base",
+   "forms": [
+    "base",
+    "bases",
+    "basic",
+    "alkali",
+    "alkaline"
+   ],
+   "rivals": [
+    "acid",
+    "acids",
+    "acidic"
+   ],
+   "meaning": "What kind of substance can take a proton from another substance?",
+   "statements": [
+    "What kind of substance can take a proton from another substance?",
+    "At room temperature, what in plain water raises the pH above seven?",
+    "What turns red litmus paper blue?"
+   ],
+   "teach": [
+    [
+     "What kind of substance can take a proton from another substance?",
+     "A substance can take a proton from another substance. What is it called?",
+     "Name the kind of substance that is able to take a proton from another substance."
+    ],
+    [
+     "At room temperature, what in plain water raises the pH above seven?",
+     "What kind of substance in plain water raises the pH above seven at room temperature?",
+     "The pH of plain water rises above seven at room temperature when you add what?"
+    ],
+    [
+     "What turns red litmus paper blue?",
+     "Red litmus paper turns blue. What kind of substance did that?",
+     "Which kind of substance turns red litmus paper blue?"
+    ]
+   ],
+   "lessons": [
+    [
+     "Soap feels slippery and has a pH above 7. What kind of substance is soap?",
+     "Soap is slippery and bitter with a high pH. What do we call it?",
+     "Bar soap has a pH more than 7. What kind of substance is it?"
+    ],
+    [
+     "Baking soda tastes bitter and has a pH above 7. What kind of substance is baking soda?",
+     "Baking soda in the kitchen has a high pH. What do we call substances like it?",
+     "Baking soda's pH is more than 7. What kind of substance is it?"
+    ],
+    [
+     "Toothpaste is a little bitter and has a pH of about 9. What kind of substance is it?",
+     "A paste with a pH of 9 is slippery and bitter. What do we call it?",
+     "Any substance with a pH above 7 is called what?"
+    ],
+    [
+     "Lemon juice is an acid and tastes sour. Soap is slippery with a pH above 7. What is soap?",
+     "Vinegar is an acid. What do we call baking soda, which has a pH above 7?",
+     "An acid has a pH below 7. What is something slippery and bitter with a pH above 7?"
+    ]
+   ],
+   "practice": [
+    "A substance that can take a proton from another substance is called what?",
+    "Red litmus paper turns blue when it touches what?"
+   ],
+   "sealed": [
+    [
+     "Which word means a substance that can take a proton from another substance?",
+     "Put it in plain water at room temperature and the pH goes above seven. What is it?"
+    ],
+    [
+     "Name the kind of substance that turns red litmus paper blue.",
+     "What do we call a substance that takes a proton away from another substance?"
+    ],
+    [
+     "Name the kind of substance that raises the pH of plain water above seven at room temperature.",
+     "A strip of red litmus paper becomes blue. What kind of substance touched it?"
+    ],
+    [
+     "It is able to take a proton from some other substance. What kind of substance is it?",
+     "At room temperature, the pH of plain water climbs above seven. What kind of substance is in it?"
+    ],
+    [
+     "What do we call a substance that makes red litmus paper turn blue?",
+     "A proton taker: which kind of substance can take a proton from another?"
+    ],
+    [
+     "A pH above seven in plain water at room temperature comes from what kind of substance?",
+     "If red litmus paper turns blue, the substance on it is what?"
+    ],
+    [
+     "Some substances can take a proton from another substance. What are they called?",
+     "Which kind of substance lifts the pH of plain water to above seven at room temperature?"
+    ],
+    [
+     "Red litmus paper goes blue in this kind of substance. What kind?",
+     "If a substance can take a proton from another substance, it is what?"
+    ],
+    [
+     "Plain water at room temperature gets a pH over seven when it holds what?",
+     "A substance changes litmus paper from red to blue. What kind of substance is it?"
+    ]
+   ]
+  },
+  {
+   "id": "reactant",
+   "term": "reactant",
+   "forms": [
+    "reactant",
+    "reactants"
+   ],
+   "rivals": [
+    "product",
+    "products",
+    "catalyst"
+   ],
+   "meaning": "What is a starting substance that changes in a chemical reaction called?",
+   "statements": [
+    "What is a starting substance that changes in a chemical reaction called?",
+    "In a chemical equation, what is written before the arrow?",
+    "Oxygen joins with iron to make rust. In that reaction, oxygen is a what?"
+   ],
+   "teach": [
+    [
+     "What is a starting substance that changes in a chemical reaction called?",
+     "A starting substance changes in a chemical reaction. What is it called?",
+     "Name the starting substance that changes during a chemical reaction."
+    ],
+    [
+     "In a chemical equation, what is written before the arrow?",
+     "What do we call the substances written before the arrow in a chemical equation?",
+     "The substances before the arrow in a chemical equation are called what?"
+    ],
+    [
+     "Oxygen joins with iron to make rust. In that reaction, oxygen is a what?",
+     "When oxygen joins with iron to make rust, what is the oxygen called?",
+     "What is oxygen in the reaction where it joins with iron to make rust?"
+    ]
+   ],
+   "lessons": [
+    [
+     "Before the volcano project, you have baking soda and vinegar. They will react. What are they called?",
+     "Baking soda and vinegar are the starting substances in the fizzing reaction. What do we call them?",
+     "What are the baking soda and vinegar called before they react and fizz?"
+    ],
+    [
+     "Wood and oxygen are there before a campfire burns. What are they called in the reaction?",
+     "In a campfire, the wood and oxygen are what you start with. What do we call starting substances?",
+     "Before burning, the wood and oxygen are the starting materials. What are they?"
+    ],
+    [
+     "An iron bike chain and water and oxygen are there before rust forms. What are they called?",
+     "Iron, water, and oxygen are the starting substances that make rust. What do we call them?",
+     "What are the things you start with before a chemical reaction makes rust?"
+    ],
+    [
+     "The gas bubbles from baking soda and vinegar are a product. What are the baking soda and vinegar called?",
+     "A product is what a reaction makes. What do we call the substances you start with?",
+     "Ash is the product of burning wood. What is the wood called?"
+    ]
+   ],
+   "practice": [
+    "A starting substance that changes in a chemical reaction is called what?",
+    "Oxygen is a what when it joins with iron to make rust?"
+   ],
+   "sealed": [
+    [
+     "Which word means a starting substance that changes in a chemical reaction?",
+     "Name the substances that are written before the arrow in a chemical equation."
+    ],
+    [
+     "Rust forms when oxygen joins with iron. Name oxygen's part in that reaction.",
+     "What do we call a substance that is there at the start of a chemical reaction and changes?"
+    ],
+    [
+     "Look before the arrow in a chemical equation. What substances are written there?",
+     "Oxygen and iron join, and rust is made. Which reaction word names the oxygen?"
+    ],
+    [
+     "A chemical reaction begins with a substance that will change. What is that substance?",
+     "A chemical equation has an arrow. Which substances are written before it?"
+    ],
+    [
+     "In the making of rust, oxygen joins with iron. That makes oxygen a what?",
+     "The substance you start with in a chemical reaction, the one that changes, is a what?"
+    ],
+    [
+     "Before the arrow of a chemical equation, you write the what?",
+     "What do we call oxygen's role when it joins with iron and rust is made?"
+    ],
+    [
+     "Give the name for a substance that starts a chemical reaction and gets changed.",
+     "Which substances go before the arrow when you write a chemical equation?"
+    ],
+    [
+     "Iron and oxygen join to make rust. The oxygen that goes in is a what?",
+     "In a chemical reaction, what is each starting substance that changes called?"
+    ],
+    [
+     "In a chemical equation, the side before the arrow shows the what?",
+     "Oxygen goes into the reaction with iron that makes rust. What kind of substance is oxygen there?"
+    ]
+   ]
+  },
+  {
+   "id": "product",
+   "term": "product",
+   "forms": [
+    "product",
+    "products"
+   ],
+   "rivals": [
+    "reactant",
+    "reactants",
+    "ingredient"
+   ],
+   "meaning": "What is a substance made by a chemical reaction called?",
+   "statements": [
+    "What is a substance made by a chemical reaction called?",
+    "In a chemical equation, what is written after the arrow?",
+    "The gas made when vinegar and baking soda fizz is a what?"
+   ],
+   "teach": [
+    [
+     "What is a substance made by a chemical reaction called?",
+     "A chemical reaction makes a substance. What is that substance called?",
+     "Name the substance that is made by a chemical reaction."
+    ],
+    [
+     "In a chemical equation, what is written after the arrow?",
+     "What do we call the substances written after the arrow in a chemical equation?",
+     "The substances after the arrow in a chemical equation are called what?"
+    ],
+    [
+     "The gas made when vinegar and baking soda fizz is a what?",
+     "Vinegar and baking soda fizz and make a gas. In that reaction, what is the gas called?",
+     "What is the gas in the reaction where vinegar and baking soda fizz and make it?"
+    ]
+   ],
+   "lessons": [
+    [
+     "Baking soda and vinegar react and make bubbles of gas. What are the new gas bubbles called?",
+     "The fizzing gas is made by the baking soda and vinegar reaction. What do we call it?",
+     "What is the new gas that comes out of the baking soda and vinegar reaction called?"
+    ],
+    [
+     "Burning wood in a campfire makes ash and smoke. What are the ash and smoke called?",
+     "A campfire turns wood into new substances: ash and smoke. What do we call them?",
+     "What are the ash and smoke left after wood burns called in the reaction?"
+    ],
+    [
+     "An iron bike left in the rain turns orange with rust. What is the rust called in the reaction?",
+     "Iron reacts with water and air to make rust. What do we call the rust?",
+     "Rust is a new substance made by a chemical reaction. What is it called?"
+    ],
+    [
+     "Baking soda and vinegar are the reactants. What are the gas bubbles they make called?",
+     "Wood is a reactant in a campfire. What do we call the ash that the fire makes?",
+     "A reactant is what you start with. What is the new substance a reaction makes called?"
+    ]
+   ],
+   "practice": [
+    "A substance made by a chemical reaction is called what?",
+    "When vinegar and baking soda fizz, a gas is made. That gas is a what?"
+   ],
+   "sealed": [
+    [
+     "Which word means a substance made by a chemical reaction?",
+     "Name the substances that are written after the arrow in a chemical equation."
+    ],
+    [
+     "A gas is made when vinegar and baking soda fizz. Name the gas's part in that reaction.",
+     "What do we call a substance that a chemical reaction makes?"
+    ],
+    [
+     "Look after the arrow in a chemical equation. What substances are written there?",
+     "Vinegar and baking soda fizz, and gas comes out. Which reaction word names the gas?"
+    ],
+    [
+     "A new substance comes out of a chemical reaction. What is it called?",
+     "A chemical equation has an arrow. Which substances are written after it?"
+    ],
+    [
+     "In the fizz of vinegar and baking soda, a gas is made. That makes the gas a what?",
+     "The substance a chemical reaction ends up making is a what?"
+    ],
+    [
+     "After the arrow of a chemical equation, you write the what?",
+     "What do we call the gas's role when vinegar and baking soda fizz and make it?"
+    ],
+    [
+     "Give the name for a substance that is formed by a chemical reaction.",
+     "Which substances go after the arrow when you write a chemical equation?"
+    ],
+    [
+     "Baking soda and vinegar fizz to make a gas. The gas that comes out is a what?",
+     "In a chemical reaction, what is each substance that gets made called?"
+    ],
+    [
+     "In a chemical equation, the side after the arrow shows the what?",
+     "A gas comes out of the reaction of vinegar with baking soda. What kind of substance is the gas there?"
+    ]
+   ]
+  }
+ ]
+}

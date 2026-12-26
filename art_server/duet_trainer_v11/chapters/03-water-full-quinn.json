@@ -1,0 +1,645 @@
+{
+ "title": "MMLU 3: Water",
+ "level": "second grade",
+ "concepts": [
+  {
+   "id": "evaporation",
+   "term": "evaporation",
+   "forms": [
+    "evaporation",
+    "evaporate",
+    "evaporating"
+   ],
+   "rivals": [
+    "condensation",
+    "condense",
+    "condensing",
+    "transpiration",
+    "sublimation"
+   ],
+   "meaning": "Liquid water changes to vapor at the surface. What is that change called?",
+   "statements": [
+    "Liquid water changes to vapor at the surface. What is that change called?",
+    "Water can escape from a pool into the air by which process?",
+    "Why does a puddle shrink in the sun? Name the process."
+   ],
+   "teach": [
+    [
+     "Liquid water changes to vapor at the surface. What is that change called?",
+     "Which process turns liquid water into vapor at its surface?",
+     "Going from liquid water to vapor at the surface is a change with a name. What is the name?"
+    ],
+    [
+     "Water can escape from a pool into the air by which process?",
+     "How does water leave a pool and go into the air? Name the process.",
+     "When water escapes from a pool into the air, which process is taking place?"
+    ],
+    [
+     "Why does a puddle shrink in the sun? Name the process.",
+     "The sun makes a puddle shrink. Which process is at work?",
+     "A puddle in the sun shrinks because of a process. What is its name?"
+    ]
+   ],
+   "lessons": [],
+   "practice": [
+    "The change from liquid water to vapor at the surface is called what?",
+    "A puddle shrinks in the sun. What process makes that happen?"
+   ],
+   "sealed": [
+    [
+     "Name the change that turns liquid water into vapor at the surface.",
+     "Pool water can escape into the air. What is that process called?"
+    ],
+    [
+     "A puddle gets smaller in the sun because of what process?",
+     "At the surface, liquid water becomes vapor. What do we call this?"
+    ],
+    [
+     "What process lets water from a pool escape into the air?",
+     "What process is making a puddle shrink on a sunny day?"
+    ],
+    [
+     "Which word means liquid water changing to vapor at the surface?",
+     "Some water leaves a pool and goes up into the air. Name that process."
+    ],
+    [
+     "In the sun, a puddle slowly shrinks. What is the cause called?",
+     "When water at the surface goes from liquid to vapor, what is the process called?"
+    ],
+    [
+     "By what process can a pool lose water to the air?",
+     "Which process is the reason a puddle in the sun shrinks?"
+    ],
+    [
+     "What is the name for water going from a liquid to a vapor at its surface?",
+     "Water gets out of a pool and into the air. Which process does that?"
+    ],
+    [
+     "The sun shines on a puddle and it shrinks. Name the process.",
+     "Liquid water turns to vapor at the top surface. Which process is this?"
+    ],
+    [
+     "A pool's water can slip away into the air. What is this called?",
+     "What do we call the process that shrinks a puddle in the sun?"
+    ]
+   ]
+  },
+  {
+   "id": "condensation",
+   "term": "condensation",
+   "forms": [
+    "condensation",
+    "condense",
+    "condensing"
+   ],
+   "rivals": [
+    "evaporation",
+    "evaporate",
+    "evaporating",
+    "deposition",
+    "precipitation"
+   ],
+   "meaning": "Water vapor changes to liquid water. What is that change called?",
+   "statements": [
+    "Water vapor changes to liquid water. What is that change called?",
+    "Moist air cools enough and tiny drops form. By which process?",
+    "Beads of water show up on a cold glass. Which process leaves them there?"
+   ],
+   "teach": [
+    [
+     "Water vapor changes to liquid water. What is that change called?",
+     "Which process turns water vapor into liquid water?",
+     "Going from water vapor to liquid water is a change with a name. What is the name?"
+    ],
+    [
+     "Moist air cools enough and tiny drops form. By which process?",
+     "Tiny drops form when moist air gets cool enough. Name the process.",
+     "If moist air cools enough, which process forms tiny drops in it?"
+    ],
+    [
+     "Beads of water show up on a cold glass. Which process leaves them there?",
+     "Why are there beads of water on a cold glass? Name the process.",
+     "A process leaves beads of water on a cold glass. What is its name?"
+    ]
+   ],
+   "lessons": [],
+   "practice": [
+    "What is the change from water vapor to liquid water called?",
+    "What process leaves beads of water on a cold glass?"
+   ],
+   "sealed": [
+    [
+     "Name the change that turns water vapor into liquid water.",
+     "What process forms tiny drops when moist air cools enough?"
+    ],
+    [
+     "A cold glass gets beads of water on it. What process is that?",
+     "Water vapor becomes liquid water. What do we call this?"
+    ],
+    [
+     "Moist air cools down enough to make tiny drops. What is this called?",
+     "Which process puts beads of water on a cold glass?"
+    ],
+    [
+     "Which word means water vapor changing to liquid water?",
+     "Tiny drops appear as moist air cools enough. Which process makes them?"
+    ],
+    [
+     "Beads of water form on a cold glass because of what process?",
+     "When water goes from vapor to liquid, what is the process called?"
+    ],
+    [
+     "By what process do tiny drops form in moist air that has cooled enough?",
+     "What do we call the process that leaves water beads on a cold glass?"
+    ],
+    [
+     "What is the name for water going from a vapor to a liquid?",
+     "When moist air gets cool enough, tiny drops form. What is the process?"
+    ],
+    [
+     "You see beads of water on a cold glass. Name the process that left them.",
+     "Water vapor turns into liquid water. Which process is this?"
+    ],
+    [
+     "Cooling moist air enough makes tiny drops form. Name this process.",
+     "A cold glass is covered with beads of water. What process caused it?"
+    ]
+   ]
+  },
+  {
+   "id": "melting",
+   "term": "melting",
+   "forms": [
+    "melting",
+    "melt"
+   ],
+   "rivals": [
+    "freezing",
+    "freeze",
+    "sublimation"
+   ],
+   "meaning": "A solid changes to a liquid. What is that change called?",
+   "statements": [
+    "A solid changes to a liquid. What is that change called?",
+    "Ice turns into liquid water. What is this process called?",
+    "A snowman loses its shape as the snow starts doing what?"
+   ],
+   "teach": [
+    [
+     "A solid changes to a liquid. What is that change called?",
+     "Which process changes a solid into a liquid?",
+     "Going from solid to liquid is a change with a name. What is the name?"
+    ],
+    [
+     "Ice turns into liquid water. What is this process called?",
+     "Which process makes liquid water out of ice?",
+     "If ice becomes liquid water, which process has taken place?"
+    ],
+    [
+     "A snowman loses its shape as the snow starts doing what?",
+     "Why does a snowman lose its shape? Name what the snow is doing.",
+     "Think of a snowman losing its shape. Which process has begun in its snow?"
+    ]
+   ],
+   "lessons": [],
+   "practice": [
+    "What is the change from a solid to a liquid called?",
+    "What process turns ice into liquid water?"
+   ],
+   "sealed": [
+    [
+     "Name the change that turns a solid into a liquid.",
+     "Name the process that turns ice into liquid water."
+    ],
+    [
+     "The snow of a snowman starts to change, and the snowman loses its shape. What is the snow doing?",
+     "A solid becomes a liquid. What do we call this?"
+    ],
+    [
+     "Ice becomes liquid water. Which process is that?",
+     "What process makes a snowman lose its shape?"
+    ],
+    [
+     "Which word means changing from a solid to a liquid?",
+     "What do we call it when ice changes into liquid water?"
+    ],
+    [
+     "A snowman is losing its shape. What has the snow started doing?",
+     "When something goes from solid to liquid, what is the process called?"
+    ],
+    [
+     "Liquid water comes from ice by what process?",
+     "Which process starts in the snow when a snowman loses its shape?"
+    ],
+    [
+     "What is the name for a solid turning into a liquid?",
+     "What is the process called when ice turns to liquid water?"
+    ],
+    [
+     "A snowman's shape goes away as its snow starts what?",
+     "Solid to liquid: which change is that?"
+    ],
+    [
+     "A piece of ice is turning into liquid water. What is happening to the ice?",
+     "When a snowman loses its shape, what is happening to the snow?"
+    ]
+   ]
+  },
+  {
+   "id": "freezing",
+   "term": "freezing",
+   "forms": [
+    "freezing",
+    "freeze"
+   ],
+   "rivals": [
+    "melting",
+    "melt",
+    "deposition"
+   ],
+   "meaning": "A liquid changes to a solid. What is that change called?",
+   "statements": [
+    "A liquid changes to a solid. What is that change called?",
+    "Liquid water loses enough heat to become ice. What process does it go through?",
+    "Juice in a mold turns into an ice pop. Which process does that?"
+   ],
+   "teach": [
+    [
+     "A liquid changes to a solid. What is that change called?",
+     "Which process changes a liquid into a solid?",
+     "Going from liquid to solid is a change with a name. What is the name?"
+    ],
+    [
+     "Liquid water loses enough heat to become ice. What process does it go through?",
+     "Which process happens when liquid water loses enough heat and becomes ice?",
+     "When liquid water has lost enough heat to become ice, which process has taken place?"
+    ],
+    [
+     "Juice in a mold turns into an ice pop. Which process does that?",
+     "How does juice in a mold become an ice pop? Name the process.",
+     "A process turns juice in a mold into an ice pop. What is its name?"
+    ]
+   ],
+   "lessons": [],
+   "practice": [
+    "What is the change from a liquid to a solid called?",
+    "What process turns juice in a mold into an ice pop?"
+   ],
+   "sealed": [
+    [
+     "Name the change that turns a liquid into a solid.",
+     "Liquid water becomes ice when it loses enough heat. What is this process called?"
+    ],
+    [
+     "An ice pop is made from juice in a mold by what process?",
+     "A liquid becomes a solid. What do we call this?"
+    ],
+    [
+     "What does liquid water undergo when it loses enough heat to become ice?",
+     "Juice sits in a mold and becomes an ice pop. What is the process called?"
+    ],
+    [
+     "Which word means changing from a liquid to a solid?",
+     "Water loses enough heat and turns from liquid to ice. Name the process."
+    ],
+    [
+     "Name the process that makes an ice pop out of juice in a mold.",
+     "When something goes from liquid to solid, what is the process called?"
+    ],
+    [
+     "By what process does liquid water that loses enough heat become ice?",
+     "Juice in a mold changes into an ice pop. What is happening to the juice?"
+    ],
+    [
+     "What is the name for a liquid turning into a solid?",
+     "Ice forms from liquid water that has lost enough heat. Which process is that?"
+    ],
+    [
+     "To make an ice pop, juice in a mold goes through which process?",
+     "Liquid to solid: which change is that?"
+    ],
+    [
+     "What do we call it when liquid water loses enough heat and becomes ice?",
+     "What do we call the process that changes juice in a mold to an ice pop?"
+    ]
+   ]
+  },
+  {
+   "id": "sublimation",
+   "term": "sublimation",
+   "forms": [
+    "sublimation",
+    "sublimate",
+    "sublimating"
+   ],
+   "rivals": [
+    "deposition",
+    "melting",
+    "evaporation"
+   ],
+   "meaning": "A solid changes directly to a gas. What is that change called?",
+   "statements": [
+    "A solid changes directly to a gas. What is that change called?",
+    "Ice can turn straight into vapor without becoming liquid. Through which process?",
+    "Dry ice shrinks into gas. Which process is that?"
+   ],
+   "teach": [
+    [
+     "A solid changes directly to a gas. What is that change called?",
+     "Which process is the direct change of a solid into a gas?",
+     "Going directly from solid to gas is a change with a name. What is the name?"
+    ],
+    [
+     "Ice can turn straight into vapor without becoming liquid. Through which process?",
+     "Which process lets ice become vapor without first being a liquid?",
+     "If ice turns straight into vapor and is never liquid, which process is at work?"
+    ],
+    [
+     "Dry ice shrinks into gas. Which process is that?",
+     "What process makes dry ice shrink into gas?",
+     "Think of dry ice as it shrinks into gas. Tell which process is shrinking it."
+    ]
+   ],
+   "lessons": [],
+   "practice": [
+    "What is the direct change from a solid to a gas called?",
+    "Dry ice shrinks into gas by what process?"
+   ],
+   "sealed": [
+    [
+     "Name the direct change from a solid to a gas.",
+     "Ice turns straight into vapor and never becomes liquid. What is this called?"
+    ],
+    [
+     "Dry ice gets smaller as it turns into gas. What is the process called?",
+     "A solid becomes a gas directly. What do we call this?"
+    ],
+    [
+     "Through what process can ice turn straight into vapor?",
+     "Which process shrinks dry ice into gas?"
+    ],
+    [
+     "Which word means a direct change from solid to gas?",
+     "Ice can skip the liquid step and become vapor. Name the process."
+    ],
+    [
+     "A block of dry ice shrinks into gas. Name the process.",
+     "When a solid goes directly to a gas, what is the process called?"
+    ],
+    [
+     "What do we call ice changing straight to vapor without becoming liquid?",
+     "What do we call the process by which dry ice shrinks into gas?"
+    ],
+    [
+     "What is the name for a solid turning directly into a gas?",
+     "Without becoming liquid, ice can turn into vapor. Which process is that?"
+    ],
+    [
+     "Dry ice shrinks and becomes gas through what process?",
+     "Solid directly to gas: which change is that?"
+    ],
+    [
+     "By which process does ice go straight to vapor with no liquid in between?",
+     "Why does dry ice shrink into gas? Name the process."
+    ]
+   ]
+  },
+  {
+   "id": "deposition",
+   "term": "deposition",
+   "forms": [
+    "deposition"
+   ],
+   "rivals": [
+    "sublimation",
+    "sublimate",
+    "sublimating",
+    "freezing",
+    "condensation"
+   ],
+   "meaning": "A gas changes directly to a solid. What is that change called?",
+   "statements": [
+    "A gas changes directly to a solid. What is that change called?",
+    "Water vapor can form ice without first forming liquid drops. By which process?",
+    "Frost crystals grow on a cold window. Which process is that?"
+   ],
+   "teach": [
+    [
+     "A gas changes directly to a solid. What is that change called?",
+     "Which process is the direct change of a gas into a solid?",
+     "Going directly from gas to solid is a change with a name. What is the name?"
+    ],
+    [
+     "Water vapor can form ice without first forming liquid drops. By which process?",
+     "Which process lets water vapor become ice without first making liquid drops?",
+     "If water vapor forms ice and no liquid drops come first, which process is at work?"
+    ],
+    [
+     "Frost crystals grow on a cold window. Which process is that?",
+     "What process makes frost crystals grow on a cold window?",
+     "Think of a cold window where frost crystals grow. Which process has been at work there?"
+    ]
+   ],
+   "lessons": [],
+   "practice": [
+    "What is the direct change from a gas to a solid called?",
+    "Frost crystals grow on a cold window by what process?"
+   ],
+   "sealed": [
+    [
+     "Name the direct change from a gas to a solid.",
+     "Water vapor forms ice and never makes liquid drops first. What is this called?"
+    ],
+    [
+     "A cold window gets frost crystals growing on it. What is the process called?",
+     "A gas becomes a solid directly. What do we call this?"
+    ],
+    [
+     "By what process can water vapor form ice with no liquid drops first?",
+     "Which process grows frost crystals on a cold window?"
+    ],
+    [
+     "Which word means a direct change from gas to solid?",
+     "Water vapor can skip liquid drops and form ice. Name the process."
+    ],
+    [
+     "Frost crystals are growing on a cold window. Name the process.",
+     "When a gas goes directly to a solid, what is the process called?"
+    ],
+    [
+     "What do we call water vapor forming ice without first forming liquid drops?",
+     "What do we call the process by which frost crystals grow on a cold window?"
+    ],
+    [
+     "What is the name for a gas turning directly into a solid?",
+     "Without first forming liquid drops, water vapor can form ice. Which process is that?"
+    ],
+    [
+     "On a cold window, frost crystals grow through what process?",
+     "Gas directly to solid: which change is that?"
+    ],
+    [
+     "Ice can form from water vapor with no liquid drops first. What process does this?",
+     "How do frost crystals grow on a cold window? Name the process."
+    ]
+   ]
+  },
+  {
+   "id": "precipitation",
+   "term": "precipitation",
+   "forms": [
+    "precipitation"
+   ],
+   "rivals": [
+    "transpiration",
+    "condensation",
+    "evaporation"
+   ],
+   "meaning": "Water falls from clouds as liquid drops or solid pieces. What is it called?",
+   "statements": [
+    "Water falls from clouds as liquid drops or solid pieces. What is it called?",
+    "Four forms of one thing are rain, snow, sleet and hail. What is that thing?",
+    "Snow falling on a mountain is an example of what?"
+   ],
+   "teach": [
+    [
+     "Water falls from clouds as liquid drops or solid pieces. What is it called?",
+     "What is the name for water that falls from clouds?",
+     "What name is given to the liquid drops and solid pieces of water that fall from clouds?"
+    ],
+    [
+     "Four forms of one thing are rain, snow, sleet and hail. What is that thing?",
+     "What one word covers rain, snow, sleet and hail?",
+     "If you list rain, snow, sleet and hail, what are you listing forms of?"
+    ],
+    [
+     "Snow falling on a mountain is an example of what?",
+     "Snow falls on a mountain. What is this an example of?",
+     "An example of this is snow falling on a mountain. What is the word for it?"
+    ]
+   ],
+   "lessons": [],
+   "practice": [
+    "What do we call water that falls from clouds as liquid drops or solid pieces?",
+    "Rain, snow, sleet and hail are all forms of what?"
+   ],
+   "sealed": [
+    [
+     "Name the water that falls from clouds as liquid drops or solid pieces.",
+     "Rain, snow, sleet and hail all belong to what group?"
+    ],
+    [
+     "Up on a mountain, snow is coming down. What is that an example of?",
+     "Liquid drops or solid pieces of water fall from clouds. What is that water called?"
+    ],
+    [
+     "What are rain, snow, sleet and hail all kinds of?",
+     "When snow falls on a mountain, what is it an example of?"
+    ],
+    [
+     "Which word means water falling from clouds?",
+     "Hail, sleet, snow and rain are all forms of the same thing. What is it?"
+    ],
+    [
+     "What is snow falling on a mountain an example of?",
+     "Water that comes down from clouds has a name. What is it?"
+    ],
+    [
+     "Name the thing that rain, snow, sleet and hail are forms of.",
+     "A mountain gets falling snow. This is an example of what?"
+    ],
+    [
+     "What is water called when it falls from the clouds as drops or solid pieces?",
+     "Sleet and hail, like rain and snow, are forms of what?"
+    ],
+    [
+     "Name what snow falling on a mountain is an example of.",
+     "Clouds drop water as liquid drops or solid pieces. What is this falling water called?"
+    ],
+    [
+     "Rain is one form. Snow, sleet and hail are others. Forms of what?",
+     "Falling snow on a mountain shows an example of what?"
+    ]
+   ]
+  },
+  {
+   "id": "transpiration",
+   "term": "transpiration",
+   "forms": [
+    "transpiration",
+    "transpire",
+    "transpiring"
+   ],
+   "rivals": [
+    "precipitation",
+    "evaporation"
+   ],
+   "meaning": "A plant releases water vapor, mainly through its leaves. What is that called?",
+   "statements": [
+    "A plant releases water vapor, mainly through its leaves. What is that called?",
+    "Water leaves tiny openings in a leaf as vapor. During which process?",
+    "A sunflower loses water to the air. Which process is that?"
+   ],
+   "teach": [
+    [
+     "A plant releases water vapor, mainly through its leaves. What is that called?",
+     "Which process is the release of water vapor from a plant's leaves?",
+     "A plant releasing water vapor, mainly through its leaves, is a process with a name. What is the name?"
+    ],
+    [
+     "Water leaves tiny openings in a leaf as vapor. During which process?",
+     "Which process sends water out of tiny openings in a leaf as vapor?",
+     "If water goes out of a leaf's tiny openings as vapor, which process is taking place?"
+    ],
+    [
+     "A sunflower loses water to the air. Which process is that?",
+     "What process makes a sunflower lose water to the air?",
+     "Think of a sunflower losing water to the air. Tell the name of the process."
+    ]
+   ],
+   "lessons": [],
+   "practice": [
+    "What is the release of water vapor from a plant called?",
+    "A sunflower loses water to the air through what process?"
+   ],
+   "sealed": [
+    [
+     "Name the release of water vapor from a plant, mainly through its leaves.",
+     "Water goes out through tiny openings in a leaf as vapor. What is this called?"
+    ],
+    [
+     "A sunflower gives up water to the air. What is the process called?",
+     "Plants let out water vapor, mostly through their leaves. What do we call this?"
+    ],
+    [
+     "During what process does water leave tiny openings in a leaf as vapor?",
+     "Which process lets a sunflower lose water to the air?"
+    ],
+    [
+     "Which word means a plant releasing water vapor?",
+     "A leaf has tiny openings where water leaves as vapor. Name the process."
+    ],
+    [
+     "Water goes from a sunflower into the air. Name the process.",
+     "When a plant gives off water vapor through its leaves, what is the process called?"
+    ],
+    [
+     "What do we call water leaving a leaf's tiny openings as vapor?",
+     "What do we call the process by which a sunflower loses water to the air?"
+    ],
+    [
+     "What is the name for water vapor being released from a plant?",
+     "Vapor comes out of tiny openings in a leaf. Which process is that?"
+    ],
+    [
+     "Through what process does water leave a sunflower and enter the air?",
+     "Water vapor comes out of a plant, mainly from the leaves. Which process is this?"
+    ],
+    [
+     "Water exits a leaf as vapor through tiny openings. What process does this?",
+     "How does a sunflower lose water to the air? Name the process."
+    ]
+   ]
+  }
+ ]
+}

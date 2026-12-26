@@ -1,8 +1,8 @@
 # METHOD: the math of ART
 
-ART (activation rehabilitation training) teaches a small language model by changing a few of its weights directly, on CPU, and then checking that the answers it already gave still hold. This file describes the math as the code does it. The trainer is the module `art_server/duet_trainer_v10/` (page title "Duet Trainer v10"); version 9 is beside it. The companion file `PROCESS.md` describes the order of work around the math.
+ART (activation rehabilitation training) teaches a small language model by changing a few of its weights directly, on CPU, and then checking that the answers it already gave still hold. This file describes the math as the code does it. The trainer is the module `art_server/duet_trainer_v11/` (page title "Duet Trainer v11"); versions 10 and 9 are beside it. The companion file `PROCESS.md` describes the order of work around the math.
 
-Every constant below is given with the place it lives, written as `file: name`. Paths without a folder are inside `art_server/duet_trainer_v10/`, the newest trainer. Version 9 is beside it in `art_server/duet_trainer_v9/` with the same files; where version 10 works differently, the text says so. Formulas are plain text.
+Every constant below is given with the place it lives, written as `file: name`. Paths without a folder are inside `art_server/duet_trainer_v11/`, the newest trainer. Versions 10 and 9 are beside it in `art_server/duet_trainer_v10/` and `art_server/duet_trainer_v9/`; where a later version works differently from the one before, the text says so. The two steps that version 11 adds to the math, one shot for a moved answer and little stories first, are in the last two sections. Formulas are plain text.
 
 Contents
 
@@ -27,6 +27,8 @@ Contents
 19. Caching
 20. Table of constants
 21. Glossary
+22. One shot for a moved answer (version 11)
+23. Little stories first (version 11)
 
 ---
 
@@ -826,3 +828,112 @@ The remaining process constants are listed in `PROCESS.md`.
 | Idea | One thing to learn: a term, its accepted forms, its look-alikes and its true statements. Also concept. |
 | Wording | One question about an idea. |
 | Helper agents | The outside models that write questions, write exams, grade by meaning, review questions and check that a question is fair. |
+
+---
+
+## 22. One shot for a moved answer (version 11)
+
+`one_shot.py`. Sections 13 and 14 bring a moved old answer back with a search. Version 11 tries one direct push first. It uses two things the trainer already holds: the edit that moved the answer (its block `b`, and the weights `W0` of that block's down matrix from just before the edit), and the answer's rows.
+
+**Is it out?** The answer is read in full. Each answer word has a lead (section 3). It is back when every lead is above `HOLD = 0.1`.
+
+**The way back.** With `x` the input to the down matrix at the answer's words and `W` the weights now:
+
+```
+way = x @ (W0 - W)^T
+```
+
+This is what the block added then minus what it adds now, at those words.
+
+**Which weights.** With `g` the gradient of the low words' leads with respect to the block's output, the score of entry `(i, j)` is
+
+```
+S[i, j] = sum over the low words of  g[i] * x[j],   counting only the parts of g that point the same way as `way`
+rank    = |S[i, j]| / sqrt(C[j, j] + ridge)
+```
+
+`C` is the covariance of the block's inputs over the protected answers (section 6), so a column that many old answers use ranks lower. The top `MOST = 512` entries are the candidates.
+
+**The solve.** `Tiny.solve` (section 7) finds the least change at the first `START = 256` entries that gives every word of the answer a lead of `GOAL = 1.0`, while up to 4 of the newest answers and the last 3 brought back keep a lead of `KEEP = 0.6`, with no entry moved by more than `WEIGHT_CAP = 0.08`. If 256 entries cannot reach the goal comfortably, all 512 are used.
+
+**One read.** The change is put in and the answer is read once. If it is not held, the weights are restored.
+
+**The cut.** While more than `LEAST = 8` entries are in use: keep the half that moved most, solve again at those, read once. Keep it if the answer still holds; otherwise restore the last one that did, and stop.
+
+**A round** (`_round`). Each moved answer gets its push, block by block. Then every old answer is checked once for all of them. The round is put back if none came back, if more than `SOON = 3` other answers moved, or if it moved an answer that had to stay put. When several together fail, each goes by itself. An answer with no edit on record is pushed in the block where its saved path turned (`path_store.py`). One still out gets one more push by its path, and then the search of sections 13 and 14.
+
+| Constant | Value | Meaning |
+|---|---|---|
+| `START` | 256 | entries in the first solve |
+| `MOST` | 512 | most entries a push may use |
+| `LEAST` | 8 | the cut stops here |
+| `GOAL` | 1.0 | lead each answer word is given |
+| `HOLD` | 0.1 | lead at which the answer counts as back |
+| `KEEP` | 0.6 | lead the newest answers must keep in the same solve |
+
+## 23. Little stories first (version 11)
+
+`stories.py`. Before an idea's first question it is taught from little stories, so that the idea is tied to scenes and not to one wording. This is the same kind of step as the group lesson of section 15: a short run of gradient steps on a small, fixed set of entries, on the CPU, held against other answers.
+
+**Rows.** `STORIES = 16` stories and up to `PLAIN = 16` plain lesson questions for each idea, for up to three ideas together. Which three is chosen by `kin`: with `alike(a, b)` the count of the two ideas that name the other among their look-alikes (0, 1 or 2), a group starts from the idea most alike to another one still waiting, and takes in the waiting idea most alike to the group for as long as one is alike at all. Groups smaller than three are then filled up with each other. Each row is a story ending in a question, with the idea's name as the answer. At least `FEWEST = 8` stories are needed for an idea.
+
+**Where.** Three blocks, at `WHERE = (16/24, 18/24, 20/24)` of the model's depth: blocks 16, 18 and 20 of 24.
+
+**Which neurons** (`pick`). Firing is the square of a neuron's value at the input of the down matrix. For each block, with `S[n]` the firing of neuron `n` at the last word of the stories, and `G[n]` its firing on the held questions (at their last word, plus the average over all their words):
+
+```
+score[n] = S[n] / (G[n] + 0.05 * mean(G))
+```
+
+The top neurons are taken: `NEURONS = 48` over the three blocks at this model's width, 16 in each. Only the entries of the down matrix in those columns may change.
+
+**The steps** (`teach`). Each step takes one batch of story rows and `HOLD_BATCHES = 3` batches of held rows. The held rows are the model's own replies, before the step, to questions about other things: up to `HOLD = 60` from other chapters and a list of plain everyday ones (`spread.json`), none about a taught idea. To these are added the lesson's own right answers (`lesson_right`): for ideas that had their stories earlier, every story and plain question whose answer has a positive lead at block 16, and for ideas still waiting, the model's own first 12 reply tokens to their plain questions when the reply names the idea (`own_words`). The loss asks each story's answer for a lead of 1.0 and each held reply for a lead of 0.5:
+
+```
+loss = sum over story rows of max(0, 1.0 - lead)  +  sum over held rows of max(0, 0.5 - lead)
+```
+
+Steps use running averages of the gradient and of its square (0.9 and 0.99) at `RATE = 2e-3`, batches of `BATCH = 12`, and every entry is clamped to within `CAP = 0.08` of where it began.
+
+1. `FIRST = 20` steps over all entries of the chosen columns, to see which entries matter.
+2. Everything is put back. The `WEIGHTS = 12,288` entries that moved most are kept as the only ones allowed to change.
+3. `STEPS = 60` steps on those entries alone.
+
+**Kept or not.** The rows are read again. The edit is kept only if more of them have a winning answer than before; otherwise every weight is put back. The step has `TIME = 1500` seconds at most.
+
+**What it did when it was built** (from the module's own record): 16 stories for each of three ideas, about 12,300 entries in blocks 16, 18 and 20, about 10 minutes. Of 30 new stories it then got 27 right in economics (3 before) and 24 in ethics (4 before); of 100 everyday answers, 71 and 74 stayed right (74 before).
+
+| Constant | Value | Meaning |
+|---|---|---|
+| `WHERE` | 16/24, 18/24, 20/24 | blocks, as a share of depth |
+| `NEURONS` | 48 | columns in all, at this model's width |
+| `WEIGHTS` | 12,288 | entries kept for the second pass |
+| `FIRST`, `STEPS` | 20, 60 | steps in the first and second pass |
+| `RATE`, `BATCH` | 2e-3, 12 | step size and batch |
+| `CAP` | 0.08 | most any entry may move |
+| `STORIES`, `PLAIN`, `FEWEST` | 16, 16, 8 | rows for each idea |
+
+## 24. A small push at the first wrong word (version 11, switched off)
+
+`nudge.py`. It is in the folder with its own test (`tests/test_duet11_small_push.py`). No lesson uses it: the trainer runs it only when the setting `nudge` is on, that setting is off unless it is set by hand, and the page has no switch for it. Switched on, it comes after the one shot of section 22 and before any bigger edit, for up to six moved answers at a time. This section says what the code does.
+
+**Where.** An old answer's saved words are the way it was right. With the question and those words fed in, the lead of every word is its logit minus the best other logit. The first word with a lead of 0 or less is the place to work, and nothing before it is touched.
+
+**One way back through the model.** A zero offset `Z[b]` is added to the output of every block's down matrix, and the gradient of that word's lead is taken with respect to every `Z[b]`. With `x[b]` the input of the down matrix, the effect of a weight `(r, c)` of block `b` on the lead is
+
+```
+effect[r, c] = sum over positions of  dlead/dZ[b][position, r] * x[b][position, c]
+```
+
+**Each block's smallest edit** (`_plan`). In block `b` the entries are ranked by `|effect| / bend`, where `bend` is how strongly the old answers feed into that column (the sampled inputs of section 10, `allblocks.py: Seen`). The top `size` entries are taken, `SIZES = (8, 32, 128)`. The change `d` is the least one, weighed by that map, that gives the word a lead of `LEAD = 0.25`. A block is left out when its entries, each within the weight cap, cannot reach the lead. The blocks are lined up by how little their edit would stir the old answers, and the best `TRY = 2` are tried for real at each size.
+
+**Trying it.** The change is rounded to the storage dtype and the answer is read again. The word must really hold a lead of `HOLD = 0.05`; what the rounding took is asked for again. When a later word is off as well, it is solved together with the first, in the same block, up to `WORDS = 3` words. The edit is kept only if every word of the answer comes by itself again, the new answers beside it still hold, and no more than `SOON = 3` of the answers nearest to moving moved. Otherwise the weights are put back and the next block in line is asked.
+
+**Time.** `CLOCK = 45` seconds for one answer and `WHOLE = 180` for a group. After a group, all old answers are checked once; a round that brought none back, moved too many others or moved one that had to stay is put back.
+
+| Constant | Value | What |
+|---|---|---|
+| `SIZES` | 8, 32, 128 | entries tried, smallest first |
+| `LEAD`, `HOLD` | 0.25, 0.05 | lead asked for, and the least it must really have |
+| `TRY`, `WORDS` | 2, 3 | blocks tried at one size, and words set right in one go |
+| `CLOCK`, `WHOLE` | 45, 180 | seconds for one answer, and for a group |

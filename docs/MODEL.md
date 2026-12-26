@@ -8,7 +8,8 @@ The package does not hold a model. You download one from Hugging Face, and it st
 
 - About 0.8 billion parameters, 24 blocks, about 2 GB on disk in full precision.
 - Open to download without an account or a token when this release was made (December 25, 2026), and published
-  under the Apache-2.0 license. Check its page for the current terms.
+  under the Apache-2.0 license. Check its page for the current terms. Hugging Face may print a notice about
+  unauthenticated requests during the download; it still completes.
 - The exact files this release was tested with are revision `2fc06364715b967f1860aea9cf38778875588b17`.
 
 ## Three ways to get it

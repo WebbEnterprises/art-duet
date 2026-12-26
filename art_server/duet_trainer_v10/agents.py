@@ -158,6 +158,11 @@ class Counter:
             s.n[job] = s.n.get(job, 0) + 1; s.RU.write_json(s.path, s.n); k = kind or KINDS.get(job, job); s.kinds[k] = s.kinds.get(k, 0) + 1; s.RU.write_json(s.path[:-5] + "-kinds.json", s.kinds)
 
 
+def on_server():
+    """Whether a service set up on the server itself can really answer: it is named and it has what it needs. A name alone is not enough."""
+    return any(os.environ.get(f"ART_ROLE_{v[0]}_PROVIDER") and R.Role(v[0], None, None, None).available for v in JOBS.values())
+
+
 class Agent(R.Role):
     def __init__(s, job, agent_id, counter, usage, log, model=None, prompt=None, long=False):
         s.job, s.counter, s.down, s.missed = job, counter, False, 0; over = None; s.busy = lambda text: None; s.note = lambda *a, **k: None

@@ -15,7 +15,9 @@ What it is for
       - the teacher and the exam writer do not write new questions. They put each statement, or the idea's
         meaning line, into a different sentence frame;
       - the reviewer drops only a question that holds its own answer, and the question checker has no
-        objection to any question.
+        objection to any question;
+      - a "little story" (trainer version 11) is one of the idea's own statements told about one person in
+        one place, and a new wording after a missed exam question is a statement in one more frame.
     A score reached with this stand-in says that the program works. It says little about what was learned.
 
 How to start it
@@ -557,6 +559,74 @@ def checker(task):
 
 
 # ---------------------------------------------------------------------------------------------------------
+# Little stories (trainer version 11). The stand-in can't invent a scene that shows an idea. A "story" here is one of the
+# idea's own statements, told about one person in one place, with the statement's own question for the name at the end.
+# That is enough to carry a lesson through the story steps; it proves the path, not the teaching.
+# ---------------------------------------------------------------------------------------------------------
+PEOPLE = ["Mia", "Ben", "Nora", "Sam", "Lena", "Tom", "Ada", "Leo", "Ruth", "Max", "Ivy", "Carl"]
+PLACES = ["at the pond", "in the garden", "on the farm", "at the market", "in the kitchen", "on a walk", "at the library", "by the river", "in the park", "on the bus"]
+DOES = ["wonders about this", "hears this", "reads this", "thinks about this"], ("wonders", "asks")
+LATER = ["is told this", "notices this", "sees this", "learns this"], ("looks up", "stops")          # after an exam: no story is ever the same as one written before the lesson
+
+
+def scenes(skip=0, does=DOES):
+    """Story openings: first a person doing something in a place, then the person alone, for a statement that leaves little room."""
+    full = [f"{PEOPLE[(i + skip) % len(PEOPLE)]} {does[0][i % len(does[0])]} {PLACES[(i * 3 + skip) % len(PLACES)]}." for i in range(2 * len(PEOPLE))]
+    return full + [f"{p} {d}." for d in does[1] for p in PEOPLE[skip % len(PEOPLE):] + PEOPLE[:skip % len(PEOPLE)]]
+
+
+def told_as_stories(statements, forms, skip, does=DOES):
+    """Every statement that can end in a question for the name, behind every opening; neighbours differ in both."""
+    base = list(dict.fromkeys(b for st in statements for b, _ in bases(st, forms) if b.endswith("?")))
+    fronts = scenes(skip, does)
+    return [f"{fronts[i]} {base[(i + r) % len(base)]}" for r in range(len(base)) for i in range(len(fronts))] if base else []
+
+
+def storyteller(task):
+    """Before a lesson: so many little stories for each idea, each ending with a question whose answer is the idea's name."""
+    ask = text_of(task.get("ask")); most = word_limit(task); m = re.search(r"Write (\d+)", ask); n = min(40, int(m.group(1))) if m else 20
+    out, made = [], 0
+    for k, x in enumerate(dicts_of(task.get("ideas"))):
+        term, forms, statements, already = idea_parts(x)
+        P = Picker(forms, most, already + statements); qs = [q for q in P.take(told_as_stories(statements, forms, 5 * k), 3 * n) if 15 < len(q) < 300][:n]
+        made += len(qs); out.append(dict(id=text_of(x.get("id")), stories=qs))
+    return dict(ideas=out), f"{len(out)} ideas, {made} little stories"
+
+
+# After a missed exam question was put right: new wordings with the same answer, and little stories that end with it.
+# The frames are its own, so a new wording is never the same sentence as a taught question or an exam question.
+AGAIN = [("Once more, another way.", ""), ("", "Its usual label will do."), ("Asked afresh.", ""), ("", "Same reply as before, said plainly."),
+         ("Another way to put it.", ""), ("", "Say that label once more.")]
+AGAIN_LONG = ['Once more, another way: what does "{t}" mean?', 'Asked afresh, what is "{t}" about?', 'Say again in plain words what "{t}" means.',
+              'Another way to put it: what is meant by "{t}"?', 'Tell a friend once more what "{t}" means.', 'Put "{t}" into one plain sentence again.']
+TALES = ['{p} hears "{t}" {w} and asks an older friend about it. What does "{t}" mean?', '{p} reads "{t}" {w} and stops to think. What is "{t}" about?',
+         '{p} is asked about "{t}" {w} by a small child. What should {p} say it means?', '{p} sees "{t}" written down {w}. What is meant by it?']
+
+
+def echo_writer(task):
+    """For each missed exam question: new wordings with the same answer, and little stories with their answer. In a naming lesson
+    the answer is the idea's name; in a long-answer lesson it is the first true sentence the task gives for the idea."""
+    ask = text_of(task.get("ask")); most = word_limit(task); long = "one fact" in ask; m = re.search(r"(\d+) new plain questions", ask); n = min(8, int(m.group(1))) if m else 3
+    tale = re.search(r"(\d+) words in all", ask); size = max(most, min(80, int(tale.group(1)))) if tale else most
+    out, w_made, s_made, one = [], 0, 0, {}          # one: two missed questions of the same idea in a call never get the same wording or story
+    for k, x in enumerate(dicts_of(task.get("items"))):
+        if not isinstance(x.get("n"), int) or isinstance(x.get("n"), bool): continue
+        term, forms, statements, already = idea_parts(x); missed = text_of(x.get("missed"))
+        P, S = one.setdefault(clean(term), (Picker(forms, most, (), long), Picker(forms, size, (), long)))
+        for p in (P, S): p.taken |= {clean(q) for q in already + statements + [missed]}
+        if long:
+            name = term or "this"; fact = (facts_from(statements, name) or [""])[0]
+            words = P.take([f.format(t=name) for f in AGAIN_LONG], n, apart=[missed])
+            tales = [dict(story=q, answer=fact) for q in S.take([f.format(p=PEOPLE[(i + 3 * k) % len(PEOPLE)], w=PLACES[(i + 2 * k) % len(PLACES)], t=name) for i, f in enumerate(TALES * 2)], n) if fact]
+        else:
+            per = [b for b in (bases(st, forms) for st in statements) if b]
+            words = [q for q in P.take(spread(per, AGAIN, identity_too=False), 3 * n, apart=[missed]) if q.endswith(("?", "."))][:n]
+            tales = [dict(story=q, answer=term) for q in S.take(told_as_stories(statements, forms, 7 + 3 * k, LATER), 3 * n, apart=[missed]) if 15 < len(q) < 300][:n]
+        w_made += len(words); s_made += len(tales); out.append(dict(n=x["n"], wordings=words, stories=tales))
+    return dict(items=out), f"{len(out)} missed questions, {w_made} new wordings, {s_made} little stories"
+
+
+# ---------------------------------------------------------------------------------------------------------
 # Any other schema: the smallest object that fits it.
 # ---------------------------------------------------------------------------------------------------------
 def empty_for(schema, depth=0):
@@ -582,14 +652,16 @@ def job_of(schema):
         i = inner("ideas")
         if "short" in i: return "EASY"
         if "questions" in i: return "EXAM"
+        if "stories" in i: return "STORIES"
         if "ordinary" in i: return "WORDS_LONG" if "facts" in i else "WORDS"
     if "replies" in props and "verdict" in inner("replies"): return "READ_LONG" if "asks_for" in inner("replies") else "READ"
+    if "items" in props and {"wordings", "stories"} <= set(inner("items")): return "ECHO"
     if "drop" in props: return "DROP"
     if "questions" in props and {"clear", "fits"} <= set(inner("questions")): return "BLIND_READ"
     return "OTHER"
 
 
-WHO = dict(WORDS="teacher", WORDS_LONG="teacher", EASY="teacher", EXAM="examiner", READ="grader", READ_LONG="grader", DROP="reviewer", BLIND_READ="checker", OTHER="unknown")
+WHO = dict(WORDS="teacher", WORDS_LONG="teacher", EASY="teacher", EXAM="examiner", READ="grader", READ_LONG="grader", DROP="reviewer", BLIND_READ="checker", STORIES="teacher", ECHO="teacher", OTHER="unknown")
 
 
 def answer(schema, task, system=""):
@@ -604,7 +676,14 @@ def answer(schema, task, system=""):
         elif job == "READ_LONG": out, note = read_explanations(task)
         elif job == "DROP": out, note = reviewer(task, long)
         elif job == "BLIND_READ": out, note = checker(task)
+        elif job == "STORIES": out, note = storyteller(task)
+        elif job == "ECHO": out, note = echo_writer(task)
         else: out, note = empty_for(schema), "schema not known, empty reply"
+        if job in ("READ", "READ_LONG") and "side" in ((((schema.get("properties") or {}).get("replies") or {}).get("items") or {}).get("properties") or {}):
+            for v in out["replies"]: v.setdefault("side", "")          # a false detail beside a right answer (version 11): the stand-in never names one
+        if job in ("READ", "READ_LONG") and "kindest_passes" in ((((schema.get("properties") or {}).get("replies") or {}).get("items") or {}).get("properties") or {}):
+            for v in out["replies"]:                                   # the kindest reading (version 11): the stand-in reads by rule, so it has no kinder reading to offer,
+                v.setdefault("kindest", ""); v.setdefault("kindest_passes", v["verdict"] == "right")   # and every reply it does not call right has its plain reason in "why"
     except Exception as e:          # the type only: a task's text never goes to the log
         out, note = empty_for(schema), f"rule failed ({type(e).__name__}), empty reply"
     return job, out, note

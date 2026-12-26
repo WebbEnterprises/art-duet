@@ -143,7 +143,7 @@ def snapshot(d, mode="replay", hide=(), now=None):
     out = dict(
         v=1, mode="live" if mode == "live" else "replay", title=_TITLE.sub("", C(status.get("title") or rec.get("title"), 80) or "") or "a new lesson", model=C(run.get("model_name"), 60) or "",
         state="working" if mode == "live" else "passed" if rec.get("status") == "passed" else "finished", at=end,
-        long=rec.get("answers") == "long",
+        long=rec.get("answers") in LONG,
         clock=max(end, round((now or time.time()) - board["began"])) if mode == "live" and isinstance(board.get("began"), (int, float)) else end,
         day=(status.get("updated") or "")[:10] if mode != "live" and re.fullmatch(r"\d{4}-\d\d-\d\d", (status.get("updated") or "")[:10]) else None,
         stage=board.get("stage") if isinstance(board.get("stage"), int) else None, blocks=min(96, max(1, _int((metrics.get("model") or {}).get("blocks"), 24))),
@@ -182,11 +182,14 @@ def finished(runs, ok=lambda run: True):
             and (r.get("status") or {}).get("state") == "done" and isinstance(r.get("id"), str) and ok(r)]
 
 
+LONG = ("long", "both")    # the trainer's Answers choices that ask for long answers: Long, and Short, then Long
+
+
 def used_long(d):
-    """Whether the lesson in folder d asked for long answers. Read from its own record."""
+    """Whether the lesson in folder d asked for long answers (Long, or Short, then Long). Read from its own record."""
     n = _int((_read(os.path.join(d, "status.json"), {}) or {}).get("chapter"), 1) or 1
     rec = _read(os.path.join(d, f"ch{n:02d}", "record.json")) or _read(os.path.join(d, "record.json"), {}) or {}
-    return rec.get("answers") == "long" and rec.get("status") == "passed"
+    return rec.get("answers") in LONG and rec.get("status") == "passed"
 
 
 def card(snap):

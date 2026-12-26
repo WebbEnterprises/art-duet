@@ -1,0 +1,1626 @@
+{
+ "title": "MMLU 39: Marketing",
+ "level": "second grade",
+ "concepts": [
+  {
+   "id": "brand",
+   "term": "brand",
+   "forms": [
+    "brand",
+    "brand name",
+    "branding"
+   ],
+   "rivals": [
+    "logo",
+    "slogan",
+    "packaging"
+   ],
+   "meaning": "A name and image set a seller apart. What is this called?",
+   "statements": [
+    "A name and image set a seller apart. What is this called?",
+    "A shoe company has a known name and style. What is that called?",
+    "People know a product by its identity. What is that identity called?"
+   ],
+   "teach": [
+    [
+     "A name and image set a seller apart. What is this called?",
+     "Which word means a name and image that make a seller different?",
+     "Name the name and image that set one seller apart from others."
+    ],
+    [
+     "A shoe company has a known name and style. What is that called?",
+     "What do we call the well-known name and style of a shoe company?",
+     "Name what a shoe company's known name and style make up."
+    ],
+    [
+     "People know a product by its identity. What is that identity called?",
+     "Which word names the identity people know a product by?",
+     "Name the identity that people know a product by."
+    ]
+   ],
+   "lessons": [
+    [
+     "Kids at school ask for \"Sunny Crunch\" cereal by name because they know and like it. What is that name and feeling called?",
+     "Shoppers know Sunny Crunch and trust it. What do we call a product's name and the way people think of it?",
+     "What is the name and image that makes one company's product known and different from others?"
+    ],
+    [
+     "Two shoes look alike, but Mia wants the pair from the company Mia knows. What is that known company name called?",
+     "Mia picks the shoes because of the company name Mia trusts. In marketing, what is that called?",
+     "A name that tells buyers which company made a product is called what?"
+    ],
+    [
+     "People say \"I want a Zippo Cola\" instead of \"I want a cola.\" What is Zippo Cola to the drink?",
+     "The name Zippo Cola sets this drink apart from other colas. What is that called?",
+     "What do we call the special name and identity a company gives its products?"
+    ],
+    [
+     "A logo is the little picture on the box. The whole name and identity people know the company by is called what?",
+     "A slogan is a catchy line. The company's known name and identity is called what?",
+     "One is a small symbol. The other is the full name and image people trust. What is the second called?"
+    ]
+   ],
+   "practice": [
+    "What do we call the name and image that make a seller different from others?",
+    "Kids see a swoosh and a name and know whose sneakers they are. What does the company have?"
+   ],
+   "sealed": [
+    [
+     "A name and image that set a seller apart is called what?",
+     "A shoe company's name and style are known all over. Name what it has."
+    ],
+    [
+     "What do we call the identity a product is known by?",
+     "Which word names the name and image that make a seller special?"
+    ],
+    [
+     "A juice company's name and look are known in every store. Which word fits?",
+     "Name the identity that people use to know a product."
+    ],
+    [
+     "What is a company's well-known name and style called?",
+     "The name and image that set a seller apart is which thing?"
+    ],
+    [
+     "People pick a soda because they know its name and look. What do they know?",
+     "Which word means the identity that people know a product by?"
+    ],
+    [
+     "What does a shoe company have when its name and style are known?",
+     "Name what sets one seller apart through its name and image."
+    ],
+    [
+     "A toy maker's name and colors are known by every kid. What is this?",
+     "Which word names how people know and tell apart a product?"
+    ],
+    [
+     "What word means a name and image that make a seller stand out?",
+     "A shoe company's known name and style are called what?"
+    ],
+    [
+     "Name the identity a product is known by.",
+     "A coffee shop's name and look are famous everywhere. Which word fits?"
+    ]
+   ]
+  },
+  {
+   "id": "logo",
+   "term": "logo",
+   "forms": [
+    "logo",
+    "emblem",
+    "trademark"
+   ],
+   "rivals": [
+    "brand",
+    "slogan",
+    "packaging"
+   ],
+   "meaning": "A company has a symbol. What is that symbol called?",
+   "statements": [
+    "A company has a symbol. What is that symbol called?",
+    "A shop prints a special picture on its bags. What is the picture called?",
+    "A business has a visual mark. What is it called?"
+   ],
+   "teach": [
+    [
+     "A company has a symbol. What is that symbol called?",
+     "Which word names a symbol for a company?",
+     "Name the symbol used for a company."
+    ],
+    [
+     "A shop prints a special picture on its bags. What is the picture called?",
+     "What is the special picture on a shop's bags?",
+     "Name the special picture a shop puts on its bags."
+    ],
+    [
+     "A business has a visual mark. What is it called?",
+     "Which word names a visual mark for a business?",
+     "Name the mark you can see that stands for a business."
+    ]
+   ],
+   "lessons": [
+    [
+     "A smiling sun picture is on every box of Sunny Crunch cereal. What is that small company picture called?",
+     "The sun drawing shows you it is Sunny Crunch, even with no words. What is that symbol called?",
+     "What is the small picture or symbol a company uses to stand for itself?"
+    ],
+    [
+     "A pizza shop puts a red pizza drawing on its sign, boxes and shirts. What is that drawing called?",
+     "Everyone knows the red pizza picture means that shop. What do we call it?",
+     "A design that a business puts on its things so people know it is called what?"
+    ],
+    [
+     "Kids see a bitten-apple picture on a phone and know who made it. What is that picture called?",
+     "The apple drawing on the phone stands for the company. What is it called?",
+     "What do we call a company's picture mark?"
+    ],
+    [
+     "A slogan is a short catchy sentence. A small picture that stands for a company is called what?",
+     "A brand is the whole name and identity. The little symbol on the box is called what?",
+     "One is words you say. The other is a picture you see. What is the picture called?"
+    ]
+   ],
+   "practice": [
+    "What do we call a picture or symbol that stands for a company?",
+    "A golden letter M on a sign tells you which restaurant it is. What is the M?"
+   ],
+   "sealed": [
+    [
+     "A symbol for a company is called what?",
+     "A bakery prints its special cupcake picture on every bag. Name the picture."
+    ],
+    [
+     "What do we call a visual mark that stands for a business?",
+     "Which word names the symbol a company uses?"
+    ],
+    [
+     "A bookshop's owl picture is on all its bags. Which word fits?",
+     "Name the visual mark of a business."
+    ],
+    [
+     "What is the special picture on a shop's bags called?",
+     "A symbol that stands for a company is which thing?"
+    ],
+    [
+     "A red bull's eye on a store sign shows which store it is. What is it?",
+     "Which word means a visual mark for a company?"
+    ],
+    [
+     "What picture does a shop put on its bags to show who it is?",
+     "Name the symbol that stands for a company."
+    ],
+    [
+     "A small apple drawing on a phone shows who made it. What is the drawing?",
+     "Which word names a mark you see that stands for a business?"
+    ],
+    [
+     "What word means a symbol for a company?",
+     "A shop's special picture on its bags is called what?"
+    ],
+    [
+     "Name the visual mark that stands for a business.",
+     "A pet store paints its paw print on every bag. Which word fits?"
+    ]
+   ]
+  },
+  {
+   "id": "slogan",
+   "term": "slogan",
+   "forms": [
+    "slogan",
+    "tagline",
+    "tag line",
+    "catchphrase",
+    "motto"
+   ],
+   "rivals": [
+    "logo",
+    "brand",
+    "advertising"
+   ],
+   "meaning": "People remember a short phrase about a product. What is it called?",
+   "statements": [
+    "People remember a short phrase about a product. What is it called?",
+    "An ad ends with a catchy line. What is that line called?",
+    "A few words are used to promote a brand. What are they called?"
+   ],
+   "teach": [
+    [
+     "People remember a short phrase about a product. What is it called?",
+     "Which word names a short phrase people remember about a product?",
+     "Name the short phrase that people remember about a product."
+    ],
+    [
+     "An ad ends with a catchy line. What is that line called?",
+     "What is the catchy line at the end of an ad called?",
+     "Name the catchy line that comes at the end of an ad."
+    ],
+    [
+     "A few words are used to promote a brand. What are they called?",
+     "Which word names a few words used to promote a brand?",
+     "Name the few words a company uses to promote its brand."
+    ]
+   ],
+   "lessons": [
+    [
+     "A juice ad always ends with \"Juicy Fresh, Simply the Best!\" What is that catchy line called?",
+     "People remember the short saying \"Simply the Best!\" from the juice ads. What do we call it?",
+     "What is a short, catchy phrase a company uses again and again to sell its products?"
+    ],
+    [
+     "A shoe company says \"Run Fast, Feel Free\" on every poster. What is that saying called?",
+     "The posters always show the same short line about running. What is it?",
+     "A memorable line used in ads is called what?"
+    ],
+    [
+     "Kids sing \"Crunchy, munchy, yum yum yum!\" from a cracker ad. What is that short line called?",
+     "The cracker company's little saying sticks in kids' heads. What do we call it?",
+     "What do we call the short phrase that goes with a product in ads?"
+    ],
+    [
+     "A logo is a picture. A short catchy line of words for a company is called what?",
+     "A brand is the company's identity. Its short memorable saying is called what?",
+     "One you see as a symbol. The other you read or hear as words. What are the words called?"
+    ]
+   ],
+   "practice": [
+    "What do we call a short, catchy phrase about a product?",
+    "Every cereal ad ends with 'Crunch time is fun time!' What is that line?"
+   ],
+   "sealed": [
+    [
+     "A short phrase people remember about a product is called what?",
+     "A toy ad ends with 'Play big, dream bigger!' Name that line."
+    ],
+    [
+     "What do we call a few words used to promote a brand?",
+     "Which word names the catchy line that ends an ad?"
+    ],
+    [
+     "A shoe company always says 'Just go run.' Which word fits?",
+     "Name the short phrase that helps people remember a product."
+    ],
+    [
+     "What is the catchy line at the end of a commercial called?",
+     "A few words that promote a brand are which thing?"
+    ],
+    [
+     "A pizza place uses the words 'Hot, fast, and yummy.' What is this?",
+     "Which word means a short phrase about a product that sticks in your mind?"
+    ],
+    [
+     "What line do ads often end with to be catchy?",
+     "Name the words a company repeats to promote its name and product."
+    ],
+    [
+     "A juice maker's ads all say 'Sip the sunshine.' What is that phrase?",
+     "Which word names a memorable phrase about a product?"
+    ],
+    [
+     "What word means a catchy line at the end of an ad?",
+     "Short words used to promote a brand are called what?"
+    ],
+    [
+     "Name the short phrase people remember about a product.",
+     "Every radio ad for a bank ends with 'We save you more.' Which word fits?"
+    ]
+   ]
+  },
+  {
+   "id": "customer",
+   "term": "customer",
+   "forms": [
+    "customer",
+    "buyer",
+    "shopper",
+    "client",
+    "purchaser"
+   ],
+   "rivals": [
+    "consumer",
+    "retail",
+    "target market"
+   ],
+   "meaning": "A person buys from a business. What is that person called?",
+   "statements": [
+    "A person buys from a business. What is that person called?",
+    "Someone at a store pays for a toy. What is that person to the store?",
+    "Someone purchases goods or services. What are they called?"
+   ],
+   "teach": [
+    [
+     "A person buys from a business. What is that person called?",
+     "Which word names a person who buys from a business?",
+     "Name the person who buys from a business."
+    ],
+    [
+     "Someone at a store pays for a toy. What is that person to the store?",
+     "What is a person paying for a toy at a shop called?",
+     "Name what a person paying for a toy at a store is."
+    ],
+    [
+     "Someone purchases goods or services. What are they called?",
+     "Which word names someone who purchases goods or services?",
+     "Name the person who purchases goods or services."
+    ]
+   ],
+   "lessons": [
+    [
+     "Dad pays for groceries at the store. To the store, what is Dad?",
+     "Dad hands over money and takes the food home. What do we call a person who buys from a store?",
+     "What is a person who buys goods or services from a business called?"
+    ],
+    [
+     "Lily buys a cupcake from the bakery every Saturday. What is Lily to the bakery?",
+     "The bakery knows Lily well because Lily pays for a cupcake every week. What is Lily called?",
+     "Someone who pays a business for its products is called what?"
+    ],
+    [
+     "A mom buys a toy for her son. The son plays with it. Which word fits the mom, who paid?",
+     "The mom pays at the counter for the toy. What is she called by the shop?",
+     "What do we call the one who pays for a product, even if someone else uses it?"
+    ],
+    [
+     "A consumer is the person who uses a product. The person who pays the shop for it is called what?",
+     "A stakeholder is anyone affected. The person who buys at the store is called what?",
+     "One uses the product. One pays for it at the shop. What is the one who pays called?"
+    ]
+   ],
+   "practice": [
+    "What do we call a person who buys things from a store?",
+    "Ana pays the bakery for a loaf of bread. What is Ana to the bakery?"
+   ],
+   "sealed": [
+    [
+     "A person who buys from a business is called what?",
+     "A boy hands the clerk money for a toy car. Name what he is to the shop."
+    ],
+    [
+     "What do we call someone who purchases goods or services?",
+     "Which word names a person who pays a business for things?"
+    ],
+    [
+     "A woman pays a barber for a haircut. Which word fits her?",
+     "Name someone who pays for goods or services at a business."
+    ],
+    [
+     "What is a person who pays for a toy at a shop called?",
+     "Someone who buys from a business is which thing?"
+    ],
+    [
+     "A man pays a plumber to fix his sink. What is he to the plumber?",
+     "Which word means someone who pays for goods or services?"
+    ],
+    [
+     "Who pays for a toy at the store counter?",
+     "Name the one who buys things from a business."
+    ],
+    [
+     "A girl buys a snack at the corner store. What is she to the store?",
+     "Which word names someone who pays a business for a service?"
+    ],
+    [
+     "What word means a person who buys from a business?",
+     "Someone paying for a toy at a store is called what?"
+    ],
+    [
+     "Name the person who pays for goods or services.",
+     "A family pays a hotel for a room. Which word fits the family?"
+    ]
+   ]
+  },
+  {
+   "id": "consumer",
+   "term": "consumer",
+   "forms": [
+    "consumer",
+    "end user"
+   ],
+   "rivals": [
+    "customer",
+    "target market"
+   ],
+   "meaning": "Someone uses a product. What is that person called?",
+   "statements": [
+    "Someone uses a product. What is that person called?",
+    "A child eats cereal a parent bought. What is the child?",
+    "Someone is the final user of an item. What are they called?"
+   ],
+   "teach": [
+    [
+     "Someone uses a product. What is that person called?",
+     "Which word names a person who uses a product?",
+     "Name the person who uses a product."
+    ],
+    [
+     "A child eats cereal a parent bought. What is the child?",
+     "What is a child called who eats cereal bought by a parent?",
+     "Name what a child is when eating cereal a parent paid for."
+    ],
+    [
+     "Someone is the final user of an item. What are they called?",
+     "Which word names the final user of an item?",
+     "Name the last person to use an item."
+    ]
+   ],
+   "lessons": [
+    [
+     "Mom buys a juice box, but the baby drinks it. The baby used it up. What is the baby called in marketing?",
+     "The juice box is drunk by the baby, not by Mom. What is the person who uses a product called?",
+     "What is a person who uses up or uses a product called?"
+    ],
+    [
+     "People who eat cereal, watch TV and use soap are all users of products. What is each of them called?",
+     "Anyone who uses goods in daily life is called what in marketing?",
+     "A person who uses goods and services is called what?"
+    ],
+    [
+     "Grandpa gets a scarf as a gift and wears it all winter. In marketing, what is Grandpa?",
+     "Grandpa did not buy the scarf, but Grandpa uses it. What do we call that person?",
+     "What do we call the final person who uses a product?"
+    ],
+    [
+     "A customer is the one who pays. The one who actually uses the product is called what?",
+     "Dad buys dog food, but the dog eats it. In marketing words, the user of a product is called what?",
+     "One hands over money. The other uses the item. What is the user called?"
+    ]
+   ],
+   "practice": [
+    "What do we call the person who uses a product?",
+    "Mom buys a game, and her son plays it. What is the son?"
+   ],
+   "sealed": [
+    [
+     "A person who uses a product is called what?",
+     "A girl eats the cereal her dad bought. Name what she is."
+    ],
+    [
+     "What do we call the final user of an item?",
+     "Which word names someone who uses a product?"
+    ],
+    [
+     "A boy wears the shoes his aunt bought him. Which word fits the boy?",
+     "Name the final person to use an item."
+    ],
+    [
+     "What is a child called who eats cereal a parent paid for?",
+     "Someone who uses a product is which thing?"
+    ],
+    [
+     "Grandpa buys a book, and his grandson reads it. What is the grandson?",
+     "Which word means the last one to use an item?"
+    ],
+    [
+     "Who is the child eating cereal that a parent bought?",
+     "Name the one who uses a product."
+    ],
+    [
+     "A baby uses the diapers that the parents bought. What is the baby?",
+     "Which word names the person who finally uses a product?"
+    ],
+    [
+     "What word means someone who uses a product?",
+     "A child eating cereal bought by a parent is called what?"
+    ],
+    [
+     "Name the last user of an item.",
+     "A teacher buys pencils and the students write with them. Which word fits the students?"
+    ]
+   ]
+  },
+  {
+   "id": "target_market",
+   "term": "target market",
+   "forms": [
+    "target market",
+    "target audience",
+    "target group",
+    "target customers"
+   ],
+   "rivals": [
+    "customer",
+    "consumer",
+    "market research"
+   ],
+   "meaning": "A seller hopes to reach a certain group. What is that group called?",
+   "statements": [
+    "A seller hopes to reach a certain group. What is that group called?",
+    "A bookshop hopes to attract young readers. What are the young readers to the bookshop?",
+    "A product has intended buyers. What are they called?"
+   ],
+   "teach": [
+    [
+     "A seller hopes to reach a certain group. What is that group called?",
+     "Which term names the group a seller hopes to reach?",
+     "Name the group a seller hopes to reach."
+    ],
+    [
+     "A bookshop hopes to attract young readers. What are the young readers to the bookshop?",
+     "What are young readers called when a bookshop hopes to draw them in?",
+     "Name what young readers are to a bookshop that hopes to bring them in."
+    ],
+    [
+     "A product has intended buyers. What are they called?",
+     "Which term names the intended buyers of a product?",
+     "Name the people a product is meant to be sold to."
+    ]
+   ],
+   "lessons": [
+    [
+     "A toy company makes dolls for girls ages 5 to 8 and aims its ads at them. What is that group called?",
+     "The toy company picked one group of kids to sell to. What do we call that chosen group?",
+     "What is the special group of people a business wants to sell to called?"
+    ],
+    [
+     "A shop sells walkers and big-button phones for older people. What is that group of older people to the shop?",
+     "The shop focuses on older shoppers. What is the main group a company sells to called?",
+     "The group of buyers a business chooses to focus on is called what?"
+    ],
+    [
+     "A skateboard maker shows its ads to teens who like sports. Who is its chosen group of buyers called?",
+     "Teens who like sports are the people the skateboard maker wants. What is that group called?",
+     "What do we call the group of people a product is made and sold for?"
+    ],
+    [
+     "Consumers are all people who use products. The one group a company picks to sell to is called what?",
+     "Market research studies buyers. The chosen group it finds to sell to is called what?",
+     "One word means everyone who uses things. Another means the chosen group a business sells to. What is the second?"
+    ]
+   ],
+   "practice": [
+    "What do we call the group of people a seller wants to reach?",
+    "A toy maker makes its ads for kids ages five to eight. What are those kids?"
+   ],
+   "sealed": [
+    [
+     "The group a seller hopes to reach is called what?",
+     "A bookshop wants young readers to come in. Name what the young readers are."
+    ],
+    [
+     "What do we call the intended buyers of a product?",
+     "Which term names the group a seller is trying to reach?"
+    ],
+    [
+     "A skate shop hopes teenagers will shop there. Which term fits the teenagers?",
+     "Name the buyers a product is meant for."
+    ],
+    [
+     "What are young readers to a bookshop that hopes to attract them?",
+     "The group a seller aims for is which thing?"
+    ],
+    [
+     "A baby food company hopes new parents will buy. What are the new parents?",
+     "Which term means the people a product is meant to be sold to?"
+    ],
+    [
+     "What group is a seller hoping to reach with its product?",
+     "Name the group a bookshop hopes to draw when it wants young readers."
+    ],
+    [
+     "A sports drink is made for runners. What are the runners to the company?",
+     "Which term names a product's intended buyers?"
+    ],
+    [
+     "What term means the group a seller hopes to reach?",
+     "Young readers that a bookshop hopes to attract are called what?"
+    ],
+    [
+     "Name the intended buyers of a product.",
+     "A tea shop hopes older adults will visit. Which term fits the older adults?"
+    ]
+   ]
+  },
+  {
+   "id": "market_research",
+   "term": "market research",
+   "forms": [
+    "market research",
+    "marketing research",
+    "research"
+   ],
+   "rivals": [
+    "advertising",
+    "target market",
+    "sample"
+   ],
+   "meaning": "A company studies what buyers need and want. What is this called?",
+   "statements": [
+    "A company studies what buyers need and want. What is this called?",
+    "A company asks shoppers which flavor they like before a launch. What is this called?",
+    "A business collects facts about buyers and other sellers. What is this called?"
+   ],
+   "teach": [
+    [
+     "A company studies what buyers need and want. What is this called?",
+     "Which term means studying what buyers need and want?",
+     "Name the study of what buyers need and want."
+    ],
+    [
+     "A company asks shoppers which flavor they like before a launch. What is this called?",
+     "What is it called to ask shoppers their top flavor before a launch?",
+     "Name the work of asking shoppers which flavor they prefer before a new product comes out."
+    ],
+    [
+     "A business collects facts about buyers and other sellers. What is this called?",
+     "Which term names collecting facts about buyers and other sellers?",
+     "Name the work of gathering facts about buyers and other sellers."
+    ]
+   ],
+   "lessons": [
+    [
+     "Before making a new juice, a company asks 100 kids which flavor they like best. What is this study called?",
+     "The juice maker gathers what kids think before making the drink. What do we call this?",
+     "What is gathering facts about what buyers want called?"
+    ],
+    [
+     "A store asks shoppers to fill out cards about what they want to buy. What is that study called?",
+     "The cards help the store learn about its shoppers' wishes. What is this called?",
+     "Studying buyers and what they like is called what?"
+    ],
+    [
+     "A toy company watches kids play with new toys to see which they like most. What is that called?",
+     "The toy company learns what kids want by watching them play. What do we call this?",
+     "What do we call collecting facts about buyers and the market?"
+    ],
+    [
+     "Advertising tells people about a product. Studying what people want before you sell is called what?",
+     "A target market is the chosen group. Finding out about that group by asking and watching is called what?",
+     "One sends messages to buyers. The other gathers facts from buyers. What is gathering facts called?"
+    ]
+   ],
+   "practice": [
+    "What do we call finding out what buyers need and want?",
+    "A snack maker gives people a survey about their favorite chips. What is this?"
+   ],
+   "sealed": [
+    [
+     "Studying what buyers need and want is called what?",
+     "Before selling a new soda, a company asks shoppers which flavor they like best. Name this."
+    ],
+    [
+     "What do we call gathering facts about buyers and other sellers?",
+     "Which term names learning what buyers need and want?"
+    ],
+    [
+     "A toy company asks kids which color they prefer before making a doll. Which term fits?",
+     "Name the work of collecting facts about buyers and competing sellers."
+    ],
+    [
+     "What is it called to ask shoppers their favorite flavor before a launch?",
+     "Studying buyers' needs and wants is which thing?"
+    ],
+    [
+     "A shop counts how many people visit rival stores. What is this?",
+     "Which term means collecting facts about buyers and other sellers?"
+    ],
+    [
+     "What work finds out what buyers want before a product comes out?",
+     "Name the study of buyers' needs and wants."
+    ],
+    [
+     "A cafe asks customers to fill out cards about what they want on the menu. What is this?",
+     "Which term names studying buyers and other sellers?"
+    ],
+    [
+     "What term means studying what buyers need and want?",
+     "Asking shoppers which flavor they prefer before a launch is called what?"
+    ],
+    [
+     "Name the gathering of facts about buyers and other sellers.",
+     "An ice cream maker lets shoppers vote on a new flavor first. Which term fits?"
+    ]
+   ]
+  },
+  {
+   "id": "advertising",
+   "term": "advertising",
+   "forms": [
+    "advertising",
+    "advertisement",
+    "advertise",
+    "ad",
+    "commercial"
+   ],
+   "rivals": [
+    "market research",
+    "slogan",
+    "coupon"
+   ],
+   "meaning": "A company pays to tell people about a product. What is this called?",
+   "statements": [
+    "A company pays to tell people about a product. What is this called?",
+    "A toy company pays for a spot on TV. What is this called?",
+    "A business buys space to promote itself. What is this called?"
+   ],
+   "teach": [
+    [
+     "A company pays to tell people about a product. What is this called?",
+     "Which word means paying to tell people about a product?",
+     "Name the work of paying to tell people about a product."
+    ],
+    [
+     "A toy company pays for a spot on TV. What is this called?",
+     "What does a paid TV spot for a toy show?",
+     "Name what a toy company does with a paid spot on TV."
+    ],
+    [
+     "A business buys space to promote itself. What is this called?",
+     "Which word names buying space to promote a business?",
+     "Name the work of buying space to promote a business."
+    ]
+   ],
+   "lessons": [
+    [
+     "A TV show stops and a short video shows a new cereal and says \"Buy it today!\" What is this called?",
+     "The cereal maker pays to show that video to get people to buy. What do we call it?",
+     "What is paying to tell people about a product so they will buy it called?"
+    ],
+    [
+     "A big poster for a new movie is put up on a bus. What is the poster an example of?",
+     "The movie company pays for the bus poster to get people to see the movie. What is that?",
+     "Paid messages that try to sell something are called what?"
+    ],
+    [
+     "A pop-up on a game app shows a new toy and says \"Get yours now!\" What is it an example of?",
+     "The toy maker pays the app to show the toy. What do we call this?",
+     "What do we call messages a company pays for to promote its products?"
+    ],
+    [
+     "A slogan is the catchy line. Paying to show messages about a product in many places is called what?",
+     "Publicity is free news about you. Paid messages that sell a product are called what?",
+     "One is news coverage that is not paid for. The other is paid selling messages. What is the paid one?"
+    ]
+   ],
+   "practice": [
+    "What do we call paying to let people know about a product?",
+    "A pizza shop pays to put its picture on a big sign by the road. What is this?"
+   ],
+   "sealed": [
+    [
+     "Paying to tell people about a product is called what?",
+     "A toy maker pays a TV station to show its new robot. Name this."
+    ],
+    [
+     "What do we call buying space to promote a business?",
+     "Which word names paying to spread the word about a product?"
+    ],
+    [
+     "A car dealer pays for a page in the newspaper. Which word fits?",
+     "Name the work of buying space to make a business known."
+    ],
+    [
+     "What is a paid TV spot for a toy an example of?",
+     "Paying to tell people about a product is which thing?"
+    ],
+    [
+     "A store pays to put its name on a bus. What is this?",
+     "Which word means buying space to promote a company?"
+    ],
+    [
+     "What does a company do when it pays to tell people about a product?",
+     "Name what a paid spot on TV for a toy is."
+    ],
+    [
+     "A shoe company pays a website to show its sneakers. What is this called?",
+     "Which word names paying for space to promote a business?"
+    ],
+    [
+     "What word means paying to tell people about a product?",
+     "A paid TV spot for a toy is called what?"
+    ],
+    [
+     "Name the act of paying for space to tell about a business.",
+     "A gym pays a radio station to talk about its classes. Which word fits?"
+    ]
+   ]
+  },
+  {
+   "id": "price",
+   "term": "price",
+   "forms": [
+    "price",
+    "cost"
+   ],
+   "rivals": [
+    "discount",
+    "coupon",
+    "wholesale"
+   ],
+   "meaning": "A buyer pays a certain amount. What is that amount called?",
+   "statements": [
+    "A buyer pays a certain amount. What is that amount called?",
+    "A book has a five dollar charge. What is the five dollars?",
+    "A product sells for a certain amount of money. What is that called?"
+   ],
+   "teach": [
+    [
+     "A buyer pays a certain amount. What is that amount called?",
+     "Which word names the amount a buyer pays?",
+     "Name the amount of money a buyer pays."
+    ],
+    [
+     "A book has a five dollar charge. What is the five dollars?",
+     "What is the five dollar charge for a book?",
+     "Name what the five dollar charge for a book is."
+    ],
+    [
+     "A product sells for a certain amount of money. What is that called?",
+     "Which word names how much money a product sells for?",
+     "Name how much money something sells for."
+    ]
+   ],
+   "lessons": [
+    [
+     "A toy car has a tag that says $5. What is the $5 called?",
+     "You must pay $5 to get the toy car. What do we call the money you must pay?",
+     "What is the amount of money you must pay to buy something called?"
+    ],
+    [
+     "Apples are 50 cents each at the fruit stand. What is 50 cents for each apple?",
+     "The fruit seller asks 50 cents for one apple. What is that money amount called?",
+     "The money asked for a product is called what?"
+    ],
+    [
+     "A movie ticket is $10. What is $10 for the ticket called?",
+     "The sign says tickets are $10 each. What is the ticket's money amount called?",
+     "What do we call how much money a seller asks for something?"
+    ],
+    [
+     "A discount makes something cheaper. The amount you must pay is called what?",
+     "A coupon takes money off. The number on the tag you pay is called what?",
+     "One lowers what you pay. The other is what you pay. What is the second called?"
+    ]
+   ],
+   "practice": [
+    "What do we call the money you pay for something?",
+    "The tag on a ball says three dollars. What is three dollars?"
+   ],
+   "sealed": [
+    [
+     "The amount a buyer pays is called what?",
+     "A book is sold for five dollars. Name what the five dollars is."
+    ],
+    [
+     "What do we call how much money a product sells for?",
+     "Which word names the money a buyer hands over?"
+    ],
+    [
+     "A sandwich sells for four dollars. Which word fits the four dollars?",
+     "Name the amount of money a product sells for."
+    ],
+    [
+     "What is a five dollar charge for a book called?",
+     "The amount a buyer has to pay is which thing?"
+    ],
+    [
+     "A bike sells for one hundred dollars. What is one hundred dollars?",
+     "Which word means how much money an item sells for?"
+    ],
+    [
+     "What is the money a buyer pays called?",
+     "Name what five dollars is when it is the charge for a book."
+    ],
+    [
+     "A store asks two dollars for a pen. What is the two dollars?",
+     "Which word names the money a product sells for?"
+    ],
+    [
+     "What word means the amount a buyer pays?",
+     "A five dollar charge for a book is called what?"
+    ],
+    [
+     "Name the money something sells for.",
+     "A movie ticket sells for nine dollars. Which word fits the nine dollars?"
+    ]
+   ]
+  },
+  {
+   "id": "discount",
+   "term": "discount",
+   "forms": [
+    "discount",
+    "markdown",
+    "price cut",
+    "sale"
+   ],
+   "rivals": [
+    "coupon",
+    "price",
+    "sample"
+   ],
+   "meaning": "The usual selling price gets cut. What is the cut called?",
+   "statements": [
+    "The usual selling price gets cut. What is the cut called?",
+    "A toy has two dollars off. What is the two dollars off?",
+    "A shopper pays less than before. What is that reduction called?"
+   ],
+   "teach": [
+    [
+     "The usual selling price gets cut. What is the cut called?",
+     "Which word names a cut in the usual selling price?",
+     "Name a cut in the usual price of something."
+    ],
+    [
+     "A toy has two dollars off. What is the two dollars off?",
+     "What do we call two dollars off a toy?",
+     "Name what two dollars off a toy is."
+    ],
+    [
+     "A shopper pays less than before. What is that reduction called?",
+     "Which word names a reduction in what a shopper pays?",
+     "Name the reduction in the amount a shopper pays."
+    ]
+   ],
+   "lessons": [
+    [
+     "Shoes that were $20 are now $15 for this week only. What is the $5 off called?",
+     "The store takes $5 off the shoes. What do we call money taken off the usual amount?",
+     "What is a lowering of the usual amount you pay called?"
+    ],
+    [
+     "The bakery gives 10 percent off on Mondays. What is this money off called?",
+     "On Mondays the bread is cheaper than usual. What do we call that?",
+     "A cut in the amount a customer pays is called what?"
+    ],
+    [
+     "Kids get $2 off movie tickets. What is the $2 off for kids called?",
+     "Kids pay less than adults at the movies. What is that lower amount called?",
+     "What do we call a lower amount than normal?"
+    ],
+    [
+     "A coupon is a paper you hand in. The money taken off the amount you pay is called what?",
+     "Price is what you pay. The amount taken off it is called what?",
+     "One is the full amount on the tag. The other is the money off. What is the money off called?"
+    ]
+   ],
+   "practice": [
+    "What do we call taking money off the usual price?",
+    "A shirt that was ten dollars is now eight. What is the two dollars off?"
+   ],
+   "sealed": [
+    [
+     "A cut in the usual selling price is called what?",
+     "A toy normally costs ten dollars but has two dollars off today. Name the two dollars off."
+    ],
+    [
+     "What do we call a reduction in what a shopper pays?",
+     "Which word names taking some money off the usual price?"
+    ],
+    [
+     "A store takes five dollars off every pair of shoes. Which word fits?",
+     "Name the drop in what a shopper pays."
+    ],
+    [
+     "What is two dollars off a toy called?",
+     "A cut in the usual price is which thing?"
+    ],
+    [
+     "Kids get one dollar off movie tickets. What is the dollar off?",
+     "Which word means paying less than the usual price?"
+    ],
+    [
+     "What does a shopper get when the usual price is cut?",
+     "Name the savings when a toy has two dollars off."
+    ],
+    [
+     "Seniors pay ten percent less at a diner. What is the ten percent?",
+     "Which word names a reduction in the money a shopper pays?"
+    ],
+    [
+     "What word means a cut in the usual selling price?",
+     "Two dollars off a toy is called what?"
+    ],
+    [
+     "Name the reduction in what a shopper pays.",
+     "A bakery takes half off its bread at closing time. Which word fits?"
+    ]
+   ]
+  },
+  {
+   "id": "coupon",
+   "term": "coupon",
+   "forms": [
+    "coupon",
+    "voucher",
+    "promo code"
+   ],
+   "rivals": [
+    "discount",
+    "sample",
+    "price"
+   ],
+   "meaning": "A ticket or code gives a special deal. What is it called?",
+   "statements": [
+    "A ticket or code gives a special deal. What is it called?",
+    "A paper slip is worth one dollar off. What is the slip called?",
+    "A shopper uses a slip to save money at checkout. What is the slip called?"
+   ],
+   "teach": [
+    [
+     "A ticket or code gives a special deal. What is it called?",
+     "Which word names a ticket or code for a special deal?",
+     "Name the ticket or code that gets you a special deal."
+    ],
+    [
+     "A paper slip is worth one dollar off. What is the slip called?",
+     "What do we call a paper slip worth one dollar off?",
+     "Name the paper slip that is worth a dollar off."
+    ],
+    [
+     "A shopper uses a slip to save money at checkout. What is the slip called?",
+     "Which word names a slip used to save at checkout?",
+     "Name the slip a shopper hands over to save at checkout."
+    ]
+   ],
+   "lessons": [
+    [
+     "Mom cuts a paper from the newspaper that says \"$1 off cereal\" and hands it in at the store. What is that paper called?",
+     "The paper from the newspaper gets Mom money off cereal. What do we call it?",
+     "What is a ticket or paper you turn in to get money off something?"
+    ],
+    [
+     "A pizza box has a slip that says \"Free drink with your next pizza.\" What is that slip called?",
+     "You bring the slip back to get a free drink. What is it called?",
+     "A printed slip that gives you a deal when you shop is called what?"
+    ],
+    [
+     "Grandma brings a little paper to the toy store. It says \"Buy one, get one free.\" What is that paper called?",
+     "The cashier takes Grandma's paper and gives a second toy free. What is that money-saving paper called?",
+     "What do we call a paper you clip and bring to a store to save money?"
+    ],
+    [
+     "A discount is the money taken off. The paper you turn in to get it is called what?",
+     "A sample is a free little taste. A slip you hand in for money off is called what?",
+     "One is the money you save. The other is the paper that saves it. What is the paper called?"
+    ]
+   ],
+   "practice": [
+    "What do we call a ticket that gets you a special deal?",
+    "Mom cuts a slip from the paper that says fifty cents off milk. What is the slip?"
+   ],
+   "sealed": [
+    [
+     "A ticket or code for a special deal is called what?",
+     "A slip of paper says one dollar off any toy. Name the slip."
+    ],
+    [
+     "What do we call a slip you use to save money at checkout?",
+     "Which word names a code that gives a special deal?"
+    ],
+    [
+     "A cereal box has a cut-out slip for a free bowl. Which word fits?",
+     "Name the slip used to save at the register."
+    ],
+    [
+     "What is a paper slip worth one dollar off called?",
+     "A ticket for a special deal is which thing?"
+    ],
+    [
+     "A shopper types a code online to get free shipping. What is the code?",
+     "Which word means a ticket used to save money when you pay?"
+    ],
+    [
+     "What does a shopper hand the cashier to save at checkout?",
+     "Name the paper slip that takes a dollar off."
+    ],
+    [
+     "A store mails slips that say two for one. What are these slips?",
+     "Which word names a ticket or code that gets you a deal?"
+    ],
+    [
+     "What word means a ticket or code for a special deal?",
+     "A paper slip worth one dollar off is called what?"
+    ],
+    [
+     "Name the slip a shopper uses to save at checkout.",
+     "A pizza place gives a card for a free drink with any pie. Which word fits?"
+    ]
+   ]
+  },
+  {
+   "id": "sample",
+   "term": "sample",
+   "forms": [
+    "sample",
+    "free sample",
+    "sampling",
+    "tester"
+   ],
+   "rivals": [
+    "coupon",
+    "discount",
+    "packaging"
+   ],
+   "meaning": "A small portion is given to try. What is it called?",
+   "statements": [
+    "A small portion is given to try. What is it called?",
+    "A store gives a free taste of new cheese. What is the free taste?",
+    "A shop gives a trial amount of a product. What is it called?"
+   ],
+   "teach": [
+    [
+     "A small portion is given to try. What is it called?",
+     "Which word names a small portion given to try?",
+     "Name the small portion people get to try."
+    ],
+    [
+     "A store gives a free taste of new cheese. What is the free taste?",
+     "What do we call a free taste of new cheese?",
+     "Name what a free taste of new cheese is."
+    ],
+    [
+     "A shop gives a trial amount of a product. What is it called?",
+     "Which word names a trial amount of a product?",
+     "Name the trial amount of a product."
+    ]
+   ],
+   "lessons": [
+    [
+     "At the store, a worker gives out tiny cups of new juice for free to taste. What are the tiny cups called?",
+     "Shoppers try a little of the juice before buying. What do we call that small free try?",
+     "What is a small free amount of a product to try called?"
+    ],
+    [
+     "A shampoo company mails a tiny free bottle to homes. What is that tiny bottle called?",
+     "The little free bottle lets people try the shampoo. What is it?",
+     "A free small bit of a product given out to try is called what?"
+    ],
+    [
+     "At the ice cream shop, Ben tastes a little spoon of mint before picking a flavor. What is the little spoon taste called?",
+     "The shop gives a tiny free taste so Ben can choose. What do we call it?",
+     "What do we call a tiny free try of a product?"
+    ],
+    [
+     "A coupon gives money off. A free little bit of the product to try is called what?",
+     "A discount lowers what you pay. A tiny free taste to try first is called what?",
+     "One saves money. The other lets you try it free. What is the free try called?"
+    ]
+   ],
+   "practice": [
+    "What do we call a small bit you get to try for free?",
+    "At the store, a worker hands you a tiny cup of new juice to taste. What is it?"
+   ],
+   "sealed": [
+    [
+     "A small portion given to try is called what?",
+     "A worker hands out free bites of a new cheese. Name each bite."
+    ],
+    [
+     "What do we call a trial amount of a product?",
+     "Which word names a small bit given to try?"
+    ],
+    [
+     "A tiny tube of new toothpaste comes in the mail for free. Which word fits?",
+     "Name the little amount of a product you get to test."
+    ],
+    [
+     "What is a free taste of new cheese called?",
+     "A small portion to try is which thing?"
+    ],
+    [
+     "A shop gives a small spray of a new perfume to try. What is this?",
+     "Which word means a trial amount you get to try?"
+    ],
+    [
+     "What do you get when a store lets you taste new cheese for free?",
+     "Name the small portion given so people can try it."
+    ],
+    [
+     "An ice cream shop gives a little spoon of a new flavor. What is it?",
+     "Which word names a small trial amount of a product?"
+    ],
+    [
+     "What word means a small portion given to try?",
+     "A free taste of new cheese is called what?"
+    ],
+    [
+     "Name the trial amount of a product people can test.",
+     "A bakery hands out tiny pieces of a new bread. Which word fits?"
+    ]
+   ]
+  },
+  {
+   "id": "packaging",
+   "term": "packaging",
+   "forms": [
+    "packaging",
+    "package",
+    "packing"
+   ],
+   "rivals": [
+    "logo",
+    "sample",
+    "brand"
+   ],
+   "meaning": "Goods have a wrapping or container around them. What is it called?",
+   "statements": [
+    "Goods have a wrapping or container around them. What is it called?",
+    "A box protects a toy on a shelf. What is the box?",
+    "A product has an outside covering used to sell it. What is that called?"
+   ],
+   "teach": [
+    [
+     "Goods have a wrapping or container around them. What is it called?",
+     "Which word names the wrapping or container around goods?",
+     "Name the wrapping or container that goes around goods."
+    ],
+    [
+     "A box protects a toy on a shelf. What is the box?",
+     "What do we call the box that protects a toy on a shelf?",
+     "Name what the box protecting a toy on a store shelf is."
+    ],
+    [
+     "A product has an outside covering used to sell it. What is that called?",
+     "Which word names the outside covering used to sell a product?",
+     "Name the outside covering that helps sell a product."
+    ]
+   ],
+   "lessons": [
+    [
+     "Cereal comes in a bright box with a cartoon and a plastic bag inside. What is the box and bag called?",
+     "The box keeps the cereal safe and makes people want it. What do we call it?",
+     "What is the box, wrapper or container a product comes in called?"
+    ],
+    [
+     "A toy comes in a clear plastic shell with a cardboard back. What is the shell and card called?",
+     "The plastic shell protects the toy and shows it off on the shelf. What is that called?",
+     "The wrapping and container around a product is called what?"
+    ],
+    [
+     "Juice comes in a bottle with a colorful label. What is the bottle and label called in marketing?",
+     "The bottle holds the juice and the label helps sell it. What is that called?",
+     "What do we call the outside wrapping that holds and shows a product?"
+    ],
+    [
+     "A logo is a symbol. The box or wrapper the product comes in is called what?",
+     "The product is the cookie. The bag and box around it is called what?",
+     "One is a small picture. The other is the whole container. What is the container called?"
+    ]
+   ],
+   "practice": [
+    "What do we call the box or wrap that goods come in?",
+    "Cookies come in a bright bag with pictures on it. What is the bag?"
+   ],
+   "sealed": [
+    [
+     "The wrapping or container around goods is called what?",
+     "A doll sits in a clear box on the store shelf. Name the box."
+    ],
+    [
+     "What do we call the outside covering used to sell a product?",
+     "Which word names the container that holds goods?"
+    ],
+    [
+     "Cereal comes in a colorful cardboard box. Which word fits the box?",
+     "Name the covering on the outside that helps sell a product."
+    ],
+    [
+     "What is the box that protects a toy on a shelf called?",
+     "The wrapping around goods is which thing?"
+    ],
+    [
+     "A new phone comes in a neat white box with plastic inside. What is all this?",
+     "Which word means the outside covering used to sell an item?"
+    ],
+    [
+     "What keeps a toy safe in a box while it sits on a shelf?",
+     "Name what wraps or holds goods for sale."
+    ],
+    [
+     "Candy bars come in shiny wrappers. What are the wrappers?",
+     "Which word names the covering that helps a product sell?"
+    ],
+    [
+     "What word means the wrapping or container around goods?",
+     "The box protecting a toy on a shelf is called what?"
+    ],
+    [
+     "Name the outside covering used to sell a product.",
+     "Juice comes in a carton with fruit pictures. Which word fits the carton?"
+    ]
+   ]
+  },
+  {
+   "id": "distribution",
+   "term": "distribution",
+   "forms": [
+    "distribution",
+    "distributing",
+    "distribute",
+    "distributor"
+   ],
+   "rivals": [
+    "retail",
+    "wholesale"
+   ],
+   "meaning": "Goods are moved from makers to buyers. What is this called?",
+   "statements": [
+    "Goods are moved from makers to buyers. What is this called?",
+    "A bakery sends bread to shops. What is this called?",
+    "Products are brought to the places that sell them. What is this called?"
+   ],
+   "teach": [
+    [
+     "Goods are moved from makers to buyers. What is this called?",
+     "Which word means moving goods from makers to buyers?",
+     "Name the moving of goods from makers to buyers."
+    ],
+    [
+     "A bakery sends bread to shops. What is this called?",
+     "What do we call a bakery sending bread out to shops?",
+     "Name the job of sending bread from a bakery to shops."
+    ],
+    [
+     "Products are brought to the places that sell them. What is this called?",
+     "Which word names getting products to the places that sell them?",
+     "Name the work of getting products to the stores that sell them."
+    ]
+   ],
+   "lessons": [
+    [
+     "Trucks carry milk from the farm to stores all over town. What is getting products to stores called?",
+     "The milk travels from farm to shelf. What do we call moving products to where people can buy them?",
+     "What is the process of getting goods from the maker to buyers?"
+    ],
+    [
+     "A toy factory sends toys to stores in many cities by trucks and trains. What is that called?",
+     "The toys move from the factory to the stores. What do we call that?",
+     "Moving products from where they are made to where they are sold is called what?"
+    ],
+    [
+     "A bread company delivers bread to shops every morning. What part of marketing is this?",
+     "The bread gets carried to each shop early. What is this delivering of goods called?",
+     "What do we call getting products into buyers' reach?"
+    ],
+    [
+     "Retail is selling to shoppers. Moving the goods to the stores first is called what?",
+     "Packaging is what holds the product. Getting the product to stores is called what?",
+     "One is the wrapper. The other is the trip to the store. What is the trip called?"
+    ]
+   ],
+   "practice": [
+    "What do we call getting goods from the maker to the buyer?",
+    "Trucks carry milk from a farm to grocery stores. What is this?"
+   ],
+   "sealed": [
+    [
+     "Moving goods from makers to buyers is called what?",
+     "A bakery's van takes fresh bread to five shops each morning. Name this."
+    ],
+    [
+     "What do we call getting products to the places that sell them?",
+     "Which word names moving goods from the maker to the buyer?"
+    ],
+    [
+     "A toy factory ships boxes of toys to stores across the country. Which word fits?",
+     "Name the work of bringing products to the places that sell them."
+    ],
+    [
+     "What is it called when a bakery sends bread to shops?",
+     "Moving goods from makers to buyers is which thing?"
+    ],
+    [
+     "Trains carry apples from orchards to markets. What is this?",
+     "Which word means getting products to the stores that sell them?"
+    ],
+    [
+     "What job sends bread out from a bakery to shops?",
+     "Name the moving of goods from the people who make them to the people who buy them."
+    ],
+    [
+     "A company uses trucks and planes to get its shoes to stores. What is this called?",
+     "Which word names getting goods to the places they are sold?"
+    ],
+    [
+     "What word means moving goods from makers to buyers?",
+     "Sending bread from a bakery to shops is called what?"
+    ],
+    [
+     "Name the job of getting products to the places that sell them.",
+     "A farm sends its eggs to every grocery in town. Which word fits?"
+    ]
+   ]
+  },
+  {
+   "id": "retail",
+   "term": "retail",
+   "forms": [
+    "retail",
+    "retailing",
+    "retailer"
+   ],
+   "rivals": [
+    "wholesale",
+    "distribution"
+   ],
+   "meaning": "Goods are sold directly to final buyers. What is this called?",
+   "statements": [
+    "Goods are sold directly to final buyers. What is this called?",
+    "A store sells one hat to a shopper. What kind of selling is this?",
+    "The last sale goes to the person who will use an item. What is this called?"
+   ],
+   "teach": [
+    [
+     "Goods are sold directly to final buyers. What is this called?",
+     "Which word means selling goods directly to final buyers?",
+     "Name the selling of goods straight to final buyers."
+    ],
+    [
+     "A store sells one hat to a shopper. What kind of selling is this?",
+     "What do we call a store selling a single hat to a shopper?",
+     "Name the kind of selling when a store sells one hat to a shopper."
+    ],
+    [
+     "The last sale goes to the person who will use an item. What is this called?",
+     "Which word names the last sale to the person using an item?",
+     "Name the final sale to the person who will use an item."
+    ]
+   ],
+   "lessons": [
+    [
+     "A corner store sells one candy bar at a time to kids. What is selling to everyday shoppers called?",
+     "Kids buy single candy bars at the corner store. What do we call this kind of selling?",
+     "What is selling goods in small amounts to people for their own use called?"
+    ],
+    [
+     "A clothing store sells shirts to families at the mall. What kind of business is that?",
+     "The mall shop sells straight to the people who wear the clothes. What is this called?",
+     "Selling products directly to the public is called what?"
+    ],
+    [
+     "A reader walks into a little shop and buys just one storybook. What kind of selling is that?",
+     "The reader buys one book for home. What do we call selling to the final buyer?",
+     "What do we call selling to people who will use the goods themselves?"
+    ],
+    [
+     "Wholesale is selling big amounts to stores. Selling small amounts to everyday shoppers is called what?",
+     "A store buys 500 shirts from a factory. Then it sells one shirt to a kid. What is that second kind of selling?",
+     "One sells by the truckload to shops. The other sells one item to a shopper. What is the second?"
+    ]
+   ],
+   "practice": [
+    "What do we call selling goods straight to the people who will use them?",
+    "A shop sells one pair of socks to a man who will wear them. What kind of selling is this?"
+   ],
+   "sealed": [
+    [
+     "Selling goods directly to final buyers is called what?",
+     "A store sells a single cap to a girl who will wear it. Name this kind of selling."
+    ],
+    [
+     "What do we call the last sale to the person who uses an item?",
+     "Which word names selling straight to final buyers?"
+    ],
+    [
+     "A toy shop sells one kite to a boy. Which kind of selling fits?",
+     "Name the last sale, made to the person who will use the item."
+    ],
+    [
+     "What is it called when a store sells one hat to a shopper?",
+     "Selling goods directly to the final buyer is which kind of selling?"
+    ],
+    [
+     "A bookstore sells one book to a reader. What kind of selling is this?",
+     "Which word means the final sale to the user of an item?"
+    ],
+    [
+     "What kind of selling happens when a shop sells one item to a shopper?",
+     "Name the kind of selling that goes straight to final buyers."
+    ],
+    [
+     "A grocery sells a carton of eggs to a cook at home. What kind of selling is this?",
+     "Which word names the sale to the person who will use the item?"
+    ],
+    [
+     "What word means selling goods directly to final buyers?",
+     "A store selling one hat to a shopper is called what?"
+    ],
+    [
+     "Name the last sale to the person using an item.",
+     "A pet shop sells one fish to a family. Which kind of selling fits?"
+    ]
+   ]
+  },
+  {
+   "id": "wholesale",
+   "term": "wholesale",
+   "forms": [
+    "wholesale",
+    "wholesaling",
+    "wholesaler"
+   ],
+   "rivals": [
+    "retail",
+    "distribution"
+   ],
+   "meaning": "Goods are sold in large amounts to other sellers. What is this called?",
+   "statements": [
+    "Goods are sold in large amounts to other sellers. What is this called?",
+    "A supplier sells a hundred shirts to a shop. What kind of selling is this?",
+    "Stores buy goods in bulk to sell again. What is this kind of selling called?"
+   ],
+   "teach": [
+    [
+     "Goods are sold in large amounts to other sellers. What is this called?",
+     "Which word means selling goods in large amounts to other sellers?",
+     "Name the selling of large amounts of goods to other sellers."
+    ],
+    [
+     "A supplier sells a hundred shirts to a shop. What kind of selling is this?",
+     "What do we call a supplier selling one hundred shirts to a shop?",
+     "Name the kind of selling when a supplier sells a hundred shirts to a store."
+    ],
+    [
+     "Stores buy goods in bulk to sell again. What is this kind of selling called?",
+     "Which word names bulk sales to stores for resale?",
+     "Name the bulk selling to stores that will sell the goods again."
+    ]
+   ],
+   "lessons": [
+    [
+     "A bakery buys 100 bags of flour at once from a big seller at a low price. What is that kind of selling called?",
+     "The big seller sells flour in huge amounts to businesses. What do we call this?",
+     "What is selling goods in large amounts to stores or businesses called?"
+    ],
+    [
+     "A candy maker sells 1,000 candy bars to a store, which then sells them to kids. What is that first sale called?",
+     "The store buys lots of candy at once to resell. What kind of selling is that?",
+     "Selling in bulk to businesses that will resell is called what?"
+    ],
+    [
+     "A farm sells a whole truck of apples to a grocery chain. What kind of selling is it?",
+     "The grocery chain buys apples by the ton. What do we call this?",
+     "What do we call selling huge amounts at lower prices to other businesses?"
+    ],
+    [
+     "Retail sells one item to a shopper. Selling big amounts to stores is called what?",
+     "A shop sells one shirt to a kid. A factory sells 500 shirts to the shop. What is that factory sale?",
+     "One sells to families. The other sells in bulk to stores. What is the bulk one called?"
+    ]
+   ],
+   "practice": [
+    "What do we call selling lots of goods to other sellers?",
+    "A farm sells a truckload of apples to a grocery store. What kind of selling is this?"
+   ],
+   "sealed": [
+    [
+     "Selling goods in large amounts to other sellers is called what?",
+     "A supplier sells two hundred caps to a hat shop. Name this kind of selling."
+    ],
+    [
+     "What do we call bulk sales to stores that will sell the goods again?",
+     "Which word names selling big amounts of goods to other sellers?"
+    ],
+    [
+     "A factory sells a thousand pencils to a school supply store. Which kind of selling fits?",
+     "Name the bulk selling to stores for resale."
+    ],
+    [
+     "What is it called when a supplier sells a hundred shirts to a shop?",
+     "Selling large amounts to other sellers is which kind of selling?"
+    ],
+    [
+     "A toy maker sells crates of yo-yos to toy stores. What kind of selling is this?",
+     "Which word means bulk sales to stores that resell the goods?"
+    ],
+    [
+     "What kind of selling happens when a supplier sells lots of shirts to a shop?",
+     "Name the kind of selling in large amounts to other sellers."
+    ],
+    [
+     "A bakery sells fifty loaves to a cafe to sell again. What kind of selling is this?",
+     "Which word names selling in bulk to stores for resale?"
+    ],
+    [
+     "What word means selling goods in large amounts to other sellers?",
+     "A supplier selling a hundred shirts to a shop is called what?"
+    ],
+    [
+     "Name the bulk sales made to stores for resale.",
+     "A farmer sells crates of corn to a market stand. Which kind of selling fits?"
+    ]
+   ]
+  }
+ ]
+}

@@ -122,6 +122,23 @@ def how_to_get_a_model(S, models):
     return "\n".join(lines)
 
 
+def asked_for(a, d):
+    """The settings asked for with --set name=value, each as the kind of value the trainer's own setting holds (d): on or off, a whole number, or a word."""
+    out = {}
+    for item in getattr(a, "more", None) or []:
+        k, eq, v = str(item).partition("="); k = k.strip(); v = v.strip()
+        if not eq or not k: raise Stop(f"--set {item}: write it as name=value, as in --set prove=2.")
+        if k not in d: raise Stop(f"--set {item}: this trainer has no setting called {k!r}. It has: " + ", ".join(sorted(d)) + ".")
+        if isinstance(d[k], bool):
+            if v.lower() not in ("on", "off"): raise Stop(f"--set {item}: {k} is on or off.")
+            out[k] = v.lower() == "on"
+        elif isinstance(d[k], int):
+            try: out[k] = int(v)
+            except ValueError: raise Stop(f"--set {item}: {k} is a whole number.")
+        else: out[k] = v
+    return out
+
+
 def choose(S, info, a):
     """The fork, model, chapter and settings for the lesson, from what the trainer's /info lists."""
     forks = info.get("forks") or {}
@@ -146,6 +163,10 @@ def choose(S, info, a):
     if ideas != a.ideas: print(f"--ideas {a.ideas} is outside what this trainer takes ({low} to {high}); using {ideas}.")
     for k, v in dict(short_lesson=True, short_ideas=ideas, answers="short", general=False, prerun=False, deep=False).items():
         if k in settings: settings[k] = v          # a setting this version of the trainer does not have is not sent
+    if a.finish is not None:
+        if "finish" in have: settings["finish"] = a.finish
+        else: print(f"--finish {a.finish} is left out: this trainer has no finish mark.")
+    settings.update(asked_for(a, have))          # anything asked for with --set; the trainer itself checks the value
     body = dict(fork=fork, model=m["id"], chapters=[ch["name"]], settings=settings, agents=prefs.get("agents") or {}, agent_models=prefs.get("agent_models") or {}, prompts=prefs.get("prompts") or {},
                 name=f"Quick lesson: {ch.get('title') or ch['name']}"[:80])
     return body, m, ch, ideas
@@ -231,11 +252,13 @@ def main(argv=None):
     ap = argparse.ArgumentParser(description="Run one short lesson on a running server and print what happened.")
     ap.add_argument("--site", default="http://127.0.0.1:8000", help="address of the site (default http://127.0.0.1:8000)")
     ap.add_argument("--password", default=None, help="the site's password (default: the environment's ART_PASSWORD)")
-    ap.add_argument("--trainer", default="duet-trainer-v10", help="the trainer page's name in the address (default duet-trainer-v10)")
+    ap.add_argument("--trainer", default="duet-trainer-v11", help="the trainer page's name in the address (default duet-trainer-v11)")
     ap.add_argument("--model", default=None, help="name of a model folder on the site (default: the first ready one the trainer lists)")
     ap.add_argument("--chapter", default=None, help=f"chapter file name (default {DEFAULT_CHAPTER})")
     ap.add_argument("--ideas", type=int, default=2, help="how many ideas the short lesson teaches (default 2)")
     ap.add_argument("--minutes", type=float, default=90, help="give up after this many minutes (default 90)")
+    ap.add_argument("--finish", type=int, choices=(100, 95, 90, 85, 80), default=None, help="the exam score in percent at which the lesson finishes (default: what the site has under Admin, 100 when nothing is set there)")
+    ap.add_argument("--set", dest="more", action="append", default=[], metavar="NAME=VALUE", help="any other setting of the trainer, as in --set prove=2 or --set stories=off (may be given more than once)")
     ap.add_argument("--poll", type=float, default=5, help="seconds between two looks at the lesson (default 5)")
     ap.add_argument("--must-pass", action="store_true", help="exit with 5 when the lesson ended without passing its exam")
     a = ap.parse_args(argv); password = a.password if a.password is not None else os.environ.get("ART_PASSWORD", ""); t0 = time.time()

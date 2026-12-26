@@ -1,0 +1,1504 @@
+{
+"plain": [
+"What do cows eat?",
+"What do birds use to fly?",
+"Where do fish live?",
+"What do you use to write on a blackboard?",
+"What do you put on a letter before you mail it?",
+"What do we call frozen water?",
+"What falls from clouds when it is very cold?",
+"Who puts out fires?",
+"Who flies an airplane?",
+"Who bakes bread for a living?",
+"What do you use to see far away stars?",
+"What do you use to tell the time?",
+"How many legs does a dog have?",
+"How many wheels does a bicycle have?",
+"How many wheels does a car have?",
+"How many fingers are on one hand?",
+"How many months are in a year?",
+"How many minutes are in an hour?",
+"What is two plus two?",
+"What is five plus three?",
+"What is ten minus four?",
+"What is three times three?",
+"What shape has four equal sides?",
+"What is the capital of France?",
+"What is the capital of Italy?",
+"What is the capital of Japan?",
+"What country is the city of London in?",
+"What language do people speak in Spain?",
+"What language do people speak in Brazil?",
+"What planet do we live on?",
+"What planet is known for its rings?",
+"What star is closest to the Earth?",
+"What season comes after summer?",
+"What day comes after Friday?",
+"What day comes before Monday?",
+"What color do you get when you mix red and white?",
+"What color do you get when you mix blue and yellow?",
+"What gas do people breathe in to live?",
+"What part of the body pumps blood?",
+"What part of the body do you use to smell?",
+"What part of the body do you use to hear?",
+"What do hens lay?",
+"What animal has a very long neck?",
+"What animal has a trunk?",
+"What animal says woof?",
+"What fruit is used to make wine?",
+"What fruit do people say keeps the doctor away?",
+"What do you drink that comes from cows?",
+"What is bread made from?",
+"What is cheese made from?",
+"What do you use to open a locked door?",
+"What room do you cook in?",
+"Where do you go to borrow books?",
+"Where do you go when you are very sick?",
+"Where do planes land?",
+"Where do trains stop for people to get on?",
+"What do you use when it rains to stay dry?",
+"What do you call water that falls from the sky?",
+"What do you call moving air?",
+"What makes a rainbow appear with the rain?",
+"What do plants need from the sky to grow?",
+"What part of a plant is under the ground?",
+"What do trees drop in the fall?",
+"What metal do magnets pull?",
+"What is a caterpillar going to turn into?",
+"What do you call a home for bees?",
+"What do you call a home for a bird?",
+"What do spiders make to catch bugs?",
+"What sport do you play with a racket?",
+"What game has kings, queens and pawns?",
+"What instrument has black and white keys?",
+"What instrument has six strings?",
+"Who wrote Romeo and Juliet?",
+"Who was the first president of the United States?",
+"Who was the first person to walk on the moon?",
+"What do you say when someone helps you?",
+"What do you say when you meet someone?",
+"What do you do with a book?",
+"What do you do when you are thirsty?",
+"What do you do when you are tired?",
+"Why do people wear coats in winter?",
+"Why do people wear glasses?",
+"Why should you wash your hands before you eat?",
+"Why do we stop at a red light?",
+"What does a doctor do?",
+"What does a farmer do?",
+"What does a police officer do?",
+"What does a chef do?",
+"What is a hammer used for?",
+"What is a phone used for?",
+"What is a clock used for?",
+"What is an umbrella used for?",
+"What is money used for?",
+"What is a map used for?",
+"What is a triangle?",
+"What is a desert?",
+"What is an island?",
+"What is a river?",
+"What is a mountain?",
+"What is a farm?",
+"What is a holiday?",
+"What is a friend?",
+"What is a shadow?",
+"What is a storm?",
+"What is lunch?",
+"What is a garden?",
+"What is a library?",
+"What is the fastest land animal?",
+"What is the hottest planet?",
+"Is the sun hot or cold?",
+"Is ice hot or cold?",
+"Is a mouse bigger than an elephant?",
+"Can fish breathe under water?",
+"Can a rock swim?",
+"Do cats have tails?",
+"How many days are in February most years?",
+"How many sides does a square have?",
+"How many eyes do most people have?",
+"Count from one to three.",
+"Name a fruit that is orange.",
+"Name a vegetable that is orange.",
+"Name an animal that lives in the snow.",
+"Name something you wear on your head.",
+"Name a color in the American flag.",
+"Name a drink made from lemons.",
+"Name a big city in the United States.",
+"Spell the word cat.",
+"What is the first letter of the alphabet?",
+"What is the last letter of the alphabet?",
+"What comes after nine?"
+],
+"chapters": [
+{
+"q": "What is a secret word or phrase used to sign in?",
+"about": [
+"password",
+"password",
+"passwords",
+"passcode",
+"passphrase",
+"pass phrase"
+]
+},
+{
+"q": "What beat can be felt in an artery?",
+"about": [
+"pulse",
+"pulse",
+"pulses",
+"pulse rate",
+"heart rate"
+]
+},
+{
+"q": "A section of DNA with a job is called a what?",
+"about": [
+"gene",
+"gene",
+"genes"
+]
+},
+{
+"q": "What set holds every item in the universe that is not in a given set?",
+"about": [
+"complement",
+"complement",
+"complements"
+]
+},
+{
+"q": "What happens when a function calls itself?",
+"about": [
+"recursion",
+"recursion",
+"recursive",
+"recurse",
+"recursing",
+"recursively"
+]
+},
+{
+"q": "It is opposition to electric current. What is it?",
+"about": [
+"resistance",
+"resistance",
+"electrical resistance",
+"electric resistance"
+]
+},
+{
+"q": "What tiny cell fragment is found in blood?",
+"about": [
+"platelet",
+"platelet",
+"platelets",
+"thrombocyte"
+]
+},
+{
+"q": "The largest population of a species that an environment can support over time is its what?",
+"about": [
+"carrying capacity",
+"carrying capacity"
+]
+},
+{
+"q": "What gathers information through a conversation?",
+"about": [
+"interview",
+"interview",
+"interviews",
+"interviewing",
+"interviewed"
+]
+},
+{
+"q": "What is working out what a legal text means?",
+"about": [
+"interpretation",
+"interpretation",
+"interpretations",
+"interpreting",
+"interpret"
+]
+},
+{
+"q": "What study looks at how law works in actual court decisions?",
+"about": [
+"legal realism",
+"legal realism",
+"realism",
+"realist"
+]
+},
+{
+"q": "Which tool shows the direction the wind comes from?",
+"about": [
+"wind vane",
+"wind vane",
+"weather vane",
+"weathervane"
+]
+},
+{
+"q": "What means helping everyone take part and belong?",
+"about": [
+"inclusion",
+"inclusion",
+"include",
+"includes",
+"including",
+"included",
+"inclusive"
+]
+},
+{
+"q": "It is a path that electric current can follow. What is it?",
+"about": [
+"circuit",
+"circuit",
+"circuits",
+"electric circuit",
+"closed circuit"
+]
+},
+{
+"q": "The mix of species in a community changes gradually over time. What is this change called?",
+"about": [
+"ecological succession",
+"ecological succession",
+"succession"
+]
+},
+{
+"q": "Which cell builds new bone?",
+"about": [
+"osteoblast",
+"osteoblast"
+]
+},
+{
+"q": "Which time was the earliest part of the Stone Age?",
+"about": [
+"Paleolithic",
+"Paleolithic",
+"Palaeolithic",
+"Old Stone Age",
+"the Paleolithic"
+]
+},
+{
+"q": "What is a legal agreement between countries?",
+"about": [
+"treaty",
+"treaty",
+"treaties",
+"international agreement"
+]
+},
+{
+"q": "What protest took place in Boston in 1773?",
+"about": [
+"Boston Tea Party",
+"Boston Tea Party",
+"Tea Party"
+]
+},
+{
+"q": "People remember a short phrase about a product. What is it called?",
+"about": [
+"slogan",
+"slogan",
+"tagline",
+"tag line",
+"catchphrase",
+"motto"
+]
+},
+{
+"q": "What can mean the first five books of the Hebrew Bible?",
+"about": [
+"Torah",
+"Torah",
+"Pentateuch",
+"Five Books of Moses"
+]
+},
+{
+"q": "What includes bowls and jars made of clay?",
+"about": [
+"pottery",
+"pottery",
+"pot",
+"pots",
+"ceramics",
+"ceramic"
+]
+},
+{
+"q": "What are goods a business holds for sale?",
+"about": [
+"inventory",
+"inventory",
+"inventories",
+"stock",
+"merchandise"
+]
+},
+{
+"q": "What blocks or takes away ideas people could share?",
+"about": [
+"censorship",
+"censorship",
+"censor",
+"censoring",
+"censored",
+"censors"
+]
+},
+{
+"q": "It is a component that stores energy in a magnetic field. What is it?",
+"about": [
+"inductor",
+"inductor",
+"inductors"
+]
+},
+{
+"q": "What hand tool do you slide to move a pointer on the screen?",
+"about": [
+"mouse",
+"mouse",
+"mice"
+]
+},
+{
+"q": "What is the founding treaty of the United Nations?",
+"about": [
+"UN Charter",
+"UN Charter",
+"United Nations Charter",
+"Charter of the United Nations",
+"charter"
+]
+},
+{
+"q": "Who is the party that is sued or charged?",
+"about": [
+"defendant",
+"defendant",
+"defendants",
+"the accused",
+"accused",
+"respondent"
+]
+},
+{
+"q": "Someone uses a deliberate lie to gain something unfairly. What is this called?",
+"about": [
+"fraud",
+"fraud",
+"fraudulent",
+"scam",
+"swindle"
+]
+},
+{
+"q": "What is turning coded data back into readable information?",
+"about": [
+"decryption",
+"decryption",
+"decrypt",
+"decrypting",
+"decrypted",
+"decrypts",
+"decoding",
+"decode"
+]
+},
+{
+"q": "What is a comfortable connection between people called?",
+"about": [
+"rapport",
+"rapport",
+"good rapport"
+]
+},
+{
+"q": "Someone is treated unfairly because of a personal trait. What is this called?",
+"about": [
+"discrimination",
+"discrimination",
+"discriminating",
+"discriminate",
+"bias",
+"prejudice"
+]
+},
+{
+"q": "What part of a cell is inside the membrane but outside the nucleus?",
+"about": [
+"cytoplasm",
+"cytoplasm"
+]
+},
+{
+"q": "A small icy body travels around the Sun. What is it called?",
+"about": [
+"comet",
+"comet"
+]
+},
+{
+"q": "Which Roman leader commanded armies in Gaul?",
+"about": [
+"Julius Caesar",
+"Julius Caesar",
+"Caesar"
+]
+},
+{
+"q": "Where a graph crosses the vertical axis is called what?",
+"about": [
+"y-intercept",
+"y-intercept",
+"y intercept",
+"intercept",
+"vertical intercept"
+]
+},
+{
+"q": "What concerns our ability to choose our actions?",
+"about": [
+"free will",
+"free will",
+"freedom of will",
+"free choice"
+]
+},
+{
+"q": "A solid changes directly to a gas. What is that change called?",
+"about": [
+"sublimation",
+"sublimation",
+"sublimate",
+"sublimating"
+]
+},
+{
+"q": "An ion has a negative charge. What is it called?",
+"about": [
+"anion",
+"anion",
+"anions",
+"negative ion",
+"negatively charged ion"
+]
+},
+{
+"q": "What group is made of people of about the same age?",
+"about": [
+"peer group",
+"peer group",
+"peers",
+"peer"
+]
+},
+{
+"q": "Which program began in 1941?",
+"about": [
+"Lend-Lease",
+"Lend-Lease",
+"Lend Lease",
+"Lend-Lease Act",
+"Lend-Lease program"
+]
+},
+{
+"q": "Which doctor is a doctor for the heart?",
+"about": [
+"cardiologist",
+"cardiologist",
+"heart doctor",
+"heart specialist"
+]
+},
+{
+"q": "What is a very tiny blood vessel called?",
+"about": [
+"capillary",
+"capillary",
+"capillaries"
+]
+},
+{
+"q": "What wraps around an arm to check blood pressure?",
+"about": [
+"blood pressure cuff",
+"blood pressure cuff",
+"cuff",
+"pressure cuff",
+"arm cuff",
+"BP cuff",
+"sphygmomanometer"
+]
+},
+{
+"q": "What is using body traits to check who someone is?",
+"about": [
+"biometrics",
+"biometrics",
+"biometric",
+"biometric authentication"
+]
+},
+{
+"q": "What tests an idea with an imagined case?",
+"about": [
+"thought experiment",
+"thought experiment"
+]
+},
+{
+"q": "Which people built an empire in the Andes?",
+"about": [
+"Inca",
+"Inca",
+"Incas",
+"Inca Empire",
+"Incan"
+]
+},
+{
+"q": "What includes rules between countries?",
+"about": [
+"international law",
+"international law",
+"law of nations",
+"laws between nations"
+]
+},
+{
+"q": "People move out of a country to live elsewhere. What is that movement called?",
+"about": [
+"emigration",
+"emigration",
+"emigrate",
+"emigrating",
+"emigrates"
+]
+},
+{
+"q": "What is legal power over a place or a case?",
+"about": [
+"jurisdiction",
+"jurisdiction",
+"jurisdictions",
+"legal authority"
+]
+},
+{
+"q": "Which tool helps a clinician look inside an ear?",
+"about": [
+"otoscope",
+"otoscope",
+"otoscopes",
+"ear scope"
+]
+},
+{
+"q": "It is how fast work is done. What is it?",
+"about": [
+"power",
+"power"
+]
+},
+{
+"q": "An experienced person guides a learner. What is this person called?",
+"about": [
+"mentor",
+"mentor",
+"mentoring"
+]
+},
+{
+"q": "What joins a muscle to a bone?",
+"about": [
+"tendon",
+"tendon",
+"tendons"
+]
+},
+{
+"q": "What is the then part of a rule called?",
+"about": [
+"consequent",
+"consequent"
+]
+},
+{
+"q": "What kind of substance can take a proton from another substance?",
+"about": [
+"base",
+"base",
+"bases",
+"basic",
+"alkali",
+"alkaline"
+]
+},
+{
+"q": "What tracks price changes for a basket of things people buy?",
+"about": [
+"CPI",
+"CPI",
+"consumer price index"
+]
+},
+{
+"q": "Which allele can be hidden by a dominant version?",
+"about": [
+"recessive allele",
+"recessive allele",
+"recessive alleles",
+"recessive",
+"recessive gene",
+"recessive version"
+]
+},
+{
+"q": "What tells us whether a claim is true or false?",
+"about": [
+"truth value",
+"truth value",
+"truth values"
+]
+},
+{
+"q": "What do we call something that stands for an idea people know?",
+"about": [
+"symbol",
+"symbol",
+"symbolic"
+]
+},
+{
+"q": "What counts breaths in a set time?",
+"about": [
+"respiratory rate",
+"respiratory rate",
+"breathing rate",
+"respiration rate",
+"breath rate",
+"rate of breathing"
+]
+},
+{
+"q": "It is energy transferred by a force acting through a distance. What is it?",
+"about": [
+"work",
+"work",
+"work done"
+]
+},
+{
+"q": "What deep economic slump hurt the whole country?",
+"about": [
+"Great Depression",
+"Great Depression",
+"Depression"
+]
+},
+{
+"q": "A company studies what buyers need and want. What is this called?",
+"about": [
+"market research",
+"market research",
+"marketing research",
+"research"
+]
+},
+{
+"q": "What is failing a duty under a binding agreement called?",
+"about": [
+"breach of contract",
+"breach of contract",
+"breach",
+"breaching a contract",
+"breaking a contract",
+"broken contract"
+]
+},
+{
+"q": "What measures the value of final goods and services made inside a country in a period?",
+"about": [
+"GDP",
+"GDP",
+"gross domestic product"
+]
+},
+{
+"q": "Which mineral does the thyroid gland use to make its hormones?",
+"about": [
+"iodine",
+"iodine",
+"iodide"
+]
+},
+{
+"q": "What is the set of all outputs a function gives?",
+"about": [
+"range",
+"range",
+"ranges",
+"image"
+]
+},
+{
+"q": "What began under John F. Kennedy in 1961?",
+"about": [
+"Peace Corps",
+"Peace Corps"
+]
+},
+{
+"q": "People move into a country to live there. What is that movement called?",
+"about": [
+"immigration",
+"immigration",
+"immigrate",
+"immigrating",
+"immigrates"
+]
+},
+{
+"q": "A boss meets a job seeker to ask questions. What is this meeting called?",
+"about": [
+"interview",
+"interview",
+"job interview",
+"interviewing"
+]
+},
+{
+"q": "How much sellers are willing and able to sell at different prices is called what?",
+"about": [
+"supply",
+"supply"
+]
+},
+{
+"q": "It is a source of electricity that stores energy in chemicals. What is it?",
+"about": [
+"battery",
+"battery",
+"batteries",
+"cell",
+"electric cell"
+]
+},
+{
+"q": "A small rocky or metallic body moves around the Sun. What is it called?",
+"about": [
+"asteroid",
+"asteroid"
+]
+},
+{
+"q": "Which people built Tenochtitlan on an island?",
+"about": [
+"Aztec",
+"Aztec",
+"Aztecs",
+"Aztec Empire",
+"Mexica"
+]
+},
+{
+"q": "What do we call a person who has lived at least a hundred years?",
+"about": [
+"centenarian",
+"centenarian",
+"centenarians"
+]
+},
+{
+"q": "Which kind of learning uses examples paired with correct targets?",
+"about": [
+"supervised learning",
+"supervised learning",
+"supervised"
+]
+},
+{
+"q": "What is information that backs up or challenges a claim?",
+"about": [
+"evidence",
+"evidence"
+]
+},
+{
+"q": "What means treating people as if they matter?",
+"about": [
+"respect",
+"respect",
+"respects",
+"respectful",
+"respecting",
+"respected"
+]
+},
+{
+"q": "Which ocean is the largest on Earth?",
+"about": [
+"Pacific Ocean",
+"Pacific Ocean",
+"Pacific"
+]
+},
+{
+"q": "What is the point where a parabola turns?",
+"about": [
+"vertex",
+"vertex",
+"vertices",
+"turning point"
+]
+},
+{
+"q": "Believing someone can be relied on is called what?",
+"about": [
+"trust",
+"trust",
+"trusting",
+"trustworthy"
+]
+},
+{
+"q": "Which UN body has a main duty to maintain world peace?",
+"about": [
+"Security Council",
+"Security Council",
+"UN Security Council",
+"United Nations Security Council"
+]
+},
+{
+"q": "Which fallacy uses sadness in place of a good reason?",
+"about": [
+"appeal to pity",
+"appeal to pity",
+"pity",
+"sob story"
+]
+},
+{
+"q": "What software finds and helps remove harmful programs?",
+"about": [
+"antivirus",
+"antivirus",
+"anti-virus",
+"antivirus software",
+"antivirus program",
+"virus scanner"
+]
+},
+{
+"q": "A country sells goods or services abroad. What are they called?",
+"about": [
+"exports",
+"exports",
+"export"
+]
+},
+{
+"q": "Which doctor is a doctor for children?",
+"about": [
+"pediatrician",
+"pediatrician",
+"paediatrician",
+"children's doctor",
+"kids doctor",
+"child doctor",
+"baby doctor"
+]
+},
+{
+"q": "A map shades regions according to a value for each region. What kind of map is it?",
+"about": [
+"choropleth map",
+"choropleth map",
+"choropleth"
+]
+},
+{
+"q": "What was the ruler of ancient Egypt called?",
+"about": [
+"pharaoh",
+"pharaoh",
+"pharaohs",
+"pharoah",
+"king of Egypt",
+"king of ancient Egypt"
+]
+},
+{
+"q": "What tool do we use to measure temperature?",
+"about": [
+"thermometer",
+"thermometer",
+"thermometers"
+]
+},
+{
+"q": "Which graph shows pairs of numbers as dots?",
+"about": [
+"scatter plot",
+"scatter plot",
+"scatterplot",
+"scatter graph",
+"scatter diagram"
+]
+},
+{
+"q": "What is a starting substance that changes in a chemical reaction called?",
+"about": [
+"reactant",
+"reactant",
+"reactants"
+]
+},
+{
+"q": "A person reports wrongdoing inside an organization. What is this called?",
+"about": [
+"whistleblowing",
+"whistleblowing",
+"whistle blowing",
+"whistleblower",
+"blowing the whistle"
+]
+},
+{
+"q": "Who is trained in food and nutrition?",
+"about": [
+"dietitian",
+"dietitian",
+"dietician",
+"nutritionist"
+]
+},
+{
+"q": "What war lasted from 1861 to 1865?",
+"about": [
+"American Civil War",
+"American Civil War",
+"Civil War",
+"War Between the States"
+]
+},
+{
+"q": "What includes growing crops and raising animals?",
+"about": [
+"agriculture",
+"agriculture",
+"farming",
+"farm"
+]
+},
+{
+"q": "Which set measures performance after the model is chosen?",
+"about": [
+"test set",
+"test set",
+"test data",
+"testing set",
+"held-out set"
+]
+},
+{
+"q": "What is an event where reporters can ask questions?",
+"about": [
+"press conference",
+"press conference",
+"press conferences",
+"news conference",
+"press briefing"
+]
+},
+{
+"q": "Organisms use the same limited resource and reduce its availability to one another. What is this called?",
+"about": [
+"competition",
+"competition",
+"compete",
+"competing"
+]
+},
+{
+"q": "Which religion grew out of what the Buddha taught?",
+"about": [
+"Buddhism",
+"Buddhism",
+"Buddhist",
+"Buddhist faith",
+"Buddhist religion"
+]
+},
+{
+"q": "What is bringing saved data back from a copy?",
+"about": [
+"restore",
+"restore",
+"restoring",
+"restored",
+"restores",
+"restoration",
+"recover",
+"recovery"
+]
+},
+{
+"q": "Which promise among allies is about defending together?",
+"about": [
+"collective defense",
+"collective defense",
+"collective defence",
+"mutual defense",
+"mutual defence"
+]
+},
+{
+"q": "Which meter records how far a vehicle has gone?",
+"about": [
+"odometer",
+"odometer",
+"odometers",
+"mileage meter"
+]
+},
+{
+"q": "What helped Europe recover after World War II?",
+"about": [
+"Marshall Plan",
+"Marshall Plan",
+"European Recovery Program"
+]
+},
+{
+"q": "Which continent has Brazil and Peru?",
+"about": [
+"South America",
+"South America"
+]
+},
+{
+"q": "It is a flow of electric charge that reverses direction again and again. What is it?",
+"about": [
+"alternating current",
+"alternating current",
+"AC",
+"alternating"
+]
+},
+{
+"q": "Which house is the upper house of Congress?",
+"about": [
+"Senate",
+"Senate",
+"the Senate",
+"US Senate"
+]
+},
+{
+"q": "Who helps someone with their daily needs?",
+"about": [
+"caregiver",
+"caregiver",
+"caregivers",
+"care giver",
+"carer"
+]
+},
+{
+"q": "What is it called when a measure gives steady results in the same conditions?",
+"about": [
+"reliability",
+"reliability",
+"reliable",
+"consistency",
+"consistent"
+]
+},
+{
+"q": "The traits we can observe and measure are called what?",
+"about": [
+"phenotype",
+"phenotype",
+"phenotypes"
+]
+},
+{
+"q": "A gas changes directly to a solid. What is that change called?",
+"about": [
+"deposition",
+"deposition"
+]
+},
+{
+"q": "An illness that can spread from one person to another is called what?",
+"about": [
+"contagious illness",
+"contagious illness",
+"contagious",
+"contagious disease",
+"catching",
+"infectious illness",
+"infectious disease",
+"infectious"
+]
+},
+{
+"q": "Who are the people receiving a message?",
+"about": [
+"audience",
+"audience",
+"audiences",
+"the audience"
+]
+},
+{
+"q": "Which mountain has the highest peak above sea level?",
+"about": [
+"Mount Everest",
+"Mount Everest",
+"Everest",
+"Mt Everest",
+"Mt. Everest"
+]
+},
+{
+"q": "More cases of an illness than expected in one place and time is called what?",
+"about": [
+"outbreak",
+"outbreak",
+"outbreaks"
+]
+},
+{
+"q": "Its items point to other items. What structure is it?",
+"about": [
+"linked list",
+"linked list",
+"linked lists"
+]
+},
+{
+"q": "What is a mistake in a program called?",
+"about": [
+"bug",
+"bug",
+"bugs"
+]
+},
+{
+"q": "What can mean letting go of a grudge after a wrong?",
+"about": [
+"forgiveness",
+"forgiveness",
+"forgive",
+"forgives",
+"forgiving",
+"forgave",
+"forgiven"
+]
+},
+{
+"q": "Which court tries people accused of certain grave crimes?",
+"about": [
+"International Criminal Court",
+"International Criminal Court",
+"ICC"
+]
+},
+{
+"q": "What connects vertices in a graph?",
+"about": [
+"edge",
+"edge",
+"edges",
+"link",
+"links",
+"directed edge"
+]
+},
+{
+"q": "An atom or a group of atoms carries an electric charge. What is it called?",
+"about": [
+"ion",
+"ion",
+"ions",
+"charged atom",
+"charged particle"
+]
+},
+{
+"q": "Body temperature rises above its usual range. What is that called?",
+"about": [
+"fever",
+"fever",
+"a fever",
+"high fever",
+"pyrexia",
+"high temperature"
+]
+},
+{
+"q": "What explores art and beauty?",
+"about": [
+"aesthetics",
+"aesthetics",
+"esthetics",
+"aesthetic",
+"philosophy of art"
+]
+},
+{
+"q": "What formally ends a war between states?",
+"about": [
+"peace treaty",
+"peace treaty",
+"peace agreement",
+"peace treaties"
+]
+},
+{
+"q": "What keeps items in numbered slots?",
+"about": [
+"array",
+"array",
+"arrays"
+]
+},
+{
+"q": "What means taking care of your duties?",
+"about": [
+"responsibility",
+"responsibility",
+"responsible",
+"being responsible",
+"responsibilities"
+]
+},
+{
+"q": "The number of complete wave cycles per second has a name. What is it?",
+"about": [
+"frequency",
+"frequency"
+]
+},
+{
+"q": "What divides power between national and state governments?",
+"about": [
+"federalism",
+"federalism",
+"federal system"
+]
+},
+{
+"q": "What exchange linked the Americas with other continents after 1492?",
+"about": [
+"Columbian Exchange",
+"Columbian Exchange"
+]
+},
+{
+"q": "What protects nature and saves resources?",
+"about": [
+"conservation",
+"conservation",
+"conserve",
+"conserving",
+"conserved",
+"conserves"
+]
+},
+{
+"q": "What rights belong to all people?",
+"about": [
+"human rights",
+"human rights",
+"human right",
+"basic human rights"
+]
+},
+{
+"q": "What stiff outer layer helps support a plant cell?",
+"about": [
+"cell wall",
+"cell wall",
+"cell walls",
+"wall"
+]
+},
+{
+"q": "Which instrument makes tiny things look much bigger?",
+"about": [
+"microscope",
+"microscope",
+"microscopes"
+]
+},
+{
+"q": "What is the tiny center of an atom called?",
+"about": [
+"nucleus",
+"nucleus",
+"nuclei"
+]
+},
+{
+"q": "What do we call a set that has no members?",
+"about": [
+"empty set",
+"empty set",
+"null set",
+"empty"
+]
+},
+{
+"q": "What long narrow tube is part of digestion?",
+"about": [
+"small intestine",
+"small intestine",
+"small intestines",
+"small bowel",
+"intestine",
+"intestines"
+]
+},
+{
+"q": "What long wall stretches across northern China?",
+"about": [
+"Great Wall of China",
+"Great Wall of China",
+"Great Wall"
+]
+},
+{
+"q": "What set holds everything found in at least one of two sets?",
+"about": [
+"union",
+"union",
+"unions"
+]
+},
+{
+"q": "Which medical doctor is for the eyes?",
+"about": [
+"ophthalmologist",
+"ophthalmologist",
+"eye doctor",
+"eye specialist",
+"eye surgeon"
+]
+},
+{
+"q": "What tells what one money unit is worth in another currency?",
+"about": [
+"exchange rate",
+"exchange rate",
+"exchange rates",
+"foreign exchange rate"
+]
+},
+{
+"q": "What is an unconfirmed story passed between people?",
+"about": [
+"rumor",
+"rumor",
+"rumors",
+"rumour",
+"gossip"
+]
+},
+{
+"q": "What is a quantity with both size and direction?",
+"about": [
+"vector",
+"vector",
+"vectors"
+]
+},
+{
+"q": "A person directs work and resources. What is this person called?",
+"about": [
+"manager",
+"manager",
+"boss",
+"supervisor"
+]
+},
+{
+"q": "Which organ makes bile to help digest fats?",
+"about": [
+"liver",
+"liver"
+]
+},
+{
+"q": "Which gauge shows how fast a vehicle is going right now?",
+"about": [
+"speedometer",
+"speedometer",
+"speedometers",
+"speed gauge"
+]
+},
+{
+"q": "What is it called when you change a mental category to make room for a new experience?",
+"about": [
+"accommodation",
+"accommodation"
+]
+},
+{
+"q": "What picks the fit with the smallest total squared residuals?",
+"about": [
+"least squares",
+"least squares",
+"ordinary least squares",
+"OLS",
+"least squares method"
+]
+},
+{
+"q": "What joins countries for a shared purpose?",
+"about": [
+"alliance",
+"alliance",
+"alliances",
+"military alliance"
+]
+},
+{
+"q": "A person sticks to good values even when alone. What is this called?",
+"about": [
+"integrity",
+"integrity",
+"having integrity"
+]
+},
+{
+"q": "Which official represents a country abroad?",
+"about": [
+"ambassador",
+"ambassador",
+"ambassadors",
+"envoy"
+]
+}
+]
+}

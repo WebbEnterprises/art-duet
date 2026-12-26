@@ -1,0 +1,1617 @@
+{
+ "title": "MMLU 19: Machine Learning",
+ "level": "second grade",
+ "concepts": [
+  {
+   "id": "machine_learning",
+   "term": "machine learning",
+   "forms": [
+    "machine learning",
+    "ML"
+   ],
+   "rivals": [
+    "model",
+    "supervised learning",
+    "reinforcement learning"
+   ],
+   "meaning": "Computers learn patterns from examples with it. What is it called?",
+   "statements": [
+    "Computers learn patterns from examples with it. What is it called?",
+    "What can help sort photos by what is in them?",
+    "New examples can test how well what works?"
+   ],
+   "teach": [
+    [
+     "Computers learn patterns from examples with it. What is it called?",
+     "What lets a computer learn patterns from examples?",
+     "Name the way computers learn patterns from examples."
+    ],
+    [
+     "What can help sort photos by what is in them?",
+     "Photos can be sorted by what they show with help from what?",
+     "Name the computer skill that can help sort photos by what they show."
+    ],
+    [
+     "New examples can test how well what works?",
+     "We test it with new examples to see how well it works. What is it?",
+     "Name the thing whose work can be checked with new examples."
+    ]
+   ],
+   "lessons": [
+    [
+     "A computer looks at thousands of cat photos and learns to spot cats by itself. What is this kind of computer learning called?",
+     "Instead of a person writing every rule, the computer learns from examples. What is that called?",
+     "What is it called when computers learn patterns from data instead of being told every rule?"
+    ],
+    [
+     "An email app learns which emails are junk by seeing lots of old emails. What is this called?",
+     "A computer getting better at a job by studying lots of examples is called what?",
+     "What do we call the field where computers learn from data?"
+    ],
+    [
+     "A music app learns what songs a kid likes from what the kid played before. What is this called?",
+     "Learning from past data to make good guesses, done by a computer, is called what?",
+     "What is the part of AI where programs improve with data called?"
+    ],
+    [
+     "Regular programming means a person writes every rule. When the computer learns the rules from data, it is called what?",
+     "A calculator follows fixed steps. A computer that learns from examples is using what?",
+     "A model is what the computer ends up with. What is the whole idea of computers learning from data called?"
+    ]
+   ],
+   "practice": [
+    "What is it called when a computer learns patterns from examples?",
+    "Which computer method can sort pictures by what they show?"
+   ],
+   "sealed": [
+    [
+     "A computer learns patterns by looking at examples. What is this called?",
+     "What helps a computer put photos in groups by what they show?"
+    ],
+    [
+     "We give it new examples to see how well it works. What is it?",
+     "Which way of teaching computers uses examples to find patterns?"
+    ],
+    [
+     "Sorting photos by their contents can be done with what?",
+     "How well does it work? New examples can tell us. What is it?"
+    ],
+    [
+     "What do we call computers learning from examples?",
+     "A computer sorts your photos by what is in each one. What helps it do this?"
+    ],
+    [
+     "Fresh examples can check how good this is. Name it.",
+     "Name the field where computers pick up patterns from examples."
+    ],
+    [
+     "Which tool can help sort pictures by what they show?",
+     "To see how well it works, we try it on new examples. What is it?"
+    ],
+    [
+     "Computers can find patterns in examples. What is this kind of learning called?",
+     "Photos of dogs and cats get sorted by a computer. What makes that possible?"
+    ],
+    [
+     "We check it on examples it has never seen. What is it?",
+     "What lets computers learn from examples instead of being told every rule?"
+    ],
+    [
+     "Your phone groups your pictures by what is in them. What helps it?",
+     "New examples show how well it is working. Name it."
+    ]
+   ]
+  },
+  {
+   "id": "model",
+   "term": "model",
+   "forms": [
+    "model",
+    "models",
+    "trained model"
+   ],
+   "rivals": [
+    "feature",
+    "label",
+    "machine learning"
+   ],
+   "meaning": "What uses a learned pattern to give an answer?",
+   "statements": [
+    "What uses a learned pattern to give an answer?",
+    "What can turn a photo into a guess about what it shows?",
+    "After training, we can save it for later use. What is it?"
+   ],
+   "teach": [
+    [
+     "What uses a learned pattern to give an answer?",
+     "A learned pattern is used to give an answer. What uses it?",
+     "Name the thing that gives an answer using a learned pattern."
+    ],
+    [
+     "What can turn a photo into a guess about what it shows?",
+     "A photo goes in and a guess comes out. What made the guess?",
+     "Name the thing that can guess what a photo shows."
+    ],
+    [
+     "After training, we can save it for later use. What is it?",
+     "What trained thing can we save to use later?",
+     "Name the trained thing we can keep for later use."
+    ]
+   ],
+   "lessons": [
+    [
+     "After studying cat photos, the computer has a thing that can look at a new photo and say \"cat.\" What is that thing called?",
+     "The learned thing a computer builds from data to make guesses is called what?",
+     "What is the thing that comes out of training and makes guesses on new data called?"
+    ],
+    [
+     "A weather app uses a learned math recipe to guess tomorrow's rain. What is that recipe called?",
+     "The learned rules a computer uses to turn inputs into guesses are called what?",
+     "What do we call the result of training in machine learning?"
+    ],
+    [
+     "A spam filter has learned from old emails and now sorts new ones. What is the learned part called?",
+     "The trained part of a spam filter that decides junk or not is called what?",
+     "What is the trained program that makes guesses called?"
+    ],
+    [
+     "The training set is the examples. What is the thing that learns from them and makes guesses called?",
+     "A feature is an input. The thing that turns features into a guess is called what?",
+     "Data goes in during training. What comes out that can make guesses?"
+    ]
+   ],
+   "practice": [
+    "What gives answers by using a pattern it learned?",
+    "What can look at a photo and guess what it shows?"
+   ],
+   "sealed": [
+    [
+     "It learned a pattern, and now it uses it to answer. What is it?",
+     "It looks at a picture and guesses what is in it. What is it?"
+    ],
+    [
+     "We trained it, and we can store it to use another day. What is it?",
+     "What is the thing that answers by using a learned pattern?"
+    ],
+    [
+     "Show it a photo and it makes a guess. What is it called?",
+     "What do we save after training so we can use it later?"
+    ],
+    [
+     "Which learned thing gives an answer from a pattern?",
+     "What turns a picture into a guess about what is in it?"
+    ],
+    [
+     "A trained one can be saved and used later. A trained what?",
+     "Machine learning builds one of these to give answers. What is it?"
+    ],
+    [
+     "A photo of a cat goes in. Out comes the guess cat. What gave the guess?",
+     "Name what we can store after training for use later."
+    ],
+    [
+     "What uses the pattern it learned to answer a question?",
+     "It guesses what is in a photo. What is it?"
+    ],
+    [
+     "Once it is trained, we can keep it for later. What is it?",
+     "A learned pattern lets it give answers. What is it?"
+    ],
+    [
+     "What makes a guess about what a picture shows?",
+     "What can be saved after training and used again later?"
+    ]
+   ]
+  },
+  {
+   "id": "feature",
+   "term": "feature",
+   "forms": [
+    "feature",
+    "features",
+    "input feature"
+   ],
+   "rivals": [
+    "label",
+    "model",
+    "training set"
+   ],
+   "meaning": "What is a detail that a model uses as an input?",
+   "statements": [
+    "What is a detail that a model uses as an input?",
+    "The color of a fruit can be one of these. What is it?",
+    "A model can use several of these for one guess. What are they?"
+   ],
+   "teach": [
+    [
+     "What is a detail that a model uses as an input?",
+     "A model takes in a detail as input. What is that detail called?",
+     "Name a detail a model uses as an input."
+    ],
+    [
+     "The color of a fruit can be one of these. What is it?",
+     "What can the color of a fruit be for a model?",
+     "A fruit's color can be one input detail. What is it called?"
+    ],
+    [
+     "A model can use several of these for one guess. What are they?",
+     "What can a model use many of to make one guess?",
+     "Name the input details a model can combine for one guess."
+    ]
+   ],
+   "lessons": [
+    [
+     "To guess if a fruit is an apple, a computer looks at its color, size, and shape. What is each of these called?",
+     "Color, size, and shape are the input facts the computer uses. What is each one called?",
+     "What is an input fact or measurement a model uses called?"
+    ],
+    [
+     "To guess a house price, a computer uses the number of rooms and size of the yard. What are these called?",
+     "The number of rooms is one input clue for the price guess. What is that clue called?",
+     "What do we call a measurable property used as input to a model?"
+    ],
+    [
+     "To tell dogs from cats, a computer checks ear shape and tail length. What is ear shape called?",
+     "Each clue the computer looks at to decide is called what?",
+     "What is one column of input information for a model called?"
+    ],
+    [
+     "A label is the right answer. A clue the computer uses to find the answer is called what?",
+     "In apples and oranges, \"apple\" is the label. The fruit's color is called what?",
+     "The model makes the guess. Each input clue it uses is called what?"
+    ]
+   ],
+   "practice": [
+    "What do we call one input detail a model uses?",
+    "A fruit is red. For a model, its color is one what?"
+   ],
+   "sealed": [
+    [
+     "An input detail for a model has a name. What is it?",
+     "A fruit's color is given to a model as an input. What is the color called?"
+    ],
+    [
+     "For one guess, a model can look at several of these. What are they?",
+     "What is each detail called that goes into a model as input?"
+    ],
+    [
+     "Color can be one of these when a model looks at fruit. What is it?",
+     "A model uses size, color and shape to guess. What is each of these?"
+    ],
+    [
+     "Which word names a detail used as an input by a model?",
+     "Several of these can go into a model for one guess. What are they?"
+    ],
+    [
+     "What is a single input detail that a model uses?",
+     "The color of a fruit can be one input. What do we call that input?"
+    ],
+    [
+     "A model can mix several input details for one guess. What is each detail?",
+     "Name the detail a model takes in as input."
+    ],
+    [
+     "Red, yellow and green fruit colors can each be one what?",
+     "One guess can use more than one of these input details. What are they?"
+    ],
+    [
+     "A model uses a detail as input. Name that detail.",
+     "For a model sorting fruit, color is one what?"
+    ],
+    [
+     "What does a model combine, several at a time, to make a guess?",
+     "What is the name for a detail that a model reads as an input?"
+    ]
+   ]
+  },
+  {
+   "id": "label",
+   "term": "label",
+   "forms": [
+    "label",
+    "labels",
+    "correct label"
+   ],
+   "rivals": [
+    "feature",
+    "accuracy",
+    "model"
+   ],
+   "meaning": "What gives the correct category for a training example?",
+   "statements": [
+    "What gives the correct category for a training example?",
+    "The word cat can be this for a photo. What is it?",
+    "Wrong ones can teach a model bad patterns. What are they?"
+   ],
+   "teach": [
+    [
+     "What gives the correct category for a training example?",
+     "A training example has its correct category given by what?",
+     "Name what tells the correct category of a training example."
+    ],
+    [
+     "The word cat can be this for a photo. What is it?",
+     "A photo of a cat has the word cat as its what?",
+     "Name what the word cat can be for a photo."
+    ],
+    [
+     "Wrong ones can teach a model bad patterns. What are they?",
+     "What, if wrong, can teach a model bad patterns?",
+     "Name the thing that teaches bad patterns when it is wrong."
+    ]
+   ],
+   "lessons": [
+    [
+     "A kid tags each photo \"cat\" or \"dog\" so the computer can learn. What is each tag called?",
+     "The right answer attached to each training example is called what?",
+     "What is the correct answer given with an example in supervised learning called?"
+    ],
+    [
+     "Each email in the pile is marked \"junk\" or \"not junk.\" What is that mark called?",
+     "The \"junk\" or \"not junk\" mark on each email is called what?",
+     "What do we call the answer the model is trained to guess?"
+    ],
+    [
+     "A list of house sizes comes with each house's real price. What is the price called?",
+     "The real price written next to each house example is called what?",
+     "What is the target value attached to a data example called?"
+    ],
+    [
+     "A feature is an input clue. The right answer for that example is called what?",
+     "Color and size are features. The word \"apple\" written on the example is called what?",
+     "Unsupervised learning has no right answers given. Supervised learning gives each example a what?"
+    ]
+   ],
+   "practice": [
+    "What tells the right category for a training example?",
+    "A cat photo comes with the word cat. What is the word called?"
+   ],
+   "sealed": [
+    [
+     "Each training example comes with its correct category. What gives it?",
+     "A photo is marked with the word cat. What is the word cat for it?"
+    ],
+    [
+     "When these are wrong, a model learns bad patterns. What are they?",
+     "What is the correct category attached to a training example?"
+    ],
+    [
+     "The word dog is written on a dog photo for training. What is that word?",
+     "Wrong ones lead a model to learn bad patterns. Name them."
+    ],
+    [
+     "Which word names the correct answer given with a training example?",
+     "For a cat picture, the word cat can be its what?"
+    ],
+    [
+     "A training photo has the wrong category on it. What is wrong?",
+     "What shows a model the right category of an example while it trains?"
+    ],
+    [
+     "Someone writes cat next to a cat photo. What did they add?",
+     "Bad patterns can be taught by wrong what?"
+    ],
+    [
+     "What is the right category given to a training example called?",
+     "The word cat goes with a photo as its correct category. What is that word called?"
+    ],
+    [
+     "If these are mistaken, a model can learn the wrong patterns. What are they?",
+     "A training example needs its correct category. Name what supplies it."
+    ],
+    [
+     "What do we call the word cat when it names what a photo shows?",
+     "Mistakes in these can teach a model bad patterns. Name them."
+    ]
+   ]
+  },
+  {
+   "id": "training_set",
+   "term": "training set",
+   "forms": [
+    "training set",
+    "training data",
+    "training dataset",
+    "training examples"
+   ],
+   "rivals": [
+    "validation set",
+    "test set"
+   ],
+   "meaning": "What supplies the examples a model learns from?",
+   "statements": [
+    "What supplies the examples a model learns from?",
+    "Fitting a model uses which set?",
+    "A pattern is missing from this set, so it is hard to learn. What set?"
+   ],
+   "teach": [
+    [
+     "What supplies the examples a model learns from?",
+     "A model learns from examples. Which set supplies them?",
+     "Name the set of examples a model learns from."
+    ],
+    [
+     "Fitting a model uses which set?",
+     "Which set of examples is used to fit a model?",
+     "Name the set used when we fit a model."
+    ],
+    [
+     "A pattern is missing from this set, so it is hard to learn. What set?",
+     "Patterns not in which set may be hard for a model to learn?",
+     "Name the set where a missing pattern makes learning hard."
+    ]
+   ],
+   "lessons": [
+    [
+     "A kid shows a computer 1,000 labeled cat and dog photos so it can learn. What is this group of photos called?",
+     "The examples the computer learns from are called what?",
+     "What is the set of examples used to teach a model called?"
+    ],
+    [
+     "A spam filter studies 10,000 old emails to learn. What are those emails called?",
+     "The emails used to teach the filter are called what?",
+     "What do we call the data a model learns from?"
+    ],
+    [
+     "A teacher gives practice worksheets to learn from before the real test. In machine learning, the practice examples are called what?",
+     "The practice examples a model studies are called what?",
+     "What is the part of the data used for learning called?"
+    ],
+    [
+     "The test set is used to check at the end. The examples the computer learns from are called what?",
+     "The validation set helps tune choices. The set used to learn is called what?",
+     "Held-out data checks the model. Data used to teach the model is called what?"
+    ]
+   ],
+   "practice": [
+    "Which set gives a model examples to learn from?",
+    "When we fit a model, which set do we use?"
+   ],
+   "sealed": [
+    [
+     "A model studies examples from one set. Which set is it?",
+     "We fit a model with the examples in what set?"
+    ],
+    [
+     "If a pattern never shows up in this set, a model may not learn it. Which set?",
+     "What set holds the examples a model learns from?"
+    ],
+    [
+     "To fit a model, we use which set of examples?",
+     "Which set should have every pattern we want a model to learn?"
+    ],
+    [
+     "The examples for learning come from which set?",
+     "Which set of examples does fitting use?"
+    ],
+    [
+     "A model may struggle with patterns this set left out. Which set?",
+     "Name the set that gives a model its learning examples."
+    ],
+    [
+     "What set is used to fit the model?",
+     "Missing patterns in this set can be hard to learn. Name the set."
+    ],
+    [
+     "A model learns from the examples in its what?",
+     "When a model is fit, its examples come from which set?"
+    ],
+    [
+     "What set, if it lacks a pattern, makes that pattern hard to learn?",
+     "Where does a model get the examples it learns from? Name the set."
+    ],
+    [
+     "Fitting needs examples. Which set gives them?",
+     "A pattern left out of this set may be hard for a model. Which set?"
+    ]
+   ]
+  },
+  {
+   "id": "validation_set",
+   "term": "validation set",
+   "forms": [
+    "validation set",
+    "validation data",
+    "dev set",
+    "development set"
+   ],
+   "rivals": [
+    "test set",
+    "training set"
+   ],
+   "meaning": "Which set helps choose among models during development?",
+   "statements": [
+    "Which set helps choose among models during development?",
+    "Which set can guide when to stop training?",
+    "Checking it again and again makes it less useful for a final test. Which set?"
+   ],
+   "teach": [
+    [
+     "Which set helps choose among models during development?",
+     "During development, what set helps us pick among models?",
+     "Name the set that helps choose a model during development."
+    ],
+    [
+     "Which set can guide when to stop training?",
+     "When should training stop? Which set can guide that?",
+     "Name the set that can tell us when to stop training."
+    ],
+    [
+     "Checking it again and again makes it less useful for a final test. Which set?",
+     "Which set gets less useful for a final test if we check it too often?",
+     "Name the set that loses value for a final test with repeated checks."
+    ]
+   ],
+   "lessons": [
+    [
+     "While building a cat finder, a kid keeps some photos aside to pick the best settings. What is that set called?",
+     "Extra examples used to tune and compare models before the final test are called what?",
+     "What is the set of data used to tune a model during building called?"
+    ],
+    [
+     "A team tries three spam filters and uses a separate pile of emails to pick the best one. What is that pile called?",
+     "Data used to choose between models, not to learn from, is called what?",
+     "What do we call the data used for checking and tuning before the final test?"
+    ],
+    [
+     "Like a practice quiz between homework and the final exam, some data checks progress. What is it called?",
+     "The practice-quiz data used to adjust a model is called what?",
+     "What is the middle set between training and testing called?"
+    ],
+    [
+     "The training set teaches. The final test set grades. The set used in between to tune is called what?",
+     "The test set is used once at the end. The set used many times to pick settings is called what?",
+     "The training set is homework. The practice quiz used for tuning is called what?"
+    ]
+   ],
+   "practice": [
+    "What set do we use to pick among models while building them?",
+    "Which set helps decide the time to stop training?"
+   ],
+   "sealed": [
+    [
+     "We have several models in development. Which set helps us choose one?",
+     "Which set can signal that it is time to stop training?"
+    ],
+    [
+     "If we look at this set over and over, it is less good for a final test. Which set?",
+     "What set is used to compare models during development?"
+    ],
+    [
+     "Training should end at the right time. Which set can guide that?",
+     "Repeated checks wear out this set for a final test. Which set is it?"
+    ],
+    [
+     "Which set helps pick the best of several models while they are being built?",
+     "What set guides us on when to stop training?"
+    ],
+    [
+     "After many checks, which set is less useful for a final test?",
+     "Name the set for choosing among models during development."
+    ],
+    [
+     "A set helps us know when training should stop. Name it.",
+     "Which set loses its worth for a final test when checked again and again?"
+    ],
+    [
+     "During development, which set do we check to choose a model?",
+     "Which set can help us stop training at a good point?"
+    ],
+    [
+     "Checking which set too often makes it a weak final test?",
+     "What set helps choose among models before the final test?"
+    ],
+    [
+     "Name the set that can guide the stopping point of training.",
+     "Which set gets worn out for a final test by repeated checking?"
+    ]
+   ]
+  },
+  {
+   "id": "test_set",
+   "term": "test set",
+   "forms": [
+    "test set",
+    "test data",
+    "testing set",
+    "held-out set"
+   ],
+   "rivals": [
+    "validation set",
+    "training set"
+   ],
+   "meaning": "Which set measures performance after the model is chosen?",
+   "statements": [
+    "Which set measures performance after the model is chosen?",
+    "Which set should stay out of training and tuning?",
+    "Its unseen examples check learning on new cases. Which set?"
+   ],
+   "teach": [
+    [
+     "Which set measures performance after the model is chosen?",
+     "After a model is chosen, what set measures its performance?",
+     "Name the set that measures how a chosen model performs."
+    ],
+    [
+     "Which set should stay out of training and tuning?",
+     "What set must be kept out of training and tuning?",
+     "Name the set we keep away from training and tuning."
+    ],
+    [
+     "Its unseen examples check learning on new cases. Which set?",
+     "Which set has unseen examples to check learning on new cases?",
+     "Name the set of unseen examples that checks learning on new cases."
+    ]
+   ],
+   "lessons": [
+    [
+     "After learning, the cat finder is checked on new photos it has never seen. What are those photos called?",
+     "Examples kept away until the end to grade the model are called what?",
+     "What is the set of unseen data used for the final check called?"
+    ],
+    [
+     "A spam filter is graded on emails it never studied. What is that group called?",
+     "Never-seen data used for the final score is called what?",
+     "What do we call data used only to measure how well the model works at the end?"
+    ],
+    [
+     "Like a final exam with new questions, some data is saved to check a model. What is it called?",
+     "The final-exam data for a model is called what?",
+     "What is the part of data kept back to judge the finished model called?"
+    ],
+    [
+     "The training set teaches the model. The set saved for the final check is called what?",
+     "The validation set tunes the model. The set used once at the end to grade it is called what?",
+     "Homework is like the training set. The final exam is like the what?"
+    ]
+   ],
+   "practice": [
+    "Once a model is picked, which set checks how well it does?",
+    "Which set should never be used for training and tuning?"
+   ],
+   "sealed": [
+    [
+     "The model has been chosen. Which set now measures how well it performs?",
+     "Which set must not be used for training and must not be used for tuning?"
+    ],
+    [
+     "What set holds unseen examples for checking new cases?",
+     "What set gives the final score after the model is picked?"
+    ],
+    [
+     "Keep this set out of training and tuning. Which set is it?",
+     "New cases the model never saw are in which set?"
+    ],
+    [
+     "Which set is used last, after the model is chosen?",
+     "Which set should a model never see while it trains?"
+    ],
+    [
+     "Which set shows whether learning works on cases never seen before?",
+     "Name the set that scores a model after it is chosen."
+    ],
+    [
+     "Tuning should not touch which set?",
+     "What set checks learning with examples the model has not seen?"
+    ],
+    [
+     "After choosing a model, we measure it on which set?",
+     "Name the set that stays away from both training and tuning."
+    ],
+    [
+     "Which set is full of examples the model has never seen?",
+     "What set tells us how well the chosen model really performs?"
+    ],
+    [
+     "Which set is kept apart from training and from tuning?",
+     "Name the set of new, unseen cases used to check learning."
+    ]
+   ]
+  },
+  {
+   "id": "supervised_learning",
+   "term": "supervised learning",
+   "forms": [
+    "supervised learning",
+    "supervised"
+   ],
+   "rivals": [
+    "unsupervised learning",
+    "reinforcement learning",
+    "clustering"
+   ],
+   "meaning": "Which kind of learning uses examples paired with correct targets?",
+   "statements": [
+    "Which kind of learning uses examples paired with correct targets?",
+    "Learning from pictures with known names is what kind of learning?",
+    "Which kind of learning can predict categories and numbers?"
+   ],
+   "teach": [
+    [
+     "Which kind of learning uses examples paired with correct targets?",
+     "Examples come paired with correct targets. What kind of learning is this?",
+     "Name the learning that uses examples with correct targets."
+    ],
+    [
+     "Learning from pictures with known names is what kind of learning?",
+     "Pictures come with their names known. Which kind of learning uses them?",
+     "Name the kind of learning done with pictures whose names are known."
+    ],
+    [
+     "Which kind of learning can predict categories and numbers?",
+     "What kind of learning can predict a category, and also a number?",
+     "Name the learning that can predict both categories and numbers."
+    ]
+   ],
+   "lessons": [
+    [
+     "A kid gives a computer photos marked \"cat\" or \"dog\" and it learns from the answers. What kind of learning is this?",
+     "Learning from examples that come with the right answers is called what?",
+     "What is machine learning with labeled examples called?"
+    ],
+    [
+     "A spam filter learns from emails marked \"junk\" or \"not junk.\" What kind of learning is that?",
+     "Learning where each example has a label is called what?",
+     "What do we call learning that uses inputs paired with correct outputs?"
+    ],
+    [
+     "A house-price program learns from houses with their real prices given. What kind of learning is that?",
+     "Like a teacher giving answers to check against, what kind of learning is this?",
+     "What is learning with an answer key called?"
+    ],
+    [
+     "Unsupervised learning has no labels. Learning from examples with labels is called what?",
+     "Clustering finds groups with no answers. Learning with the right answers given is called what?",
+     "Reinforcement learning uses rewards. Learning from labeled examples is called what?"
+    ]
+   ],
+   "practice": [
+    "What learning uses examples that come with the right answers?",
+    "A computer learns from photos with their names given. What kind of learning is it?"
+   ],
+   "sealed": [
+    [
+     "Every example has its correct target paired with it. What kind of learning is this?",
+     "Learning from named pictures is called what?"
+    ],
+    [
+     "This kind of learning can predict a category. It can predict a number too. What is it?",
+     "Which learning pairs each example with the right target?"
+    ],
+    [
+     "We teach a computer with photos marked with their names. What learning is that?",
+     "What learning can guess numbers as well as categories?"
+    ],
+    [
+     "Name the learning where examples come with correct targets.",
+     "Pictures with known names are used to teach a computer. What kind of learning is it?"
+    ],
+    [
+     "Predicting a price is one job of which kind of learning?",
+     "What do we call learning from examples with known correct answers?"
+    ],
+    [
+     "Which kind of learning uses pictures whose names are already known?",
+     "Which learning with known answers can predict categories?"
+    ],
+    [
+     "Examples with correct targets attached are used in what kind of learning?",
+     "Flash cards show a picture and its name. Learning like that is which kind?"
+    ],
+    [
+     "Name the learning that can predict numbers.",
+     "What learning has a correct target for every example?"
+    ],
+    [
+     "Which learning is it when the names of the pictures are known?",
+     "Name a kind of learning that predicts categories and numbers from examples with answers."
+    ]
+   ]
+  },
+  {
+   "id": "unsupervised_learning",
+   "term": "unsupervised learning",
+   "forms": [
+    "unsupervised learning",
+    "unsupervised"
+   ],
+   "rivals": [
+    "supervised learning",
+    "clustering",
+    "reinforcement learning"
+   ],
+   "meaning": "Which kind of learning looks for structure without answer labels?",
+   "statements": [
+    "Which kind of learning looks for structure without answer labels?",
+    "Grouping similar unlabeled pictures is one use of which learning?",
+    "Which kind of learning can reveal patterns people missed?"
+   ],
+   "teach": [
+    [
+     "Which kind of learning looks for structure without answer labels?",
+     "No answer labels are given. What learning still looks for structure?",
+     "Name the learning that finds structure with no answer labels."
+    ],
+    [
+     "Grouping similar unlabeled pictures is one use of which learning?",
+     "Unlabeled pictures get grouped by how alike they are. What learning is this?",
+     "Name the learning used to group similar pictures with no labels."
+    ],
+    [
+     "Which kind of learning can reveal patterns people missed?",
+     "Patterns people missed can be revealed by what learning?",
+     "Name the learning that can show patterns people did not notice."
+    ]
+   ],
+   "lessons": [
+    [
+     "A computer gets a pile of photos with no names and finds groups of similar ones by itself. What kind of learning is that?",
+     "Learning from data that has no labels at all is called what?",
+     "What is machine learning without right answers given called?"
+    ],
+    [
+     "A store's computer looks at shopping lists, with no labels, and finds kinds of shoppers on its own. What learning is that?",
+     "Finding patterns in data with no answer key is called what?",
+     "What do we call learning that finds structure in unlabeled data?"
+    ],
+    [
+     "A kid dumps out buttons and the computer sorts them into groups by itself, with no one naming the groups. What learning is that?",
+     "Learning where no one gives the answers is called what?",
+     "What is learning from data with no labels called?"
+    ],
+    [
+     "Supervised learning uses labels. Learning with no labels is called what?",
+     "Classification needs labeled examples. Finding groups in unlabeled data is a kind of what?",
+     "Reinforcement learning gets rewards. Learning with no labels and no rewards is called what?"
+    ]
+   ],
+   "practice": [
+    "What learning searches for structure when no answers are given?",
+    "Which learning can find patterns that people overlooked?"
+   ],
+   "sealed": [
+    [
+     "There are no answer labels, but the computer still finds structure. What learning is this?",
+     "A computer sorts unlabeled pictures into groups of look-alikes. Which kind of learning is used?"
+    ],
+    [
+     "What learning can uncover patterns that people did not see?",
+     "Which learning works without any answer labels?"
+    ],
+    [
+     "Similar pictures with no labels are grouped together. What kind of learning does that?",
+     "People missed a pattern, but a computer found it without labels. What learning was that?"
+    ],
+    [
+     "Name the learning that looks for structure on its own, with no labels given.",
+     "What learning groups pictures that have no labels?"
+    ],
+    [
+     "Which learning shows hidden patterns people missed?",
+     "Learning with no given answers is called what?"
+    ],
+    [
+     "Pictures have no names, yet they get grouped by likeness. What learning is this?",
+     "What kind of learning might spot a pattern no person noticed?"
+    ],
+    [
+     "Which learning finds structure in data that has no answer labels?",
+     "Grouping alike pictures without labels is one use of what?"
+    ],
+    [
+     "Name the learning that can reveal what people overlooked.",
+     "No one tells the computer the answers. It finds structure anyway. What learning is this?"
+    ],
+    [
+     "Which learning can put unlabeled look-alike pictures into groups?",
+     "Name the learning that might discover patterns humans missed."
+    ]
+   ]
+  },
+  {
+   "id": "reinforcement_learning",
+   "term": "reinforcement learning",
+   "forms": [
+    "reinforcement learning",
+    "reinforcement",
+    "RL"
+   ],
+   "rivals": [
+    "supervised learning",
+    "unsupervised learning"
+   ],
+   "meaning": "Which kind of learning uses rewards to guide choices?",
+   "statements": [
+    "Which kind of learning uses rewards to guide choices?",
+    "A game player learns by trying moves and earning points. What learning is this?",
+    "In which learning may a good move earn its reward later?"
+   ],
+   "teach": [
+    [
+     "Which kind of learning uses rewards to guide choices?",
+     "Rewards guide the choices. What kind of learning is this?",
+     "Name the learning that guides choices with rewards."
+    ],
+    [
+     "A game player learns by trying moves and earning points. What learning is this?",
+     "What learning lets a game player improve by trying moves and earning points?",
+     "Name the learning where a player tries moves and earns points."
+    ],
+    [
+     "In which learning may a good move earn its reward later?",
+     "A good move earns its reward later. Which kind of learning has this?",
+     "Name the learning where a reward for a good move can come later."
+    ]
+   ],
+   "lessons": [
+    [
+     "A computer plays a game, gets points for good moves, loses points for bad ones, and slowly gets better. What learning is that?",
+     "Learning by trying actions and getting rewards or penalties is called what?",
+     "What is machine learning by trial and error with rewards called?"
+    ],
+    [
+     "A robot dog gets a treat signal when it walks well and learns to walk better. What kind of learning is that?",
+     "Learning from rewards for good actions is called what?",
+     "What do we call learning where an agent gets rewards from its surroundings?"
+    ],
+    [
+     "Like training a puppy with treats, a computer learns which moves earn rewards. What learning is that?",
+     "Trial, error, and rewards teaching a computer is called what?",
+     "What is learning by reward and punishment called in machine learning?"
+    ],
+    [
+     "Supervised learning gets right answers. Learning from rewards and penalties is called what?",
+     "Unsupervised learning finds groups. Learning by earning points for good moves is called what?",
+     "A label tells the answer. A reward tells if a move was good. Learning from rewards is called what?"
+    ]
+   ],
+   "practice": [
+    "What learning uses rewards to help pick choices?",
+    "A computer plays a game, tries moves and gets points. What learning is it using?"
+   ],
+   "sealed": [
+    [
+     "Choices are guided by rewards. Name this learning.",
+     "Trying moves and earning points teaches a game player. What learning is this?"
+    ],
+    [
+     "The reward for a good move might come much later. Which learning is this?",
+     "What learning gives rewards to steer choices?"
+    ],
+    [
+     "A robot gets points for good moves and learns from them. What learning is it?",
+     "In which learning can a reward show up long after a good move?"
+    ],
+    [
+     "Which learning teaches through rewards?",
+     "Points earned for moves help a player learn. Name this learning."
+    ],
+    [
+     "A good move now may pay off later. In which learning?",
+     "What learning is it when rewards help decide what to do?"
+    ],
+    [
+     "Which learning fits a game player who learns by earning points?",
+     "Name the learning where rewards can come late for good moves."
+    ],
+    [
+     "What do we call learning guided by rewards?",
+     "A player tries different moves to win more points. Which learning is this?"
+    ],
+    [
+     "Which learning might wait to reward a good move?",
+     "Rewards help a computer pick better choices. Name the learning."
+    ],
+    [
+     "What learning lets a game player improve by scoring points for moves?",
+     "A good move gets no points right away, but later. Which learning is this?"
+    ]
+   ]
+  },
+  {
+   "id": "classification",
+   "term": "classification",
+   "forms": [
+    "classification",
+    "classify",
+    "classifying",
+    "classifier"
+   ],
+   "rivals": [
+    "clustering",
+    "supervised learning"
+   ],
+   "meaning": "What predicts which known group an example belongs to?",
+   "statements": [
+    "What predicts which known group an example belongs to?",
+    "Sorting mail into spam and regular mail is what task?",
+    "Which task may have more than two possible categories?"
+   ],
+   "teach": [
+    [
+     "What predicts which known group an example belongs to?",
+     "Which task predicts the known group of an example?",
+     "Name the task that puts an example in a known group."
+    ],
+    [
+     "Sorting mail into spam and regular mail is what task?",
+     "What task sorts mail into spam and regular mail?",
+     "Name the task of sorting mail into spam and regular mail."
+    ],
+    [
+     "Which task may have more than two possible categories?",
+     "More than two categories can be part of what task?",
+     "Name the task that can sort into more than two categories."
+    ]
+   ],
+   "lessons": [
+    [
+     "A computer looks at an email and puts it in \"junk\" or \"not junk.\" What is this task called?",
+     "Sorting each item into one of a few named groups is called what?",
+     "What is the task of predicting which category something belongs to called?"
+    ],
+    [
+     "A program looks at a photo and says \"cat\" or \"dog.\" What kind of task is that?",
+     "Picking a category label for each photo is called what?",
+     "What do we call a task where the answer is a category?"
+    ],
+    [
+     "An app looks at a leaf and says which kind of tree it came from. What task is that?",
+     "Naming the group a thing belongs to is called what?",
+     "What is predicting a label from a set of classes called?"
+    ],
+    [
+     "Clustering finds groups with no names given. Putting things into known, named groups is called what?",
+     "Regression guesses a number like a price. Guessing a category like cat or dog is called what?",
+     "Unsupervised learning finds groups. Supervised sorting into labeled groups is called what?"
+    ]
+   ],
+   "practice": [
+    "What task guesses which known group something belongs to?",
+    "Spam mail gets sorted away from regular mail. What task is this?"
+   ],
+   "sealed": [
+    [
+     "Which known group does this example belong to? Which task predicts that?",
+     "An email is marked spam. Which task made that call?"
+    ],
+    [
+     "This task can sort into many categories, not just two. What is it?",
+     "What task chooses a known group for each example?"
+    ],
+    [
+     "Junk mail and good mail are sorted apart. What task is that?",
+     "Name the task that can have more than two groups to pick from."
+    ],
+    [
+     "What do we call predicting the known group of an example?",
+     "Which task sorts emails into spam and regular?"
+    ],
+    [
+     "Picking cat, dog, bird, fish for each photo is which task?",
+     "Which task gives an example its known group?"
+    ],
+    [
+     "Name the task that sorts mail as spam.",
+     "Which task can have many categories instead of only two?"
+    ],
+    [
+     "A photo is put into one known group. Which task did that?",
+     "Spam filters do which task?"
+    ],
+    [
+     "What task predicts one of several known categories?",
+     "Name the task that guesses an example's known group."
+    ],
+    [
+     "Sorting incoming mail into spam and regular is called what?",
+     "What task may have more than two categories to choose from?"
+    ]
+   ]
+  },
+  {
+   "id": "clustering",
+   "term": "clustering",
+   "forms": [
+    "clustering",
+    "cluster",
+    "clusters",
+    "clustered"
+   ],
+   "rivals": [
+    "classification",
+    "unsupervised learning"
+   ],
+   "meaning": "What puts similar examples together?",
+   "statements": [
+    "What puts similar examples together?",
+    "What can find groups without knowing their names?",
+    "A shop finds customers with similar shopping habits. What method can it use?"
+   ],
+   "teach": [
+    [
+     "What puts similar examples together?",
+     "Similar examples are put together by which method?",
+     "Name the method that puts similar examples together."
+    ],
+    [
+     "What can find groups without knowing their names?",
+     "Groups are found, but their names are unknown. What method does this?",
+     "Name the method that finds groups without knowing what they are called."
+    ],
+    [
+     "A shop finds customers with similar shopping habits. What method can it use?",
+     "What can a shop use to find customers who shop alike?",
+     "Name the method a shop uses to find customers with similar habits."
+    ]
+   ],
+   "lessons": [
+    [
+     "A computer looks at many unlabeled shoppers and puts similar ones into groups by itself. What is that called?",
+     "Grouping things that are alike, with no labels given, is called what?",
+     "What is the task of grouping similar data points without labels called?"
+    ],
+    [
+     "A kid dumps out mixed buttons and a computer groups them by size and color, with no names given. What is that called?",
+     "Finding natural groups in data is called what?",
+     "What do we call putting unlabeled items into groups of look-alikes?"
+    ],
+    [
+     "A music app finds groups of songs that sound alike, with no one naming them. What is that called?",
+     "Grouping songs by how similar they are, without labels, is called what?",
+     "What is the unsupervised task of finding groups called?"
+    ],
+    [
+     "Classification sorts into known labeled groups. Finding groups with no labels is called what?",
+     "Supervised learning has answers. Finding groups in unlabeled data is called what?",
+     "Classification says cat or dog. Finding groups of similar items on its own is called what?"
+    ]
+   ],
+   "practice": [
+    "What method gathers similar examples into groups?",
+    "Which method can find groups that have no names?"
+   ],
+   "sealed": [
+    [
+     "Alike examples get placed together. What is this called?",
+     "Groups are found even though nobody knows their names. What method found them?"
+    ],
+    [
+     "A store groups shoppers who buy alike. What method is that?",
+     "What method brings similar examples together?"
+    ],
+    [
+     "Which method finds unnamed groups?",
+     "Shoppers with the same habits are grouped by a shop. What method helps?"
+    ],
+    [
+     "What do we call putting look-alike examples in the same group?",
+     "The groups have no names, but this method finds them. What is it?"
+    ],
+    [
+     "Name the method that finds customers who shop in similar ways.",
+     "Similar things end up next to each other. Which method did this?"
+    ],
+    [
+     "What method can find groups when their names are not known?",
+     "A shop wants to know which customers shop alike. What method can help?"
+    ],
+    [
+     "Name the method that groups similar examples.",
+     "Without knowing their names, which method can discover groups?"
+    ],
+    [
+     "Customers with similar buying habits are found by which method?",
+     "Which method joins similar examples into groups?"
+    ],
+    [
+     "Name a method that discovers nameless groups.",
+     "How might a shop find customers with matching habits? Name the method."
+    ]
+   ]
+  },
+  {
+   "id": "overfitting",
+   "term": "overfitting",
+   "forms": [
+    "overfitting",
+    "overfit",
+    "overfitted",
+    "over fitting"
+   ],
+   "rivals": [
+    "underfitting",
+    "generalization"
+   ],
+   "meaning": "A model learns too many details peculiar to its practice data. What is this?",
+   "statements": [
+    "A model learns too many details peculiar to its practice data. What is this?",
+    "A model aces practice but misses new cases. What problem may it have?",
+    "Fitting random noise can cause what?"
+   ],
+   "teach": [
+    [
+     "A model learns too many details peculiar to its practice data. What is this?",
+     "What is it called when a model learns odd details of its practice data too well?",
+     "Name the problem of learning too many practice-only details."
+    ],
+    [
+     "A model aces practice but misses new cases. What problem may it have?",
+     "What problem can make a model ace practice and miss new cases?",
+     "Name the problem where practice goes great and new cases go badly."
+    ],
+    [
+     "Fitting random noise can cause what?",
+     "What problem comes from fitting random noise?",
+     "Name the problem caused when a model fits random noise."
+    ]
+   ],
+   "lessons": [
+    [
+     "A computer memorizes every practice photo perfectly but fails on new photos. What is this problem called?",
+     "Learning the training data too closely, even its noise, so it does badly on new data, is called what?",
+     "What is it called when a model memorizes instead of learning the real pattern?"
+    ],
+    [
+     "A kid memorizes the exact answers to a practice test but fails a new test on the same topic. In machine learning, what is that called?",
+     "Great on training data, poor on test data. What problem is that?",
+     "What do we call a model that fits the training set too well?"
+    ],
+    [
+     "A wiggly line passes through every dot exactly but guesses new dots badly. What is that called?",
+     "A model so complex it chases every little bump in the data has what problem?",
+     "What is the problem of a model being too complex for its data called?"
+    ],
+    [
+     "Underfitting is too simple. A model that is too complex and memorizes the training set has what problem?",
+     "Generalization is doing well on new data. Doing great on training data but badly on new data is called what?",
+     "Underfitting misses the pattern. Learning the noise as if it were the pattern is called what?"
+    ]
+   ],
+   "practice": [
+    "What problem means a model learned too many quirks of its practice data?",
+    "A model fits random noise. What problem can it get?"
+   ],
+   "sealed": [
+    [
+     "A model memorizes tiny details that only its practice data has. What is this problem?",
+     "Perfect on practice, poor on new cases. What problem is this?"
+    ],
+    [
+     "Learning random noise can lead to which problem?",
+     "What problem means learning the practice data too closely?"
+    ],
+    [
+     "A model scores high in practice and low on new examples. Name the problem.",
+     "Which problem can random noise cause when a model fits it?"
+    ],
+    [
+     "Name the problem of learning details that belong only to the practice data.",
+     "Which problem may let a model ace practice yet miss new cases?"
+    ],
+    [
+     "What problem happens if a model learns the noise instead of the pattern?",
+     "Too many details from practice data were learned. What is the problem called?"
+    ],
+    [
+     "A student memorizes the practice test but fails new questions. Which problem is like this?",
+     "What is caused by fitting random noise?"
+    ],
+    [
+     "Which problem comes from learning quirks peculiar to the practice data?",
+     "New cases get missed even though practice was aced. Name the problem."
+    ],
+    [
+     "A model fits every bit of random noise. What problem is this?",
+     "What do we call learning practice data so well that new data suffers?"
+    ],
+    [
+     "Name the problem that makes practice easy and new cases hard.",
+     "Random noise was learned as if it mattered. What problem results?"
+    ]
+   ]
+  },
+  {
+   "id": "underfitting",
+   "term": "underfitting",
+   "forms": [
+    "underfitting",
+    "underfit",
+    "under fitting"
+   ],
+   "rivals": [
+    "overfitting",
+    "accuracy"
+   ],
+   "meaning": "A model misses important patterns even in practice. What is this problem?",
+   "statements": [
+    "A model misses important patterns even in practice. What is this problem?",
+    "A model that is too simple may show what problem?",
+    "Poor scores on both old and new examples can come from what?"
+   ],
+   "teach": [
+    [
+     "A model misses important patterns even in practice. What is this problem?",
+     "What problem means missing important patterns even in practice data?",
+     "Name the problem of missing key patterns even during practice."
+    ],
+    [
+     "A model that is too simple may show what problem?",
+     "Which problem can come from a model that is too simple?",
+     "Name the problem a too-simple model may have."
+    ],
+    [
+     "Poor scores on both old and new examples can come from what?",
+     "Which problem gives poor scores on old and new examples alike?",
+     "Name the problem that leads to low scores on old and new examples."
+    ]
+   ],
+   "lessons": [
+    [
+     "A computer uses a rule so simple it can't even get the practice photos right. What is this problem called?",
+     "A model too simple to catch the pattern, doing badly even on training data, has what problem?",
+     "What is it called when a model is too simple to learn the pattern?"
+    ],
+    [
+     "A kid guesses the same answer for every question and gets most wrong, even on practice. In machine learning, what is that?",
+     "Poor on training data and poor on test data. What problem is that?",
+     "What do we call a model that fits the training set too loosely?"
+    ],
+    [
+     "A straight line is used for dots that clearly curve, and it misses most of them. What is that called?",
+     "A model that misses the main shape of the data has what problem?",
+     "What is the problem of a model being too simple for its data called?"
+    ],
+    [
+     "Overfitting is too complex. A model that is too simple and misses the pattern has what problem?",
+     "Overfitting memorizes noise. Not learning enough to get even the practice right is called what?",
+     "Accuracy is low on both training and test data. What problem does that show?"
+    ]
+   ],
+   "practice": [
+    "What problem means a model cannot even learn the main patterns of its practice?",
+    "A model is far too simple. What problem might it show?"
+   ],
+   "sealed": [
+    [
+     "Even on practice, a model misses the important patterns. What problem is this?",
+     "Which problem can a very simple model have?"
+    ],
+    [
+     "Bad scores on old examples and on new examples point to which problem?",
+     "What problem means not learning enough, even in practice?"
+    ],
+    [
+     "A model is too plain to catch the patterns. Name the problem.",
+     "A model does poorly everywhere, old and new. What problem is it?"
+    ],
+    [
+     "Name the problem where important patterns are missed in practice too.",
+     "What problem may come from making a model too simple?"
+    ],
+    [
+     "Low scores on both familiar and fresh examples come from what problem?",
+     "Which problem means the model learned too little?"
+    ],
+    [
+     "A simple straight line misses a curved pattern. What problem is this?",
+     "Name the problem behind poor results on both old and new examples."
+    ],
+    [
+     "What problem is it when a model fails to catch key patterns even in practice?",
+     "Too simple a model can lead to which problem?"
+    ],
+    [
+     "Old examples go badly and new examples go badly. Name the problem.",
+     "Which problem misses important patterns, even with practice data?"
+    ],
+    [
+     "A model is too simple to learn much. What is its problem?",
+     "What problem gives poor scores on examples old and new?"
+    ]
+   ]
+  },
+  {
+   "id": "accuracy",
+   "term": "accuracy",
+   "forms": [
+    "accuracy",
+    "accuracy rate"
+   ],
+   "rivals": [
+    "generalization",
+    "overfitting"
+   ],
+   "meaning": "What is the share of answers that are correct?",
+   "statements": [
+    "What is the share of answers that are correct?",
+    "Nine right answers out of ten give 90 percent of what?",
+    "What counts both correct yes answers and correct no answers?"
+   ],
+   "teach": [
+    [
+     "What is the share of answers that are correct?",
+     "The share of correct answers is called what?",
+     "Name the share of answers that are right."
+    ],
+    [
+     "Nine right answers out of ten give 90 percent of what?",
+     "A model gets 9 of 10 right. It has 90 percent of what?",
+     "Name what is 90 percent when nine of ten answers are right."
+    ],
+    [
+     "What counts both correct yes answers and correct no answers?",
+     "Correct yes answers and correct no answers both count toward what?",
+     "Name the score that counts right yes and right no answers."
+    ]
+   ],
+   "lessons": [
+    [
+     "A cat finder gets 90 out of 100 photos right. What is the 90 percent called?",
+     "The share of guesses a model gets correct is called what?",
+     "What is the percent of correct predictions called?"
+    ],
+    [
+     "A spam filter labels 95 of 100 emails correctly. What is that number called?",
+     "Correct guesses divided by total guesses is called what?",
+     "What do we call how often a model's guesses are right?"
+    ],
+    [
+     "A kid's quiz shows 18 of 20 right, which is 90 percent. For a model, that score is called what?",
+     "The percent-right score of a model is called what?",
+     "What is the simplest measure of how often a classifier is correct called?"
+    ],
+    [
+     "The test set is the data used to check. The percent the model gets right on it is called what?",
+     "Overfitting is a problem. The percent of correct answers is called what?",
+     "A label is the right answer. The share of labels the model guesses correctly is called what?"
+    ]
+   ],
+   "practice": [
+    "What tells the part of all answers that were right?",
+    "Ten questions, nine right. What score is 90 percent?"
+   ],
+   "sealed": [
+    [
+     "What do we call the fraction of answers that are correct?",
+     "Eight right out of ten gives 80 percent of what?"
+    ],
+    [
+     "Right yes answers and right no answers are both counted in what?",
+     "Which score tells how many answers out of all were correct?"
+    ],
+    [
+     "A model is right 9 times in 10 tries. What is 90 percent?",
+     "Which score adds up correct yes and correct no answers?"
+    ],
+    [
+     "Name the score that is the share of right answers.",
+     "Out of ten answers, nine are correct. What is 90 percent?"
+    ],
+    [
+     "Both kinds of right answers, yes and no, count toward what score?",
+     "How often answers are right, as a share of all answers, is called what?"
+    ],
+    [
+     "A score of 90 percent from nine right out of ten. What is the score called?",
+     "Correct no answers count too. Count toward what?"
+    ],
+    [
+     "What word means the part of answers that come out right?",
+     "Half the answers are right. Fifty percent is the what?"
+    ],
+    [
+     "Which score counts every correct answer, yes and no alike?",
+     "What is measured as the share of correct answers?"
+    ],
+    [
+     "Name the score that gives 90 percent for nine right out of ten.",
+     "When we count right yes and right no answers together, what do we get?"
+    ]
+   ]
+  },
+  {
+   "id": "generalization",
+   "term": "generalization",
+   "forms": [
+    "generalization",
+    "generalisation",
+    "generalize",
+    "generalizes",
+    "generalizing",
+    "generalise"
+   ],
+   "rivals": [
+    "overfitting",
+    "accuracy"
+   ],
+   "meaning": "Using what was learned on new examples is called what?",
+   "statements": [
+    "Using what was learned on new examples is called what?",
+    "Strong what helps a model answer new wordings?",
+    "Fresh examples test what better than repeated practice items?"
+   ],
+   "teach": [
+    [
+     "Using what was learned on new examples is called what?",
+     "What do we call it when learning is used on new examples?",
+     "Name the skill of using what was learned on new examples."
+    ],
+    [
+     "Strong what helps a model answer new wordings?",
+     "What helps a model answer questions in new wordings?",
+     "Name the skill that lets a model handle new wordings."
+    ],
+    [
+     "Fresh examples test what better than repeated practice items?",
+     "What is tested better by fresh examples than by old practice items?",
+     "Name the skill that fresh examples test best."
+    ]
+   ],
+   "lessons": [
+    [
+     "A cat finder learned from 1,000 photos and also works well on brand-new cat photos. What is this ability called?",
+     "Doing well on new data it has never seen is called what?",
+     "What is a model's ability to work well on new, unseen data called?"
+    ],
+    [
+     "A kid learns addition from practice problems and can solve new ones never seen before. In machine learning, what is that called?",
+     "Using what was learned on brand-new examples is called what?",
+     "What do we call carrying learning over from training data to new data?"
+    ],
+    [
+     "A spam filter trained last year still catches new junk emails today. What is this ability called?",
+     "Working well beyond the examples it studied is called what?",
+     "What is the goal of a model doing well outside its training set called?"
+    ],
+    [
+     "Overfitting means doing badly on new data. Doing well on new data is called what?",
+     "Memorizing is not the goal. Working well on unseen examples is called what?",
+     "The test set checks it. What ability does a good test-set score show?"
+    ]
+   ],
+   "practice": [
+    "What is it called when learning carries over to new examples?",
+    "A model answers a question asked in a new way. What skill helps?"
+   ],
+   "sealed": [
+    [
+     "A model uses what it learned on examples it never saw. What is this?",
+     "New wordings are answered well thanks to strong what?"
+    ],
+    [
+     "Repeated practice items test it poorly, but fresh examples test it well. What is it?",
+     "What is the name for carrying learning over to new examples?"
+    ],
+    [
+     "A model handles a question worded differently. Which skill shows?",
+     "Which skill do new examples check better than repeated practice?"
+    ],
+    [
+     "What lets a model do well on new examples, not just old ones?",
+     "Name the skill that helps with questions in new wordings."
+    ],
+    [
+     "To test this well, use fresh examples, not repeated ones. What is it?",
+     "Learning that works on new examples shows good what?"
+    ],
+    [
+     "Which skill makes a model good at new wordings of a question?",
+     "What is better tested with fresh examples than old practice?"
+    ],
+    [
+     "Taking what was learned and using it on new cases is called what?",
+     "A model sees a new wording and still gets it right. Name that skill."
+    ],
+    [
+     "Which skill is checked best by examples never seen before?",
+     "What do we call doing well on new examples after learning?"
+    ],
+    [
+     "Strong what lets a model answer questions it has not seen worded that way?",
+     "Fresh examples are the best test of what skill?"
+    ]
+   ]
+  }
+ ]
+}

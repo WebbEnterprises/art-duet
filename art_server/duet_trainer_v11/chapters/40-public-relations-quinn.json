@@ -1,0 +1,1638 @@
+{
+ "title": "MMLU 40: Public Relations",
+ "level": "second grade",
+ "concepts": [
+  {
+   "id": "public_relations",
+   "term": "public relations",
+   "forms": [
+    "public relations",
+    "PR",
+    "public relation"
+   ],
+   "rivals": [
+    "publicity",
+    "reputation",
+    "crisis communication"
+   ],
+   "meaning": "What is the work of building understanding between a group and the public?",
+   "statements": [
+    "What is the work of building understanding between a group and the public?",
+    "A company listens to its neighbors and explains its work. What is it doing?",
+    "What do we call managing how a group talks to the public?"
+   ],
+   "teach": [
+    [
+     "What is the work of building understanding between a group and the public?",
+     "A group works to build understanding with the public. What is this work called?",
+     "Name the work of helping a group and the public understand each other."
+    ],
+    [
+     "A company listens to its neighbors and explains its work. What is it doing?",
+     "What is it called when a company hears out neighbors and tells them about its work?",
+     "A company talks with its neighbors and explains what it does. Name this kind of work."
+    ],
+    [
+     "What do we call managing how a group talks to the public?",
+     "A group manages the way it communicates with the public. What is that called?",
+     "Name the job of handling how a group speaks to the public."
+    ]
+   ],
+   "lessons": [
+    [
+     "A zoo works hard to keep people liking it. It shares good news, answers reporters and holds fun days. What is this work called?",
+     "The zoo has a team that helps the public think well of it. What do we call that kind of work?",
+     "What is the work of building a good relationship between a group and the public called?"
+    ],
+    [
+     "A toy company has workers who talk to news reporters and share stories about its toys. What job area is that?",
+     "These workers help the company look good in the news. What is this field called?",
+     "Managing how a company talks with the public and the news is called what?"
+    ],
+    [
+     "A school sends news to parents and invites the town to its fair so people trust it. What is this called?",
+     "The school wants the town to know it and like it. What do we call this work?",
+     "What do we call a group's work to earn the public's trust and goodwill?"
+    ],
+    [
+     "Advertising pays to show sales messages. Earning good public feeling through news and good deeds is called what?",
+     "A spokesperson is one person who speaks. The whole job of shaping how the public sees a group is called what?",
+     "One is paid selling messages. The other is building goodwill with the public. What is the second called?"
+    ]
+   ],
+   "practice": [
+    "What helps a group and the public understand one another?",
+    "A factory explains its plans to the town and listens to worries. What is this?"
+   ],
+   "sealed": [
+    [
+     "Which job builds understanding between a team and the public?",
+     "A business takes time to hear its neighbors and tell them about its work. Name this."
+    ],
+    [
+     "How a group communicates with the public is managed by what kind of work?",
+     "What kind of work builds trust and understanding with the public?"
+    ],
+    [
+     "A company holds a town meeting to listen and explain its work. What field is this?",
+     "Which work is about shaping how a group talks to the public?"
+    ],
+    [
+     "Building understanding with the public is called what?",
+     "Neighbors hear a company explain its work, and the company listens back. What is this called?"
+    ],
+    [
+     "What field handles the way a group speaks with the public?",
+     "What field helps people outside a group understand that group?"
+    ],
+    [
+     "A hospital explains its new building to neighbors and hears their ideas. What work is that?",
+     "Which field manages a group's talk with the public?"
+    ],
+    [
+     "What do we call a group's work to be understood by the public?",
+     "When a company listens to the people nearby and explains itself, what is that?"
+    ],
+    [
+     "Managing a group's messages to the public is called what?",
+     "What is the name for building understanding between a business and the people?"
+    ],
+    [
+     "Which field works on understanding between a group and the public?",
+     "A company explains its work to neighbors and listens to them. Which field is that part of?"
+    ]
+   ]
+  },
+  {
+   "id": "reputation",
+   "term": "reputation",
+   "forms": [
+    "reputation",
+    "reputations",
+    "good name",
+    "image",
+    "public image"
+   ],
+   "rivals": [
+    "publicity",
+    "public relations",
+    "apology"
+   ],
+   "meaning": "What do we call what people generally think of someone?",
+   "statements": [
+    "What do we call what people generally think of someone?",
+    "A shop is known for good service. What does the shop have?",
+    "What is the opinion others form of a group over time?"
+   ],
+   "teach": [
+    [
+     "What do we call what people generally think of someone?",
+     "People generally think a certain way about someone. What is that called?",
+     "Name what most people think about a person."
+    ],
+    [
+     "A shop is known for good service. What does the shop have?",
+     "Everyone knows a shop gives good service. What has the shop earned?",
+     "Being known for good service gives a shop a good what?"
+    ],
+    [
+     "What is the opinion others form of a group over time?",
+     "Over time, people form an opinion of a group. What is that opinion called?",
+     "Name the opinion that others build about a group as time goes by."
+    ]
+   ],
+   "lessons": [
+    [
+     "Everyone in town says the bakery is kind and its bread is great. What is the way people think of the bakery called?",
+     "The bakery is known for good bread and kindness. What do we call what people believe about it?",
+     "What is the general opinion people have about a person or business called?"
+    ],
+    [
+     "A shop cheats a few buyers, and soon everyone thinks the shop is bad. What did the shop hurt?",
+     "Now people do not trust that shop. What is the shop's standing in people's minds called?",
+     "How others see and judge a business is called what?"
+    ],
+    [
+     "A dentist is known as gentle and careful, so many families choose that dentist. What helps the dentist get families?",
+     "Families talk about how gentle the dentist is. What do we call what a person is known for?",
+     "What do we call the way a person is known and judged by others?"
+    ],
+    [
+     "Publicity is getting noticed in the news. What people believe about you over time is called what?",
+     "A brand is a name and identity. How much people trust and respect you is called what?",
+     "One is getting attention. The other is what people think of you. What is the second called?"
+    ]
+   ],
+   "practice": [
+    "What is the general opinion people hold about someone?",
+    "A bakery is famous for kind workers. What does the bakery have?"
+   ],
+   "sealed": [
+    [
+     "What people usually believe about a person is called what?",
+     "A restaurant is known for friendly staff. What has it built?"
+    ],
+    [
+     "Which word names the view others form of a group as time passes?",
+     "What does a shop have when people know it for good service?"
+    ],
+    [
+     "Name the overall opinion people have of someone.",
+     "Over many years, people come to think a certain way about a team. What is that?"
+    ],
+    [
+     "A store is well known for helping customers. Its what is good?",
+     "What is formed in people's minds about a group over time?"
+    ],
+    [
+     "What word means how people generally see someone?",
+     "A shop that is known for great service has a great what?"
+    ],
+    [
+     "Which word names the opinion people slowly form of a group?",
+     "The general view people hold of a person is called what?"
+    ],
+    [
+     "A shop gets known for good service. What is that called?",
+     "What do others think of a group after watching it for a long time?"
+    ],
+    [
+     "How people usually think about someone is their what?",
+     "Good service made a shop well known. What did the shop gain?"
+    ],
+    [
+     "What is a group's standing in people's opinion over time?",
+     "What do we call how others generally think of a person?"
+    ]
+   ]
+  },
+  {
+   "id": "spokesperson",
+   "term": "spokesperson",
+   "forms": [
+    "spokesperson",
+    "spokesman",
+    "spokeswoman",
+    "spokespeople",
+    "speaker",
+    "representative"
+   ],
+   "rivals": [
+    "press release",
+    "press conference",
+    "audience"
+   ],
+   "meaning": "Who is the person chosen to speak for a group?",
+   "statements": [
+    "Who is the person chosen to speak for a group?",
+    "A school official answers reporters for the school. What is that official?",
+    "Who gives messages on behalf of a team?"
+   ],
+   "teach": [
+    [
+     "Who is the person chosen to speak for a group?",
+     "A group picks one person to speak for it. What is that person called?",
+     "Name the person chosen to talk for a group."
+    ],
+    [
+     "A school official answers reporters for the school. What is that official?",
+     "Reporters ask questions, and one school official answers for the school. What is this official called?",
+     "Which job does a school official have when answering reporters for the school?"
+    ],
+    [
+     "Who gives messages on behalf of a team?",
+     "Someone passes on messages for a team. What is this person called?",
+     "Name the one who shares messages for a team."
+    ]
+   ],
+   "lessons": [
+    [
+     "When the zoo's baby panda is born, one zoo worker talks to all the TV news. What is that worker called?",
+     "That zoo worker speaks for the whole zoo on TV. What do we call that person?",
+     "What is a person chosen to speak for a group or company called?"
+    ],
+    [
+     "A team picks one player to answer reporters after every game. What is that player's role called?",
+     "Reporters ask that one player, who talks for the whole team. What do we call this role?",
+     "Someone whose job is to talk to the press for a group is called what?"
+    ],
+    [
+     "A city has one person who tells the news what the mayor decided. What is that person called?",
+     "That person speaks on behalf of the city to reporters. What is that job?",
+     "What do we call the official voice of an organization?"
+    ],
+    [
+     "The audience is who listens. The one person who talks for the company is called what?",
+     "A press release is a written news paper. The person who speaks for the company out loud is called what?",
+     "One is a written note. The other is a person who talks for the group. What is the person called?"
+    ]
+   ],
+   "practice": [
+    "What do we call a person who talks for a whole group?",
+    "A club picks one member to answer the newspaper. What is that member?"
+   ],
+   "sealed": [
+    [
+     "Which person is picked to talk for a company?",
+     "A school sends one worker to answer reporters. What is that worker called?"
+    ],
+    [
+     "Who shares a team's messages with others?",
+     "What do we call the one person who speaks for a team?"
+    ],
+    [
+     "A team needs one person to talk to the news. Who is that?",
+     "Name the person a group chooses as its voice."
+    ],
+    [
+     "Who answers reporters on behalf of a school?",
+     "What is a person called who passes along a group's messages?"
+    ],
+    [
+     "A company chose Maria to speak for it. What is Maria?",
+     "Which person delivers news for a team?"
+    ],
+    [
+     "The person chosen as a group's voice is called what?",
+     "Reporters call the school, and one official answers for it. Name that role."
+    ],
+    [
+     "Who talks on behalf of a group?",
+     "What is the job of giving messages for a team?"
+    ],
+    [
+     "A city picks one worker to answer all news questions. What is the worker?",
+     "Who carries a team's messages to the public?"
+    ],
+    [
+     "What is the name for someone who speaks for a group?",
+     "Which school official speaks to reporters for the whole school?"
+    ]
+   ]
+  },
+  {
+   "id": "press_release",
+   "term": "press release",
+   "forms": [
+    "press release",
+    "press releases",
+    "news release",
+    "media release"
+   ],
+   "rivals": [
+    "newsletter",
+    "press conference",
+    "correction"
+   ],
+   "meaning": "What is a written news announcement sent to reporters?",
+   "statements": [
+    "What is a written news announcement sent to reporters?",
+    "A museum writes news about its opening and sends it to newspapers. What did it send?",
+    "What is an official news notice for the media?"
+   ],
+   "teach": [
+    [
+     "What is a written news announcement sent to reporters?",
+     "A group writes up its news and sends it to reporters. What is that paper called?",
+     "Name the written news announcement that goes to reporters."
+    ],
+    [
+     "A museum writes news about its opening and sends it to newspapers. What did it send?",
+     "What does a museum send to newspapers to tell about its opening in writing?",
+     "Newspapers get written news from a museum about its opening. What is it?"
+    ],
+    [
+     "What is an official news notice for the media?",
+     "A company sends the media an official notice of news. What is that notice called?",
+     "Name the official written notice of news for the media."
+    ]
+   ],
+   "lessons": [
+    [
+     "A toy company writes a one-page news story about its new toy and sends it to newspapers. What is that page called?",
+     "The company mails the written news to reporters so they can share it. What do we call it?",
+     "What is a written news statement a company sends to reporters called?"
+    ],
+    [
+     "A school writes up news about its new library and emails it to TV stations. What is this written news called?",
+     "The school's written news is sent out so reporters will tell the story. What is that called?",
+     "A short official write-up of news given to the media is called what?"
+    ],
+    [
+     "A museum sends out a written note saying \"New dinosaur room opens Saturday!\" to newspapers. What is that note called?",
+     "Newspapers print the museum's written news about the dinosaur room. What was the note?",
+     "What do we call an official written news announcement sent to the press?"
+    ],
+    [
+     "A press conference is a live meeting with reporters. A written news page sent to reporters is called what?",
+     "A newsletter goes to members. A written news page sent to reporters is called what?",
+     "One is a live talk. The other is a written page for the news. What is the written page called?"
+    ]
+   ],
+   "practice": [
+    "What written paper shares a group's news with reporters?",
+    "A zoo writes about its new baby panda and emails it to news stations. What is it?"
+   ],
+   "sealed": [
+    [
+     "Reporters get a written announcement of news. What is it called?",
+     "Which official notice gives news to the media?"
+    ],
+    [
+     "A library mails newspapers a written story about its grand opening. What is it?",
+     "What written news does a company send out to reporters?"
+    ],
+    [
+     "Which paper is an official way to tell the media some news?",
+     "What do we call a written announcement for reporters?"
+    ],
+    [
+     "A team writes its news and sends it to newspapers. What did it write?",
+     "Name the official notice that tells reporters about news."
+    ],
+    [
+     "What written news announcement do reporters receive from a group?",
+     "A museum's opening news goes to newspapers in writing. What is this?"
+    ],
+    [
+     "What official paper gives news to TV and newspapers?",
+     "A school writes a news announcement for reporters. Name it."
+    ],
+    [
+     "Which written notice is sent to the media to share news?",
+     "A park writes about its new playground and sends it to the paper. What is it?"
+    ],
+    [
+     "Name the written news a group sends to reporters.",
+     "Reporters read an official notice with a group's news. What is the notice?"
+    ],
+    [
+     "What written announcement shares news with the media?",
+     "A museum tells newspapers about its opening in a written notice. Name it."
+    ]
+   ]
+  },
+  {
+   "id": "press_conference",
+   "term": "press conference",
+   "forms": [
+    "press conference",
+    "press conferences",
+    "news conference",
+    "press briefing"
+   ],
+   "rivals": [
+    "press release",
+    "spokesperson",
+    "survey"
+   ],
+   "meaning": "What is an event where reporters can ask questions?",
+   "statements": [
+    "What is an event where reporters can ask questions?",
+    "A mayor meets many journalists to share news and answer questions. What is this?",
+    "What meeting lets the media question officials?"
+   ],
+   "teach": [
+    [
+     "What is an event where reporters can ask questions?",
+     "Reporters come to an event to ask questions. What is the event called?",
+     "Name the event where reporters get to ask questions."
+    ],
+    [
+     "A mayor meets many journalists to share news and answer questions. What is this?",
+     "What does a mayor hold to announce news and take questions from journalists?",
+     "Many journalists meet the mayor to hear news and ask questions. What is the meeting called?"
+    ],
+    [
+     "What meeting lets the media question officials?",
+     "Officials meet the media and get questioned. What is this meeting called?",
+     "Name the meeting where the media can question officials."
+    ]
+   ],
+   "lessons": [
+    [
+     "The mayor stands at a podium while many reporters ask questions. What is this event called?",
+     "Reporters gather in a room to hear the mayor and ask questions. What do we call this meeting?",
+     "What is a meeting where someone speaks to many reporters and answers questions called?"
+    ],
+    [
+     "After a big game, the coach sits at a table and answers reporters' questions. What is this called?",
+     "The coach talks to a room full of news people. What is this event?",
+     "A planned event where reporters can ask questions is called what?"
+    ],
+    [
+     "A company invites TV crews to a room to announce a new car and take questions. What is that called?",
+     "Cameras and reporters fill the room to hear about the car. What is this event called?",
+     "What do we call a live news event held for reporters?"
+    ],
+    [
+     "A press release is a written page. A live event where reporters ask questions is called what?",
+     "An interview is one reporter and one person. A big meeting with many reporters is called what?",
+     "One is a written note. The other is a live gathering with the news. What is the live gathering called?"
+    ]
+   ],
+   "practice": [
+    "Where can reporters ask a leader questions in person?",
+    "The team coach meets reporters after the game to answer questions. What is this event?"
+   ],
+   "sealed": [
+    [
+     "Which event invites reporters to ask questions?",
+     "A governor stands before journalists, shares news, then answers questions. What is this?"
+    ],
+    [
+     "What meeting is held so the media can ask officials questions?",
+     "What event lets reporters ask their questions?"
+    ],
+    [
+     "A mayor calls journalists together to announce news. What is the mayor holding?",
+     "Name the meeting where officials face questions from the media."
+    ],
+    [
+     "At what event can reporters ask questions?",
+     "Journalists gather to hear the mayor's news and ask questions. What event is it?"
+    ],
+    [
+     "What do we call a meeting for reporters to question leaders?",
+     "Which event gives reporters a chance to ask questions?"
+    ],
+    [
+     "A police chief meets the news media and answers questions. What is this called?",
+     "Officials are questioned by the media at what meeting?"
+    ],
+    [
+     "Reporters ask questions at an event. Name the event.",
+     "What does a mayor hold when meeting many journalists to answer questions?"
+    ],
+    [
+     "Which meeting is for the media to ask officials things?",
+     "Name the event where many journalists meet a leader for news and questions."
+    ],
+    [
+     "What event lets journalists ask a mayor questions about news?",
+     "What is a meeting for the media to question officials called?"
+    ]
+   ]
+  },
+  {
+   "id": "audience",
+   "term": "audience",
+   "forms": [
+    "audience",
+    "audiences",
+    "the audience"
+   ],
+   "rivals": [
+    "message",
+    "channel",
+    "spokesperson"
+   ],
+   "meaning": "Who are the people receiving a message?",
+   "statements": [
+    "Who are the people receiving a message?",
+    "A crowd is listening to a speech. What is the crowd?",
+    "What are the readers and viewers of a message called?"
+   ],
+   "teach": [
+    [
+     "Who are the people receiving a message?",
+     "A message goes out to some people. What are those people called?",
+     "Name the people who receive a message."
+    ],
+    [
+     "A crowd is listening to a speech. What is the crowd?",
+     "What is a crowd that listens to a speech called?",
+     "People sit and listen to a speech. Name this group."
+    ],
+    [
+     "What are the readers and viewers of a message called?",
+     "People read a message, and others watch it. What do we call them all?",
+     "Name the readers and viewers of a message."
+    ]
+   ],
+   "lessons": [
+    [
+     "A kids' TV show is made for children ages 4 to 7. Who are those children to the show?",
+     "The show's words and songs are made for young kids. What do we call the people a show is made for?",
+     "What is the group of people who see, hear or read something called?"
+    ],
+    [
+     "At the school play, parents sit and watch. What is the group of watchers called?",
+     "The parents clap after every song. What do we call the people watching the play?",
+     "The people who watch or listen to a show are called what?"
+    ],
+    [
+     "A company writes a letter just for its workers. Who are the workers to that letter?",
+     "The letter is meant for workers, not the public. What is the group a message is meant for called?",
+     "What do we call the people a message is meant to reach?"
+    ],
+    [
+     "A spokesperson is who speaks. The people who listen are called what?",
+     "The message is what you say. The group of people you say it to is called what?",
+     "One is the speaker. The other is the group hearing it. What is the group called?"
+    ]
+   ],
+   "practice": [
+    "Who gets a message when it is sent?",
+    "Kids watch a puppet show. What are the kids?"
+   ],
+   "sealed": [
+    [
+     "What do we call the people who get a message?",
+     "A big crowd hears the principal's speech. What is the crowd?"
+    ],
+    [
+     "Who reads and watches a message?",
+     "Name the group of people listening to a talk."
+    ],
+    [
+     "What are all the people who see a TV show called?",
+     "A message reaches a group of people. Name that group."
+    ],
+    [
+     "What do we call a group listening to a speaker?",
+     "Which word names the people who read a message?"
+    ],
+    [
+     "The people hearing a speech make up the what?",
+     "Who is a message meant to reach?"
+    ],
+    [
+     "What word names everyone a message reaches?",
+     "A crowd fills the park to hear a speech. What is that crowd?"
+    ],
+    [
+     "All the people watching a message are called what?",
+     "What are the listeners at a speech called?"
+    ],
+    [
+     "What are the receivers of a message called?",
+     "Name the crowd that listens to a speech."
+    ],
+    [
+     "What is the group that receives a message?",
+     "Those who read a newspaper story are its what?"
+    ]
+   ]
+  },
+  {
+   "id": "message",
+   "term": "message",
+   "forms": [
+    "message",
+    "messages",
+    "main idea",
+    "main point"
+   ],
+   "rivals": [
+    "audience",
+    "channel",
+    "rumor"
+   ],
+   "meaning": "What is the idea someone wants to share?",
+   "statements": [
+    "What is the idea someone wants to share?",
+    "The most important point of a speech is its what?",
+    "What does a speaker mean to tell listeners?"
+   ],
+   "teach": [
+    [
+     "What is the idea someone wants to share?",
+     "Someone has an idea to share with others. What is that idea called?",
+     "Name the idea a person wants to share."
+    ],
+    [
+     "The most important point of a speech is its what?",
+     "What is the key point a speech gets across?",
+     "A speech has one big point. Name it."
+    ],
+    [
+     "What does a speaker mean to tell listeners?",
+     "A speaker has something to tell listeners. What is that called?",
+     "Name what a speaker wants listeners to understand."
+    ]
+   ],
+   "lessons": [
+    [
+     "A safety poster says, \"Always wear a helmet.\" What is that one key idea the poster wants you to get?",
+     "The poster wants everyone to remember one thing about helmets. What do we call that idea in PR work?",
+     "What is the main thing a group wants people to understand called?"
+    ],
+    [
+     "A zoo tells everyone, \"Help save the tigers.\" What is that key thing the zoo wants to say called?",
+     "The zoo repeats \"Save the tigers\" in all its news. What is that key idea called?",
+     "The core idea a group wants to get across is called what?"
+    ],
+    [
+     "A school wants all parents to know, \"Our school is safe and caring.\" What is that idea called?",
+     "The school says it in letters, signs and speeches. What do we call the key idea it shares?",
+     "What do we call the idea that a talk or poster is trying to share?"
+    ],
+    [
+     "A channel is the way you send it. The idea you want people to get is called what?",
+     "The audience is who hears it. What you want them to hear and remember is called what?",
+     "One is the road it travels. The other is the idea itself. What is the idea called?"
+    ]
+   ],
+   "practice": [
+    "What is the idea a writer hopes to get across?",
+    "A poster says to wash your hands. What is that idea called?"
+   ],
+   "sealed": [
+    [
+     "What do we call the idea a person hopes to share?",
+     "Name the key point of a talk."
+    ],
+    [
+     "What is the speaker trying to tell the crowd?",
+     "The big point of a speech is called what?"
+    ],
+    [
+     "Which word names an idea that is shared with others?",
+     "What does a speaker want the listeners to get?"
+    ],
+    [
+     "A speech says to be kind. What is that big point called?",
+     "What is the idea someone sends to others?"
+    ],
+    [
+     "What do we call what a speaker means to say?",
+     "Which word names the central point of a speech?"
+    ],
+    [
+     "A sign tells drivers to slow down. What is that idea called?",
+     "What does someone want to share with an audience?"
+    ],
+    [
+     "The idea you want others to know is your what?",
+     "Name what a talk is really trying to say."
+    ],
+    [
+     "What is the key idea that listeners should take away from a speaker?",
+     "What word means the point a speech is making?"
+    ],
+    [
+     "What is the idea a group wants the public to hear?",
+     "A speaker tells listeners one big idea. What is it?"
+    ]
+   ]
+  },
+  {
+   "id": "channel",
+   "term": "channel",
+   "forms": [
+    "channel",
+    "channels",
+    "medium"
+   ],
+   "rivals": [
+    "audience",
+    "message",
+    "newsletter"
+   ],
+   "meaning": "What is the way a message travels?",
+   "statements": [
+    "What is the way a message travels?",
+    "Radio is used to send a weather update. What is the radio?",
+    "What is the means used to reach an audience?"
+   ],
+   "teach": [
+    [
+     "What is the way a message travels?",
+     "A message travels in some way. What is that way called?",
+     "Name the path a message takes to get to people."
+    ],
+    [
+     "Radio is used to send a weather update. What is the radio?",
+     "What is radio when it carries a weather update to people?",
+     "A weather update goes out over the radio. In this case, what is radio?"
+    ],
+    [
+     "What is the means used to reach an audience?",
+     "A group uses something to reach an audience. What is that called?",
+     "Name the means a group uses to reach its audience."
+    ]
+   ],
+   "lessons": [
+    [
+     "A library can tell people news by radio, by posters or by a website. What is each of these ways called?",
+     "Radio is one path the library uses to reach people. What is a path for sending news called?",
+     "What is the way a message travels to people, like TV, radio or email?"
+    ],
+    [
+     "A school sends news home by email, by a paper note and by a phone call. What is each way called?",
+     "Email is one road the school's news can take. What do we call it?",
+     "The route used to share information with people is called what?"
+    ],
+    [
+     "A company picks TV for grown-ups and a video app for teens. What is TV or the app in PR terms?",
+     "Each one is a way to reach a different group. What is each way called?",
+     "What do we call a way of getting a message to an audience?"
+    ],
+    [
+     "The message is the idea. The way you send it, like TV or email, is called what?",
+     "The audience is who you reach. The path, like radio or posters, is called what?",
+     "One is what you say. The other is how it travels. What is how it travels called?"
+    ]
+   ],
+   "practice": [
+    "What carries a message from a sender to people?",
+    "TV is used to share a news alert. What is TV here?"
+   ],
+   "sealed": [
+    [
+     "Which word names the way a message gets to people?",
+     "A school uses email to send a lunch notice. What is email here?"
+    ],
+    [
+     "What do we call the means for reaching an audience?",
+     "News goes out on the radio. What is the radio in this case?"
+    ],
+    [
+     "Name the route a message travels on.",
+     "What is a phone call when it is used to send a message?"
+    ],
+    [
+     "What is the path a message moves along called?",
+     "A town uses radio to warn of a storm. Radio is the what?"
+    ],
+    [
+     "What is the way used to get a message to an audience?",
+     "Which word names radio, TV and email when they carry messages?"
+    ],
+    [
+     "How does a message travel? Name the way.",
+     "A weather report reaches people through the radio. What is the radio?"
+    ],
+    [
+     "What do we call the method used to reach readers and viewers?",
+     "A message needs a way to travel. What is that way?"
+    ],
+    [
+     "Radio sending a weather update is an example of what?",
+     "Name the means of reaching people with a message."
+    ],
+    [
+     "What is the way a group gets its message to an audience?",
+     "A message moves from one place to another. What does it travel through?"
+    ]
+   ]
+  },
+  {
+   "id": "newsletter",
+   "term": "newsletter",
+   "forms": [
+    "newsletter",
+    "newsletters",
+    "news letter"
+   ],
+   "rivals": [
+    "press release",
+    "survey",
+    "publicity"
+   ],
+   "meaning": "What is a regular update sent to members or readers?",
+   "statements": [
+    "What is a regular update sent to members or readers?",
+    "A school sends a monthly email of its news. What is that email?",
+    "What publication brings regular news to a group?"
+   ],
+   "teach": [
+    [
+     "What is a regular update sent to members or readers?",
+     "Members get an update again and again. What is that update called?",
+     "Name the regular update that goes to members."
+    ],
+    [
+     "A school sends a monthly email of its news. What is that email?",
+     "What is a monthly email full of school news?",
+     "Every month, families get school news by email. What is it called?"
+    ],
+    [
+     "What publication brings regular news to a group?",
+     "A group gets regular news in a publication. What is it called?",
+     "Name the publication with regular news for a group."
+    ]
+   ],
+   "lessons": [
+    [
+     "Every month, the school sends families a short paper with news, dates and photos. What is that paper called?",
+     "Families read the school's monthly news paper on the fridge. What do we call it?",
+     "What is a regular short news paper or email sent to members of a group?"
+    ],
+    [
+     "A soccer club emails all its members a news update every week. What is that update called?",
+     "The weekly club email has scores, dates and stories. What is it called?",
+     "A news update sent out on a regular schedule to a group is called what?"
+    ],
+    [
+     "A library mails a little news sheet each season about new books and events. What is that sheet called?",
+     "The library's news sheet comes four times a year. What do we call it?",
+     "What do we call a group's regular news bulletin?"
+    ],
+    [
+     "A press release goes to reporters once. A regular news update sent to members is called what?",
+     "A press conference is live. A monthly written news update to a group is called what?",
+     "One is sent to the news once. The other comes again and again to members. What is the second?"
+    ]
+   ],
+   "practice": [
+    "What sends club members news every week?",
+    "A library mails its members a paper of news each season. What is it?"
+   ],
+   "sealed": [
+    [
+     "What do we call a regular news update for members?",
+     "Parents get school news by email every month. What is that email called?"
+    ],
+    [
+     "Which publication sends a group its news again and again?",
+     "A soccer club emails news to members each week. What does it send?"
+    ],
+    [
+     "Readers get a regular update in the mail. What is it?",
+     "What is a monthly paper of club news called?"
+    ],
+    [
+     "Name the regular update a club sends its members.",
+     "A monthly school news email is called what?"
+    ],
+    [
+     "What brings regular news to a group of readers?",
+     "A church shares its news with members every month in writing. What is it?"
+    ],
+    [
+     "What is a news update sent out on a regular schedule?",
+     "School news arrives by email once a month. Name it."
+    ],
+    [
+     "Which word names a regular publication with news for members?",
+     "Each month a museum emails its members the latest news. What is that?"
+    ],
+    [
+     "What gives a group regular news in written form?",
+     "Name the email of school news that comes every month."
+    ],
+    [
+     "What do members get when a group sends regular updates?",
+     "A team writes its news for fans every week. What is it called?"
+    ]
+   ]
+  },
+  {
+   "id": "survey",
+   "term": "survey",
+   "forms": [
+    "survey",
+    "surveys",
+    "poll",
+    "questionnaire"
+   ],
+   "rivals": [
+    "newsletter",
+    "rumor",
+    "audience"
+   ],
+   "meaning": "What is asking people a set of questions to learn their views?",
+   "statements": [
+    "What is asking people a set of questions to learn their views?",
+    "A form asks visitors to rate a park. What is the form?",
+    "What is a way to gather answers from many people?"
+   ],
+   "teach": [
+    [
+     "What is asking people a set of questions to learn their views?",
+     "A group asks people a set of questions to find out what they think. What is that called?",
+     "Name the set of questions asked to learn people's views."
+    ],
+    [
+     "A form asks visitors to rate a park. What is the form?",
+     "What is a form that asks park visitors for a rating?",
+     "Visitors fill out a form to rate the park. Name this form."
+    ],
+    [
+     "What is a way to gather answers from many people?",
+     "A group collects answers from lots of people. What method is it using?",
+     "Name the way to get answers from many people."
+    ]
+   ],
+   "lessons": [
+    [
+     "A school asks every parent, \"Do you like the new lunch menu? Yes or no?\" What is this set of questions called?",
+     "The school collects answers from many parents to learn what they think. What do we call that?",
+     "What is a set of questions asked to many people to learn their opinions?"
+    ],
+    [
+     "A store gives out a card with five questions about shopping there. What is the card called?",
+     "Shoppers fill in the card to share what they think. What do we call this?",
+     "Asking many people questions to gather their views is called what?"
+    ],
+    [
+     "A teacher asks the class to raise hands for their favorite fruit and counts them. What is this called?",
+     "The teacher gathers everyone's answer to one question. What do we call this?",
+     "What do we call collecting answers from a group to learn what they think?"
+    ],
+    [
+     "A newsletter sends news out. A list of questions that brings answers back is called what?",
+     "A press release tells people things. A set of questions that asks people things is called what?",
+     "One sends information. The other collects opinions. What is the one that collects opinions called?"
+    ]
+   ],
+   "practice": [
+    "What do we use to find out what many people think?",
+    "A teacher hands out questions asking kids about lunch. What is this?"
+   ],
+   "sealed": [
+    [
+     "Which word names a list of questions that learns people's views?",
+     "A zoo hands visitors a form to rate their visit. What is it?"
+    ],
+    [
+     "How can a group collect answers from many people? Name the method.",
+     "What is a set of questions asking people what they think?"
+    ],
+    [
+     "Visitors score a park on a form. What is that form called?",
+     "What tool gathers many people's answers?"
+    ],
+    [
+     "What do we call asking many people the same questions?",
+     "A store asks shoppers to rate their trip on a card. What is the card?"
+    ],
+    [
+     "Name a set of questions used to learn opinions.",
+     "Which way gathers answers from lots of people?"
+    ],
+    [
+     "A form asks people to rate a new playground. What is it?",
+     "What lets a group learn the views of many people?"
+    ],
+    [
+     "What is a group of questions people answer to share their views?",
+     "Answers from many people are gathered using what?"
+    ],
+    [
+     "A town asks every family the same questions about the park. What is that called?",
+     "What do we call a form that asks people to rate something?"
+    ],
+    [
+     "Which word means questions asked to find out what people think?",
+     "To gather answers from many people, a group can use what?"
+    ]
+   ]
+  },
+  {
+   "id": "rumor",
+   "term": "rumor",
+   "forms": [
+    "rumor",
+    "rumors",
+    "rumour",
+    "gossip"
+   ],
+   "rivals": [
+    "correction",
+    "message",
+    "publicity"
+   ],
+   "meaning": "What is an unconfirmed story passed between people?",
+   "statements": [
+    "What is an unconfirmed story passed between people?",
+    "Everyone repeats a story without checking it. What is the story?",
+    "What is a claim that spreads before anyone verifies it?"
+   ],
+   "teach": [
+    [
+     "What is an unconfirmed story passed between people?",
+     "A story nobody has confirmed gets passed from person to person. What is it called?",
+     "Name the unconfirmed story that people pass along."
+    ],
+    [
+     "Everyone repeats a story without checking it. What is the story?",
+     "What is a story people keep repeating but never check?",
+     "A story gets told again and again with no checking. Name it."
+    ],
+    [
+     "What is a claim that spreads before anyone verifies it?",
+     "A claim spreads before anyone checks if it is true. What is it called?",
+     "Name a claim that spreads before it is verified."
+    ]
+   ],
+   "lessons": [
+    [
+     "Kids say the school will close for a week, but no one knows if it is true. What is this story called?",
+     "The story spreads from kid to kid without proof. What do we call it?",
+     "What is a story that spreads from person to person without being checked?"
+    ],
+    [
+     "People say the pizza shop is closing, but the owner never said that. What is this untrue talk called?",
+     "The talk spread around town without any facts. What is that?",
+     "A piece of talk passed around that may not be true is called what?"
+    ],
+    [
+     "A message online says a toy is dangerous, but no test shows that. What is this unchecked story called?",
+     "Many people share the toy story, but it has no proof. What do we call it?",
+     "What do we call unproven talk that spreads?"
+    ],
+    [
+     "A correction fixes wrong facts. A story that spreads without proof is called what?",
+     "A press release is official news. Unchecked talk passed around is called what?",
+     "One is checked and official. The other spreads with no proof. What is the second called?"
+    ]
+   ],
+   "practice": [
+    "What is a story going around that no one has proved?",
+    "Kids say the school will close, but no one checked. What is that story?"
+   ],
+   "sealed": [
+    [
+     "What do we call a story passed along that is not confirmed?",
+     "Name the claim that spreads with no one checking it."
+    ],
+    [
+     "A tale goes from friend to friend, and nobody checks it. What is it?",
+     "Which word names an unproven story that spreads?"
+    ],
+    [
+     "What is a claim people share before checking if it is true?",
+     "Everyone tells the same story but no one has checked it. What is it?"
+    ],
+    [
+     "Name a story that moves from person to person without proof.",
+     "What spreads fast before anyone can check it?"
+    ],
+    [
+     "An unchecked story spreads around town. What is it called?",
+     "Which word names a claim nobody has verified?"
+    ],
+    [
+     "What do we call talk that is passed on but not proven?",
+     "People repeat a story without asking if it is true. What is the story?"
+    ],
+    [
+     "What is an unconfirmed claim that people keep passing on?",
+     "A story spreads in class before anyone checks it. Name it."
+    ],
+    [
+     "Which kind of story is shared before it is checked?",
+     "What is a tale people repeat without proof?"
+    ],
+    [
+     "A claim moves from person to person and has not been confirmed. What is it?",
+     "What do you call a story nobody bothered to check?"
+    ]
+   ]
+  },
+  {
+   "id": "correction",
+   "term": "correction",
+   "forms": [
+    "correction",
+    "corrections",
+    "erratum"
+   ],
+   "rivals": [
+    "apology",
+    "rumor",
+    "press release"
+   ],
+   "meaning": "What is a statement fixing an earlier error?",
+   "statements": [
+    "What is a statement fixing an earlier error?",
+    "A newspaper fixes a date it printed wrong. What does it print?",
+    "What is an update that sets a mistake right?"
+   ],
+   "teach": [
+    [
+     "What is a statement fixing an earlier error?",
+     "A statement fixes an error made earlier. What is it called?",
+     "Name the statement that fixes an earlier error."
+    ],
+    [
+     "A newspaper fixes a date it printed wrong. What does it print?",
+     "What does a newspaper print to fix a wrong date?",
+     "A newspaper printed the wrong date, then fixed it. What is the fix called?"
+    ],
+    [
+     "What is an update that sets a mistake right?",
+     "An update sets a mistake right. What is it called?",
+     "Name the update that makes a mistake right."
+    ]
+   ],
+   "lessons": [
+    [
+     "A newspaper printed that the fair is on Monday, but it is really Tuesday. The next day it prints the right day. What is that called?",
+     "The paper fixes its mistake about the fair day. What do we call that fix?",
+     "What is a notice that fixes a mistake in news called?"
+    ],
+    [
+     "A company's website said the toy has 10 pieces, but it has 12. The company posts the true number. What is that called?",
+     "The company changes the wrong number to the true one and tells people. What is this?",
+     "Fixing wrong information that was shared is called what?"
+    ],
+    [
+     "A teacher sends a note: \"Oops, the field trip is at 9, not 10.\" What is that note called?",
+     "The note fixes the wrong time sent before. What do we call it?",
+     "What do we call setting a mistake straight in a public notice?"
+    ],
+    [
+     "An apology says you are sorry. Fixing a wrong fact that was printed is called what?",
+     "A rumor spreads wrong talk. A notice that fixes wrong facts is called what?",
+     "One spreads mistakes. The other fixes them. What is the fixing called?"
+    ]
+   ],
+   "practice": [
+    "What do we call a note that fixes a mistake made before?",
+    "A website changes a wrong number and tells readers. What is that?"
+   ],
+   "sealed": [
+    [
+     "Which statement fixes an error made earlier?",
+     "A paper printed the wrong game day and then fixed it. What did it print?"
+    ],
+    [
+     "What update puts a mistake right?",
+     "What is it called when a newspaper fixes a wrong fact it printed?"
+    ],
+    [
+     "Name the statement that sets an old error right.",
+     "A magazine got a name wrong and fixes it next week. What is that?"
+    ],
+    [
+     "What do we call fixing a mistake in a public statement?",
+     "Which word names an update that fixes an error?"
+    ],
+    [
+     "A news site changes a wrong date and tells readers. What is this?",
+     "What statement makes an earlier error right?"
+    ],
+    [
+     "What is printed to fix something that was printed wrong?",
+     "Name the update that fixes a mistake."
+    ],
+    [
+     "Which word means a statement that fixes an earlier mistake?",
+     "A newspaper fixes a wrong price from yesterday. What is the fix called?"
+    ],
+    [
+     "An earlier error is fixed in a new statement. What is the new statement?",
+     "What sets a printed mistake right?"
+    ],
+    [
+     "What do we call an update telling people a mistake has been fixed?",
+     "A newspaper prints a note fixing a wrong date. Name the note."
+    ]
+   ]
+  },
+  {
+   "id": "apology",
+   "term": "apology",
+   "forms": [
+    "apology",
+    "apologies",
+    "apologize",
+    "apologizing",
+    "saying sorry"
+   ],
+   "rivals": [
+    "correction",
+    "rumor",
+    "publicity"
+   ],
+   "meaning": "What is a statement of regret for a wrong?",
+   "statements": [
+    "What is a statement of regret for a wrong?",
+    "A company says sorry for a delay. What does it give?",
+    "What do we call telling someone you regret a mistake?"
+   ],
+   "teach": [
+    [
+     "What is a statement of regret for a wrong?",
+     "A person makes a statement of regret for doing wrong. What is it?",
+     "Name the statement that shows regret for a wrong."
+    ],
+    [
+     "A company says sorry for a delay. What does it give?",
+     "What does a company make when it says sorry for being late?",
+     "A delay happened, and the company says sorry. Name what it gave."
+    ],
+    [
+     "What do we call telling someone you regret a mistake?",
+     "You tell a friend you regret your mistake. What are you giving?",
+     "Name the act of telling someone you regret a mistake."
+    ]
+   ],
+   "lessons": [
+    [
+     "A restaurant served cold food. The owner says to the guests, \"We are sorry. We will do better.\" What is that called?",
+     "The owner tells the guests the restaurant was wrong and feels bad. What do we call that?",
+     "What is a statement where someone says they are sorry for a mistake?"
+    ],
+    [
+     "A toy company tells the public, \"We are sorry our toys broke. Here is a new one.\" What is that statement?",
+     "The company admits the mistake and says it feels bad. What is that called?",
+     "Telling someone you regret what you did wrong is called what?"
+    ],
+    [
+     "Max bumps into a girl and says, \"I'm sorry, are you okay?\" What did Max give?",
+     "Max says sorry for bumping her. What is this called?",
+     "When a company says sorry in public for a mistake, what is that message called?"
+    ],
+    [
+     "A correction fixes a fact. Telling people you are sorry is called what?",
+     "Feedback tells how you did. Words of regret for a mistake are called what?",
+     "One fixes the wrong fact. The other expresses regret. What is the regret called?"
+    ]
+   ],
+   "practice": [
+    "What do you give when you feel bad about a wrong you did?",
+    "A store says sorry for a late order. What is that?"
+   ],
+   "sealed": [
+    [
+     "Which word names a statement of regret?",
+     "A bus company says sorry that buses ran late. What did it offer?"
+    ],
+    [
+     "What do you offer someone when you regret a mistake?",
+     "Name a statement that says you regret doing wrong."
+    ],
+    [
+     "A company tells customers it is sorry for the wait. What is this?",
+     "What is it called when you say you regret something you did wrong?"
+    ],
+    [
+     "What statement shows someone is sorry for a wrong?",
+     "A shop says sorry for a mix-up. What has it made?"
+    ],
+    [
+     "Telling a person you regret a mistake is called what?",
+     "What do we call words of regret for a wrong?"
+    ],
+    [
+     "An airline says sorry for a long delay. What is that statement?",
+     "What do you give when you admit a mistake and feel regret?"
+    ],
+    [
+     "Name the words that show regret for doing wrong.",
+     "A school says sorry for a late bus. What is it?"
+    ],
+    [
+     "What is a statement of being sorry for a mistake?",
+     "A company regrets a delay and says so. What is that called?"
+    ],
+    [
+     "Which word names saying you regret a mistake to someone?",
+     "What does a person make when they say sorry for a wrong?"
+    ]
+   ]
+  },
+  {
+   "id": "sponsorship",
+   "term": "sponsorship",
+   "forms": [
+    "sponsorship",
+    "sponsorships",
+    "sponsor",
+    "sponsoring",
+    "sponsors"
+   ],
+   "rivals": [
+    "publicity",
+    "newsletter",
+    "public relations"
+   ],
+   "meaning": "What is supporting an event in return for recognition?",
+   "statements": [
+    "What is supporting an event in return for recognition?",
+    "A store pays for a race and gets its name on the shirts. What is this?",
+    "What is providing money in return for public credit?"
+   ],
+   "teach": [
+    [
+     "What is supporting an event in return for recognition?",
+     "A business supports an event so it gets recognized. What is that called?",
+     "Name the support given to an event in return for recognition."
+    ],
+    [
+     "A store pays for a race and gets its name on the shirts. What is this?",
+     "What is it when a store funds a race to have its name on shirts?",
+     "A store's name goes on race shirts because the store paid for the race. Name this deal."
+    ],
+    [
+     "What is providing money in return for public credit?",
+     "A company gives money and gets public credit for it. What is that called?",
+     "Name the giving of money in exchange for public credit."
+    ]
+   ],
+   "lessons": [
+    [
+     "A pizza shop pays for the soccer team's shirts and its name is on the back. What is this kind of support called?",
+     "The pizza shop gives money to the team and gets its name shown. What do we call this deal?",
+     "What is it called when a business pays for an event or team in return for showing its name?"
+    ],
+    [
+     "A bank pays for the town's summer fair, and its sign hangs at the gate. What is this called?",
+     "The bank helps pay for the fair and gets its name on a big sign. What is that?",
+     "Paying for an event to get your name seen is called what?"
+    ],
+    [
+     "A juice company pays for a kids' race, and the race is named after the juice. What is this called?",
+     "The juice company's money helps the race and its name is on it. What do we call that?",
+     "What do we call support from a company for an event or group, given for public notice?"
+    ],
+    [
+     "Advertising pays for a poster. Paying for a team or event to show your name there is called what?",
+     "A donation is quiet giving. Paying for an event and getting your name shown there is called what?",
+     "One is a paid poster. The other is paying for a team or event to be linked to it. What is the second?"
+    ]
+   ],
+   "practice": [
+    "What do we call paying for an event to get your name shown?",
+    "A bank pays for a fair and its logo goes on the banner. What is this?"
+   ],
+   "sealed": [
+    [
+     "Which word names support for an event in exchange for credit?",
+     "A pizza shop pays for a team's jerseys and gets its name on them. What is this?"
+    ],
+    [
+     "What is it called when a business gives money for public thanks?",
+     "A store funds a race. Its name appears on every shirt. What is that?"
+    ],
+    [
+     "Name the deal where a company backs an event to be recognized.",
+     "What gives a business its name on an event in return for money?"
+    ],
+    [
+     "A company pays for a concert and gets its name on the stage. What is this called?",
+     "What do we call money given for public credit?"
+    ],
+    [
+     "Which kind of support for an event earns recognition in return?",
+     "A store's name on race shirts comes from what kind of deal?"
+    ],
+    [
+     "What is it when a business pays for an event and is thanked in public?",
+     "A car shop pays for a fun run to have its name on shirts. Name this."
+    ],
+    [
+     "Supporting an event to get recognized is called what?",
+     "What do we call giving money so the public sees your name?"
+    ],
+    [
+     "A bakery pays for a school fair to get its name on signs. What is that?",
+     "Which word means backing an event in return for credit?"
+    ],
+    [
+     "What is the name for funding an event in exchange for recognition?",
+     "A shop pays race costs, and runners wear the shop's name. What is that?"
+    ]
+   ]
+  },
+  {
+   "id": "publicity",
+   "term": "publicity",
+   "forms": [
+    "publicity",
+    "press coverage",
+    "media coverage",
+    "coverage"
+   ],
+   "rivals": [
+    "public relations",
+    "reputation",
+    "sponsorship"
+   ],
+   "meaning": "What is public attention given to a person or event?",
+   "statements": [
+    "What is public attention given to a person or event?",
+    "A school play gets noticed on the news. What does the play get?",
+    "What is attention that comes from stories in the media?"
+   ],
+   "teach": [
+    [
+     "What is public attention given to a person or event?",
+     "A person or event gets the public's attention. What is that called?",
+     "Name the public attention an event receives."
+    ],
+    [
+     "A school play gets noticed on the news. What does the play get?",
+     "What does a school play receive when the news notices it?",
+     "The news shows a school play, and people notice it. Name what the play got."
+    ],
+    [
+     "What is attention that comes from stories in the media?",
+     "Stories in the media bring attention to someone. What is that attention called?",
+     "Name the attention that comes from media stories."
+    ]
+   ],
+   "lessons": [
+    [
+     "A kid's lemonade stand gets on the TV news for free. What is that attention from the news called?",
+     "Lots of people hear about the stand because of the news story. What do we call that?",
+     "What is public attention from the news or media called?"
+    ],
+    [
+     "A new bakery gets written up in the newspaper and lines grow longer. What did the bakery get?",
+     "The newspaper story makes many people notice the bakery. What do we call that notice?",
+     "Getting noticed by the public through news stories is called what?"
+    ],
+    [
+     "A dog that can skateboard goes on many TV shows and everyone talks about it. What is all that attention called?",
+     "The skateboarding dog is in the news all week. What do we call this public notice?",
+     "What do we call attention a person or group gets in the media?"
+    ],
+    [
+     "Advertising is paid for. Free attention from news stories is called what?",
+     "Reputation is what people think. Getting noticed in the news is called what?",
+     "One is paid messages. The other is attention from the news. What is the attention called?"
+    ]
+   ],
+   "practice": [
+    "What does an event get when lots of people hear about it?",
+    "A kid's lemonade stand is shown on TV news. What did the stand get?"
+   ],
+   "sealed": [
+    [
+     "Which word names the attention the public gives an event?",
+     "A school concert appears on the evening news. What has it gotten?"
+    ],
+    [
+     "What do media stories bring to a person?",
+     "What is it when the public notices a person or event?"
+    ],
+    [
+     "A town fair is talked about on the radio. What is the fair getting?",
+     "Name the attention a story in the media brings."
+    ],
+    [
+     "What do we call public notice of an event?",
+     "News stories make lots of people notice a new park. What is that called?"
+    ],
+    [
+     "Which kind of attention comes from the media?",
+     "A school play is noticed by the news. Name what it received."
+    ],
+    [
+     "What does a person get when the public pays attention to them?",
+     "A newspaper story makes a bake sale famous. What did the bake sale get?"
+    ],
+    [
+     "Name the public attention given to a person.",
+     "What kind of attention do news stories give?"
+    ],
+    [
+     "A science fair is shown on TV. What has it received?",
+     "What do we call attention from the public for an event?"
+    ],
+    [
+     "What word means the attention an event gets from news stories?",
+     "When the news notices a school play, what does the play gain?"
+    ]
+   ]
+  },
+  {
+   "id": "crisis_communication",
+   "term": "crisis communication",
+   "forms": [
+    "crisis communication",
+    "crisis communications",
+    "emergency communication",
+    "emergency updates"
+   ],
+   "rivals": [
+    "public relations",
+    "correction",
+    "press conference"
+   ],
+   "meaning": "What is sharing information during a serious problem?",
+   "statements": [
+    "What is sharing information during a serious problem?",
+    "A city gives updates during a flood. What is the city doing?",
+    "What is telling people what is happening in an emergency?"
+   ],
+   "teach": [
+    [
+     "What is sharing information during a serious problem?",
+     "A group shares information while a serious problem is happening. What is that called?",
+     "Name the sharing of information during a serious problem."
+    ],
+    [
+     "A city gives updates during a flood. What is the city doing?",
+     "What is it when a city keeps giving updates in a flood?",
+     "During a flood, a city sends out updates. Name this kind of sharing."
+    ],
+    [
+     "What is telling people what is happening in an emergency?",
+     "In an emergency, people are told what is going on. What is that called?",
+     "Name the job of telling people what is happening during an emergency."
+    ]
+   ],
+   "lessons": [
+    [
+     "A juice company finds some bottles are unsafe. It quickly tells the public what happened and what to do. What is this called?",
+     "The company shares fast, clear updates during the juice problem. What do we call this kind of talking?",
+     "What is sharing clear, quick information with the public during an emergency called?"
+    ],
+    [
+     "A fire closes the school. The school sends parents fast updates on where kids are and when they can go home. What is that called?",
+     "The school keeps families informed during the fire. What do we call this?",
+     "Talking to people quickly and clearly when something goes badly wrong is called what?"
+    ],
+    [
+     "A storm knocks out power, and the power company posts updates every hour. What is that called?",
+     "The power company keeps people informed during the storm trouble. What do we call it?",
+     "What do we call the way a group talks to the public in a sudden emergency?"
+    ],
+    [
+     "An apology says sorry. The full plan for talking to people fast during an emergency is called what?",
+     "A newsletter is a regular update. Fast updates during a sudden disaster are called what?",
+     "One comes on schedule. The other comes fast when trouble hits. What is the second called?"
+    ]
+   ],
+   "practice": [
+    "What do we call giving news to people during a disaster?",
+    "A school texts parents updates during a big storm. What is this?"
+   ],
+   "sealed": [
+    [
+     "What do we call sharing facts during a serious problem?",
+     "A town sends updates while a fire burns nearby. What is that?"
+    ],
+    [
+     "During a flood, a city keeps people updated. What is this called?",
+     "Keeping people informed in an emergency is called what?"
+    ],
+    [
+     "Name the sharing of news while something serious goes wrong.",
+     "A city posts flood updates every hour. What kind of work is that?"
+    ],
+    [
+     "What do we call information shared during an emergency?",
+     "A power company tells people what is happening during a blackout. What is this?"
+    ],
+    [
+     "When a serious problem hits, sharing information is called what?",
+     "A city gives flood news to its people. Name this."
+    ],
+    [
+     "What is it called to keep the public informed in a disaster?",
+     "A hospital tells families what is happening during an emergency. What is that?"
+    ],
+    [
+     "Which kind of sharing happens during a serious problem?",
+     "A city updates people as flood waters rise. Name it."
+    ],
+    [
+     "What do we call updates given to people in an emergency?",
+     "A school tells parents what is happening during a power outage. What is it?"
+    ],
+    [
+     "What is it called to tell people what is going on when there is trouble?",
+     "During a flood, the city keeps sharing updates. What is that called?"
+    ]
+   ]
+  }
+ ]
+}

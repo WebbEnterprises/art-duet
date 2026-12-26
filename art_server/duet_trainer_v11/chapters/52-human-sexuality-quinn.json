@@ -1,0 +1,1625 @@
+{
+ "title": "MMLU 52: Human Sexuality",
+ "level": "second grade",
+ "concepts": [
+  {
+   "id": "puberty",
+   "term": "puberty",
+   "forms": [
+    "puberty"
+   ],
+   "rivals": [
+    "growth spurt",
+    "hormones",
+    "menstruation"
+   ],
+   "meaning": "A child's body starts to grow up and mature. What is this time called?",
+   "statements": [
+    "A child's body starts to grow up and mature. What is this time called?",
+    "Faster growth and new body hair can come with which time of life?",
+    "This time of change starts at different ages for different people. What is it?"
+   ],
+   "teach": [
+    [
+     "A child's body starts to grow up and mature. What is this time called?",
+     "What is the time when a child's body begins to mature?",
+     "Name the time of life when a child's body starts maturing."
+    ],
+    [
+     "Faster growth and new body hair can come with which time of life?",
+     "Which stage of growing up can bring new hair on the body?",
+     "Name the time that can bring quick growth and new body hair."
+    ],
+    [
+     "This time of change starts at different ages for different people. What is it?",
+     "Which body change starts earlier for some kids and later for others?",
+     "Name the time of growing up that does not start at the same age for everyone."
+    ]
+   ],
+   "lessons": [
+    [
+     "In health class, the teacher says that around ages 8 to 14, kids' bodies start changing into grown-up bodies. What is this time of change called?",
+     "Between about 8 and 14, a child's body begins to change into an adult body. What is this called?",
+     "What is the time when a child's body changes into an adult's body called?"
+    ],
+    [
+     "Big brother's voice got deeper and he grew hair under his arms. What time of body change is he going through?",
+     "A deeper voice and new underarm hair are signs of what time of body change?",
+     "What do we call the stage when the body starts to become able to make a baby one day?"
+    ],
+    [
+     "The school nurse explains that girls' and boys' bodies change as they grow up, and this happens to everyone at their own pace. What is this called?",
+     "Every kid's body goes through grown-up changes at its own speed. What is this time of change called?",
+     "What is the natural stage of body changes that turns a child into an adult?"
+    ],
+    [
+     "A growth spurt is a quick jump in height. The whole time of body changes from child to adult is called what?",
+     "Hormones are body messengers. The time when they cause a child's body to change into an adult's is called what?",
+     "Not just getting taller fast, but the whole set of changes from kid to grown-up. What is it called?"
+    ]
+   ],
+   "practice": [
+    "What do we call the years when a child's body becomes more grown up?",
+    "New hair growing on the body is a sign of what stage?"
+   ],
+   "sealed": [
+    [
+     "When does a kid's body start changing toward a grown-up body?",
+     "Some kids start it at ten and some at thirteen. What is it?"
+    ],
+    [
+     "Quick growth and body hair often show up during what?",
+     "What stage turns a child's body into a more adult body?"
+    ],
+    [
+     "Kids the same age may start this body change at different times. What change?",
+     "What time of life can bring hair in new places on the body?"
+    ],
+    [
+     "A child's body begins to mature. Name this stage.",
+     "Which stage can make a kid grow faster than before?"
+    ],
+    [
+     "Not everyone begins this at the same age. What is it?",
+     "What is the stage when a body starts becoming more like an adult's?"
+    ],
+    [
+     "Name the stage that brings new body hair and faster growth.",
+     "Which time of change has no single starting age for all kids?"
+    ],
+    [
+     "What do we call the start of a child's body maturing?",
+     "Growing faster and getting new body hair are part of what?"
+    ],
+    [
+     "One child starts it early, another starts it late. What stage is it?",
+     "Name the time when a young body physically grows up."
+    ],
+    [
+     "Which stage of life brings body hair that was not there before?",
+     "The start age for this body change is different for each person. What is it?"
+    ]
+   ]
+  },
+  {
+   "id": "growth_spurt",
+   "term": "growth spurt",
+   "forms": [
+    "growth spurt",
+    "growth spurts",
+    "spurt",
+    "growing spurt"
+   ],
+   "rivals": [
+    "puberty",
+    "hormones"
+   ],
+   "meaning": "A time of fast growth has a name. What is it?",
+   "statements": [
+    "A time of fast growth has a name. What is it?",
+    "A child gets taller very quickly. What is the child having?",
+    "A child's pants are suddenly too short. What might have caused it?"
+   ],
+   "teach": [
+    [
+     "A time of fast growth has a name. What is it?",
+     "What do we call a short time when the body grows fast?",
+     "Name a time when a body grows very fast."
+    ],
+    [
+     "A child gets taller very quickly. What is the child having?",
+     "During what can a kid shoot up in height fast?",
+     "Name the time when a child may quickly grow taller."
+    ],
+    [
+     "A child's pants are suddenly too short. What might have caused it?",
+     "Clothes may soon not fit because of what kind of fast growing?",
+     "Name the fast growth that can make sleeves too short."
+    ]
+   ],
+   "lessons": [
+    [
+     "Liam grew four inches in one year, and none of his pants fit anymore. What is a sudden fast burst of growing called?",
+     "A kid gets much taller in a short time and needs new shoes again and again. What is this called?",
+     "What is a short time of very fast growth in height called?"
+    ],
+    [
+     "The doctor marks a big jump on Ana's height chart this year. What is a quick jump in height called?",
+     "Ana got much taller this year than in other years. What is that fast burst called?",
+     "What do we call a sudden quick increase in a child's height?"
+    ],
+    [
+     "During the teen years, many kids suddenly shoot up in height over a few months. What is this called?",
+     "Shooting up in height over a few months is called what?",
+     "What is a burst of fast growth during childhood or the teen years called?"
+    ],
+    [
+     "Puberty is the whole time of body changes. The quick jump in height that often happens during it is called what?",
+     "Not all the body changes, just the fast increase in height. What is it called?",
+     "Hormones send messages in the body. The sudden fast increase in height they can cause is called what?"
+    ]
+   ],
+   "practice": [
+    "What is it called when someone grows a lot in a short time?",
+    "A boy grew two inches in a few months. What did he have?"
+   ],
+   "sealed": [
+    [
+     "What is the name for a period of fast growing?",
+     "Last year's jeans are now too short. What fast change may explain it?"
+    ],
+    [
+     "A girl quickly gets taller than her mom. What is she going through?",
+     "What do we call a quick burst of growing?"
+    ],
+    [
+     "New shoes are needed again so soon because of what?",
+     "Which word names a time when height goes up fast?"
+    ],
+    [
+     "Fast growth for a while is called a what?",
+     "Shirts stop fitting quickly during what kind of time?"
+    ],
+    [
+     "What can make a child taller in just a few months?",
+     "Name the burst of growth that makes clothes too small."
+    ],
+    [
+     "A kid grows fast for a short while. Name this.",
+     "Why might a child need longer pants soon? Name the cause."
+    ],
+    [
+     "Which time brings quick height gains for a child?",
+     "Name a short stretch of very fast growth."
+    ],
+    [
+     "Sleeves get too short in a few months during a what?",
+     "What does a child have when growing taller fast?"
+    ],
+    [
+     "During which fast time do kids outgrow their clothes?",
+     "A sudden time of quick growing is called what?"
+    ]
+   ]
+  },
+  {
+   "id": "hormones",
+   "term": "hormones",
+   "forms": [
+    "hormones",
+    "hormone"
+   ],
+   "rivals": [
+    "blood",
+    "growth spurt",
+    "puberty"
+   ],
+   "meaning": "What chemicals carry messages inside the body?",
+   "statements": [
+    "What chemicals carry messages inside the body?",
+    "Which body chemicals help control how we grow?",
+    "What chemical messengers often travel in the blood?"
+   ],
+   "teach": [
+    [
+     "What chemicals carry messages inside the body?",
+     "Messages travel inside the body thanks to which chemicals?",
+     "Name the body chemicals that carry messages."
+    ],
+    [
+     "Which body chemicals help control how we grow?",
+     "Growth is partly controlled by what chemicals?",
+     "Name the chemicals that can help control growth."
+    ],
+    [
+     "What chemical messengers often travel in the blood?",
+     "Many of these messengers ride in the blood. What are they?",
+     "Name the messengers that move through the body in the blood."
+    ]
+   ],
+   "lessons": [
+    [
+     "The teacher says the body makes chemical messengers that travel in the blood and tell the body to grow and change. What are they called?",
+     "Chemical messengers in the blood that tell body parts what to do are called what?",
+     "What are the chemical messengers made by glands in the body called?"
+    ],
+    [
+     "Insulin tells the body how to use sugar. Insulin is one of the body's chemical messengers. What are these messengers called?",
+     "Insulin travels in the blood and sends a message to cells. What kind of body chemicals is it?",
+     "What do we call chemicals that carry messages through the blood?"
+    ],
+    [
+     "During puberty, chemical messengers tell the body to grow and change. What are these messengers called?",
+     "What chemical messengers start the body changes of puberty?",
+     "What are the body chemicals made by glands that control growth and change?"
+    ],
+    [
+     "Puberty is the time of body change. The chemical messengers that cause it are called what?",
+     "Not the changes themselves, but the chemicals in the blood that start them. What are they called?",
+     "A growth spurt is getting tall fast. The body messengers that trigger it are called what?"
+    ]
+   ],
+   "practice": [
+    "What are the body's chemical messengers called?",
+    "What tells the body how much to grow?"
+   ],
+   "sealed": [
+    [
+     "The body sends chemical messages. What carries them?",
+     "Which messengers move through blood to other parts of the body?"
+    ],
+    [
+     "What helps tell the body when to grow?",
+     "Chemical messengers inside the body are called what?"
+    ],
+    [
+     "The blood carries many of these messengers. What are they?",
+     "Which chemicals send signals from one body part to another?"
+    ],
+    [
+     "Name the chemicals that carry signals inside the body.",
+     "What body messengers can help control growing?"
+    ],
+    [
+     "What can travel in blood and carry a message?",
+     "Which messengers take part in controlling growth?"
+    ],
+    [
+     "Inside the body, what chemicals pass messages along?",
+     "Name messengers that travel through the bloodstream."
+    ],
+    [
+     "What chemicals in the body help decide how tall you grow?",
+     "Signals inside the body are carried by which chemicals?"
+    ],
+    [
+     "Name the chemical messengers that ride in the blood.",
+     "Which body chemicals help manage growth?"
+    ],
+    [
+     "What do we call the body's message-carrying chemicals?",
+     "Many chemical messengers move in the blood. Name them."
+    ]
+   ]
+  },
+  {
+   "id": "menstruation",
+   "term": "menstruation",
+   "forms": [
+    "menstruation",
+    "period",
+    "periods",
+    "menstrual period",
+    "menstruating",
+    "menstruate"
+   ],
+   "rivals": [
+    "puberty",
+    "hormones",
+    "growth spurt"
+   ],
+   "meaning": "What is the science word for monthly bleeding from the uterus?",
+   "statements": [
+    "What is the science word for monthly bleeding from the uterus?",
+    "The uterus sheds some of its lining. What is this called?",
+    "What often happens for the first time during puberty in girls?"
+   ],
+   "teach": [
+    [
+     "What is the science word for monthly bleeding from the uterus?",
+     "Which word is the formal name for a woman's monthly bleeding?",
+     "Name the longer word for the monthly bleeding girls start to have."
+    ],
+    [
+     "The uterus sheds some of its lining. What is this called?",
+     "What happens when part of the lining of the uterus is shed?",
+     "Name what happens when the uterus lets go of some lining."
+    ],
+    [
+     "What often happens for the first time during puberty in girls?",
+     "A girl's first one often comes during puberty. What is it?",
+     "Name the monthly event that often starts during puberty."
+    ]
+   ],
+   "lessons": [
+    [
+     "The school nurse explains that about once a month, a girl's body sheds the lining of the uterus, and a little blood leaves the body for a few days. What is this called?",
+     "In health class, students learn that the lining of the uterus comes out of the body about once a month. What is that called?",
+     "About once a month the inside lining of the uterus comes away. What is this called in health class?"
+    ],
+    [
+     "Girls often start this during puberty, and they may use pads to stay clean. It happens about once a month. What is it called?",
+     "A monthly flow of blood from the uterus that starts during puberty is called what?",
+     "What is the monthly bleeding that is a normal part of a girl's body growing up called?"
+    ],
+    [
+     "A girl's health calendar marks a few days each month when blood from the uterus flows out. What is this called?",
+     "A few days each month, the uterus sheds its lining as blood. What is this healthy body process called?",
+     "What do we call the normal monthly flow from the uterus?"
+    ],
+    [
+     "Puberty is the whole time of change. The monthly shedding of the uterus lining that starts during it is called what?",
+     "Hygiene is keeping clean. The monthly flow of blood from the uterus is called what?",
+     "Not a growth spurt, but the monthly shedding of the lining of the uterus. What is it called?"
+    ]
+   ],
+   "practice": [
+    "What is it called when the uterus lets some lining go out of the body?",
+    "What monthly event often begins for girls in puberty?"
+   ],
+   "sealed": [
+    [
+     "What is the formal name for monthly bleeding?",
+     "Lining from the uterus is shed. Name this."
+    ],
+    [
+     "Which monthly event usually first shows up during puberty?",
+     "What do we call it when the uterus gives up some of its lining?"
+    ],
+    [
+     "Name the formal word for a girl's monthly bleeding.",
+     "The first one often comes during puberty. What is it?"
+    ],
+    [
+     "The uterus lining is partly shed each month. What is that called?",
+     "What is the grown-up science word for monthly bleeding?"
+    ],
+    [
+     "During puberty, a girl may have her first what?",
+     "What happens when the uterus sheds part of its lining?"
+    ],
+    [
+     "Monthly bleeding has a formal name. What is it?",
+     "Name the event in which the uterus lets go of lining."
+    ],
+    [
+     "What begins for many girls during puberty and comes about once a month?",
+     "What is the doctor's word for monthly bleeding?"
+    ],
+    [
+     "Shedding of the uterus lining is called what?",
+     "Which monthly event has its first time during puberty for many girls?"
+    ],
+    [
+     "Name the monthly event when lining leaves the uterus.",
+     "What do doctors call the monthly bleeding that starts in puberty?"
+    ]
+   ]
+  },
+  {
+   "id": "hygiene",
+   "term": "hygiene",
+   "forms": [
+    "hygiene",
+    "personal hygiene",
+    "good hygiene"
+   ],
+   "rivals": [
+    "privacy",
+    "respect"
+   ],
+   "meaning": "What do we call habits that help keep us clean?",
+   "statements": [
+    "What do we call habits that help keep us clean?",
+    "Washing your hands is part of what?",
+    "Brushing your teeth is a habit of what?"
+   ],
+   "teach": [
+    [
+     "What do we call habits that help keep us clean?",
+     "Habits that keep your body clean are part of what?",
+     "Name the cleaning habits that keep people clean."
+    ],
+    [
+     "Washing your hands is part of what?",
+     "Soap and water on your hands is good what?",
+     "Name the clean habit that includes washing hands."
+    ],
+    [
+     "Brushing your teeth is a habit of what?",
+     "Which kind of habits includes brushing teeth?",
+     "Name the set of clean habits that brushing teeth belongs to."
+    ]
+   ],
+   "lessons": [
+    [
+     "Every morning, Maya showers, brushes her teeth and puts on deodorant. What is keeping your body clean called?",
+     "Washing, brushing teeth and wearing clean clothes are all part of what?",
+     "What is taking care of your body by keeping it clean called?"
+    ],
+    [
+     "During puberty, kids sweat more, so the teacher says to shower often and wash hands. What healthy habit is this?",
+     "Showering after sports and washing your hands keeps your body clean. What is this habit called?",
+     "What do we call habits that keep your body clean and healthy?"
+    ],
+    [
+     "Dad reminds the kids to wash hands before dinner and to change socks every day. What is he teaching?",
+     "Clean hands and fresh socks every day are part of good what?",
+     "What is the word for keeping yourself clean to stay healthy?"
+    ],
+    [
+     "Privacy is wanting to be alone for some things. Keeping your body clean by washing is called what?",
+     "Not getting taller, but showering and brushing teeth to stay clean. What is that called?",
+     "Puberty brings more sweat. The habit of washing to stay clean is called what?"
+    ]
+   ],
+   "practice": [
+    "Taking baths and washing up are part of what?",
+    "What word means keeping yourself clean with good habits?"
+   ],
+   "sealed": [
+    [
+     "Which word names habits that keep us clean?",
+     "Cleaning your teeth with a brush is part of what?"
+    ],
+    [
+     "Washing hands before eating is good what?",
+     "What are clean habits for your body called?"
+    ],
+    [
+     "Brushing teeth each morning is part of your what?",
+     "Name the habits that help keep a person clean."
+    ],
+    [
+     "What do you practice when you wash your hands with soap?",
+     "Keeping clean through daily habits is called what?"
+    ],
+    [
+     "Brushing teeth at night is a habit of personal what?",
+     "Which word covers washing hands and other clean habits?"
+    ],
+    [
+     "Name what washing your hands is a part of.",
+     "What does brushing your teeth help with? Name the clean habits."
+    ],
+    [
+     "Habits for staying clean are called what?",
+     "Hand washing belongs to what?"
+    ],
+    [
+     "Name the word for daily habits that keep the body clean.",
+     "Toothbrushing is one part of what?"
+    ],
+    [
+     "What is it called to keep clean by washing hands and brushing teeth?",
+     "What do clean-body habits add up to?"
+    ]
+   ]
+  },
+  {
+   "id": "privacy",
+   "term": "privacy",
+   "forms": [
+    "privacy",
+    "private",
+    "being private"
+   ],
+   "rivals": [
+    "personal space",
+    "boundary",
+    "secret"
+   ],
+   "meaning": "Having space and information to yourself is called what?",
+   "statements": [
+    "Having space and information to yourself is called what?",
+    "Shutting the door can give someone what?",
+    "People may want their diary kept away from others. What do they want for it?"
+   ],
+   "teach": [
+    [
+     "Having space and information to yourself is called what?",
+     "What does it mean to keep some space and things just for you?",
+     "Name having time, space and facts that are only yours."
+    ],
+    [
+     "Shutting the door can give someone what?",
+     "A closed door helps a person have what?",
+     "Name what a closed bedroom door can give you."
+    ],
+    [
+     "People may want their diary kept away from others. What do they want for it?",
+     "A diary kept just for yourself is kept with what?",
+     "Name what you keep when no one else may read your diary."
+    ]
+   ],
+   "lessons": [
+    [
+     "Ella closes the bathroom door when she changes clothes. She wants to be alone for this. What is it called?",
+     "Wanting to be alone when you change clothes or use the bathroom is called what?",
+     "What is the right to keep some things to yourself or be alone called?"
+    ],
+    [
+     "Ben knocks before going into his sister's room. He gives her time alone. What is he respecting?",
+     "Knocking before you enter someone's room gives them what?",
+     "What do we call being left alone when you want time to yourself?"
+    ],
+    [
+     "Mom writes in her diary and does not want others to read it. What does she want?",
+     "Keeping a diary that only you read is about wanting what?",
+     "What is keeping your own things, thoughts or body to yourself called?"
+    ],
+    [
+     "Hygiene is keeping clean. Being able to change clothes alone behind a closed door is called what?",
+     "Personal space is the area around your body. The right to be alone or keep things to yourself is called what?",
+     "Not friendship, but having time and places to yourself. What is that called?"
+    ]
+   ],
+   "practice": [
+    "What do you have when no one can see what you are doing?",
+    "What does a person want when they keep their notes to themselves?"
+   ],
+   "sealed": [
+    [
+     "What is it called to have space just for yourself?",
+     "Closing a door to be alone gives you what?"
+    ],
+    [
+     "Keeping your diary to yourself protects your what?",
+     "What word means having information that is yours alone?"
+    ],
+    [
+     "A shut door gives a person some what?",
+     "Name having a place and facts kept to yourself."
+    ],
+    [
+     "What do you want when you keep a diary away from others?",
+     "Being alone behind a closed door gives you what?"
+    ],
+    [
+     "Information kept to yourself is part of your what?",
+     "Name what a door that is shut can give someone."
+    ],
+    [
+     "What does a person keep when no one reads their diary?",
+     "Which word means having space to yourself?"
+    ],
+    [
+     "What do we call keeping your own space and facts to yourself?",
+     "Shut the door to get some what?"
+    ],
+    [
+     "A diary no one else reads shows the owner's what?",
+     "What does a closed door around you offer?"
+    ],
+    [
+     "Name the right to keep space and information to yourself.",
+     "Someone locks their diary. What are they protecting?"
+    ]
+   ]
+  },
+  {
+   "id": "personal_space",
+   "term": "personal space",
+   "forms": [
+    "personal space",
+    "space",
+    "body space",
+    "personal bubble"
+   ],
+   "rivals": [
+    "privacy",
+    "boundary"
+   ],
+   "meaning": "What is the area close around your body called?",
+   "statements": [
+    "What is the area close around your body called?",
+    "People want different amounts of room close to them. What is that room called?",
+    "Stepping back gives someone more of what?"
+   ],
+   "teach": [
+    [
+     "What is the area close around your body called?",
+     "The area right around a person's body is their what?",
+     "Name the area that is close around your body."
+    ],
+    [
+     "People want different amounts of room close to them. What is that room called?",
+     "Some people want more room around them than others. Name that room.",
+     "What area around the body do people like in different sizes?"
+    ],
+    [
+     "Stepping back gives someone more of what?",
+     "Name what you give a person when you take a step back.",
+     "If you step back from someone, you give them more what?"
+    ]
+   ],
+   "lessons": [
+    [
+     "In line at school, Tom stands too close to Ava. She takes a step back. What is the area around your body that you want kept clear?",
+     "Ava wants a little room between her and Tom in line. What is that area around a person called?",
+     "What is the area around your body that feels like yours called?"
+    ],
+    [
+     "The teacher says to stand about an arm's length apart in line. What is she helping kids respect?",
+     "Standing an arm's length apart in line gives everyone their own what?",
+     "What do we call the invisible bubble of room around a person?"
+    ],
+    [
+     "Grandpa likes to have some room around him when he talks to people he does not know well. What is that room called?",
+     "People like a little room around their bodies, more with strangers and less with family. What is that room called?",
+     "What is the comfortable distance a person likes to keep from others called?"
+    ],
+    [
+     "A boundary is a limit you set. The area of room around your body is called your what?",
+     "Privacy is time alone. The area just around your body that others should not crowd is called what?",
+     "Not your room at home, but the bubble of room around your body. What is it called?"
+    ]
+   ],
+   "practice": [
+    "What is the invisible bubble of room around your body called?",
+    "Standing too close to someone can crowd their what?"
+   ],
+   "sealed": [
+    [
+     "Name the room close around a person's body.",
+     "Taking a step back gives a friend more what?"
+    ],
+    [
+     "Each person likes a different amount of this room around them. What is it?",
+     "What is the bubble of area around your body called?"
+    ],
+    [
+     "Standing far enough away respects someone's what?",
+     "What do we call the room right around your body?"
+    ],
+    [
+     "Some people need a big bubble around them, others a small one. What is the bubble?",
+     "Move back a step and you give someone more what?"
+    ],
+    [
+     "The area just around your body is called your what?",
+     "People differ in how much of this room they want. What is it?"
+    ],
+    [
+     "What can you give someone by stepping back?",
+     "Name the close area around the body that people want kept clear."
+    ],
+    [
+     "How much room a person likes around them is about their what?",
+     "Step back, and the other person gets more what?"
+    ],
+    [
+     "What is the room near your body called?",
+     "Not everyone wants the same amount of this room. What is it?"
+    ],
+    [
+     "Name the room you give by moving back a little.",
+     "What area hugs close around your body?"
+    ]
+   ]
+  },
+  {
+   "id": "boundary",
+   "term": "boundary",
+   "forms": [
+    "boundary",
+    "boundaries",
+    "personal boundary"
+   ],
+   "rivals": [
+    "personal space",
+    "consent",
+    "privacy"
+   ],
+   "meaning": "A limit on what feels okay to a person is called a what?",
+   "statements": [
+    "A limit on what feels okay to a person is called a what?",
+    "A person sets a limit about touch. What is that limit called?",
+    "A person may change one over time. What is it?"
+   ],
+   "teach": [
+    [
+     "A limit on what feels okay to a person is called a what?",
+     "What do we call a line that shows what feels okay to you?",
+     "Name a limit about what feels okay for someone."
+    ],
+    [
+     "A person sets a limit about touch. What is that limit called?",
+     "Saying no hugs please sets a what?",
+     "Name the limit someone can set about being touched."
+    ],
+    [
+     "A person may change one over time. What is it?",
+     "Which limits about what feels okay can change as you grow?",
+     "Name the limits a person can change later."
+    ]
+   ],
+   "lessons": [
+    [
+     "Leo tells his friend, Please do not take my things without asking. Leo is setting a limit. What is a limit like this called?",
+     "Telling a friend what is okay and not okay with you is setting a what?",
+     "What is a limit you set about what is okay for you called?"
+    ],
+    [
+     "Zoe says, I do not like tickling. Please stop. She is telling others her limit. What is that limit called?",
+     "Saying I do not like tickling, please stop, sets a what?",
+     "What do we call a line a person draws about how others can treat them?"
+    ],
+    [
+     "Mom says, I need ten quiet minutes after work before we talk. What is Mom setting?",
+     "A rule you set for yourself about what you need from others is called a what?",
+     "What is a personal limit that tells others what is okay with you?"
+    ],
+    [
+     "Personal space is the area around your body. A limit you tell others about what is okay with you is called what?",
+     "Consent is saying yes. A limit you set about what is not okay is called what?",
+     "Not the room around you, but the rule or limit you set. What is it called?"
+    ]
+   ],
+   "practice": [
+    "What is a rule you set about what is okay for you?",
+    "Telling someone you do not like tickling sets what?"
+   ],
+   "sealed": [
+    [
+     "What word means a limit on what is okay for you?",
+     "Limits about touch are one kind of what?"
+    ],
+    [
+     "What can you set to say how close is okay to touch?",
+     "Your limits can change over time. What are they called?"
+    ],
+    [
+     "What is it called when you set a limit on what feels okay?",
+     "Name a rule you make about touch."
+    ],
+    [
+     "Someone says please do not hug me. What did they set?",
+     "A person may have different limits next year. What can change?"
+    ],
+    [
+     "Name a line on what feels okay to someone.",
+     "Limits on touch are called what?"
+    ],
+    [
+     "Which personal limits may change with time?",
+     "What do we call a limit that tells others what is okay?"
+    ],
+    [
+     "You decide no tickling. You have set a what?",
+     "Name the limits that are allowed to change over time."
+    ],
+    [
+     "Which word names a personal limit about what feels okay?",
+     "What do you set when you say how you want to be touched?"
+    ],
+    [
+     "A person's limits can shift over time. Name one such limit.",
+     "What do we call a limit someone sets about touch?"
+    ]
+   ]
+  },
+  {
+   "id": "consent",
+   "term": "consent",
+   "forms": [
+    "consent",
+    "agreement",
+    "permission",
+    "giving consent",
+    "consenting"
+   ],
+   "rivals": [
+    "boundary",
+    "respect",
+    "trust"
+   ],
+   "meaning": "Freely agreeing to something is called what?",
+   "statements": [
+    "Freely agreeing to something is called what?",
+    "A person can change their mind even after giving this. What is it?",
+    "Silence alone is not the same as what?"
+   ],
+   "teach": [
+    [
+     "Freely agreeing to something is called what?",
+     "What word means saying yes freely to something?",
+     "Name a free yes to something."
+    ],
+    [
+     "A person can change their mind even after giving this. What is it?",
+     "After saying yes, you can still take back your what?",
+     "Name the yes that a person may take back later."
+    ],
+    [
+     "Silence alone is not the same as what?",
+     "A person who says nothing has not given what?",
+     "Name the free yes that silence does not give."
+    ]
+   ],
+   "lessons": [
+    [
+     "Before hugging his cousin, Max asks, Can I give you a hug? His cousin says yes. What is that clear yes called?",
+     "Asking first and getting a clear yes before a hug is getting what?",
+     "What is it called when someone freely says yes to something?"
+    ],
+    [
+     "The doctor asks, Is it okay if I check your ears? Ana says yes. What did Ana give?",
+     "When a person freely says yes to something that involves them, they give what?",
+     "What do we call saying yes freely, after being asked, with the choice to say no?"
+    ],
+    [
+     "Mia asks before borrowing her sister's sweater, and her sister says sure. What did her sister give?",
+     "A clear okay given freely before someone does something is called what?",
+     "What is a free and clear yes called?"
+    ],
+    [
+     "A boundary is a limit you set. Freely saying yes to something is called what?",
+     "Respect is treating people kindly. Asking first and getting a free, clear yes is called what?",
+     "Not a no, and not a limit, but a free and clear yes. What is it called?"
+    ]
+   ],
+   "practice": [
+    "What do you need from someone before you borrow their things?",
+    "What is a clear, free yes called?"
+   ],
+   "sealed": [
+    [
+     "What is a freely given yes called?",
+     "Staying quiet does not count as what?"
+    ],
+    [
+     "You said yes, then changed your mind. What did you take back?",
+     "Which word means agreeing freely?"
+    ],
+    [
+     "Saying nothing is not the same as giving what?",
+     "Name freely saying yes to something."
+    ],
+    [
+     "What can a person take back after they first agree?",
+     "If someone stays silent, what have they not given?"
+    ],
+    [
+     "A real yes that is freely given is called what?",
+     "Changing your mind can undo your what?"
+    ],
+    [
+     "Quiet is not a yes. What is missing?",
+     "What is it when someone freely agrees?"
+    ],
+    [
+     "Name the yes a person can change their mind about.",
+     "Silence alone does not show what?"
+    ],
+    [
+     "What does freely agreeing to something give?",
+     "After agreeing, a person may still withdraw what?"
+    ],
+    [
+     "A person who stays silent has not given which kind of yes?",
+     "What is agreeing to something without being forced?"
+    ]
+   ]
+  },
+  {
+   "id": "respect",
+   "term": "respect",
+   "forms": [
+    "respect",
+    "respecting",
+    "respectful",
+    "showing respect"
+   ],
+   "rivals": [
+    "trust",
+    "consent",
+    "friendship"
+   ],
+   "meaning": "Treating people like their feelings matter is called what?",
+   "statements": [
+    "Treating people like their feelings matter is called what?",
+    "Listening to what another person wants shows what?",
+    "We can disagree and still treat each other with what?"
+   ],
+   "teach": [
+    [
+     "Treating people like their feelings matter is called what?",
+     "What do you show when you treat others' rights as important?",
+     "Name treating people as if their feelings and rights count."
+    ],
+    [
+     "Listening to what another person wants shows what?",
+     "What do you show when you listen to someone's wishes?",
+     "Name what you give someone by hearing their wishes."
+    ],
+    [
+     "We can disagree and still treat each other with what?",
+     "Two people disagree but are kind. What do they still show?",
+     "Name the kind treatment we can keep even when we disagree."
+    ]
+   ],
+   "lessons": [
+    [
+     "Kai listens when his friend talks and does not interrupt. He treats his friend kindly. What is Kai showing?",
+     "Listening without interrupting and being kind shows what?",
+     "What is treating others kindly and valuing their feelings called?"
+    ],
+    [
+     "Jada stops tickling her brother as soon as he says stop. What is she showing for him?",
+     "Stopping right away when someone says stop shows what?",
+     "What do we call caring about other people's feelings and choices?"
+    ],
+    [
+     "The class uses kind words even when they disagree. What is the class showing each other?",
+     "Using kind words with people who think differently shows what?",
+     "What is the word for treating people as if they matter?"
+    ],
+    [
+     "Consent is a free yes. Treating people kindly and honoring their feelings and limits is called what?",
+     "Trust is believing someone is honest. Treating others well and valuing them is called what?",
+     "Not friendship itself, but treating others kindly and fairly. What is it called?"
+    ]
+   ],
+   "practice": [
+    "What do you show when you treat people kindly and fairly?",
+    "Waiting your turn to talk shows what?"
+   ],
+   "sealed": [
+    [
+     "What is treating people as if their rights matter?",
+     "Hearing out someone's wishes shows what?"
+    ],
+    [
+     "Even when we argue, we can still show each other what?",
+     "Which word means caring about others' feelings and rights?"
+    ],
+    [
+     "What do you show when you pay attention to what someone wants?",
+     "Name treating others as if they matter."
+    ],
+    [
+     "You disagree with a friend but stay kind. What do you show?",
+     "What is it called to treat someone's feelings as important?"
+    ],
+    [
+     "Listening to a classmate's wishes is a way to show what?",
+     "Name what we can keep showing during a disagreement."
+    ],
+    [
+     "What do we call treating people's feelings and rights as important?",
+     "Paying attention to what others want shows what?"
+    ],
+    [
+     "Different opinions can still come with what?",
+     "Name the way of treating others as if they count."
+    ],
+    [
+     "What does a good listener show for another person's wishes?",
+     "Which word names treating others well even when we disagree?"
+    ],
+    [
+     "Treating others' feelings as important shows what?",
+     "What do you give someone by listening to them?"
+    ]
+   ]
+  },
+  {
+   "id": "friendship",
+   "term": "friendship",
+   "forms": [
+    "friendship",
+    "friendships"
+   ],
+   "rivals": [
+    "trust",
+    "respect",
+    "communication"
+   ],
+   "meaning": "A caring bond between pals is called what?",
+   "statements": [
+    "A caring bond between pals is called what?",
+    "Two buddies enjoy time together. What do they share?",
+    "Two kids like different things but still care for each other. What do they have?"
+   ],
+   "teach": [
+    [
+     "A caring bond between pals is called what?",
+     "What do we call a kind bond between two buddies?",
+     "Name the caring bond that buddies share."
+    ],
+    [
+     "Two buddies enjoy time together. What do they share?",
+     "Spending fun time together is part of what bond?",
+     "Name the bond where people enjoy each other's company."
+    ],
+    [
+     "Two kids like different things but still care for each other. What do they have?",
+     "Different interests do not stop what bond?",
+     "Name the bond people can share even with different hobbies."
+    ]
+   ],
+   "lessons": [
+    [
+     "Noah and Eli play together every recess, share snacks and help each other. What is this kind of bond called?",
+     "Two kids who like each other, play together and help each other have what?",
+     "What is the caring bond between two friends called?"
+    ],
+    [
+     "Lucy and Rosa have known each other since kindergarten and still laugh together. What do they have?",
+     "A bond that lasts for years between two pals is called what?",
+     "What do we call a relationship between people who like and care about each other?"
+    ],
+    [
+     "Grandma still writes letters to a pal she met 60 years ago. What lasting bond is that?",
+     "A caring bond between two pals that lasts many years is called what?",
+     "What is the name for the relationship of being pals?"
+    ],
+    [
+     "Trust is believing someone is honest. The caring bond between pals is called what?",
+     "Respect is treating others kindly. The relationship between two people who like each other and spend time together is called what?",
+     "Not family, but a bond with a pal you choose. What is it called?"
+    ]
+   ],
+   "practice": [
+    "What bond do two pals who care about each other have?",
+    "Playing together at recess can grow what?"
+   ],
+   "sealed": [
+    [
+     "What is the caring bond between buddies?",
+     "One likes soccer and one likes art, but they are close. What do they share?"
+    ],
+    [
+     "Pals enjoy their time together because of their what?",
+     "Name a caring bond between two people who like each other."
+    ],
+    [
+     "What bond can last even when two people like different games?",
+     "Having fun with a buddy is part of what?"
+    ],
+    [
+     "A caring tie between pals is called what?",
+     "What bond lets people enjoy being together?"
+    ],
+    [
+     "What do two buddies with different hobbies still share?",
+     "Name the bond of caring between pals."
+    ],
+    [
+     "Enjoying time with a buddy builds what?",
+     "Liking different things does not end what?"
+    ],
+    [
+     "Which word names a bond between people who care for each other as pals?",
+     "Name the bond shown by two kids who love hanging out."
+    ],
+    [
+     "What do we call the bond you have with a buddy?",
+     "Even with very different interests, people can share what bond?"
+    ],
+    [
+     "What bond grows when pals spend good time together?",
+     "What is the word for being buddies who care?"
+    ]
+   ]
+  },
+  {
+   "id": "trust",
+   "term": "trust",
+   "forms": [
+    "trust",
+    "trusting",
+    "trustworthy"
+   ],
+   "rivals": [
+    "respect",
+    "friendship",
+    "consent"
+   ],
+   "meaning": "Believing someone can be relied on is called what?",
+   "statements": [
+    "Believing someone can be relied on is called what?",
+    "Keeping promises can build what?",
+    "Being honest helps pals count on each other. What does it build?"
+   ],
+   "teach": [
+    [
+     "Believing someone can be relied on is called what?",
+     "What do you have when you believe a person will come through?",
+     "Name believing that someone can be counted on."
+    ],
+    [
+     "Keeping promises can build what?",
+     "What grows when you keep your promises?",
+     "Name what promise keeping helps build."
+    ],
+    [
+     "Being honest helps pals count on each other. What does it build?",
+     "Telling the truth helps people rely on you. What does it grow?",
+     "Name what honesty can help build between pals."
+    ]
+   ],
+   "lessons": [
+    [
+     "Ava tells her best friend a secret, and her friend keeps it. Ava believes her friend is honest. What does Ava have in her friend?",
+     "Believing someone will be honest and keep their promises is called what?",
+     "You know your friend will keep a promise. What is that sure feeling called?"
+    ],
+    [
+     "Dad always does what he says he will do, so his kids believe him. What has Dad built with his kids?",
+     "When people keep their promises, others learn to believe in them. What is that belief called?",
+     "What do we call believing someone is honest and reliable?"
+    ],
+    [
+     "When someone lies many times, it is hard to believe them again. What gets broken by lying?",
+     "Lying breaks something between friends. What is it called?",
+     "What is the confidence that someone will tell the truth called?"
+    ],
+    [
+     "Respect is treating someone kindly. Believing that someone is honest and will keep their word is called what?",
+     "Friendship is the bond. The feeling that you can count on your friend is called what?",
+     "Not kindness, but believing a person is honest and reliable. What is that called?"
+    ]
+   ],
+   "practice": [
+    "What do you feel when you know a friend will keep a secret?",
+    "Breaking promises can hurt what?"
+   ],
+   "sealed": [
+    [
+     "What word means believing a person can be relied on?",
+     "Doing what you promised builds what?"
+    ],
+    [
+     "Honesty helps people count on you. What grows from it?",
+     "What is it to believe someone will not let you down?"
+    ],
+    [
+     "A friend always keeps promises. What do you feel toward them?",
+     "Name the belief that someone is reliable."
+    ],
+    [
+     "What does telling the truth help build between friends?",
+     "Which word means you can count on someone?"
+    ],
+    [
+     "Promises kept again and again build what?",
+     "Name what lets friends count on each other because they are honest."
+    ],
+    [
+     "What do we call believing someone is dependable?",
+     "What does keeping your word earn you?"
+    ],
+    [
+     "Lying can break what?",
+     "Name the feeling that you can rely on a person."
+    ],
+    [
+     "When someone keeps a promise, what gets stronger?",
+     "What lets you believe a person will help you?"
+    ],
+    [
+     "Being truthful lets friends have what in each other?",
+     "What do you place in someone you can rely on?"
+    ]
+   ]
+  },
+  {
+   "id": "body_autonomy",
+   "term": "body autonomy",
+   "forms": [
+    "body autonomy",
+    "bodily autonomy",
+    "autonomy",
+    "body rights"
+   ],
+   "rivals": [
+    "consent",
+    "boundary",
+    "privacy"
+   ],
+   "meaning": "The right to make choices about your own body is called what?",
+   "statements": [
+    "The right to make choices about your own body is called what?",
+    "A child picks a wave instead of a hug. What right is the child using?",
+    "Everyone deserves respect for choices about their own body. What is this right?"
+   ],
+   "teach": [
+    [
+     "The right to make choices about your own body is called what?",
+     "What right lets you decide about your own body?",
+     "Name the right to choose what happens to your body."
+    ],
+    [
+     "A child picks a wave instead of a hug. What right is the child using?",
+     "Choosing a high five over a hug shows which right?",
+     "Name the right a child uses when choosing a wave, not a hug."
+    ],
+    [
+     "Everyone deserves respect for choices about their own body. What is this right?",
+     "Which right says your body choices should be respected?",
+     "Name the right that everyone has over their own body."
+    ]
+   ],
+   "lessons": [
+    [
+     "The health teacher says, Your body belongs to you. You get to decide who can hug you or touch you. What is this idea called?",
+     "The idea that your body is yours and you decide what happens to it is called what?",
+     "Each person gets to decide what happens to their own body. What is this idea called?"
+    ],
+    [
+     "Sam does not want to hug a relative and gives a high five instead. His parents say that is okay. What right is Sam using?",
+     "Choosing a high five instead of a hug, because it is your body, uses what right?",
+     "What do we call each person's right to decide about their own body?"
+    ],
+    [
+     "The school counselor says no one should touch you in a way you do not want, because you are in charge of your body. What is this idea called?",
+     "Being in charge of your own body is called what?",
+     "What is the idea that a person controls what happens to their own body called?"
+    ],
+    [
+     "Consent is saying yes. The bigger idea that your body belongs to you and you decide about it is called what?",
+     "A boundary is one limit you set. The right to be in charge of your own body is called what?",
+     "Not personal space, but owning and deciding about your own body. What is it called?"
+    ]
+   ],
+   "practice": [
+    "What is your right to be the boss of your own body?",
+    "You say no thank you to a hug from an aunt. What right are you using?"
+   ],
+   "sealed": [
+    [
+     "What do we call the right to decide about your own body?",
+     "A kid waves goodbye instead of hugging. Which right is that?"
+    ],
+    [
+     "Everyone's choices about their body should be respected. What right is this?",
+     "Name your right to choose for your own body."
+    ],
+    [
+     "Saying no to a hug and giving a wave uses what right?",
+     "What is the right to make your own body choices?"
+    ],
+    [
+     "Which right means you are in charge of your own body?",
+     "All people deserve respect for their body choices. Name this right."
+    ],
+    [
+     "A child can pick a wave over a hug because of what right?",
+     "What right lets a person decide who touches them?"
+    ],
+    [
+     "Name the right to make decisions about your body.",
+     "Which right is everyone owed for their own body?"
+    ],
+    [
+     "What right lets a child greet someone with a wave instead of a hug?",
+     "Being the one who decides about your body is called what?"
+    ],
+    [
+     "Name the right that lets you choose how to greet people with your body.",
+     "Your choices about your body deserve respect. What is that right called?"
+    ],
+    [
+     "What right do you have over your very own body?",
+     "A child chooses a fist bump, not a hug. What right does this show?"
+    ]
+   ]
+  },
+  {
+   "id": "peer_pressure",
+   "term": "peer pressure",
+   "forms": [
+    "peer pressure",
+    "pressure from peers",
+    "peer pressures"
+   ],
+   "rivals": [
+    "trust",
+    "friendship",
+    "respect"
+   ],
+   "meaning": "A push from kids your own age to act a certain way is called what?",
+   "statements": [
+    "A push from kids your own age to act a certain way is called what?",
+    "Friends and classmates can be the source of what push?",
+    "A group pushes someone to fit in. What is this?"
+   ],
+   "teach": [
+    [
+     "A push from kids your own age to act a certain way is called what?",
+     "What do we call kids your age pushing you to act like them?",
+     "Name the push from people your age to behave a certain way."
+    ],
+    [
+     "Friends and classmates can be the source of what push?",
+     "Classmates push you to do something. What is this called?",
+     "Name the push that can come from friends and classmates."
+    ],
+    [
+     "A group pushes someone to fit in. What is this?",
+     "Kids push a new student to fit in with them. Name this push.",
+     "What push from a group makes someone try to fit in?"
+    ]
+   ],
+   "lessons": [
+    [
+     "Friends tell Jake to skip his homework and play games instead, and he feels pushed to do it. What is this push from friends called?",
+     "Feeling pushed by kids your age to do something is called what?",
+     "What is it called when people your age push you to do something?"
+    ],
+    [
+     "At lunch, kids keep telling Lily to tease a new student, and she feels she must go along. What is she feeling?",
+     "When classmates push you to do something unkind, you are feeling what?",
+     "What do we call the push from friends or classmates to act a certain way?"
+    ],
+    [
+     "Everyone in the group is wearing the same shoes, and Omar feels he must buy them too. What is he feeling?",
+     "Feeling you must copy what kids your age do to fit in is called what?",
+     "What is the influence classmates or friends your age have on your choices?"
+    ],
+    [
+     "Friendship is a bond with pals. Feeling pushed by pals your age to do something is called what?",
+     "Not a parent's rule, but a push from kids your own age. What is it called?",
+     "Communication is sharing ideas. Being pushed by kids your age to go along is called what?"
+    ]
+   ],
+   "practice": [
+    "What is it when other kids try to get you to do what they do?",
+    "Your classmates dare you to break a rule. What are you facing?"
+   ],
+   "sealed": [
+    [
+     "What is a push from kids your age to act like they do?",
+     "Classmates urge you to join in. What is that push called?"
+    ],
+    [
+     "A group wants someone to fit in and pushes them. Name this.",
+     "What push to act a certain way comes from people your age?"
+    ],
+    [
+     "Friends push you to try something you do not want. What is this?",
+     "Name pressure from kids your own age."
+    ],
+    [
+     "Which push from a group makes kids want to fit in?",
+     "What do we call it when same-age kids push you to act a certain way?"
+    ],
+    [
+     "Name the push that can come from your classmates.",
+     "Trying to fit in because a group pushes you is caused by what?"
+    ],
+    [
+     "Kids your age push you to change how you act. What is that?",
+     "What push can friends put on you?"
+    ],
+    [
+     "What is pressure from your classmates to go along called?",
+     "Name the push to fit in with a group."
+    ],
+    [
+     "What do we call being pushed by people your age?",
+     "A crowd of kids pushes a student to act like them. Name it."
+    ],
+    [
+     "What push comes from people about your age to behave their way?",
+     "Friends say everyone is doing it, so you should too. What is this?"
+    ]
+   ]
+  },
+  {
+   "id": "trusted_adult",
+   "term": "trusted adult",
+   "forms": [
+    "trusted adult",
+    "trusted grownup",
+    "trusted grown up",
+    "safe adult"
+   ],
+   "rivals": [
+    "friend",
+    "peer",
+    "trust"
+   ],
+   "meaning": "A grown person a child can safely turn to is called what?",
+   "statements": [
+    "A grown person a child can safely turn to is called what?",
+    "A relative like an aunt can be this safe grownup. What is it?",
+    "A grownup listens when a child shares a worry. What kind of adult is this?"
+   ],
+   "teach": [
+    [
+     "A grown person a child can safely turn to is called what?",
+     "What do we call a grownup a kid can go to for help safely?",
+     "Name the safe grownup a child can turn to."
+    ],
+    [
+     "A relative like an aunt can be this safe grownup. What is it?",
+     "A teacher can be one for a child. One what?",
+     "Name the safe grownup who might be a teacher."
+    ],
+    [
+     "A grownup listens when a child shares a worry. What kind of adult is this?",
+     "Who listens with care when a kid tells a worry?",
+     "Name the caring grownup who hears a child's worries."
+    ]
+   ],
+   "lessons": [
+    [
+     "The school counselor says, If something feels wrong, tell a grown-up you feel safe with, like a parent, teacher or school nurse. Who is that grown-up?",
+     "A grown-up you feel safe with and can tell anything, like a parent or teacher, is called a what?",
+     "What is a grown-up you feel safe going to for help called?"
+    ],
+    [
+     "Mia feels scared about something at the park, so she tells her aunt, who always listens and helps. What is her aunt to her?",
+     "An aunt who always listens and helps when you are scared is your what?",
+     "What do we call a grown-up you can count on to listen and help keep you safe?"
+    ],
+    [
+     "The teacher asks each kid to name three grown-ups they could go to with a problem. What are these grown-ups called?",
+     "Grown-ups you can go to with a problem and who will help you are called what?",
+     "What is the name for a safe grown-up a child can go to for help?"
+    ],
+    [
+     "Trust is believing someone is honest. A safe grown-up you can go to for help is called what?",
+     "Peer pressure comes from kids your age. A safe grown-up you can tell about a problem is called what?",
+     "Not a friend your age, but a safe grown-up who will help you. What is that person called?"
+    ]
+   ],
+   "practice": [
+    "Who should a child go to when something feels wrong?",
+    "A child is scared and tells a grandparent who helps. What is the grandparent?"
+   ],
+   "sealed": [
+    [
+     "What is a grownup you can safely go to for help?",
+     "Your teacher listens to your worry. Your teacher is your what?"
+    ],
+    [
+     "A relative you can safely turn to is called what?",
+     "Name a caring grownup who listens to a child's worries."
+    ],
+    [
+     "Who is a grown person a child can count on for safety?",
+     "An uncle who helps with problems can be your what?"
+    ],
+    [
+     "What do we call a safe grownup who listens to kids?",
+     "A school teacher can be this safe grownup. Name it."
+    ],
+    [
+     "When you have a worry, who can you share it with?",
+     "Name the kind of grownup a child can safely turn to."
+    ],
+    [
+     "A grandparent who listens and helps is a child's what?",
+     "What grownup listens when a child is worried?"
+    ],
+    [
+     "Which grown person can a child safely ask for help?",
+     "A coach who helps you stay safe can be your what?"
+    ],
+    [
+     "Name the grownup who listens when you share worries.",
+     "A family member a child can safely turn to is called a what?"
+    ],
+    [
+     "Who is a safe grownup in a child's life?",
+     "A teacher who listens when you are upset is your what?"
+    ]
+   ]
+  },
+  {
+   "id": "communication",
+   "term": "communication",
+   "forms": [
+    "communication",
+    "communicating",
+    "communicate"
+   ],
+   "rivals": [
+    "respect",
+    "consent",
+    "trust"
+   ],
+   "meaning": "Sharing ideas and feelings is called what?",
+   "statements": [
+    "Sharing ideas and feelings is called what?",
+    "Words and signs carry messages in what?",
+    "Hearing each other out helps people understand in what?"
+   ],
+   "teach": [
+    [
+     "Sharing ideas and feelings is called what?",
+     "What do we call telling others what we think and feel?",
+     "Name the sharing of ideas and feelings."
+    ],
+    [
+     "Words and signs carry messages in what?",
+     "Sign language is one way of what?",
+     "Name what happens when words and signs carry a message."
+    ],
+    [
+     "Hearing each other out helps people understand in what?",
+     "Good listening is part of good what?",
+     "Name the sharing of ideas where listening matters."
+    ]
+   ],
+   "lessons": [
+    [
+     "Ella tells her mom how she feels and listens to her mom's answer. What is sharing and listening like this called?",
+     "Talking, listening and sharing feelings with each other is called what?",
+     "What is sharing ideas and feelings with others called?"
+    ],
+    [
+     "Two friends have a problem, so they sit down, talk calmly and listen. What skill are they using?",
+     "Talking calmly and listening to fix a problem uses what skill?",
+     "What do we call the way people share messages with each other?"
+    ],
+    [
+     "Waving, writing a note and talking are all ways people share messages. What is this sharing called?",
+     "Notes, words and hand waves are all forms of what?",
+     "What is the sharing of information between people called?"
+    ],
+    [
+     "Respect is treating others kindly. Talking and listening to share ideas and feelings is called what?",
+     "Not trust, but the talking and listening between people. What is it called?",
+     "A boundary is a limit. Telling others your thoughts and hearing theirs is called what?"
+    ]
+   ],
+   "practice": [
+    "Talking and listening are both part of what?",
+    "What is it when people share messages with each other?"
+   ],
+   "sealed": [
+    [
+     "What is sharing what you think and feel?",
+     "Waving and nodding can be part of what?"
+    ],
+    [
+     "Which word means passing ideas and feelings between people?",
+     "Listening to others is a big part of what?"
+    ],
+    [
+     "Words carry messages in what?",
+     "Name what happens when you tell someone how you feel."
+    ],
+    [
+     "Hand signs that carry messages are a kind of what?",
+     "What is it called when people share ideas?"
+    ],
+    [
+     "Understanding each other comes from listening in good what?",
+     "Name the sharing of feelings and ideas with others."
+    ],
+    [
+     "Talking, writing and signing are all forms of what?",
+     "What gets better when people listen closely?"
+    ],
+    [
+     "Name what words and signs help us do.",
+     "Sharing a feeling with a friend is a kind of what?"
+    ],
+    [
+     "What do we call sending and getting messages?",
+     "Good listeners are good at what?"
+    ],
+    [
+     "Telling your idea to the class is a kind of what?",
+     "Messages passed with words and signs are part of what?"
+    ]
+   ]
+  }
+ ]
+}

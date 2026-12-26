@@ -1,0 +1,1620 @@
+{
+ "title": "MMLU 34: U.S. Foreign Policy",
+ "level": "second grade",
+ "concepts": [
+  {
+   "id": "foreign_policy",
+   "term": "foreign policy",
+   "forms": [
+    "foreign policy",
+    "foreign policies"
+   ],
+   "rivals": [
+    "diplomacy",
+    "isolationism",
+    "containment"
+   ],
+   "meaning": "What guides how a country deals with other nations?",
+   "statements": [
+    "What guides how a country deals with other nations?",
+    "Trade and aid can be part of what?",
+    "Leaders set goals abroad using what?"
+   ],
+   "teach": [
+    [
+     "What guides how a country deals with other nations?",
+     "A country deals with other nations. What guides how it does this?",
+     "Name the plan that guides how a nation deals with other nations."
+    ],
+    [
+     "Trade and aid can be part of what?",
+     "What can include trade and aid with other countries?",
+     "A country's dealings abroad can include trade and aid. What is this called?"
+    ],
+    [
+     "Leaders set goals abroad using what?",
+     "What do leaders use to set a country's goals abroad?",
+     "Name what leaders use to set goals in other lands."
+    ]
+   ],
+   "lessons": [
+    [
+     "What is a country's plan for dealing with other countries?",
+     "What do we call how a nation acts toward the rest of the world?",
+     "What is a government's set of goals for its dealings abroad?"
+    ],
+    [
+     "A family has rules for how to treat neighbors. A country's rules for treating other countries are called what?",
+     "The president decides to be friends and trade with a country overseas. That choice is part of the nation's what?",
+     "A class debates whether the US should send aid to another country. What topic are they debating?"
+    ],
+    [
+     "Treaties, trade deals and aid are all tools of what?",
+     "The president and the State Department mostly shape US what?",
+     "What is the opposite of domestic policy, which is about matters at home?"
+    ],
+    [
+     "Domestic policy is about things at home. What is about other countries?",
+     "Diplomacy is one tool. What is the country's whole plan toward other nations?",
+     "Isolationism is one kind. What is the general name for a nation's plan abroad?"
+    ]
+   ],
+   "practice": [
+    "What do we call a country's plan for dealing with other nations?",
+    "Which plan can cover trade and aid with other lands?"
+   ],
+   "sealed": [
+    [
+     "How a country treats other nations is guided by its what?",
+     "A leader wants to set goals in other countries. What does the leader use?"
+    ],
+    [
+     "Which plan can include giving aid to other nations?",
+     "What shapes the way a nation gets along with other nations?"
+    ],
+    [
+     "Goals abroad are set by leaders through what?",
+     "Trading with other lands can be part of a country's what?"
+    ],
+    [
+     "What do we call the guide for a nation's dealings with other countries?",
+     "Which plan do leaders use for goals outside their country?"
+    ],
+    [
+     "Aid to other countries can be one part of what plan?",
+     "A country decides how to act toward other nations. What guides that?"
+    ],
+    [
+     "What helps leaders set the goals a country has abroad?",
+     "Trade deals with other nations can fall under a country's what?"
+    ],
+    [
+     "Which plan guides a country in dealing with nations beyond its borders?",
+     "Leaders lay out goals for other lands with what?"
+    ],
+    [
+     "Trade and help for other nations can both be part of what?",
+     "How does a country decide how to deal with other nations? Name its guide."
+    ],
+    [
+     "What is the name for a nation's plan for working with other nations?",
+     "To set goals outside the country, leaders use what?"
+    ]
+   ]
+  },
+  {
+   "id": "diplomacy",
+   "term": "diplomacy",
+   "forms": [
+    "diplomacy",
+    "diplomatic talks",
+    "diplomatic relations"
+   ],
+   "rivals": [
+    "foreign policy",
+    "embassy",
+    "containment",
+    "détente"
+   ],
+   "meaning": "What uses talks to manage relations among countries?",
+   "statements": [
+    "What uses talks to manage relations among countries?",
+    "Ambassadors take part in what work?",
+    "What can help countries settle disputes without fighting?"
+   ],
+   "teach": [
+    [
+     "What uses talks to manage relations among countries?",
+     "Countries manage their relations through talks. What is this called?",
+     "Name the work of using talks to handle relations among nations."
+    ],
+    [
+     "Ambassadors take part in what work?",
+     "What work do ambassadors help with?",
+     "Name the work that ambassadors are part of."
+    ],
+    [
+     "What can help countries settle disputes without fighting?",
+     "Countries settle a dispute peacefully. What can help them?",
+     "Name what helps nations settle quarrels peacefully."
+    ]
+   ],
+   "lessons": [
+    [
+     "What is the art of talking between countries to solve problems?",
+     "What do we call managing relations between nations by talking, not fighting?",
+     "What is the peaceful work of countries making deals with words?"
+    ],
+    [
+     "Two kids settle an argument by talking kindly instead of fighting. Between countries, that is called what?",
+     "An ambassador meets a foreign leader to work out a trade deal. What is that work called?",
+     "Leaders sit at a table to talk through a quarrel between their countries. What is that called?"
+    ],
+    [
+     "Ambassadors and embassies are tools of what?",
+     "Which word means handling things between nations with skill and tact?",
+     "Which skill do ambassadors use when they talk with leaders of other lands?"
+    ],
+    [
+     "War uses force. What uses talking between countries?",
+     "Sanctions punish. What persuades with talks?",
+     "An ambassador is a person. What is the talking work they do?"
+    ]
+   ],
+   "practice": [
+    "What do we call managing relations among countries through talks?",
+    "Which work can help two nations end a dispute in peace?"
+   ],
+   "sealed": [
+    [
+     "Nations talk to keep good relations. What is this called?",
+     "An ambassador's job is part of what work?"
+    ],
+    [
+     "What helps countries solve a disagreement in a peaceful way?",
+     "Which work uses talking to handle relations between countries?"
+    ],
+    [
+     "What work are ambassadors a part of?",
+     "Talks that manage relations among nations are called what?"
+    ],
+    [
+     "Two countries settle a dispute with talks, not war. What helped?",
+     "What is the work of handling relations among nations through talks?"
+    ],
+    [
+     "Ambassadors do this kind of work. What is it?",
+     "What can help countries end disputes peacefully?"
+    ],
+    [
+     "Name the use of talks to manage how countries get along.",
+     "Which work do ambassadors share in?"
+    ],
+    [
+     "Peaceful settling of disputes between nations can come from what?",
+     "Countries keep their relations steady by talking. What is this work called?"
+    ],
+    [
+     "Ambassadors help with which kind of work?",
+     "What uses talking to keep relations among countries in order?"
+    ],
+    [
+     "What work can bring a dispute between nations to a peaceful end?",
+     "Managing relations among countries with talks is called what?"
+    ]
+   ]
+  },
+  {
+   "id": "ambassador",
+   "term": "ambassador",
+   "forms": [
+    "ambassador",
+    "ambassadors",
+    "envoy"
+   ],
+   "rivals": [
+    "embassy",
+    "diplomacy",
+    "State Department"
+   ],
+   "meaning": "Which official represents a country abroad?",
+   "statements": [
+    "Which official represents a country abroad?",
+    "Which official often leads an embassy?",
+    "A US president nominates people for which job?"
+   ],
+   "teach": [
+    [
+     "Which official represents a country abroad?",
+     "A person speaks for a country in another land. What is this official called?",
+     "Name the official who represents a country in other nations."
+    ],
+    [
+     "Which official often leads an embassy?",
+     "An embassy is often led by what official?",
+     "Name the official who usually heads an embassy."
+    ],
+    [
+     "A US president nominates people for which job?",
+     "What job does a US president nominate people to fill?",
+     "Name the job a US president nominates people for, to serve in other lands."
+    ]
+   ],
+   "lessons": [
+    [
+     "What is the top person a country sends to live in another country and speak for it?",
+     "What do we call a country's highest representative in a foreign land?",
+     "Who works in an embassy and speaks for their home country?"
+    ],
+    [
+     "The US sends a person to Japan to speak for America there. What is that person called?",
+     "A class visitor once spoke for the United States in France. What was the visitor's job?",
+     "A new top representative hands a letter to the king of Spain to start the job. What is that person?"
+    ],
+    [
+     "Who leads an embassy?",
+     "The president picks and the Senate approves which kind of top diplomat?",
+     "Who is the chief diplomat stationed in a single foreign country?"
+    ],
+    [
+     "An embassy is a building. Who is the person in charge of it?",
+     "A spy works in secret. Who openly speaks for a country abroad?",
+     "The Secretary of State leads foreign affairs at home. Who represents the nation inside one foreign country?"
+    ]
+   ],
+   "practice": [
+    "What is the official who represents a country in another nation called?",
+    "Who is often in charge of an embassy?"
+   ],
+   "sealed": [
+    [
+     "Who represents a country in a foreign land?",
+     "The president of the United States nominates people for this post. What post?"
+    ],
+    [
+     "Who often runs an embassy?",
+     "What official stands for a country while living abroad?"
+    ],
+    [
+     "Which job does the US president nominate people to?",
+     "The head of an embassy is often which official?"
+    ],
+    [
+     "What do we call a country's official representative abroad?",
+     "Who is usually the leader of an embassy?"
+    ],
+    [
+     "A US president names a person for this post abroad. What is the post?",
+     "Which official represents a nation in another country?"
+    ],
+    [
+     "Name the official who often leads an embassy.",
+     "Which post abroad does a US president nominate people for?"
+    ],
+    [
+     "Who acts for a country while serving abroad?",
+     "An embassy usually has which official at its head?"
+    ],
+    [
+     "People for this job are nominated by a US president. What is the job?",
+     "Which official stands for one country inside another country?"
+    ],
+    [
+     "What official is often found leading an embassy?",
+     "What official is nominated by a US president to represent the country abroad?"
+    ]
+   ]
+  },
+  {
+   "id": "embassy",
+   "term": "embassy",
+   "forms": [
+    "embassy",
+    "embassies"
+   ],
+   "rivals": [
+    "State Department",
+    "ambassador",
+    "consulate"
+   ],
+   "meaning": "What is a country's main diplomatic office abroad?",
+   "statements": [
+    "What is a country's main diplomatic office abroad?",
+    "What office is often found in another country's capital?",
+    "What office does an ambassador usually lead?"
+   ],
+   "teach": [
+    [
+     "What is a country's main diplomatic office abroad?",
+     "A country has a main diplomatic office in another nation. What is it called?",
+     "Name a country's chief diplomatic office in a foreign land."
+    ],
+    [
+     "What office is often found in another country's capital?",
+     "In another nation's capital city, a country often has what office?",
+     "Name the diplomatic office often located in another country's capital."
+    ],
+    [
+     "What office does an ambassador usually lead?",
+     "An ambassador is usually in charge of what?",
+     "Name the office that an ambassador usually heads."
+    ]
+   ],
+   "lessons": [
+    [
+     "What is a country's official office building in another country?",
+     "What do we call the place where an ambassador works abroad?",
+     "What is the building where a foreign country's diplomats work in a capital city?"
+    ],
+    [
+     "An American loses a passport in Paris. Where do they go for help?",
+     "A building in Tokyo flies the US flag and helps Americans there. What is it?",
+     "Your family needs a visa to visit Italy. Which Italian office in Washington do you visit?"
+    ],
+    [
+     "Which building is the home base of an ambassador?",
+     "Which foreign office's grounds are protected by special international rules?",
+     "Which office in a capital city handles visas and talks between two countries?"
+    ],
+    [
+     "An ambassador is a person. What is the building where they work?",
+     "A consulate is a smaller office in another city. What is the main office in the capital?",
+     "The State Department is at home. What is the US office in a foreign capital?"
+    ]
+   ],
+   "practice": [
+    "What is the main office a country keeps in another nation for diplomacy?",
+    "An ambassador usually runs which office?"
+   ],
+   "sealed": [
+    [
+     "Where does a country do its main diplomatic work abroad? Name the office.",
+     "Which office is often set up in the capital of another country?"
+    ],
+    [
+     "What office is usually led by an ambassador?",
+     "What is a nation's chief diplomatic office in another land called?"
+    ],
+    [
+     "In a foreign capital, you may find what office of another country?",
+     "An ambassador is usually the leader of what?"
+    ],
+    [
+     "Which office is a country's main diplomatic office in another nation?",
+     "What office often sits in another country's capital city?"
+    ],
+    [
+     "Name the office an ambassador usually leads.",
+     "What do we call the main diplomatic office a country has abroad?"
+    ],
+    [
+     "A country's diplomatic office is often in another nation's capital. What is the office called?",
+     "Which office has an ambassador as its usual leader?"
+    ],
+    [
+     "What is the name for the top diplomatic office of a country in a foreign land?",
+     "Which office of one country is often found in the capital of another?"
+    ],
+    [
+     "An ambassador usually heads which office?",
+     "A nation's main office for diplomacy in another country is called what?"
+    ],
+    [
+     "What office do countries often place in another country's capital?",
+     "What office abroad usually has an ambassador in charge?"
+    ]
+   ]
+  },
+  {
+   "id": "state_department",
+   "term": "State Department",
+   "forms": [
+    "State Department",
+    "Department of State",
+    "US State Department",
+    "U.S. State Department"
+   ],
+   "rivals": [
+    "embassy",
+    "Peace Corps",
+    "foreign policy"
+   ],
+   "meaning": "What leads American diplomacy?",
+   "statements": [
+    "What leads American diplomacy?",
+    "Which department runs US embassies?",
+    "The secretary of state leads which department?"
+   ],
+   "teach": [
+    [
+     "What leads American diplomacy?",
+     "American diplomacy is led by which department?",
+     "Name the department that leads diplomacy for the United States."
+    ],
+    [
+     "Which department runs US embassies?",
+     "US embassies are run by which department?",
+     "Name the department in charge of running US embassies."
+    ],
+    [
+     "The secretary of state leads which department?",
+     "Which department is led by the secretary of state?",
+     "Name the department that has the secretary of state as its leader."
+    ]
+   ],
+   "lessons": [
+    [
+     "Which US government department handles relations with other countries?",
+     "What department is led by the Secretary of State?",
+     "Which part of the executive branch runs US diplomacy?"
+    ],
+    [
+     "Your family needs a US passport for a trip. Which department issues it?",
+     "Ambassadors who represent America in places like France and Japan work for which department?",
+     "A news report says a US department warned travelers about a dangerous country. Which department?"
+    ],
+    [
+     "Which department was the first cabinet department, created in 1789?",
+     "Thomas Jefferson was the first head of which department?",
+     "Which department's headquarters is in Foggy Bottom in Washington, D.C.?"
+    ],
+    [
+     "The Defense Department runs the military. Which department runs diplomacy?",
+     "An embassy is one office. Which department runs all of them?",
+     "The Treasury handles money. Which department handles other countries?"
+    ]
+   ],
+   "practice": [
+    "Which US department is in charge of American diplomacy?",
+    "Who runs the embassies of the United States? Name the department."
+   ],
+   "sealed": [
+    [
+     "What department heads diplomacy for America?",
+     "The secretary of state is the leader of what?"
+    ],
+    [
+     "Which department is in charge of US embassies?",
+     "What part of the US government leads its diplomacy?"
+    ],
+    [
+     "Which department does the secretary of state run?",
+     "What department leads diplomacy for the United States government?"
+    ],
+    [
+     "US embassies around the world are run by what department?",
+     "The secretary of state heads which department?"
+    ],
+    [
+     "American diplomacy has which department in the lead?",
+     "Which department runs the embassies of the US?"
+    ],
+    [
+     "Name the department whose leader is the secretary of state.",
+     "Which department leads the diplomacy of America?"
+    ],
+    [
+     "What department runs American embassies?",
+     "Who leads American diplomacy? Name the department."
+    ],
+    [
+     "The secretary of state is in charge of what department?",
+     "Embassies of the United States are run by which department?"
+    ],
+    [
+     "Which department leads American diplomacy abroad?",
+     "What department has the secretary of state at its head?"
+    ]
+   ]
+  },
+  {
+   "id": "monroe_doctrine",
+   "term": "Monroe Doctrine",
+   "forms": [
+    "Monroe Doctrine",
+    "Monroe"
+   ],
+   "rivals": [
+    "Truman Doctrine",
+    "Open Door Policy",
+    "Good Neighbor Policy"
+   ],
+   "meaning": "Which US policy was announced in 1823?",
+   "statements": [
+    "Which US policy was announced in 1823?",
+    "What warned Europe against new colonies in the Americas?",
+    "Which doctrine carries the name of the president who announced it?"
+   ],
+   "teach": [
+    [
+     "Which US policy was announced in 1823?",
+     "In 1823, which doctrine was announced?",
+     "Name the doctrine announced in the year 1823."
+    ],
+    [
+     "What warned Europe against new colonies in the Americas?",
+     "Europe was warned not to start new colonies in the Americas. By which doctrine?",
+     "Name the doctrine that warned Europe about new colonies in the Americas."
+    ],
+    [
+     "Which doctrine carries the name of the president who announced it?",
+     "A US president announced a doctrine, and it took that president's name. Which doctrine?",
+     "Name the doctrine called after the US president who announced it."
+    ]
+   ],
+   "lessons": [
+    [
+     "What 1823 US policy told Europe not to start new colonies in the Americas?",
+     "What policy warned Europe to stay out of the Western Hemisphere?",
+     "What early US policy said the Americas were not open to new European colonies?"
+    ],
+    [
+     "The US said, 'Europe, keep out of our half of the world.' What 1823 policy was that?",
+     "A class learns about the fifth president's warning to Europe. What policy is it?",
+     "Which policy treated Latin America like a yard to protect from Europe?"
+    ],
+    [
+     "Which policy did Theodore Roosevelt later add a corollary to?",
+     "Which doctrine was written mostly by John Quincy Adams?",
+     "Which policy is named after the fifth US president?"
+    ],
+    [
+     "The Truman Doctrine was about communism. Which earlier doctrine was about European colonies?",
+     "The Open Door Policy was about China. Which policy was about the Americas?",
+     "The Good Neighbor Policy was friendly. Which older policy warned Europe away?"
+    ]
+   ],
+   "practice": [
+    "Which doctrine told Europe not to set up new colonies in the Americas?",
+    "What doctrine from 1823 bears the name of a US president?"
+   ],
+   "sealed": [
+    [
+     "What doctrine came out in 1823?",
+     "Europe was told to start no new colonies in the Americas. Which doctrine said so?"
+    ],
+    [
+     "Which doctrine is named for the president who first announced it?",
+     "What warned European nations away from new colonies in the Americas?"
+    ],
+    [
+     "The year 1823 saw which doctrine announced?",
+     "Which doctrine got its name from the US president who made it known?"
+    ],
+    [
+     "Which doctrine said Europe should not form new colonies in the Americas?",
+     "What US doctrine dates from 1823?"
+    ],
+    [
+     "Name the doctrine that takes its name from the president who announced it.",
+     "Which doctrine warned Europe about colonies in the Americas?"
+    ],
+    [
+     "What doctrine was made public in 1823?",
+     "New colonies in the Americas were warned against by what doctrine?"
+    ],
+    [
+     "Which doctrine has the name of the US president who declared it?",
+     "A warning to Europe about new colonies in the Americas came from which doctrine?"
+    ],
+    [
+     "Which doctrine did a US president announce in 1823?",
+     "What doctrine is called by the name of the president behind it?"
+    ],
+    [
+     "What told Europe to keep new colonies out of the Americas?",
+     "An 1823 announcement became which doctrine?"
+    ]
+   ]
+  },
+  {
+   "id": "open_door_policy",
+   "term": "Open Door Policy",
+   "forms": [
+    "Open Door Policy",
+    "Open Door",
+    "open-door policy",
+    "Open Door notes"
+   ],
+   "rivals": [
+    "Good Neighbor Policy",
+    "Monroe Doctrine",
+    "Lend-Lease"
+   ],
+   "meaning": "Which policy called for equal trade chances in China?",
+   "statements": [
+    "Which policy called for equal trade chances in China?",
+    "John Hay sent the first notes of which policy in 1899?",
+    "Which policy aimed to keep one power from shutting others out of China?"
+   ],
+   "teach": [
+    [
+     "Which policy called for equal trade chances in China?",
+     "Equal chances to trade in China were called for by which policy?",
+     "Name the policy that asked for equal trade chances in China."
+    ],
+    [
+     "John Hay sent the first notes of which policy in 1899?",
+     "In 1899, John Hay sent notes for which policy?",
+     "Name the policy whose first notes John Hay sent in 1899."
+    ],
+    [
+     "Which policy aimed to keep one power from shutting others out of China?",
+     "One power should not shut the others out. Which policy aimed for this?",
+     "Name the policy meant to stop one power from locking others out."
+    ]
+   ],
+   "lessons": [
+    [
+     "What US policy asked for equal trading rights in China for all countries?",
+     "What 1899 policy said every country should be able to trade in China?",
+     "What policy kept trade in China open to everyone?"
+    ],
+    [
+     "The US did not want China split up so only some countries could trade there. What policy did it propose?",
+     "Secretary of State John Hay sent notes about fair trade in China. What policy was that?",
+     "Picture a store where every shopper may come in. Which China trade policy is named like that?"
+    ],
+    [
+     "Which policy dealt with trade in China around 1900?",
+     "Which policy wanted China to stay whole and open to traders?",
+     "Which policy did John Hay announce?"
+    ],
+    [
+     "The Monroe Doctrine was about the Americas. Which policy was about China?",
+     "The Good Neighbor Policy was about Latin America. Which policy was about trade in China?",
+     "Isolationism means staying out. Which policy pushed for open trade in China?"
+    ]
+   ],
+   "practice": [
+    "What policy wanted every nation to have a fair chance to trade in China?",
+    "Which policy began with notes sent by John Hay?"
+   ],
+   "sealed": [
+    [
+     "Fair trade chances for all in China were the goal of what policy?",
+     "What policy started with notes from John Hay in 1899?"
+    ],
+    [
+     "Which policy tried to stop one power from closing China to others?",
+     "What policy asked that all nations get equal trade chances in China?"
+    ],
+    [
+     "John Hay's 1899 notes began which policy?",
+     "Which policy wanted no single power to shut others out?"
+    ],
+    [
+     "Which policy was about equal chances to trade in China?",
+     "Which policy did John Hay start with notes?"
+    ],
+    [
+     "What policy aimed to keep China open to trade for every power?",
+     "In 1899, which policy's first notes went out?"
+    ],
+    [
+     "Name the policy that sought equal trade chances in China.",
+     "Which policy had the aim of keeping one power from shutting out the rest?"
+    ],
+    [
+     "Which policy is linked to John Hay and the year 1899?",
+     "Equal trade in China for all nations was the call of which policy?"
+    ],
+    [
+     "What policy aimed to stop any one power from shutting out the others in China?",
+     "Notes sent by John Hay in 1899 began what?"
+    ],
+    [
+     "Which policy called for every country to have the same chance to trade in China?",
+     "Which policy had its first notes sent in 1899 by John Hay?"
+    ]
+   ]
+  },
+  {
+   "id": "good_neighbor_policy",
+   "term": "Good Neighbor Policy",
+   "forms": [
+    "Good Neighbor Policy",
+    "Good Neighbor",
+    "Good Neighbour Policy",
+    "Good Neighbour"
+   ],
+   "rivals": [
+    "Monroe Doctrine",
+    "Open Door Policy",
+    "containment"
+   ],
+   "meaning": "Which policy focused on Latin America?",
+   "statements": [
+    "Which policy focused on Latin America?",
+    "Franklin Roosevelt introduced which policy in 1933?",
+    "Which policy stressed respect and less US interference?"
+   ],
+   "teach": [
+    [
+     "Which policy focused on Latin America?",
+     "Latin America was the focus of which policy?",
+     "Name the US policy that centered on Latin America."
+    ],
+    [
+     "Franklin Roosevelt introduced which policy in 1933?",
+     "In 1933, which policy did Franklin Roosevelt introduce?",
+     "Name the policy Franklin Roosevelt started in 1933."
+    ],
+    [
+     "Which policy stressed respect and less US interference?",
+     "Respect and less interference by the US were stressed by which policy?",
+     "Name the policy that called for respect and less US meddling."
+    ]
+   ],
+   "lessons": [
+    [
+     "What 1930s US policy promised to be friendly to Latin America and not send troops in?",
+     "What policy of Franklin Roosevelt toward Latin America used friendship, not force?",
+     "What policy said the US would not meddle in Latin American countries?"
+    ],
+    [
+     "The US pulled its Marines out of Haiti in 1934 under which friendly policy?",
+     "A neighbor who helps instead of bossing is kind. Which FDR policy toward Latin America was named for that idea?",
+     "Roosevelt promised to treat Latin America with respect. What was this policy called?"
+    ],
+    [
+     "Which policy began in 1933 with Franklin Roosevelt?",
+     "Which policy ended many years of US troops going into Caribbean countries?",
+     "Which policy brought better trade and friendship with Mexico and South America?"
+    ],
+    [
+     "The Monroe Doctrine warned Europe. Which later policy was kind to Latin America?",
+     "The Open Door Policy was about China. Which policy was about friendly ties with Latin America?",
+     "Containment was against communism. Which policy was about being friendly next door?"
+    ]
+   ],
+   "practice": [
+    "What policy toward Latin America did Franklin Roosevelt begin?",
+    "Which policy asked the US to show respect and interfere less?"
+   ],
+   "sealed": [
+    [
+     "Which policy was aimed at Latin America?",
+     "What policy did Franklin Roosevelt bring in during 1933?"
+    ],
+    [
+     "Which policy called for less US interference in other nations?",
+     "What US policy put its focus on Latin America?"
+    ],
+    [
+     "Name the 1933 policy of Franklin Roosevelt.",
+     "Respect for other nations was stressed by which policy toward Latin America?"
+    ],
+    [
+     "Which policy did Roosevelt introduce in 1933?",
+     "What policy meant the US would interfere less in Latin America?"
+    ],
+    [
+     "Which policy had Latin America as its focus?",
+     "What policy did Franklin Roosevelt introduce?"
+    ],
+    [
+     "What policy stressed respect toward Latin America?",
+     "In 1933 Roosevelt began a new policy. Which one?"
+    ],
+    [
+     "Name the policy that focused on the nations of Latin America.",
+     "Less interference by the US was a key idea of which policy?"
+    ],
+    [
+     "Which policy came from Franklin Roosevelt in 1933?",
+     "Which Latin America policy asked the US to show more respect?"
+    ],
+    [
+     "Which US policy turned its attention to Latin America?",
+     "A policy stressed respect and less meddling by the US. Which one?"
+    ]
+   ]
+  },
+  {
+   "id": "lend_lease",
+   "term": "Lend-Lease",
+   "forms": [
+    "Lend-Lease",
+    "Lend Lease",
+    "Lend-Lease Act",
+    "Lend-Lease program"
+   ],
+   "rivals": [
+    "Marshall Plan",
+    "Truman Doctrine",
+    "Peace Corps"
+   ],
+   "meaning": "Which program began in 1941?",
+   "statements": [
+    "Which program began in 1941?",
+    "What let the US supply countries fighting the Axis?",
+    "Britain received supplies through which program?"
+   ],
+   "teach": [
+    [
+     "Which program began in 1941?",
+     "In 1941, which US supply program began?",
+     "Name the program that started in 1941."
+    ],
+    [
+     "What let the US supply countries fighting the Axis?",
+     "Countries fighting the Axis got US supplies through which program?",
+     "Name the program that let the US supply nations at war with the Axis."
+    ],
+    [
+     "Britain received supplies through which program?",
+     "Through which program did Britain get supplies?",
+     "Name the program that sent supplies to Britain."
+    ]
+   ],
+   "lessons": [
+    [
+     "What 1941 program let the US send weapons and supplies to Britain and other allies?",
+     "What US law let allies borrow war supplies during World War II?",
+     "What program sent tanks and planes to Britain before the US joined World War II?"
+    ],
+    [
+     "The US said, 'We will lend you weapons now and you can pay us back later.' What program was it?",
+     "Roosevelt said it was like lending a garden hose to a neighbor whose house is on fire. What program was he talking about?",
+     "Ships full of trucks and food went to the Soviet Union in World War II under which US program?"
+    ],
+    [
+     "Which program did Congress pass to help allies fight Hitler without sending US troops at first?",
+     "Which law passed in March 1941 helped Britain fight Germany?",
+     "Which program sent billions of dollars of war supplies to allies?"
+    ],
+    [
+     "The Marshall Plan rebuilt Europe after the war. Which program armed allies during the war?",
+     "Isolationism kept the US out. Which 1941 program pulled it closer to helping Britain?",
+     "The Peace Corps sends volunteers. Which program sent weapons in World War II?"
+    ]
+   ],
+   "practice": [
+    "What program let the United States send supplies to nations fighting the Axis?",
+    "Which program from 1941 gave supplies to Britain?"
+   ],
+   "sealed": [
+    [
+     "Which US program started in 1941?",
+     "Nations at war with the Axis got supplies from the US through what?"
+    ],
+    [
+     "Britain got supplies from which program?",
+     "What program helped the US supply countries fighting the Axis?"
+    ],
+    [
+     "What supply program began in the year 1941?",
+     "Which program sent supplies to Britain?"
+    ],
+    [
+     "The US supplied countries that fought the Axis through which program?",
+     "What program began in 1941 to send supplies?"
+    ],
+    [
+     "Name the program through which Britain received supplies.",
+     "Which program let America supply nations fighting the Axis?"
+    ],
+    [
+     "Which program got its start in 1941?",
+     "Supplies reached Britain through which US program?"
+    ],
+    [
+     "What program let the US help the Axis's enemies with supplies?",
+     "Which program was begun in 1941?"
+    ],
+    [
+     "Britain was one country supplied by which program?",
+     "Countries fighting the Axis could get supplies through what?"
+    ],
+    [
+     "Name the US supply program that began in 1941.",
+     "Which program allowed the US to supply countries battling the Axis?"
+    ]
+   ]
+  },
+  {
+   "id": "marshall_plan",
+   "term": "Marshall Plan",
+   "forms": [
+    "Marshall Plan",
+    "European Recovery Program"
+   ],
+   "rivals": [
+    "Lend-Lease",
+    "Truman Doctrine",
+    "Peace Corps"
+   ],
+   "meaning": "What helped Europe recover after World War II?",
+   "statements": [
+    "What helped Europe recover after World War II?",
+    "Which plan was named for George Marshall?",
+    "Which plan started giving US aid in 1948?"
+   ],
+   "teach": [
+    [
+     "What helped Europe recover after World War II?",
+     "Europe recovered after World War II with help from which plan?",
+     "Name the plan that helped Europe recover after World War II."
+    ],
+    [
+     "Which plan was named for George Marshall?",
+     "Which plan took its name from George Marshall?",
+     "Name the plan named for George Marshall."
+    ],
+    [
+     "Which plan started giving US aid in 1948?",
+     "Under which plan did US aid begin in 1948?",
+     "Name the plan that started sending US aid in 1948."
+    ]
+   ],
+   "lessons": [
+    [
+     "What US program helped rebuild Western Europe after World War II?",
+     "What plan sent billions of dollars to Europe after the war?",
+     "What 1948 aid program helped Europe recover?"
+    ],
+    [
+     "After the war, the US sent money to help rebuild cities in France and Germany. What was the plan?",
+     "Secretary of State George Marshall gave his name to which plan?",
+     "A class reads how US aid helped Europe rebuild factories and farms after 1945. What plan was it?"
+    ],
+    [
+     "Which plan helped stop the spread of communism by rebuilding Europe?",
+     "Which plan gave about 13 billion dollars to Europe?",
+     "Which aid plan was named after a general who became Secretary of State?"
+    ],
+    [
+     "Lend-Lease armed allies during the war. What plan rebuilt Europe after it?",
+     "The Truman Doctrine helped Greece and Turkey. What plan helped all of Western Europe rebuild?",
+     "The New Deal helped Americans. What plan helped Europeans after World War II?"
+    ]
+   ],
+   "practice": [
+    "What US plan helped Europe get back on its feet after World War II?",
+    "Which plan began giving US aid in 1948?"
+   ],
+   "sealed": [
+    [
+     "After World War II, which plan helped Europe recover?",
+     "Which plan is named after George Marshall?"
+    ],
+    [
+     "What aid plan started in 1948?",
+     "Which plan helped rebuild Europe after World War II?"
+    ],
+    [
+     "Name the plan that bears the name of George Marshall.",
+     "In 1948, which plan began sending US aid?"
+    ],
+    [
+     "Europe got help recovering after World War II from what plan?",
+     "What plan honors George Marshall in its name?"
+    ],
+    [
+     "Which plan began its US aid in 1948?",
+     "What plan helped Europe recover from World War II?"
+    ],
+    [
+     "Which plan was called after George Marshall?",
+     "What US plan for Europe started giving aid in 1948?"
+    ],
+    [
+     "Which plan aided Europe's recovery after World War II?",
+     "George Marshall is the name behind which plan?"
+    ],
+    [
+     "Name the plan whose aid began in 1948.",
+     "What plan helped European nations recover after World War II?"
+    ],
+    [
+     "What plan, named for George Marshall, helped Europe?",
+     "Which plan sent US aid starting in 1948?"
+    ]
+   ]
+  },
+  {
+   "id": "truman_doctrine",
+   "term": "Truman Doctrine",
+   "forms": [
+    "Truman Doctrine",
+    "Truman"
+   ],
+   "rivals": [
+    "containment",
+    "Monroe Doctrine",
+    "Marshall Plan"
+   ],
+   "meaning": "Which doctrine was announced in 1947?",
+   "statements": [
+    "Which doctrine was announced in 1947?",
+    "Which doctrine began with a request for aid to Greece and Turkey?",
+    "Which 1947 doctrine aimed to oppose the spread of communism?"
+   ],
+   "teach": [
+    [
+     "Which doctrine was announced in 1947?",
+     "In 1947, which doctrine was announced?",
+     "Name the doctrine made public in 1947."
+    ],
+    [
+     "Which doctrine began with a request for aid to Greece and Turkey?",
+     "A request for aid to Greece and Turkey started which doctrine?",
+     "Name the doctrine that started with a call for aid to Greece and Turkey."
+    ],
+    [
+     "Which 1947 doctrine aimed to oppose the spread of communism?",
+     "Opposing the spread of communism was the aim of which doctrine?",
+     "Name the doctrine meant to oppose communism spreading."
+    ]
+   ],
+   "lessons": [
+    [
+     "What 1947 US policy promised to help countries fighting communism?",
+     "What policy sent aid to Greece and Turkey in 1947?",
+     "What promise began the US fight to contain communism in 1947?"
+    ],
+    [
+     "The president told Congress the US must help free peoples resist being taken over. What doctrine was it?",
+     "A class learns how the US first promised to help countries stay free from communism after World War II. What doctrine was it?",
+     "The 33rd president gave his name to which 1947 promise?"
+    ],
+    [
+     "Which doctrine started the policy of containment?",
+     "Which doctrine said the US would support free peoples against outside pressure?",
+     "Which doctrine came just before the Marshall Plan?"
+    ],
+    [
+     "The Monroe Doctrine was about Europe's colonies. Which doctrine was about communism?",
+     "The Marshall Plan rebuilt Europe. Which 1947 doctrine helped Greece and Turkey?",
+     "Détente eased tensions later. Which early doctrine got tough on communism in 1947?"
+    ]
+   ],
+   "practice": [
+    "What doctrine asked for aid to Greece and Turkey?",
+    "Which doctrine from 1947 stood against the spread of communism?"
+   ],
+   "sealed": [
+    [
+     "What doctrine came out in 1947?",
+     "Aid for Greece and Turkey was first asked for under which doctrine?"
+    ],
+    [
+     "Which doctrine opposed communism spreading to more countries?",
+     "What doctrine was made known in 1947?"
+    ],
+    [
+     "A call for aid to Greece and Turkey began what doctrine?",
+     "Which doctrine set out to oppose the spread of communism?"
+    ],
+    [
+     "The year 1947 saw which doctrine announced?",
+     "Which doctrine began by asking for aid to Greece and Turkey?"
+    ],
+    [
+     "Which doctrine was against the spread of communism?",
+     "Aid to Greece and Turkey was requested at the start of which doctrine?"
+    ],
+    [
+     "Name the doctrine of 1947.",
+     "What doctrine aimed to stand against communism spreading?"
+    ],
+    [
+     "Which doctrine opened with a request to help Greece and Turkey?",
+     "What doctrine did a US president announce in 1947?"
+    ],
+    [
+     "What doctrine tried to oppose the spread of communism?",
+     "Which 1947 doctrine began with Greece and Turkey?"
+    ],
+    [
+     "In which doctrine did a request for aid to Greece and Turkey come first?",
+     "Which doctrine was announced in the year 1947?"
+    ]
+   ]
+  },
+  {
+   "id": "containment",
+   "term": "containment",
+   "forms": [
+    "containment",
+    "contain",
+    "containing"
+   ],
+   "rivals": [
+    "détente",
+    "isolationism",
+    "Truman Doctrine"
+   ],
+   "meaning": "Which policy aimed to stop the spread of communism?",
+   "statements": [
+    "Which policy aimed to stop the spread of communism?",
+    "Which idea guided US policy during the Cold War?",
+    "George Kennan helped shape which idea?"
+   ],
+   "teach": [
+    [
+     "Which policy aimed to stop the spread of communism?",
+     "Stopping the spread of communism was the aim of which policy?",
+     "Name the policy meant to stop communism from spreading."
+    ],
+    [
+     "Which idea guided US policy during the Cold War?",
+     "During the Cold War, US policy was guided by what idea?",
+     "Name the idea that guided US policy in the Cold War."
+    ],
+    [
+     "George Kennan helped shape which idea?",
+     "Which idea did George Kennan help shape?",
+     "Name the idea that George Kennan helped to form."
+    ]
+   ],
+   "lessons": [
+    [
+     "What US policy tried to stop communism from spreading to more countries?",
+     "What was the Cold War plan to keep the Soviet Union from expanding?",
+     "What policy aimed to hold communism where it already was?"
+    ],
+    [
+     "Firefighters dig a line so a fire cannot spread. Which Cold War policy was like that for communism?",
+     "Putting a fence around a garden weed so it cannot spread is like which US policy?",
+     "A class reads that the US tried to keep communism from growing, like keeping water in a bucket. What was the policy called?"
+    ],
+    [
+     "George Kennan's idea for dealing with the Soviet Union was called what?",
+     "The Korean War was fought as part of which US policy?",
+     "Which policy guided the US through most of the Cold War?"
+    ],
+    [
+     "Détente eased tensions. Which policy tried to stop communism's spread?",
+     "Isolationism stays out. Which policy stepped in to stop communism spreading?",
+     "The Truman Doctrine was a promise. What was the big idea behind it?"
+    ]
+   ],
+   "practice": [
+    "What idea tried to keep communism from spreading?",
+    "Which Cold War idea did George Kennan help shape?"
+   ],
+   "sealed": [
+    [
+     "What policy tried to keep communism from spreading further?",
+     "What idea steered US policy through the Cold War?"
+    ],
+    [
+     "Which idea was shaped with help from George Kennan?",
+     "What policy aimed to halt the spread of communism?"
+    ],
+    [
+     "US policy in the Cold War was guided by which idea?",
+     "George Kennan helped form which policy?"
+    ],
+    [
+     "Name the policy that aimed to stop communism from reaching more places.",
+     "Which idea led US policy all through the Cold War?"
+    ],
+    [
+     "What idea did George Kennan help to shape?",
+     "What policy had the aim of stopping communism's spread?"
+    ],
+    [
+     "During the Cold War, which idea guided what the US did?",
+     "Which idea is linked to George Kennan?"
+    ],
+    [
+     "The spread of communism was to be stopped by which policy?",
+     "What idea guided US Cold War policy?"
+    ],
+    [
+     "Name the idea that George Kennan helped shape.",
+     "Which policy tried to stop communism spreading to new places?"
+    ],
+    [
+     "What guided US policy during the long Cold War?",
+     "Which policy aimed to keep communism from growing to new countries?"
+    ]
+   ]
+  },
+  {
+   "id": "detente",
+   "term": "détente",
+   "forms": [
+    "détente",
+    "detente"
+   ],
+   "rivals": [
+    "containment",
+    "isolationism",
+    "diplomacy"
+   ],
+   "meaning": "Which word means an easing of tension?",
+   "statements": [
+    "Which word means an easing of tension?",
+    "What did the US and Soviet Union try in the 1970s?",
+    "During which easing did talks and agreements help improve ties?"
+   ],
+   "teach": [
+    [
+     "Which word means an easing of tension?",
+     "An easing of tension is called what?",
+     "Name the word for an easing of tension between nations."
+    ],
+    [
+     "What did the US and Soviet Union try in the 1970s?",
+     "In the 1970s, the US and the Soviet Union tried what?",
+     "Name the easing of tension the US and Soviet Union tried in the 1970s."
+    ],
+    [
+     "During which easing did talks and agreements help improve ties?",
+     "Ties got better through talks and agreements during what?",
+     "Name the period when talks and agreements helped improve US and Soviet ties."
+    ]
+   ],
+   "lessons": [
+    [
+     "What do we call the easing of tension between the US and Soviet Union in the 1970s?",
+     "What word means a time of calmer relations between rivals?",
+     "What French word meaning relaxing is used for calmer Cold War times?"
+    ],
+    [
+     "Two rival kids stop glaring and start talking at recess. In the Cold War, a calmer time like that was called what?",
+     "President Nixon visited Moscow and signed arms deals. What period was this?",
+     "US and Soviet astronauts shook hands in space in 1975. That was a sign of what period?"
+    ],
+    [
+     "Which 1970s period brought the SALT arms talks?",
+     "Which period of the Cold War had less tension and more talks?",
+     "Which calm period ended when the Soviets invaded Afghanistan in 1979?"
+    ],
+    [
+     "Containment was tough. What was the 1970s calming of tensions called?",
+     "An arms race builds tension. What lowers it, as in the 1970s?",
+     "The Cold War was the long rivalry. What was the 1970s thaw in it called?"
+    ]
+   ],
+   "practice": [
+    "What is it called when tension between rivals eases?",
+    "In the 1970s, the US and Soviet Union tried a calmer time. What was it called?"
+   ],
+   "sealed": [
+    [
+     "Tension between two nations eases. What is this called?",
+     "What did the US and the Soviet Union try during the 1970s?"
+    ],
+    [
+     "During what did talks and agreements help the US and Soviet Union get along better?",
+     "What word names an easing of tension?"
+    ],
+    [
+     "Which easing of tension took place in the 1970s between the US and the Soviet Union?",
+     "Talks and deals improved ties during what?"
+    ],
+    [
+     "What is the word for tension getting easier?",
+     "The US and Soviet Union tried this in the 1970s. What was it?"
+    ],
+    [
+     "Ties improved through talks and agreements in what period of easing?",
+     "What do we call an easing of tension between countries?"
+    ],
+    [
+     "What did the US and Soviet Union attempt in the 1970s to ease tension?",
+     "Name the time when agreements helped improve US and Soviet ties."
+    ],
+    [
+     "Which word means tension is easing?",
+     "In the 1970s, the US and Soviet Union tried to ease tension. What was it called?"
+    ],
+    [
+     "Talks and agreements were part of which easing of tension?",
+     "What name is given to an easing of tension?"
+    ],
+    [
+     "What did the 1970s bring between the US and the Soviet Union? Name the easing.",
+     "What period saw talks help the US and Soviet Union improve ties?"
+    ]
+   ]
+  },
+  {
+   "id": "peace_corps",
+   "term": "Peace Corps",
+   "forms": [
+    "Peace Corps"
+   ],
+   "rivals": [
+    "Marshall Plan",
+    "Lend-Lease",
+    "State Department"
+   ],
+   "meaning": "What began under John F. Kennedy in 1961?",
+   "statements": [
+    "What began under John F. Kennedy in 1961?",
+    "What sends US volunteers to live and work overseas?",
+    "Some volunteers in which program teach in local schools?"
+   ],
+   "teach": [
+    [
+     "What began under John F. Kennedy in 1961?",
+     "In 1961, under John F. Kennedy, which program began?",
+     "Name the program that started under John F. Kennedy in 1961."
+    ],
+    [
+     "What sends US volunteers to live and work overseas?",
+     "US volunteers live and work overseas through which program?",
+     "Name the program that sends American volunteers to live and work in other countries."
+    ],
+    [
+     "Some volunteers in which program teach in local schools?",
+     "Which program has volunteers who teach in local schools?",
+     "Name the program whose volunteers sometimes teach in local schools."
+    ]
+   ],
+   "lessons": [
+    [
+     "What US program sends volunteers to help people in other countries?",
+     "What agency did President Kennedy start in 1961 for volunteers abroad?",
+     "What program sends Americans overseas to teach and help communities?"
+    ],
+    [
+     "A college graduate goes to Kenya for two years to teach science as a volunteer. What program is that?",
+     "Your neighbor helped build a water well in a village in Peru as a US volunteer. Which program?",
+     "A volunteer teaches English in Thailand for the US government. What program sent them?"
+    ],
+    [
+     "Which program's volunteers usually serve about two years abroad?",
+     "Which agency answered Kennedy's call, 'Ask what you can do for your country'?",
+     "Which program helps other countries with health, farming and schools through volunteers?"
+    ],
+    [
+     "An embassy is a building. What US program sends volunteers abroad?",
+     "The Marshall Plan sent money. What program sends volunteers?",
+     "The army sends soldiers. What program sends peaceful helpers?"
+    ]
+   ],
+   "practice": [
+    "Which program sends American volunteers to work in other countries?",
+    "What program did John F. Kennedy start in 1961?"
+   ],
+   "sealed": [
+    [
+     "Which program started in 1961 under John F. Kennedy?",
+     "Volunteers from which program may teach in local schools abroad?"
+    ],
+    [
+     "What program sends volunteers from the US to live overseas?",
+     "Which program began when John F. Kennedy was president?"
+    ],
+    [
+     "What program has some volunteers teaching in schools overseas?",
+     "Name the 1961 program of John F. Kennedy."
+    ],
+    [
+     "Through what program do US volunteers live and work abroad?",
+     "What program began in 1961?"
+    ],
+    [
+     "John F. Kennedy began which volunteer program?",
+     "Which program places volunteers in local schools to teach?"
+    ],
+    [
+     "Name the program that sends US volunteers overseas to live and work.",
+     "Which volunteer program got its start in 1961?"
+    ],
+    [
+     "Volunteers teaching in local schools may belong to which program?",
+     "What program began under President John F. Kennedy?"
+    ],
+    [
+     "What sends Americans to live and work in other lands as volunteers?",
+     "Which program was started in 1961?"
+    ],
+    [
+     "What program has volunteers who sometimes teach in local schools?",
+     "Which program, begun in 1961, sends volunteers overseas?"
+    ]
+   ]
+  },
+  {
+   "id": "camp_david_accords",
+   "term": "Camp David Accords",
+   "forms": [
+    "Camp David Accords",
+    "Camp David Accord",
+    "Camp David"
+   ],
+   "rivals": [
+    "Good Neighbor Policy",
+    "détente",
+    "Peace Corps"
+   ],
+   "meaning": "What agreements linked Egypt and Israel in 1978?",
+   "statements": [
+    "What agreements linked Egypt and Israel in 1978?",
+    "Jimmy Carter hosted the talks for which accords in Maryland?",
+    "Which accords helped lead to a peace treaty in 1979?"
+   ],
+   "teach": [
+    [
+     "What agreements linked Egypt and Israel in 1978?",
+     "In 1978, Egypt and Israel were linked by which accords?",
+     "Name the accords that joined Egypt and Israel in 1978."
+    ],
+    [
+     "Jimmy Carter hosted the talks for which accords in Maryland?",
+     "Which accords came from talks Jimmy Carter hosted in Maryland?",
+     "Name the accords from talks that Jimmy Carter hosted in Maryland."
+    ],
+    [
+     "Which accords helped lead to a peace treaty in 1979?",
+     "A 1979 peace treaty was helped along by which accords?",
+     "Name the accords that helped bring a peace treaty in 1979."
+    ]
+   ],
+   "lessons": [
+    [
+     "What 1978 agreement made peace between Egypt and Israel?",
+     "What peace deal did President Carter help Egypt and Israel make?",
+     "What agreements were signed after talks at a presidential retreat in Maryland in 1978?"
+    ],
+    [
+     "Leaders of Egypt and Israel talked for 13 days at a quiet retreat with Carter. What deal came out?",
+     "A class learns which 1978 deal won Sadat and Begin the Nobel Peace Prize. What was it?",
+     "Which deal opened the way to the 1979 Egypt-Israel peace treaty?"
+    ],
+    [
+     "Which 1978 accords led to the Sinai being returned to Egypt?",
+     "Which accords are named after the US president's country retreat?",
+     "Which deal is Jimmy Carter's best-known foreign policy success?"
+    ],
+    [
+     "The Marshall Plan rebuilt Europe. What deal made peace in the Middle East in 1978?",
+     "Détente eased US-Soviet tension. What 1978 accords eased Egypt-Israel tension?",
+     "The Truman Doctrine fought communism. Which Carter deal brought peace between neighbors?"
+    ]
+   ],
+   "practice": [
+    "What accords between Egypt and Israel came about in 1978?",
+    "Which accords grew out of talks in Maryland hosted by Jimmy Carter?"
+   ],
+   "sealed": [
+    [
+     "Which accords brought Egypt and Israel together in 1978?",
+     "What accords paved the way for a peace treaty in 1979?"
+    ],
+    [
+     "Talks in Maryland, hosted by Jimmy Carter, led to which accords?",
+     "What accords linked Egypt with Israel?"
+    ],
+    [
+     "Which accords helped lead to the 1979 peace treaty?",
+     "Name the 1978 accords between Egypt and Israel."
+    ],
+    [
+     "Jimmy Carter hosted talks in Maryland. Which accords came out of them?",
+     "What accords helped a peace treaty happen in 1979?"
+    ],
+    [
+     "Egypt and Israel were linked in 1978 by what?",
+     "Which accords had talks hosted by Jimmy Carter?"
+    ],
+    [
+     "What accords were the result of talks in Maryland in 1978?",
+     "A peace treaty followed in 1979. Which accords helped lead to it?"
+    ],
+    [
+     "Name the accords that linked Egypt and Israel.",
+     "Which accords came from talks that Jimmy Carter held in Maryland?"
+    ],
+    [
+     "Which 1978 accords helped bring peace between Egypt and Israel?",
+     "What accords led toward a peace treaty in 1979?"
+    ],
+    [
+     "What accords did Jimmy Carter host talks for?",
+     "Which accords tied Egypt and Israel together in 1978?"
+    ]
+   ]
+  },
+  {
+   "id": "isolationism",
+   "term": "isolationism",
+   "forms": [
+    "isolationism",
+    "isolationist",
+    "isolation"
+   ],
+   "rivals": [
+    "containment",
+    "diplomacy",
+    "détente",
+    "foreign policy"
+   ],
+   "meaning": "What view favors staying out of other countries' conflicts?",
+   "statements": [
+    "What view favors staying out of other countries' conflicts?",
+    "Which view often opposes lasting foreign commitments?",
+    "Many Americans favored what view between the world wars?"
+   ],
+   "teach": [
+    [
+     "What view favors staying out of other countries' conflicts?",
+     "Staying out of other countries' conflicts is favored by which view?",
+     "Name the view that a country should stay out of other nations' conflicts."
+    ],
+    [
+     "Which view often opposes lasting foreign commitments?",
+     "Lasting foreign commitments are often opposed by which view?",
+     "Name the view that often says no to lasting promises abroad."
+    ],
+    [
+     "Many Americans favored what view between the world wars?",
+     "Between the world wars, many Americans favored which view?",
+     "Name the view that many Americans liked between the two world wars."
+    ]
+   ],
+   "lessons": [
+    [
+     "What policy means staying out of other countries' affairs and wars?",
+     "What do we call a country keeping to itself and avoiding alliances?",
+     "What policy tries to avoid getting involved overseas?"
+    ],
+    [
+     "A kid stays home and does not join any group games. For a country, staying out of world affairs is called what?",
+     "In the 1930s, many Americans wanted to stay out of Europe's wars. What was that view called?",
+     "A country refuses all alliances and stays out of fights abroad. What is that policy?"
+    ],
+    [
+     "Which US policy ended after the attack on Pearl Harbor?",
+     "George Washington's warning against foreign alliances is linked to which idea?",
+     "Which policy kept the US out of the League of Nations?"
+    ],
+    [
+     "Containment means stepping in. What policy means staying out?",
+     "An alliance joins countries. What policy keeps a country apart?",
+     "Lend-Lease helped allies. What older view wanted no part in foreign wars?"
+    ]
+   ],
+   "practice": [
+    "What view says a country should keep out of other nations' fights?",
+    "Which view was popular with many Americans between the world wars?"
+   ],
+   "sealed": [
+    [
+     "Which view wants a nation to keep out of conflicts between other countries?",
+     "What view is often against long-lasting foreign commitments?"
+    ],
+    [
+     "Between the two world wars, many Americans backed what view?",
+     "What view favors staying out of fights abroad?"
+    ],
+    [
+     "Which view often argues against lasting ties with other countries?",
+     "What view was favored by many Americans between the world wars?"
+    ],
+    [
+     "What view says to stay clear of other countries' conflicts?",
+     "Which view often fights against foreign commitments that last?"
+    ],
+    [
+     "Name the view many Americans held between the world wars.",
+     "What view favors keeping out of other nations' wars?"
+    ],
+    [
+     "What view often opposes lasting commitments to other nations?",
+     "Which view did many Americans support between the world wars?"
+    ],
+    [
+     "What is the name for favoring staying out of other countries' conflicts?",
+     "Which view tends to oppose foreign commitments that go on and on?"
+    ],
+    [
+     "Many Americans liked which view in the years between the world wars?",
+     "What view says a country should stay out of conflicts abroad?"
+    ],
+    [
+     "Which view often stands against lasting foreign commitments?",
+     "What view keeps a nation out of the conflicts of other countries?"
+    ]
+   ]
+  }
+ ]
+}

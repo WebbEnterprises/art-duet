@@ -1,0 +1,1626 @@
+{
+ "title": "MMLU 57: Professional Medicine",
+ "level": "second grade",
+ "concepts": [
+  {
+   "id": "pediatrician",
+   "term": "pediatrician",
+   "forms": [
+    "pediatrician",
+    "paediatrician",
+    "children's doctor",
+    "kids doctor",
+    "child doctor",
+    "baby doctor"
+   ],
+   "rivals": [
+    "dentist",
+    "nurse",
+    "dietitian",
+    "cardiologist"
+   ],
+   "meaning": "Which doctor is a doctor for children?",
+   "statements": [
+    "Which doctor is a doctor for children?",
+    "Which doctor also cares for babies?",
+    "Which doctor may children visit as they grow?"
+   ],
+   "teach": [
+    [
+     "Which doctor is a doctor for children?",
+     "A doctor's job is caring for children. What is this doctor called?",
+     "Name the doctor who takes care of children."
+    ],
+    [
+     "Which doctor also cares for babies?",
+     "Babies get checkups from which kind of doctor?",
+     "Name the doctor who cares for babies too."
+    ],
+    [
+     "Which doctor may children visit as they grow?",
+     "As kids grow up, they visit which doctor?",
+     "Name the doctor that children see as they grow."
+    ]
+   ],
+   "lessons": [
+    [
+     "Baby Noah goes for checkups, shots and growth checks with a doctor who only takes care of babies, kids and teens. What is this doctor called?",
+     "A doctor who takes care of babies, kids and teens is called a what?",
+     "What is a doctor who specializes in caring for children called?"
+    ],
+    [
+     "Mia's doctor has toys in the waiting room and only sees young patients until they grow up. What kind of doctor is this?",
+     "A doctor whose patients are all young people, from newborns to teens, is called a what?",
+     "What do we call a doctor trained to treat infants and young people?"
+    ],
+    [
+     "Right after a baby is born, parents choose a doctor to give the baby checkups as it grows. What kind of doctor do they choose?",
+     "Parents pick which kind of doctor to give their newborn checkups through childhood?",
+     "What kind of doctor does well-child checkups for growing kids?"
+    ],
+    [
+     "A cardiologist treats the heart. A doctor who cares for children's whole health is called a what?",
+     "A dermatologist treats the skin. A doctor who treats young patients from birth to the teen years is called a what?",
+     "Not a doctor for one body part, but a doctor for kids. What is that doctor called?"
+    ]
+   ],
+   "practice": [
+    "What doctor do kids go to for checkups?",
+    "What kind of doctor gives babies their shots?"
+   ],
+   "sealed": [
+    [
+     "What is a doctor who treats kids called?",
+     "Which doctor checks a new baby?"
+    ],
+    [
+     "Name the doctor for babies and kids.",
+     "A child visits this doctor every year while growing. Who is it?"
+    ],
+    [
+     "Which doctor sees children until they grow up?",
+     "What doctor cares for infants?"
+    ],
+    [
+     "What kind of doctor treats sick children?",
+     "Name the doctor who checks how a child is growing."
+    ],
+    [
+     "Which doctor is just for young people?",
+     "A newborn's checkup is done by what doctor?"
+    ],
+    [
+     "What doctor do children see as they get older?",
+     "Who is the doctor that looks after babies?"
+    ],
+    [
+     "Which doctor specializes in kids?",
+     "What doctor measures a toddler's height at checkups?"
+    ],
+    [
+     "What doctor helps kids stay healthy as they grow?",
+     "Which doctor do parents take their baby to?"
+    ],
+    [
+     "Name the doctor who cares for children and babies.",
+     "What doctor treats a child's ear infection?"
+    ]
+   ]
+  },
+  {
+   "id": "cardiologist",
+   "term": "cardiologist",
+   "forms": [
+    "cardiologist",
+    "heart doctor",
+    "heart specialist"
+   ],
+   "rivals": [
+    "neurologist",
+    "surgeon",
+    "pediatrician"
+   ],
+   "meaning": "Which doctor is a doctor for the heart?",
+   "statements": [
+    "Which doctor is a doctor for the heart?",
+    "Which doctor studies how the heart works?",
+    "Which heart expert also cares for blood vessels?"
+   ],
+   "teach": [
+    [
+     "Which doctor is a doctor for the heart?",
+     "This doctor takes care of hearts. What is the doctor called?",
+     "Name the doctor who cares for the heart."
+    ],
+    [
+     "Which doctor studies how the heart works?",
+     "How the heart works is studied by which doctor?",
+     "Name the doctor who studies the workings of the heart."
+    ],
+    [
+     "Which heart expert also cares for blood vessels?",
+     "Blood vessels are cared for by which heart expert?",
+     "Name the expert for the heart and blood vessels."
+    ]
+   ],
+   "lessons": [
+    [
+     "Grandpa has chest pain, so he sees a doctor who treats problems with the organ that pumps blood. What is this doctor called?",
+     "A doctor who treats problems of the heart is called a what?",
+     "Which specialist would you see for a weak or damaged heart?"
+    ],
+    [
+     "Uncle Joe's heartbeat is uneven, so his family doctor sends him to a doctor who knows all about the heart. Who is that?",
+     "An uneven heartbeat is checked by which kind of specialist doctor?",
+     "What do we call a doctor for the heart and blood vessels?"
+    ],
+    [
+     "This doctor reads a heart test with wavy lines on paper to see how the heart is beating. What kind of doctor is it?",
+     "Which kind of doctor studies the wavy lines of a heart test?",
+     "What kind of doctor treats heart attacks and heart disease?"
+    ],
+    [
+     "A neurologist treats the brain and nerves. A doctor who treats the heart is called a what?",
+     "Not the doctor for skin, but the doctor for the heart. What is that doctor called?",
+     "A pediatrician cares for kids. A specialist for the heart is called a what?"
+    ]
+   ],
+   "practice": [
+    "What doctor do you see for a heart problem?",
+    "What doctor checks how well the heart pumps?"
+   ],
+   "sealed": [
+    [
+     "What specialist treats heart trouble?",
+     "Which doctor looks after hearts and blood vessels?"
+    ],
+    [
+     "Name the doctor who knows the most about hearts.",
+     "A person with chest pain may see which doctor?"
+    ],
+    [
+     "Which doctor studies the heartbeat?",
+     "What doctor cares for arteries and veins?"
+    ],
+    [
+     "What kind of doctor fixes heart problems?",
+     "Name the specialist for blood vessels and the heart."
+    ],
+    [
+     "Which doctor learns how the heart pumps?",
+     "What specialist would check a weak heart?"
+    ],
+    [
+     "Who is the heart expert in a hospital?",
+     "Which doctor checks your blood vessels and heart?"
+    ],
+    [
+     "Name the doctor for hearts.",
+     "What doctor studies how the heart does its job?"
+    ],
+    [
+     "Which specialist cares for the heart?",
+     "What heart expert also treats blood vessel problems?"
+    ],
+    [
+     "What doctor reads tests of the heartbeat?",
+     "Which doctor is called a heart expert?"
+    ]
+   ]
+  },
+  {
+   "id": "dermatologist",
+   "term": "dermatologist",
+   "forms": [
+    "dermatologist",
+    "skin doctor",
+    "skin specialist"
+   ],
+   "rivals": [
+    "neurologist",
+    "pediatrician",
+    "nurse"
+   ],
+   "meaning": "Which doctor is a doctor for the skin?",
+   "statements": [
+    "Which doctor is a doctor for the skin?",
+    "Which specialist studies skin conditions?",
+    "Which doctor can also care for hair and nails?"
+   ],
+   "teach": [
+    [
+     "Which doctor is a doctor for the skin?",
+     "This doctor takes care of skin. What is the doctor called?",
+     "Name the doctor who cares for skin."
+    ],
+    [
+     "Which specialist studies skin conditions?",
+     "Skin conditions are studied by which specialist?",
+     "Name the specialist who studies skin problems."
+    ],
+    [
+     "Which doctor can also care for hair and nails?",
+     "Hair and nails can be cared for by which skin expert?",
+     "Name the skin expert who also treats hair and nails."
+    ]
+   ],
+   "lessons": [
+    [
+     "Ava has an itchy rash that will not go away, so she sees a doctor who treats the skin. What kind of doctor is that?",
+     "A doctor who treats rashes, acne and other skin problems is called a what?",
+     "If your skin has a problem your family doctor cannot fix, which specialist do you visit?"
+    ],
+    [
+     "Dad has a new mole that changed color, so he visits a doctor who checks moles and skin. What is this doctor called?",
+     "Which doctor checks moles for skin cancer?",
+     "What do we call a doctor for skin, hair and nails?"
+    ],
+    [
+     "A teen with bad acne goes to a doctor who treats skin problems. What is this doctor called?",
+     "Acne that needs a specialist is treated by what kind of doctor?",
+     "What kind of doctor treats skin conditions like eczema and acne?"
+    ],
+    [
+     "A cardiologist listens to your chest. Which specialist looks closely at a rash on your arm?",
+     "Not the doctor for eyes, but the doctor for skin. What is that doctor called?",
+     "An ophthalmologist treats eyes. A doctor for rashes and moles is called a what?"
+    ]
+   ],
+   "practice": [
+    "What doctor do you see for a bad rash?",
+    "What doctor checks moles on your skin?"
+   ],
+   "sealed": [
+    [
+     "What doctor treats acne?",
+     "Which doctor looks after skin, hair and nails?"
+    ],
+    [
+     "Name the doctor for skin problems.",
+     "Who do you see about losing hair?"
+    ],
+    [
+     "Which specialist checks an itchy rash?",
+     "What doctor treats nail problems?"
+    ],
+    [
+     "What kind of doctor knows all about skin?",
+     "Name the specialist for hair and nails."
+    ],
+    [
+     "Which doctor studies sunburn and skin spots?",
+     "What doctor cares for your skin?"
+    ],
+    [
+     "What specialist treats skin conditions?",
+     "Which doctor would look at a strange mole?"
+    ],
+    [
+     "Name the skin expert.",
+     "What doctor helps with dry, cracked skin?"
+    ],
+    [
+     "Which doctor is an expert in skin?",
+     "What doctor treats hair, nails and skin?"
+    ],
+    [
+     "What doctor treats a skin infection?",
+     "Who studies conditions of the skin?"
+    ]
+   ]
+  },
+  {
+   "id": "neurologist",
+   "term": "neurologist",
+   "forms": [
+    "neurologist",
+    "brain doctor",
+    "nerve doctor",
+    "nerve specialist"
+   ],
+   "rivals": [
+    "cardiologist",
+    "radiologist",
+    "surgeon",
+    "dermatologist"
+   ],
+   "meaning": "Which doctor studies the nervous system?",
+   "statements": [
+    "Which doctor studies the nervous system?",
+    "Which specialist knows about the brain?",
+    "Which doctor also studies nerves in the body?"
+   ],
+   "teach": [
+    [
+     "Which doctor studies the nervous system?",
+     "The nervous system is studied by which doctor?",
+     "Name the doctor who studies the nervous system."
+    ],
+    [
+     "Which specialist knows about the brain?",
+     "Brain problems are this specialist's area. What is the specialist?",
+     "Name the specialist who knows about the brain."
+    ],
+    [
+     "Which doctor also studies nerves in the body?",
+     "Nerves in the body are studied by which doctor?",
+     "Name the doctor who studies the body's nerves."
+    ]
+   ],
+   "lessons": [
+    [
+     "Grandma keeps getting very bad headaches and her hand shakes, so she sees a doctor for the brain and nerves. What is this doctor called?",
+     "A doctor who treats problems with the brain, spinal cord and nerves is called a what?",
+     "What is a doctor who specializes in the nervous system called?"
+    ],
+    [
+     "A boy has seizures, so his family takes him to a doctor who knows all about the brain. What kind of doctor is that?",
+     "Seizures are treated by which kind of specialist doctor?",
+     "What do we call a doctor who treats seizures and nerve problems?"
+    ],
+    [
+     "After a stroke, Grandpa sees a doctor who checks how his brain and nerves are working. What is this doctor called?",
+     "Which doctor checks the brain and nerves after a stroke?",
+     "What kind of doctor treats problems like strokes and migraines?"
+    ],
+    [
+     "A cardiologist treats the heart. A doctor who treats the brain and nerves is called a what?",
+     "Seizures and numb, tingling hands are not skin problems. Which specialist treats them?",
+     "A radiologist reads scans. A doctor who treats brain and nerve illnesses is called a what?"
+    ]
+   ],
+   "practice": [
+    "What doctor do you see for problems with your brain?",
+    "What doctor treats nerve problems?"
+   ],
+   "sealed": [
+    [
+     "What specialist treats the brain and nerves?",
+     "Which doctor studies the nervous system's parts?"
+    ],
+    [
+     "Name the doctor for the brain.",
+     "Who treats headaches that will not go away?"
+    ],
+    [
+     "Which doctor checks your nerves?",
+     "What specialist knows how the brain works?"
+    ],
+    [
+     "What doctor studies the brain, spinal cord and nerves?",
+     "Name the nervous system doctor."
+    ],
+    [
+     "Which specialist treats seizures?",
+     "What doctor learns about nerves all over the body?"
+    ],
+    [
+     "What kind of doctor treats brain problems?",
+     "Which doctor checks your reflexes and nerves?"
+    ],
+    [
+     "Name the specialist for nerves.",
+     "What doctor knows about the body's message system?"
+    ],
+    [
+     "Which doctor is an expert on the brain?",
+     "What specialist studies the nervous system?"
+    ],
+    [
+     "What doctor helps after a brain injury?",
+     "Which doctor studies nerves and the brain?"
+    ]
+   ]
+  },
+  {
+   "id": "ophthalmologist",
+   "term": "ophthalmologist",
+   "forms": [
+    "ophthalmologist",
+    "eye doctor",
+    "eye specialist",
+    "eye surgeon"
+   ],
+   "rivals": [
+    "optometrist",
+    "dermatologist",
+    "neurologist",
+    "surgeon"
+   ],
+   "meaning": "Which medical doctor is for the eyes?",
+   "statements": [
+    "Which medical doctor is for the eyes?",
+    "Which specialist cares for eye diseases?",
+    "Which type of doctor can perform eye surgery?"
+   ],
+   "teach": [
+    [
+     "Which medical doctor is for the eyes?",
+     "This medical doctor takes care of eyes. What is the doctor called?",
+     "Name the medical doctor who cares for eyes."
+    ],
+    [
+     "Which specialist cares for eye diseases?",
+     "Eye diseases are treated by which specialist?",
+     "Name the specialist who treats eye diseases."
+    ],
+    [
+     "Which type of doctor can perform eye surgery?",
+     "Eye surgery can be done by which type of doctor?",
+     "Name the doctor who can operate on eyes."
+    ]
+   ],
+   "lessons": [
+    [
+     "Grandma has cloudy vision from cataracts and needs eye surgery from a medical doctor who treats eyes. What is this doctor called?",
+     "A medical doctor who treats eye diseases and does eye surgery is called a what?",
+     "Which medical specialist treats diseases inside the eye, like cataracts?"
+    ],
+    [
+     "Uncle Joe has glaucoma, an eye disease, so he goes to a medical doctor who treats diseases of the eye. What is this doctor called?",
+     "Which kind of medical doctor treats eye diseases like glaucoma?",
+     "What do we call a doctor for eye diseases and eye surgery?"
+    ],
+    [
+     "Mia's vision suddenly got blurry, so she sees a medical doctor who checks the inside of her eyes with special tools. What kind of doctor is it?",
+     "A medical doctor who looks inside the eyes to find disease is called a what?",
+     "What kind of doctor can operate on the eyes?"
+    ],
+    [
+     "A dermatologist treats the skin. A medical doctor who treats the eyes is called a what?",
+     "Not the doctor for ears or skin, but the medical doctor for eyes. What is that doctor called?",
+     "A neurologist treats the brain. A doctor who does eye surgery is called a what?"
+    ]
+   ],
+   "practice": [
+    "What doctor treats sick eyes?",
+    "What medical doctor operates on eyes?"
+   ],
+   "sealed": [
+    [
+     "What medical doctor treats eye problems?",
+     "Which doctor can do surgery on eyes?"
+    ],
+    [
+     "Name the medical doctor for eyes.",
+     "Who treats a disease of the eye?"
+    ],
+    [
+     "What specialist fixes cloudy eyes with surgery?",
+     "Which doctor studies diseases of the eye?"
+    ],
+    [
+     "What doctor checks eyes for disease?",
+     "Name the eye expert who can do surgery."
+    ],
+    [
+     "Which medical doctor specializes in eyes?",
+     "What doctor treats glaucoma?"
+    ],
+    [
+     "What kind of doctor operates on an eye?",
+     "Which specialist cares for diseased eyes?"
+    ],
+    [
+     "Name the doctor for eye diseases.",
+     "Who can perform surgery on an eye?"
+    ],
+    [
+     "What medical doctor looks after eyes?",
+     "Which doctor could remove a cataract?"
+    ],
+    [
+     "What doctor is trained in eye surgery?",
+     "Which medical doctor treats eyes?"
+    ]
+   ]
+  },
+  {
+   "id": "dentist",
+   "term": "dentist",
+   "forms": [
+    "dentist",
+    "tooth doctor"
+   ],
+   "rivals": [
+    "orthodontist",
+    "dermatologist",
+    "surgeon"
+   ],
+   "meaning": "Who cares for teeth and gums?",
+   "statements": [
+    "Who cares for teeth and gums?",
+    "Which professional looks for cavities?",
+    "Who can repair damaged teeth?"
+   ],
+   "teach": [
+    [
+     "Who cares for teeth and gums?",
+     "Teeth and gums are cared for by which professional?",
+     "Name the professional who cares for teeth and gums."
+    ],
+    [
+     "Which professional looks for cavities?",
+     "Cavities are looked for by which professional?",
+     "Name the professional who checks teeth for cavities."
+    ],
+    [
+     "Who can repair damaged teeth?",
+     "Damaged teeth can be repaired by which professional?",
+     "Name the professional who fixes damaged teeth."
+    ]
+   ],
+   "lessons": [
+    [
+     "Every six months, Sam visits someone who cleans his teeth, checks for cavities and fills them. Who is this?",
+     "The doctor who cleans teeth and fills cavities is called a what?",
+     "What is a doctor who takes care of teeth and gums called?"
+    ],
+    [
+     "Lily has a toothache, so Mom calls the office of the doctor who fixes teeth. Who will she see?",
+     "A toothache sends you to see which doctor?",
+     "What do we call the doctor you visit for a cavity?"
+    ],
+    [
+     "This doctor uses a little mirror and a pick to look at every tooth in your mouth. Who is it?",
+     "Which doctor uses a small mirror and pick to check your teeth?",
+     "What kind of doctor cares for your mouth and teeth?"
+    ],
+    [
+     "An orthodontist straightens teeth with braces. The doctor who cleans teeth and fills cavities is called a what?",
+     "Not the doctor for braces, but the one for checkups and cavities. What is that doctor called?",
+     "A dermatologist cares for skin. A doctor who cares for teeth is called a what?"
+    ]
+   ],
+   "practice": [
+    "Who cleans your teeth twice a year?",
+    "Who fills a cavity in your tooth?"
+   ],
+   "sealed": [
+    [
+     "Who checks your teeth for holes?",
+     "Which professional cares for gums?"
+    ],
+    [
+     "Name the person who fixes a broken tooth.",
+     "Who looks inside your mouth for cavities?"
+    ],
+    [
+     "What professional takes care of teeth?",
+     "Who repairs a chipped tooth?"
+    ],
+    [
+     "Which professional checks your gums?",
+     "Who do you visit to keep your teeth healthy?"
+    ],
+    [
+     "Who finds and fills cavities?",
+     "Which professional helps if your gums bleed?"
+    ],
+    [
+     "Name the tooth care professional.",
+     "Who fixes damaged teeth?"
+    ],
+    [
+     "Who cleans and checks teeth?",
+     "What professional would fix a cracked tooth?"
+    ],
+    [
+     "Who gives you a new toothbrush after a checkup?",
+     "Which professional looks for tooth decay?"
+    ],
+    [
+     "Who do you see when a tooth hurts?",
+     "Name the person who repairs teeth."
+    ]
+   ]
+  },
+  {
+   "id": "orthodontist",
+   "term": "orthodontist",
+   "forms": [
+    "orthodontist"
+   ],
+   "rivals": [
+    "dentist",
+    "surgeon",
+    "dermatologist"
+   ],
+   "meaning": "Which specialist straightens teeth?",
+   "statements": [
+    "Which specialist straightens teeth?",
+    "Which dental specialist works with braces?",
+    "Which professional helps teeth fit together?"
+   ],
+   "teach": [
+    [
+     "Which specialist straightens teeth?",
+     "Straightening teeth is the job of which specialist?",
+     "Name the specialist who straightens teeth."
+    ],
+    [
+     "Which dental specialist works with braces?",
+     "Braces are put on by which dental specialist?",
+     "Name the dental specialist who works with braces."
+    ],
+    [
+     "Which professional helps teeth fit together?",
+     "Teeth are helped to fit together by which professional?",
+     "Name the professional who helps teeth fit together well."
+    ]
+   ],
+   "lessons": [
+    [
+     "Ella's teeth are crooked, so she gets braces from a special kind of dentist. What is this specialist called?",
+     "A dental specialist who puts on braces to straighten teeth is called a what?",
+     "What is a dentist who specializes in straightening teeth called?"
+    ],
+    [
+     "Jake's top teeth stick out over his bottom teeth, so his dentist sends him to a specialist who fixes bites. Who is it?",
+     "A specialist who fixes how top and bottom teeth fit together is called a what?",
+     "What do we call a specialist who corrects crooked teeth and bites?"
+    ],
+    [
+     "Every month, Mia goes to have the wires on her braces tightened. What specialist does this?",
+     "The specialist who tightens wires on braces is called a what?",
+     "What kind of specialist gives patients braces and retainers?"
+    ],
+    [
+     "A dentist cleans teeth and fills cavities. Which tooth doctor puts braces on to line teeth up?",
+     "Not the regular tooth checkup doctor, but the braces specialist. What is that called?",
+     "A surgeon operates. A specialist who moves crooked teeth into line is called a what?"
+    ]
+   ],
+   "practice": [
+    "Who puts braces on your teeth?",
+    "Who fixes crooked teeth?"
+   ],
+   "sealed": [
+    [
+     "What specialist makes crooked teeth straight?",
+     "Which dental expert puts on braces?"
+    ],
+    [
+     "Name the braces expert.",
+     "Who helps your top and bottom teeth fit together?"
+    ],
+    [
+     "Which specialist tightens your braces?",
+     "What dental specialist straightens teeth?"
+    ],
+    [
+     "Who do you see to get braces?",
+     "Name the specialist who makes teeth line up."
+    ],
+    [
+     "Which professional fixes a bad bite?",
+     "What dental specialist works on crooked teeth?"
+    ],
+    [
+     "Who straightens teeth with braces?",
+     "Name the dental specialist for straight teeth."
+    ],
+    [
+     "Which specialist helps teeth meet the right way?",
+     "Who takes braces off when teeth are straight?"
+    ],
+    [
+     "What dental expert gives you a retainer?",
+     "Which specialist moves teeth into place?"
+    ],
+    [
+     "Name the professional who straightens crooked teeth.",
+     "Who works with braces every day?"
+    ]
+   ]
+  },
+  {
+   "id": "surgeon",
+   "term": "surgeon",
+   "forms": [
+    "surgeon"
+   ],
+   "rivals": [
+    "anesthesiologist",
+    "nurse",
+    "radiologist"
+   ],
+   "meaning": "Which doctor performs operations?",
+   "statements": [
+    "Which doctor performs operations?",
+    "Which doctor works in an operating room?",
+    "Some of these doctors specialize in one body part. Who are they?"
+   ],
+   "teach": [
+    [
+     "Which doctor performs operations?",
+     "Operations are performed by which doctor?",
+     "Name the doctor who performs operations."
+    ],
+    [
+     "Which doctor works in an operating room?",
+     "In an operating room, which doctor does the operation?",
+     "Name the doctor whose workplace is the operating room."
+    ],
+    [
+     "Some of these doctors specialize in one body part. Who are they?",
+     "Which operating doctor may specialize in one body part?",
+     "Name the operating doctor who may focus on one part of the body."
+    ]
+   ],
+   "lessons": [
+    [
+     "Ben's appendix is swollen, so a doctor removes it in an operation at the hospital. What is a doctor who does operations called?",
+     "A doctor who performs operations is called a what?",
+     "What is a doctor who operates on patients called?"
+    ],
+    [
+     "In the operating room, a doctor in a mask and gloves carefully fixes a broken bone with metal pins. What is this doctor called?",
+     "The doctor who fixes a bone with pins during an operation is called a what?",
+     "What do we call a doctor who treats problems by cutting into the body and repairing it?"
+    ],
+    [
+     "Grandpa needs a new knee, so a doctor will replace his knee in an operation. What kind of doctor does this?",
+     "A doctor who replaces knees in operations is called a what?",
+     "What kind of doctor does operations?"
+    ],
+    [
+     "An anesthesiologist keeps you asleep during an operation. The doctor who does the operation is called a what?",
+     "Not the doctor who gives the sleep medicine, but the one who operates. What is that doctor called?",
+     "A radiologist reads X-rays. A doctor who performs operations is called a what?"
+    ]
+   ],
+   "practice": [
+    "Who does an operation to take out a bad appendix?",
+    "What doctor cuts and stitches in an operating room?"
+   ],
+   "sealed": [
+    [
+     "What doctor does operations?",
+     "Who works in the operating room with a scalpel?"
+    ],
+    [
+     "Name the doctor who operates on patients.",
+     "Which doctor may only operate on one body part, like the heart?"
+    ],
+    [
+     "Who fixes a broken bone with an operation?",
+     "What doctor wears a mask in the operating room and operates?"
+    ],
+    [
+     "Which doctor performs surgery?",
+     "Who leads an operation?"
+    ],
+    [
+     "What doctor stitches up a patient after an operation?",
+     "Some specialize in hands or hearts. What doctors operate on them?"
+    ],
+    [
+     "Name the operating doctor.",
+     "Which doctor takes out tonsils in an operation?"
+    ],
+    [
+     "What kind of doctor removes a tumor with an operation?",
+     "Which doctor might focus on just the knee?"
+    ],
+    [
+     "Who uses tools to operate inside the body?",
+     "What doctor spends the day in the operating room?"
+    ],
+    [
+     "Name the doctor who does surgery.",
+     "Which doctor operates on just one part of the body?"
+    ]
+   ]
+  },
+  {
+   "id": "anesthesiologist",
+   "term": "anesthesiologist",
+   "forms": [
+    "anesthesiologist",
+    "anaesthesiologist",
+    "anesthetist",
+    "anaesthetist",
+    "anesthesia doctor"
+   ],
+   "rivals": [
+    "surgeon",
+    "nurse",
+    "radiologist"
+   ],
+   "meaning": "Which doctor manages anesthesia?",
+   "statements": [
+    "Which doctor manages anesthesia?",
+    "Which doctor helps control pain during operations?",
+    "Which doctor watches body signs while a patient is asleep for an operation?"
+   ],
+   "teach": [
+    [
+     "Which doctor manages anesthesia?",
+     "Anesthesia is managed by which doctor?",
+     "Name the doctor who manages anesthesia."
+    ],
+    [
+     "Which doctor helps control pain during operations?",
+     "Pain during operations is controlled by which doctor?",
+     "Name the doctor who controls pain in an operation."
+    ],
+    [
+     "Which doctor watches body signs while a patient is asleep for an operation?",
+     "While the patient sleeps, which doctor watches important body signs?",
+     "Name the doctor who checks body signs as a patient sleeps in surgery."
+    ]
+   ],
+   "lessons": [
+    [
+     "Before Mia's operation, a doctor gives her medicine through a mask so she falls asleep and feels no pain. What is this doctor called?",
+     "The doctor who gives medicine to make you sleep and feel no pain during an operation is called a what?",
+     "What is a doctor who gives patients medicine to block pain during surgery called?"
+    ],
+    [
+     "During Dad's surgery, one doctor watches his breathing and heartbeat and keeps him safely asleep. Who is this doctor?",
+     "Which doctor keeps a patient safely asleep and watches their breathing during surgery?",
+     "What do we call a doctor who specializes in putting patients to sleep for surgery?"
+    ],
+    [
+     "Before a big operation, a doctor explains the sleep medicine and asks if Grandma has allergies. What kind of doctor is this?",
+     "A doctor who plans the sleep medicine before an operation is called a what?",
+     "What kind of doctor manages pain and sleep during surgery?"
+    ],
+    [
+     "A surgeon does the operation. The doctor who keeps the patient asleep and pain-free is called a what?",
+     "Not the doctor holding the tools, but the one giving sleep medicine. What is that doctor called?",
+     "A nurse helps in the operating room. The doctor who gives the medicine to block pain is called a what?"
+    ]
+   ],
+   "practice": [
+    "Who puts you to sleep before an operation?",
+    "What doctor gives medicine so an operation does not hurt?"
+   ],
+   "sealed": [
+    [
+     "What doctor makes sure you feel no pain during surgery?",
+     "Who watches your breathing while you sleep in an operation?"
+    ],
+    [
+     "Name the doctor who puts patients to sleep for surgery.",
+     "Which doctor is in charge of anesthesia?"
+    ],
+    [
+     "Who keeps a sleeping patient safe during an operation?",
+     "What doctor handles numbing medicine for surgery?"
+    ],
+    [
+     "Which doctor gives sleep medicine before surgery?",
+     "Name the doctor who watches heart rate during an operation."
+    ],
+    [
+     "Who stops pain during an operation?",
+     "What doctor checks a patient's signs while they sleep?"
+    ],
+    [
+     "Name the anesthesia expert.",
+     "Which doctor controls pain while a surgeon works?"
+    ],
+    [
+     "What doctor helps you fall asleep for surgery?",
+     "Who watches important signs during an operation?"
+    ],
+    [
+     "Which doctor manages pain in the operating room?",
+     "Anesthesia is this doctor's job. Who is it?"
+    ],
+    [
+     "Who keeps track of breathing and heartbeat in surgery?",
+     "What doctor keeps patients pain-free during operations?"
+    ]
+   ]
+  },
+  {
+   "id": "radiologist",
+   "term": "radiologist",
+   "forms": [
+    "radiologist"
+   ],
+   "rivals": [
+    "surgeon",
+    "neurologist",
+    "anesthesiologist"
+   ],
+   "meaning": "Which doctor studies medical images?",
+   "statements": [
+    "Which doctor studies medical images?",
+    "Which specialist reads X-rays?",
+    "Which doctor also looks at scans of organs?"
+   ],
+   "teach": [
+    [
+     "Which doctor studies medical images?",
+     "Medical images are studied by which doctor?",
+     "Name the doctor who studies medical images."
+    ],
+    [
+     "Which specialist reads X-rays?",
+     "X-rays are read by which specialist?",
+     "Name the specialist who reads X-rays."
+    ],
+    [
+     "Which doctor also looks at scans of organs?",
+     "Scans of organs are looked at by which doctor?",
+     "Name the doctor who looks at organ scans."
+    ]
+   ],
+   "lessons": [
+    [
+     "After Leo's X-ray, a doctor studies the picture closely and writes a report about the broken bone. What is this doctor called?",
+     "A doctor who reads X-rays and scans to find problems is called a what?",
+     "What is a doctor who specializes in reading medical images called?"
+    ],
+    [
+     "Grandma has an MRI, and a special doctor looks at the pictures to find what is wrong. What is this doctor called?",
+     "Which doctor looks at MRI and CT pictures to find problems?",
+     "What do we call a doctor who reads body scans?"
+    ],
+    [
+     "This doctor spends the day looking at X-rays, ultrasounds and MRI pictures on computer screens. What kind of doctor is it?",
+     "A doctor who studies X-rays, ultrasounds and MRIs all day is called a what?",
+     "What kind of doctor uses images of the inside of the body to make a diagnosis?"
+    ],
+    [
+     "A surgeon operates on patients. A doctor who reads X-rays and scans is called a what?",
+     "Not the doctor who sets the bone, but the one who reads the X-ray. What is that doctor called?",
+     "A neurologist treats the brain. A doctor who studies pictures of the inside of the body is called a what?"
+    ]
+   ],
+   "practice": [
+    "Who looks at your X-ray to find a broken bone?",
+    "What doctor reads pictures from an MRI?"
+   ],
+   "sealed": [
+    [
+     "What doctor reads pictures of the inside of the body?",
+     "Which specialist studies X-ray pictures?"
+    ],
+    [
+     "Name the doctor for medical images.",
+     "Who looks at an MRI scan of the brain?"
+    ],
+    [
+     "Which doctor reads scans of organs?",
+     "What specialist looks at X-rays all day?"
+    ],
+    [
+     "Who studies ultrasound and X-ray pictures?",
+     "Name the specialist who reads scans."
+    ],
+    [
+     "What doctor finds problems in medical pictures?",
+     "Which doctor reads your chest X-ray?"
+    ],
+    [
+     "Name the image-reading doctor.",
+     "Who checks organ scans for problems?"
+    ],
+    [
+     "Which specialist looks at body pictures?",
+     "What doctor studies an X-ray of your leg?"
+    ],
+    [
+     "What doctor is an expert in medical images?",
+     "Who reads CT scans of organs?"
+    ],
+    [
+     "Which doctor reads X-rays and scans?",
+     "Name the doctor who studies pictures from inside the body."
+    ]
+   ]
+  },
+  {
+   "id": "pharmacist",
+   "term": "pharmacist",
+   "forms": [
+    "pharmacist",
+    "chemist",
+    "druggist"
+   ],
+   "rivals": [
+    "nurse",
+    "dietitian",
+    "dentist"
+   ],
+   "meaning": "Who is an expert in medicines?",
+   "statements": [
+    "Who is an expert in medicines?",
+    "Which professional can fill prescriptions?",
+    "Who often works in a drugstore?"
+   ],
+   "teach": [
+    [
+     "Who is an expert in medicines?",
+     "Medicines are the specialty of which expert?",
+     "Name the expert in medicines."
+    ],
+    [
+     "Which professional can fill prescriptions?",
+     "Prescriptions are filled by which professional?",
+     "Name the professional who fills prescriptions."
+    ],
+    [
+     "Who often works in a drugstore?",
+     "Many of these medicine experts work in drugstores. Who are they?",
+     "Name the medicine expert you find in a drugstore."
+    ]
+   ],
+   "lessons": [
+    [
+     "Mom takes the doctor's prescription to the drugstore counter, and a trained worker gets the medicine ready and explains how to take it. Who is this?",
+     "The trained person at the drugstore who prepares medicine and explains how to take it is called a what?",
+     "What is a health worker who prepares and gives out medicines called?"
+    ],
+    [
+     "Dad asks the person behind the drugstore counter if two of his medicines are safe to take together. Who does he ask?",
+     "Which health worker at the drugstore checks if medicines are safe to take together?",
+     "What do we call the medicine expert at a pharmacy?"
+    ],
+    [
+     "At the hospital, a medicine expert checks that each patient gets the right dose. Who is this?",
+     "A medicine expert who checks the right dose of each medicine is called a what?",
+     "What kind of health worker is trained in medicines and how they work?"
+    ],
+    [
+     "A doctor writes the prescription. The medicine expert who fills it is called a what?",
+     "Not the doctor who decides on the medicine, but the one at the drugstore who prepares it. What is that called?",
+     "A dietitian gives advice about food. A health worker who gives advice about medicines is called a what?"
+    ]
+   ],
+   "practice": [
+    "Who gives you your medicine at the drugstore?",
+    "Who can tell you how to take a medicine safely?"
+   ],
+   "sealed": [
+    [
+     "Who fills the medicine order from your doctor?",
+     "What expert knows all about medicines?"
+    ],
+    [
+     "Name the person behind the drugstore counter who fills prescriptions.",
+     "Which professional answers questions about pills?"
+    ],
+    [
+     "Who works in a drugstore and gives out medicine?",
+     "What expert checks that two medicines are safe together?"
+    ],
+    [
+     "Name the medicine expert.",
+     "Who counts out pills for a prescription?"
+    ],
+    [
+     "Which professional fills a doctor's prescription?",
+     "Who is the medicine expert at the drugstore?"
+    ],
+    [
+     "What professional knows how medicines work?",
+     "Name the expert who works at a drugstore."
+    ],
+    [
+     "Who hands you a prescription bag at the store?",
+     "Which expert would you ask about medicine side effects?"
+    ],
+    [
+     "Who prepares medicine from a prescription?",
+     "Many drugstores have which medicine expert?"
+    ],
+    [
+     "Name the professional for medicines.",
+     "Who reads a prescription and gets the medicine ready?"
+    ]
+   ]
+  },
+  {
+   "id": "nurse",
+   "term": "nurse",
+   "forms": [
+    "nurse"
+   ],
+   "rivals": [
+    "paramedic",
+    "pediatrician",
+    "pharmacist",
+    "surgeon"
+   ],
+   "meaning": "Who is trained to care for patients?",
+   "statements": [
+    "Who is trained to care for patients?",
+    "Who watches for changes in patients' health?",
+    "Who often gives care at the bedside?"
+   ],
+   "teach": [
+    [
+     "Who is trained to care for patients?",
+     "Caring for patients is the training of which worker?",
+     "Name the worker trained to care for patients."
+    ],
+    [
+     "Who watches for changes in patients' health?",
+     "Changes in a patient's health are watched for by which worker?",
+     "Name the worker who watches for changes in patients."
+    ],
+    [
+     "Who often gives care at the bedside?",
+     "Care at a patient's bedside is often given by which worker?",
+     "Name the worker who gives care at the bedside."
+    ]
+   ],
+   "lessons": [
+    [
+     "At the hospital, someone checks Ben's temperature, gives him medicine and helps him get comfortable many times a day. Who is this?",
+     "A trained health worker who cares for patients, gives medicine and checks vital signs is called a what?",
+     "What is a health worker who cares for patients day to day in a hospital called?"
+    ],
+    [
+     "At school, Lily feels sick, so she goes to the health office where a trained caregiver checks her temperature. Who checks her?",
+     "The trained health worker in the school health office is called the school what?",
+     "What do we call a trained health worker who works closely with doctors to care for patients?"
+    ],
+    [
+     "Before the doctor comes in, someone weighs Mia, measures her height and takes her blood pressure. What is this health worker called?",
+     "A health worker who weighs you and takes your blood pressure before the doctor comes in is called a what?",
+     "What kind of health worker takes vital signs and helps care for patients?"
+    ],
+    [
+     "A surgeon operates. A health worker who cares for patients day to day, giving medicine and checking on them, is called a what?",
+     "Not the doctor, but the trained health worker who cares for patients at the bedside. What is that called?",
+     "A paramedic works in an ambulance. Which health worker looks after patients on a hospital ward all day?"
+    ]
+   ],
+   "practice": [
+    "Who checks on you in a hospital bed?",
+    "Who takes your temperature at a hospital?"
+   ],
+   "sealed": [
+    [
+     "Who cares for patients in a hospital?",
+     "Which worker checks if a patient is getting better or worse?"
+    ],
+    [
+     "Name the worker who helps patients in bed.",
+     "Who watches a patient's health all night?"
+    ],
+    [
+     "Which worker brings care to a patient's bedside?",
+     "Who is trained to look after sick people?"
+    ],
+    [
+     "Who checks your blood pressure in a hospital room?",
+     "Name the worker who notices changes in a patient."
+    ],
+    [
+     "Who gives patients care right at their bed?",
+     "What worker is trained in patient care?"
+    ],
+    [
+     "Name the caregiver who works at the bedside.",
+     "Who looks for changes in a sick person's health?"
+    ],
+    [
+     "Which hospital worker cares for patients day and night?",
+     "Who would notice if a patient got a fever?"
+    ],
+    [
+     "Who helps a doctor by caring for patients?",
+     "Name the worker trained to look after patients."
+    ],
+    [
+     "Who gives medicine to patients in their beds?",
+     "Which worker keeps an eye on a patient's health?"
+    ]
+   ]
+  },
+  {
+   "id": "paramedic",
+   "term": "paramedic",
+   "forms": [
+    "paramedic",
+    "EMT",
+    "emergency medical technician"
+   ],
+   "rivals": [
+    "nurse",
+    "surgeon",
+    "physical therapist"
+   ],
+   "meaning": "Who is trained in emergency care?",
+   "statements": [
+    "Who is trained in emergency care?",
+    "Which workers often travel in ambulances?",
+    "Who can give advanced care before reaching a hospital?"
+   ],
+   "teach": [
+    [
+     "Who is trained in emergency care?",
+     "Emergency care is the training of which worker?",
+     "Name the worker trained in emergency care."
+    ],
+    [
+     "Which workers often travel in ambulances?",
+     "Ambulances often carry which trained workers?",
+     "Name the workers who ride in ambulances."
+    ],
+    [
+     "Who can give advanced care before reaching a hospital?",
+     "Before the hospital, advanced care can be given by which worker?",
+     "Name the worker who gives advanced care on the way to a hospital."
+    ]
+   ],
+   "lessons": [
+    [
+     "After a car crash, an ambulance arrives, and a trained worker gives first aid before driving the patient to the hospital. Who is this?",
+     "A trained worker who gives emergency care in an ambulance is called a what?",
+     "What is a health worker who gives emergency care on the way to the hospital called?"
+    ],
+    [
+     "Grandpa falls and cannot get up, so the family calls 911. Who arrives in the ambulance to help him?",
+     "When you call 911 for a medical emergency, which trained workers come in the ambulance?",
+     "What do we call a trained emergency medical worker who rides in an ambulance?"
+    ],
+    [
+     "In the ambulance, a worker puts an oxygen mask on a patient and checks his heartbeat on the way to the hospital. What is this worker called?",
+     "A worker who gives oxygen and checks a heartbeat inside an ambulance is called a what?",
+     "What kind of health worker treats people at the scene of an emergency?"
+    ],
+    [
+     "A nurse cares for patients in the hospital. A worker who gives emergency care in an ambulance is called a what?",
+     "Not the hospital doctor, but the ambulance worker who arrives first. What is that called?",
+     "A surgeon operates in the hospital. The trained worker who gives care at the scene of an accident is called a what?"
+    ]
+   ],
+   "practice": [
+    "Who comes in an ambulance to help after a crash?",
+    "Who helps a hurt person before they get to the hospital?"
+   ],
+   "sealed": [
+    [
+     "Who rides in an ambulance to help people?",
+     "Which worker gives emergency care on the street?"
+    ],
+    [
+     "Name the emergency worker in an ambulance.",
+     "Who treats a hurt person before the hospital?"
+    ],
+    [
+     "Who answers a 911 call in an ambulance?",
+     "Which worker is trained for emergencies?"
+    ],
+    [
+     "What worker gives advanced care outside the hospital?",
+     "Name the ambulance worker."
+    ],
+    [
+     "Who helps someone who fell and got badly hurt at home?",
+     "Which emergency worker travels in an ambulance?"
+    ],
+    [
+     "Name the worker for emergency care.",
+     "Who cares for patients on the way to the hospital?"
+    ],
+    [
+     "Which ambulance worker gives advanced care?",
+     "Who rushes to help in an emergency?"
+    ],
+    [
+     "Who brings emergency care to where you are?",
+     "Name the worker who rides to emergencies."
+    ],
+    [
+     "What worker helps people in an ambulance?",
+     "Who can start advanced care before a hospital?"
+    ]
+   ]
+  },
+  {
+   "id": "physical_therapist",
+   "term": "physical therapist",
+   "forms": [
+    "physical therapist",
+    "physiotherapist",
+    "physio",
+    "PT"
+   ],
+   "rivals": [
+    "speech therapist",
+    "dietitian",
+    "nurse"
+   ],
+   "meaning": "Who helps people improve movement?",
+   "statements": [
+    "Who helps people improve movement?",
+    "Which professional teaches exercises to patients?",
+    "Who may people work with to regain strength?"
+   ],
+   "teach": [
+    [
+     "Who helps people improve movement?",
+     "Improving how people move is the job of which therapist?",
+     "Name the therapist who helps people move better."
+    ],
+    [
+     "Which professional teaches exercises to patients?",
+     "Exercises are taught by which therapist?",
+     "Name the therapist who teaches exercises."
+    ],
+    [
+     "Who may people work with to regain strength?",
+     "To get strength back, people may work with which therapist?",
+     "Name the therapist who helps people regain strength."
+    ]
+   ],
+   "lessons": [
+    [
+     "After Dad's knee surgery, he goes to someone who teaches him exercises to make his leg strong and help him walk again. Who is this?",
+     "A health worker who helps people get strong and move better with exercises after an injury is called a what?",
+     "What is a health worker who helps people recover movement through exercise called?"
+    ],
+    [
+     "A soccer player hurt her ankle. Each week she does stretches and balance work with a trained helper to heal. What is the helper called?",
+     "The trained helper who leads stretches and balance work to heal an injured ankle is called a what?",
+     "What do we call a therapist who helps the body move again after an injury?"
+    ],
+    [
+     "After a stroke, Grandma works with a trained helper to practice walking and climbing stairs. Who is this?",
+     "A trained helper who helps a patient practice walking after a stroke is called a what?",
+     "What kind of therapist helps with walking, strength and moving?"
+    ],
+    [
+     "A speech therapist helps with talking. A therapist who helps with moving, walking and strength is called a what?",
+     "Not the therapist for talking, but the one for exercises and movement. What is that called?",
+     "A surgeon fixes the knee in an operation. The person who helps you exercise it back to strength is called a what?"
+    ]
+   ],
+   "practice": [
+    "Who helps you walk again after a leg injury?",
+    "Who gives you stretches to heal a hurt knee?"
+   ],
+   "sealed": [
+    [
+     "Which therapist helps a stiff shoulder move again?",
+     "Who teaches exercises to make muscles strong again?"
+    ],
+    [
+     "Name the therapist who works on movement.",
+     "Who helps you get strong after an injury?"
+    ],
+    [
+     "What therapist teaches exercises after surgery?",
+     "Who helps people regain strength in their legs?"
+    ],
+    [
+     "Which professional helps people move without pain?",
+     "Name the therapist who gives exercises."
+    ],
+    [
+     "Who helps an athlete recover from a hurt ankle?",
+     "What therapist works on strength and movement?"
+    ],
+    [
+     "Name the movement therapist.",
+     "Who shows you exercises to do at home?"
+    ],
+    [
+     "Who helps someone use a weak arm again?",
+     "Which professional improves how a body moves?"
+    ],
+    [
+     "What therapist helps people walk better?",
+     "Who builds back a patient's strength with exercises?"
+    ],
+    [
+     "Name the professional who teaches healing exercises.",
+     "Which therapist helps people move more easily?"
+    ]
+   ]
+  },
+  {
+   "id": "speech_therapist",
+   "term": "speech therapist",
+   "forms": [
+    "speech therapist",
+    "speech-language pathologist",
+    "speech pathologist",
+    "speech teacher"
+   ],
+   "rivals": [
+    "physical therapist",
+    "neurologist",
+    "nurse"
+   ],
+   "meaning": "Which therapist helps people communicate?",
+   "statements": [
+    "Which therapist helps people communicate?",
+    "Which professional can teach clearer speech sounds?",
+    "Which therapist may help people with language skills?"
+   ],
+   "teach": [
+    [
+     "Which therapist helps people communicate?",
+     "Helping people communicate is the job of which therapist?",
+     "Name the therapist who helps people communicate."
+    ],
+    [
+     "Which professional can teach clearer speech sounds?",
+     "Clearer speech sounds can be taught by which therapist?",
+     "Name the therapist who teaches clearer speech sounds."
+    ],
+    [
+     "Which therapist may help people with language skills?",
+     "Language skills can be helped by which therapist?",
+     "Name the therapist who helps with language skills."
+    ]
+   ],
+   "lessons": [
+    [
+     "Leo has trouble saying the R sound, so he meets with a trained helper at school to practice. Who is this helper?",
+     "A trained helper who helps kids say sounds and words clearly is called a what?",
+     "What is a therapist who helps people with talking called?"
+    ],
+    [
+     "After a stroke, Grandpa has trouble finding words and swallowing, so he works with a trained helper. What is this helper called?",
+     "Which kind of therapist helps someone talk and swallow again after a stroke?",
+     "What do we call a therapist who helps with speech, language and swallowing?"
+    ],
+    [
+     "A girl who stutters practices smooth talking each week with a trained helper. What is the helper called?",
+     "A trained helper who helps a child with stuttering is called a what?",
+     "What kind of therapist helps people speak more clearly?"
+    ],
+    [
+     "A physical therapist helps with moving and walking. A therapist who helps with talking is called a what?",
+     "Not the therapist for exercises, but the one for saying words clearly. What is that called?",
+     "A dietitian helps with eating healthy. A therapist who helps with speaking is called a what?"
+    ]
+   ],
+   "practice": [
+    "Who helps a child say sounds the right way?",
+    "Who helps people who stutter?"
+   ],
+   "sealed": [
+    [
+     "What therapist helps a child talk clearly?",
+     "Who helps people build language skills?"
+    ],
+    [
+     "Name the therapist for talking.",
+     "Which professional helps people share their thoughts in words?"
+    ],
+    [
+     "Who teaches how to say the r sound?",
+     "Which therapist works on communication?"
+    ],
+    [
+     "What therapist helps someone speak after a stroke?",
+     "Name the professional who teaches clearer sounds."
+    ],
+    [
+     "Who helps people talk more clearly?",
+     "Which therapist helps with words and sentences?"
+    ],
+    [
+     "Name the communication therapist.",
+     "Who helps a child learn new words?"
+    ],
+    [
+     "What professional helps with a lisp?",
+     "Which therapist teaches people to say sounds clearly?"
+    ],
+    [
+     "Who works on language skills with patients?",
+     "What therapist helps people communicate better?"
+    ],
+    [
+     "Which professional helps people talk and understand language?",
+     "Name the therapist who helps with speaking."
+    ]
+   ]
+  },
+  {
+   "id": "dietitian",
+   "term": "dietitian",
+   "forms": [
+    "dietitian",
+    "dietician",
+    "nutritionist"
+   ],
+   "rivals": [
+    "pharmacist",
+    "physical therapist",
+    "nurse"
+   ],
+   "meaning": "Who is trained in food and nutrition?",
+   "statements": [
+    "Who is trained in food and nutrition?",
+    "Which specialist can plan balanced meals?",
+    "Which food experts often work with hospital care teams?"
+   ],
+   "teach": [
+    [
+     "Who is trained in food and nutrition?",
+     "Food and nutrition are the training of which expert?",
+     "Name the expert trained in food and nutrition."
+    ],
+    [
+     "Which specialist can plan balanced meals?",
+     "Balanced meals can be planned by which specialist?",
+     "Name the specialist who plans balanced meals."
+    ],
+    [
+     "Which food experts often work with hospital care teams?",
+     "Many hospital care teams include which food expert?",
+     "Name the food expert who works on hospital care teams."
+    ]
+   ],
+   "lessons": [
+    [
+     "Uncle Joe has diabetes, so he meets with a food expert who plans healthy meals for him. Who is this?",
+     "A health worker who plans healthy meals and gives food advice is called a what?",
+     "What is a food and nutrition expert in health care called?"
+    ],
+    [
+     "At the hospital, a trained expert plans special meals for patients who cannot eat certain foods. What is this expert called?",
+     "The expert who plans special hospital meals for patients is called a what?",
+     "What do we call a health worker trained to give advice about food and diet?"
+    ],
+    [
+     "A kid with a food allergy meets with an expert who helps the family pick safe and healthy foods. What is the expert called?",
+     "An expert who helps a family choose safe, healthy foods is called a what?",
+     "What kind of health worker teaches people how to eat well?"
+    ],
+    [
+     "A pharmacist gives advice about medicine. A health worker who gives advice about food and meals is called a what?",
+     "Not the medicine expert, but the food expert. What is that called?",
+     "A physical therapist helps you exercise. An expert who plans what you eat is called a what?"
+    ]
+   ],
+   "practice": [
+    "Who helps you plan healthy meals?",
+    "Who is an expert on eating well?"
+   ],
+   "sealed": [
+    [
+     "What expert tells you which foods are healthy?",
+     "Who plans meals for patients in a hospital?"
+    ],
+    [
+     "Name the food and nutrition expert.",
+     "Which specialist makes a balanced meal plan?"
+    ],
+    [
+     "Who helps a person with diabetes choose foods?",
+     "What expert in nutrition joins a hospital team?"
+    ],
+    [
+     "Which professional knows about nutrition?",
+     "Name the specialist who plans healthy eating."
+    ],
+    [
+     "Who helps people eat a balanced diet?",
+     "What food expert works with doctors and nurses?"
+    ],
+    [
+     "Name the nutrition expert.",
+     "Who can design meals with the right mix of foods?"
+    ],
+    [
+     "Which specialist studies food and health?",
+     "Who helps a hospital team with patients' meals?"
+    ],
+    [
+     "What expert plans meals with all the food groups?",
+     "Who teaches people about nutrition?"
+    ],
+    [
+     "Name the specialist trained in nutrition.",
+     "Which expert helps plan what a patient eats?"
+    ]
+   ]
+  }
+ ]
+}

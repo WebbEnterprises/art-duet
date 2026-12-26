@@ -1,0 +1,1639 @@
+{
+ "title": "MMLU 18: Econometrics",
+ "level": "second grade",
+ "concepts": [
+  {
+   "id": "econometrics",
+   "term": "econometrics",
+   "forms": [
+    "econometrics",
+    "econometric",
+    "econometric analysis"
+   ],
+   "rivals": [
+    "regression",
+    "forecast",
+    "statistics"
+   ],
+   "meaning": "What uses data and statistics to study questions about the economy?",
+   "statements": [
+    "What uses data and statistics to study questions about the economy?",
+    "A study linking school years to pay may come from which field?",
+    "Which field can help test a claim about prices?"
+   ],
+   "teach": [
+    [
+     "What uses data and statistics to study questions about the economy?",
+     "Which field uses data and statistics to answer questions about the economy?",
+     "Name the field that uses data and statistics to study the economy."
+    ],
+    [
+     "A study linking school years to pay may come from which field?",
+     "Which field may study how school years link to pay?",
+     "Name the field where a study may link years of school to pay."
+    ],
+    [
+     "Which field can help test a claim about prices?",
+     "What can help test a claim about prices using data?",
+     "Name the field that can help test a claim about prices."
+    ]
+   ],
+   "lessons": [
+    [
+     "A scientist uses math and data to check if lower prices really make people buy more lemonade. What is this field called?",
+     "Using statistics on real money data to test ideas about the economy is called what?",
+     "What is the field that uses statistics to study economic data called?"
+    ],
+    [
+     "Someone collects data on ice cream prices and sales, then uses math to find the link. What field is that?",
+     "Testing economics ideas with numbers and statistics is called what?",
+     "What do we call statistics applied to economics?"
+    ],
+    [
+     "A researcher checks with data whether more school years lead to higher pay. What field is this?",
+     "Measuring economic effects with real data and math tools is called what?",
+     "What is the study of measuring economic relationships with data called?"
+    ],
+    [
+     "Regression is one tool. The whole field of using statistics on economic data is called what?",
+     "Macroeconomics studies the whole economy. Using statistics to test economic ideas with data is called what?",
+     "A forecast is a guess about the future. The field that builds data tools for economics is called what?"
+    ]
+   ],
+   "practice": [
+    "What field studies the economy using data and statistics?",
+    "Which field can test whether school years are linked to pay?"
+   ],
+   "sealed": [
+    [
+     "Which field mixes economics with statistics and data?",
+     "A study checks if more school means higher pay. What field is it from?"
+    ],
+    [
+     "Linking education to wages with data is a job for which field?",
+     "Someone says prices rise when taxes go up. Which field can test it with data?"
+    ],
+    [
+     "What field checks price claims against real numbers?",
+     "What do we call studying the economy with numbers and statistics?"
+    ],
+    [
+     "Economists use data and math to test ideas. What is this field?",
+     "Which field measures how years in school relate to earnings?"
+    ],
+    [
+     "Researchers use data to link schooling and pay. What field is this?",
+     "Which field uses data to see if a price claim is true?"
+    ],
+    [
+     "To test an idea about prices with statistics, which field do we use?",
+     "What field answers economic questions with real data?"
+    ],
+    [
+     "Which study uses statistics to learn about the economy?",
+     "What field might find that each school year adds to pay?"
+    ],
+    [
+     "Studying school and wages with statistics belongs to what field?",
+     "What field can check if a claim about prices holds up?"
+    ],
+    [
+     "Name the field that tests price claims using data.",
+     "Name the field where data meets economics."
+    ]
+   ]
+  },
+  {
+   "id": "regression",
+   "term": "regression",
+   "forms": [
+    "regression",
+    "regressions",
+    "regression analysis",
+    "linear regression"
+   ],
+   "rivals": [
+    "least squares",
+    "forecast",
+    "trend"
+   ],
+   "meaning": "What estimates how an outcome relates to other variables?",
+   "statements": [
+    "What estimates how an outcome relates to other variables?",
+    "What can fit a line through a cloud of data points?",
+    "What can help predict pay from years of school?"
+   ],
+   "teach": [
+    [
+     "What estimates how an outcome relates to other variables?",
+     "Which method estimates how an outcome is related to other variables?",
+     "Name the method that estimates how an outcome relates to other variables."
+    ],
+    [
+     "What can fit a line through a cloud of data points?",
+     "Which method fits a line through a cloud of data points?",
+     "Name the method that can fit a line through a cloud of data points."
+    ],
+    [
+     "What can help predict pay from years of school?",
+     "Which method can help predict pay from years of school?",
+     "Name the method that can help predict pay from years of school."
+    ]
+   ],
+   "lessons": [
+    [
+     "A kid plots hours studied and test scores and fits a straight line through the dots. What is this method called?",
+     "Finding the best line that shows how one number changes with another is called what?",
+     "What is the method that fits a line to data to see how one variable relates to another called?"
+    ],
+    [
+     "A shop owner uses data to find how much sales go up for each degree of heat. What tool is that?",
+     "Using data to measure how one thing changes when another thing changes is called what?",
+     "What do we call the statistical method for estimating relationships between variables?"
+    ],
+    [
+     "A farmer fits a line to rain and crop size to see how much more corn each inch of rain brings. What is this called?",
+     "Fitting an equation to data points is called what?",
+     "What is the main tool in econometrics for fitting a line to data called?"
+    ],
+    [
+     "Correlation just says two things move together. Fitting a line to measure how much one changes with the other is called what?",
+     "Least squares is one way to do it. What is the method of fitting a line to data called?",
+     "R-squared tells how well the line fits. What is the line-fitting method itself called?"
+    ]
+   ],
+   "practice": [
+    "What method estimates how an outcome relates to other variables?",
+    "Which method fits a line through scattered data points?"
+   ],
+   "sealed": [
+    [
+     "Which tool tells how one thing changes with other things in data?",
+     "Dots are scattered on a graph. Which method draws a line through them?"
+    ],
+    [
+     "What method finds a line that runs through scattered data?",
+     "Which method can guess pay from how long someone went to school?"
+    ],
+    [
+     "What helps predict earnings using years of education?",
+     "What method estimates the link between an outcome and other variables?"
+    ],
+    [
+     "We want to know how sales relate to price and ads. Which method helps?",
+     "Which tool fits a straight line to many points?"
+    ],
+    [
+     "A line is drawn through a cloud of dots by what method?",
+     "To predict wages from schooling, which method do we use?"
+    ],
+    [
+     "Which method turns years of school into a pay estimate?",
+     "What statistical method measures how an outcome moves with other variables?"
+    ],
+    [
+     "Which method gives estimates of how variables relate to a result?",
+     "What do we use to fit a line to points on a scatter plot?"
+    ],
+    [
+     "Name the method that puts a line through scattered points.",
+     "What method can estimate pay for someone with twelve years of school?"
+    ],
+    [
+     "Name the method that predicts pay from schooling.",
+     "Name the method for estimating relationships between an outcome and other factors."
+    ]
+   ]
+  },
+  {
+   "id": "dependent_variable",
+   "term": "dependent variable",
+   "forms": [
+    "dependent variable",
+    "dependent variables",
+    "outcome variable",
+    "response variable",
+    "y variable"
+   ],
+   "rivals": [
+    "independent variable",
+    "residual",
+    "lag"
+   ],
+   "meaning": "What is the result a model tries to explain?",
+   "statements": [
+    "What is the result a model tries to explain?",
+    "In a model predicting rent, what is rent?",
+    "What variable often gets the letter y?"
+   ],
+   "teach": [
+    [
+     "What is the result a model tries to explain?",
+     "Which variable is the result a model tries to explain?",
+     "Name the variable that is the result a model tries to explain."
+    ],
+    [
+     "In a model predicting rent, what is rent?",
+     "A model predicts rent. Which variable is rent?",
+     "Name what rent is in a model that predicts rent."
+    ],
+    [
+     "What variable often gets the letter y?",
+     "Which variable is often named with the letter y?",
+     "Name the variable that often gets the letter y."
+    ]
+   ],
+   "lessons": [
+    [
+     "A kid studies to see if study hours change test scores. The test score is the thing being explained. What is it called?",
+     "In a study of hours and scores, the score depends on the hours. What is the score called?",
+     "What is the variable you are trying to explain called?"
+    ],
+    [
+     "A farmer checks if rain changes crop size. Crop size is what you want to explain. What is it called?",
+     "The variable that goes on the y-axis because it depends on the other is called what?",
+     "What do we call the result variable in a regression?"
+    ],
+    [
+     "A shop checks if heat changes ice cream sales. Sales are what changes because of heat. What are sales called?",
+     "In y = a + bx, what is y called?",
+     "What is the variable on the left side of a regression equation called?"
+    ],
+    [
+     "The independent variable is the cause you change. The result you measure is called what?",
+     "In hours and scores, hours is the independent variable. What is the score called?",
+     "The x is the independent variable. What is the y called?"
+    ]
+   ],
+   "practice": [
+    "What do we call the result a model tries to explain?",
+    "In a model predicting rent, which variable is rent?"
+   ],
+   "sealed": [
+    [
+     "A model is built to explain one result. What is that result called?",
+     "A model predicts test scores. What are the test scores?"
+    ],
+    [
+     "In a model of house prices, which variable is price?",
+     "In y equals a plus b times x, what is y?"
+    ],
+    [
+     "The letter y often stands for which variable?",
+     "What do we call the thing a model is trying to explain?"
+    ],
+    [
+     "Which variable is the outcome in a model?",
+     "We model how much people spend. What is spending in this model?"
+    ],
+    [
+     "A model explains crop size. Which variable is crop size?",
+     "Which variable is usually put on the left as y?"
+    ],
+    [
+     "On a graph, the y-axis often shows which variable?",
+     "The result a regression explains is which variable?"
+    ],
+    [
+     "What variable depends on the others in a model?",
+     "In a model of pay, what kind of variable is pay?"
+    ],
+    [
+     "Ticket sales are what a model predicts. What variable are they?",
+     "What variable do we usually call y?"
+    ],
+    [
+     "Which variable gets the letter y in most models?",
+     "Name the variable a model sets out to explain."
+    ]
+   ]
+  },
+  {
+   "id": "independent_variable",
+   "term": "independent variable",
+   "forms": [
+    "independent variable",
+    "independent variables",
+    "explanatory variable",
+    "predictor",
+    "predictors",
+    "x variable",
+    "regressor"
+   ],
+   "rivals": [
+    "dependent variable",
+    "residual",
+    "constant"
+   ],
+   "meaning": "What variable helps explain an outcome?",
+   "statements": [
+    "What variable helps explain an outcome?",
+    "House size can serve as what kind of variable for predicting price?",
+    "Which variable often appears on the right of a regression equation?"
+   ],
+   "teach": [
+    [
+     "What variable helps explain an outcome?",
+     "Which variable helps explain the outcome in a model?",
+     "Name the variable that helps explain an outcome."
+    ],
+    [
+     "House size can serve as what kind of variable for predicting price?",
+     "In predicting price, what kind of variable is house size?",
+     "Name the kind of variable house size is when it helps predict price."
+    ],
+    [
+     "Which variable often appears on the right of a regression equation?",
+     "What kind of variable is often on the right side of a regression equation?",
+     "Name the variable that often sits on the right of a regression equation."
+    ]
+   ],
+   "lessons": [
+    [
+     "A kid studies to see if study hours change test scores. Study hours are the thing used to explain. What are they called?",
+     "In a study of hours and scores, the hours help explain the scores. What are the hours called?",
+     "What is the variable used to explain another variable called?"
+    ],
+    [
+     "A farmer checks if rain changes crop size. Rain is what might cause the change. What is rain called?",
+     "The variable on the x-axis that explains the other is called what?",
+     "What do we call the input variable in a regression?"
+    ],
+    [
+     "A shop checks if heat changes ice cream sales. Heat is used to explain sales. What is heat called?",
+     "In y = a + bx, what is x called?",
+     "What is the variable on the right side of a regression equation called?"
+    ],
+    [
+     "The dependent variable is the result you measure. The thing you use to explain it is called what?",
+     "In hours and scores, the score is the dependent variable. What are the hours called?",
+     "The y is the dependent variable. What is the x called?"
+    ]
+   ],
+   "practice": [
+    "What kind of variable helps explain an outcome?",
+    "House size helps predict price. What kind of variable is house size?"
+   ],
+   "sealed": [
+    [
+     "A variable is used to explain the result. What is it called?",
+     "A model uses rainfall to explain crop size. What is rainfall?"
+    ],
+    [
+     "Years of school help explain pay. What kind of variable is years of school?",
+     "In y equals a plus b times x, what is x?"
+    ],
+    [
+     "Which variable goes on the right side of the equals sign in a regression?",
+     "What do we call a variable that helps account for an outcome?"
+    ],
+    [
+     "Which variable is the explaining one in a model?",
+     "To predict sales, we use ad spending. What is ad spending?"
+    ],
+    [
+     "Car age helps explain car price. Which variable is car age?",
+     "What variable is usually written as x in a model?"
+    ],
+    [
+     "The right side of a regression equation holds which variable?",
+     "In a model, what kind of variable explains changes in the outcome?"
+    ],
+    [
+     "What variable is used to explain the result, not to be explained?",
+     "We use hours studied to explain test scores. What are hours studied?"
+    ],
+    [
+     "Temperature helps explain ice cream sales. Which kind of variable is temperature?",
+     "Which kind of variable sits after the equals sign in a regression?"
+    ],
+    [
+     "On a graph, the x-axis often shows which variable?",
+     "Name a variable put in a model to explain the outcome."
+    ]
+   ]
+  },
+  {
+   "id": "residual",
+   "term": "residual",
+   "forms": [
+    "residual",
+    "residuals",
+    "residual error"
+   ],
+   "rivals": [
+    "fitted value",
+    "least squares",
+    "R-squared"
+   ],
+   "meaning": "What is the observed outcome minus the fitted value?",
+   "statements": [
+    "What is the observed outcome minus the fitted value?",
+    "What is positive when the actual result was higher?",
+    "A point on the fitted line has zero what?"
+   ],
+   "teach": [
+    [
+     "What is the observed outcome minus the fitted value?",
+     "Which amount is the actual outcome minus the fitted value?",
+     "Name the observed outcome minus the fitted value."
+    ],
+    [
+     "What is positive when the actual result was higher?",
+     "Which value is positive when the real result is above the fitted value?",
+     "Name what is positive when the actual result was higher than fitted."
+    ],
+    [
+     "A point on the fitted line has zero what?",
+     "What is zero for a point on the fitted line?",
+     "Name what a point right on the fitted line has zero of."
+    ]
+   ],
+   "lessons": [
+    [
+     "A line guesses a kid's score is 80, but the kid really gets 85. What is the 5 point miss called?",
+     "Real value minus the line's guess for one data point is called what?",
+     "What is the gap between an actual value and the value the regression line gives called?"
+    ],
+    [
+     "A line says a lemonade stand should sell 20 cups, but it sells 17. What is the -3 called?",
+     "The leftover error for one point after fitting a line is called what?",
+     "What do we call the difference between the observed y and the fitted y?"
+    ],
+    [
+     "On a scatter plot, the up-and-down distance from a dot to the fitted line is called what?",
+     "How far one dot sits above or below the regression line is called what?",
+     "What is the error left over for each data point in a regression called?"
+    ],
+    [
+     "The fitted line is the guess. The miss between the real dot and the line is called what?",
+     "R-squared measures the whole fit. The miss for one single point is called what?",
+     "Least squares makes these misses small. What is one point's miss called?"
+    ]
+   ],
+   "practice": [
+    "What do we call actual outcome minus fitted value?",
+    "A point is above the fitted line. What is positive?"
+   ],
+   "sealed": [
+    [
+     "Real result take away the predicted result gives what?",
+     "A point sits above the fitted line. What is positive for it?"
+    ],
+    [
+     "The real value beat the prediction. Which number is positive?",
+     "A data point lands exactly on the line. What is zero?"
+    ],
+    [
+     "The model predicted perfectly for one point. Which number is zero?",
+     "What do we call the gap between an actual value and the fitted value?"
+    ],
+    [
+     "The model guessed 10 but the real value was 12. What is the 2?",
+     "What is above zero when the actual outcome tops the fitted value?"
+    ],
+    [
+     "Which leftover is positive when the model guessed too low?",
+     "What is zero when the actual value equals the fitted value?"
+    ],
+    [
+     "Which leftover is zero for a point sitting on the line?",
+     "Which number is what happened minus what the line predicted?"
+    ],
+    [
+     "What is left over after subtracting the fitted value from the actual one?",
+     "If the actual result is higher than predicted, what is positive?"
+    ],
+    [
+     "What is positive for a data point above the line?",
+     "If a point touches the fitted line, what equals zero?"
+    ],
+    [
+     "What does a perfect guess by the model leave at zero?",
+     "Name the miss between a data point and the fitted line."
+    ]
+   ]
+  },
+  {
+   "id": "least_squares",
+   "term": "least squares",
+   "forms": [
+    "least squares",
+    "ordinary least squares",
+    "OLS",
+    "least squares method"
+   ],
+   "rivals": [
+    "regression",
+    "R-squared",
+    "residual"
+   ],
+   "meaning": "What picks the fit with the smallest total squared residuals?",
+   "statements": [
+    "What picks the fit with the smallest total squared residuals?",
+    "Which method gives large misses extra weight by squaring them?",
+    "What can be used to draw a best fitting line?"
+   ],
+   "teach": [
+    [
+     "What picks the fit with the smallest total squared residuals?",
+     "Which method chooses the fit with the smallest total of squared residuals?",
+     "Name the method that picks the fit with the smallest sum of squared residuals."
+    ],
+    [
+     "Which method gives large misses extra weight by squaring them?",
+     "What method squares misses so large ones count extra?",
+     "Name the method that gives big misses extra weight by squaring them."
+    ],
+    [
+     "What can be used to draw a best fitting line?",
+     "Which method can draw a best fitting line?",
+     "Name the method used to draw a best fitting line."
+    ]
+   ],
+   "lessons": [
+    [
+     "A kid tries many lines through the dots and picks the one where the squared misses add up to the least. What is this method called?",
+     "Picking the line that makes the sum of squared residuals as small as possible is called what?",
+     "What is the method that fits a line by making the squared errors as small as possible called?"
+    ],
+    [
+     "To fit study hours and scores, a computer squares each miss and finds the line with the smallest total. What method is that?",
+     "The most common way to fit a regression line is called what?",
+     "What do we call minimizing the sum of squared residuals?"
+    ],
+    [
+     "A teacher shows that the best line has the smallest total of squared gaps. What is that rule called?",
+     "The line-fitting method based on squared errors is called what?",
+     "What is the usual method for estimating a regression line called?"
+    ],
+    [
+     "A residual is one miss. The method that makes the sum of squared misses smallest is called what?",
+     "Regression fits a line. Which method picks the line by making squared errors smallest?",
+     "R-squared tells how good the fit is. Which method finds the line in the first place?"
+    ]
+   ],
+   "practice": [
+    "What method makes the total of squared residuals smallest?",
+    "Which method is used to draw a best fitting line?"
+   ],
+   "sealed": [
+    [
+     "Which method makes the sum of squared misses as small as it can?",
+     "A big miss counts much more after squaring. Which method does this?"
+    ],
+    [
+     "Which method makes large errors matter more by squaring them?",
+     "To find the line that fits data best, which method can we use?"
+    ],
+    [
+     "What method gives the best fitting straight line through points?",
+     "What method finds the line with the least total squared error?"
+    ],
+    [
+     "Square each residual and add them. Which method makes that total smallest?",
+     "Squaring a miss of 4 makes it 16. Which method weighs misses this way?"
+    ],
+    [
+     "What method punishes big misses most because it squares them?",
+     "Which method is often used to draw the line of best fit?"
+    ],
+    [
+     "The line of best fit can be found with what method?",
+     "What do we call fitting by making squared residuals add up to the least?"
+    ],
+    [
+     "Which method minimizes the total of squared residuals?",
+     "Which fitting method lets large residuals count extra through squaring?"
+    ],
+    [
+     "Name the method where squaring gives big errors more weight.",
+     "What method draws the line that fits the points best?"
+    ],
+    [
+     "Name a common method for the best fitting line.",
+     "Name the method that chooses the smallest sum of squared errors."
+    ]
+   ]
+  },
+  {
+   "id": "r_squared",
+   "term": "R-squared",
+   "forms": [
+    "R-squared",
+    "R squared",
+    "R2",
+    "R^2",
+    "coefficient of determination"
+   ],
+   "rivals": [
+    "least squares",
+    "regression",
+    "residual"
+   ],
+   "meaning": "What measures the share of variation explained by a fitted regression with a constant?",
+   "statements": [
+    "What measures the share of variation explained by a fitted regression with a constant?",
+    "What equals one for a perfect fit to varying training outcomes?",
+    "A high value of what cannot alone prove cause?"
+   ],
+   "teach": [
+    [
+     "What measures the share of variation explained by a fitted regression with a constant?",
+     "Which number shows the share of variation a fitted regression explains?",
+     "Name the measure of how much variation a fitted regression explains."
+    ],
+    [
+     "What equals one for a perfect fit to varying training outcomes?",
+     "Which measure is one when the fit is perfect?",
+     "Name the measure that is one for a perfect fit."
+    ],
+    [
+     "A high value of what cannot alone prove cause?",
+     "Which fit measure, even when high, cannot prove cause?",
+     "Name the measure whose high value alone cannot prove cause."
+    ]
+   ],
+   "lessons": [
+    [
+     "A line through study hours and scores explains 80 percent of the ups and downs in scores. What is the 0.8 called?",
+     "A number from 0 to 1 that tells how well a regression line fits the data is called what?",
+     "What is the share of the variation in y explained by the model called?"
+    ],
+    [
+     "Dots sit right on the line, so the fit number is close to 1. What is that number called?",
+     "The fit score of a regression, where 1 is a perfect fit, is called what?",
+     "What do we call the measure of how much of the data's spread the line explains?"
+    ],
+    [
+     "Dots are scattered all over, so the fit number is near 0. What is that number called?",
+     "A regression fit measure near 0 means the line explains little. What is it called?",
+     "What is the goodness-of-fit number in a regression called?"
+    ],
+    [
+     "A residual is the miss for one point. The number that tells how well the whole line fits is called what?",
+     "Least squares finds the line. What number says how much of the variation the line explains?",
+     "Correlation measures how two things move together. What is the share of variation explained by a regression called?"
+    ]
+   ],
+   "practice": [
+    "What measures the share of variation explained by a regression?",
+    "Which measure equals one for a perfect fit?"
+   ],
+   "sealed": [
+    [
+     "Which number tells what part of the ups and downs a model explains?",
+     "Every point lies on the line. Which measure equals one?"
+    ],
+    [
+     "A perfect fit gives a value of one for what?",
+     "A model fits well, but that does not prove cause. Which fit measure is high?"
+    ],
+    [
+     "What can be high even when one thing does not cause another?",
+     "What measure gives the share of variation the regression accounts for?"
+    ],
+    [
+     "A model explains 80 percent of the variation. Which measure says so?",
+     "What is one when the model explains all of the variation?"
+    ],
+    [
+     "Which measure hits one when there are no misses at all?",
+     "Which number can look great without showing cause and effect?"
+    ],
+    [
+     "A high value of which measure still does not prove causation?",
+     "What tells how much of the spread in outcomes the line explains?"
+    ],
+    [
+     "Which fit measure runs from zero to one for explained variation?",
+     "If the fitted line goes through every point, what equals one?"
+    ],
+    [
+     "What measure of fit reaches its top value of one for a perfect fit?",
+     "What fit measure tells nothing alone about cause?"
+    ],
+    [
+     "Which measure can be near one while cause stays unproven?",
+     "Name the measure of explained variation in a regression."
+    ]
+   ]
+  },
+  {
+   "id": "time_series",
+   "term": "time series",
+   "forms": [
+    "time series",
+    "time-series"
+   ],
+   "rivals": [
+    "cross section",
+    "panel data",
+    "trend"
+   ],
+   "meaning": "What follows a measure over many dates?",
+   "statements": [
+    "What follows a measure over many dates?",
+    "Monthly town prices can form what?",
+    "In what kind of data does the order of observations matter?"
+   ],
+   "teach": [
+    [
+     "What follows a measure over many dates?",
+     "Which kind of data follows one measure over many dates?",
+     "Name the data that follows a measure over many dates."
+    ],
+    [
+     "Monthly town prices can form what?",
+     "What can monthly prices in a town form?",
+     "Name what monthly town prices can form."
+    ],
+    [
+     "In what kind of data does the order of observations matter?",
+     "The order of observations matters in what?",
+     "Name the data where the order of observations matters."
+    ]
+   ],
+   "lessons": [
+    [
+     "A kid writes down the temperature every day for a year. What is this kind of data called?",
+     "Data on one thing measured again and again over time is called what?",
+     "What is data collected on one subject at many points in time called?"
+    ],
+    [
+     "A shop records its sales every month for five years. What kind of data is that?",
+     "Monthly sales of one shop, in order over time, make what?",
+     "What do we call a list of values of one thing over time?"
+    ],
+    [
+     "A country's GDP each year from 1950 to today is what kind of data?",
+     "Yearly numbers for one country lined up in time order are called what?",
+     "What is a sequence of data points in time order called?"
+    ],
+    [
+     "Cross-section data is many people at one time. One thing measured over many times is called what?",
+     "Panel data is many people over many times. One thing over many times is called what?",
+     "A trend is the long-run direction. What is the data of one thing measured over time called?"
+    ]
+   ],
+   "practice": [
+    "What do we call data that follows one measure over many dates?",
+    "Monthly prices in one town make what kind of data?"
+   ],
+   "sealed": [
+    [
+     "We record a city's temperature every day for a year. What kind of data is that?",
+     "A town's prices are written down each month. What do they form?"
+    ],
+    [
+     "Prices in one town, month after month, make what kind of data?",
+     "Which data must be kept in date order to make sense?"
+    ],
+    [
+     "Shuffling the rows would ruin which kind of data?",
+     "Which data tracks one thing across many dates?"
+    ],
+    [
+     "What do we call numbers for one measure taken over many days?",
+     "Which data comes from a town's monthly prices over years?"
+    ],
+    [
+     "What do monthly price records for a town create?",
+     "In which data does what came first matter?"
+    ],
+    [
+     "What kind of data loses meaning if you mix up the order?",
+     "Daily stock prices for ten years make what kind of data?"
+    ],
+    [
+     "Which data set follows a single measure date after date?",
+     "One town, many months of prices. What kind of data is it?"
+    ],
+    [
+     "Monthly prices for a single town form which kind of data?",
+     "Which data has observations that must stay in time order?"
+    ],
+    [
+     "Order matters a lot in what kind of data?",
+     "Name data that tracks one measure through time."
+    ]
+   ]
+  },
+  {
+   "id": "cross_section",
+   "term": "cross section",
+   "forms": [
+    "cross section",
+    "cross-section",
+    "cross sections",
+    "cross-sectional",
+    "cross sectional",
+    "cross-sectional data"
+   ],
+   "rivals": [
+    "time series",
+    "panel data",
+    "forecast"
+   ],
+   "meaning": "What compares many units at one time?",
+   "statements": [
+    "What compares many units at one time?",
+    "One year's income for many families is what?",
+    "What can compare towns on one date?"
+   ],
+   "teach": [
+    [
+     "What compares many units at one time?",
+     "Which kind of data compares many units at one time?",
+     "Name the data that compares many units at one time."
+    ],
+    [
+     "One year's income for many families is what?",
+     "What is one year's income data for many families?",
+     "Name what one year's income for many families is."
+    ],
+    [
+     "What can compare towns on one date?",
+     "Which data can compare towns on one date?",
+     "Name the data that can compare towns on one date."
+    ]
+   ],
+   "lessons": [
+    [
+     "A teacher asks every kid in class their height on the same day. What kind of data is that?",
+     "Data on many people at one single point in time is called what?",
+     "What is data collected on many subjects at the same time called?"
+    ],
+    [
+     "A survey asks 1,000 families their income this year only. What kind of data is that?",
+     "Many families measured once, at the same time, make what kind of data?",
+     "What do we call a snapshot of many units at one moment?"
+    ],
+    [
+     "A kid checks the price of milk at 20 stores on one Saturday. What kind of data is that?",
+     "Prices at many stores on one day form what kind of data?",
+     "What is one-time data across many people, stores, or countries called?"
+    ],
+    [
+     "A time series is one thing over many times. Many things at one time is called what?",
+     "Panel data follows many people over many times. Data on many people at just one time is called what?",
+     "Daily temperatures in one town are a time series. Temperatures in 50 towns on one day are called what?"
+    ]
+   ],
+   "practice": [
+    "What kind of data compares many units at one time?",
+    "This year's income for many families is what kind of data?"
+   ],
+   "sealed": [
+    [
+     "We survey many people on the same day. What kind of data is that?",
+     "Income for five hundred families in 2024 alone is what kind of data?"
+    ],
+    [
+     "We list this year's pay for many workers. What kind of data is it?",
+     "We compare prices in fifty towns on the same day. What kind of data?"
+    ],
+    [
+     "Which data looks at many towns on a single date?",
+     "Which data looks at lots of units at a single time?"
+    ],
+    [
+     "What do we call data on many firms at one moment?",
+     "Which data is one year of income for lots of households?"
+    ],
+    [
+     "Many families' incomes, all from one year, form what?",
+     "Town sizes all measured on one date give what kind of data?"
+    ],
+    [
+     "What data compares cities at one moment in time?",
+     "Many units, one point in time. What kind of data?"
+    ],
+    [
+     "Which data compares many units without following them over time?",
+     "What kind of data is a single year's earnings for many homes?"
+    ],
+    [
+     "One year of income for a thousand families makes which data?",
+     "Many towns, one date. Which kind of data is that?"
+    ],
+    [
+     "Name the data that compares towns at the same date.",
+     "Name data that is a snapshot of many units at once."
+    ]
+   ]
+  },
+  {
+   "id": "panel_data",
+   "term": "panel data",
+   "forms": [
+    "panel data",
+    "panel",
+    "longitudinal data"
+   ],
+   "rivals": [
+    "time series",
+    "cross section",
+    "trend"
+   ],
+   "meaning": "What follows the same units over multiple dates?",
+   "statements": [
+    "What follows the same units over multiple dates?",
+    "Tracking ten families each year creates what?",
+    "What data shows how different people change over time?"
+   ],
+   "teach": [
+    [
+     "What follows the same units over multiple dates?",
+     "Which data follows the same units over many dates?",
+     "Name the data that follows the same units over multiple dates."
+    ],
+    [
+     "Tracking ten families each year creates what?",
+     "What does tracking ten families every year create?",
+     "Name what you create by tracking ten families each year."
+    ],
+    [
+     "What data shows how different people change over time?",
+     "Which data lets us see different people change over the years?",
+     "Name the data that shows how different people change over time."
+    ]
+   ],
+   "lessons": [
+    [
+     "A teacher records the height of the same 20 kids every year for five years. What kind of data is that?",
+     "Data on the same group of people measured at many times is called what?",
+     "What is data that follows the same subjects over time called?"
+    ],
+    [
+     "A study tracks the income of the same 500 families every year for 10 years. What kind of data is that?",
+     "The same families checked again and again make what kind of data?",
+     "What do we call data with many units and many time periods?"
+    ],
+    [
+     "A kid checks the price of milk at the same 10 stores every month. What kind of data is that?",
+     "Many stores over many months make what kind of data?",
+     "What is data that mixes cross-section and time series called?"
+    ],
+    [
+     "Cross-section data is many people at one time. Many people followed over many times is called what?",
+     "A time series is one thing over time. Many things over time is called what?",
+     "One snapshot is a cross section. A set of snapshots of the same group is called what?"
+    ]
+   ],
+   "practice": [
+    "What do we call data on the same units over multiple dates?",
+    "Tracking the same ten families each year gives what?"
+   ],
+   "sealed": [
+    [
+     "We track the same firms year after year. What kind of data is it?",
+     "We check on the same ten families every year. What data do we get?"
+    ],
+    [
+     "Which data comes from following ten families year after year?",
+     "To see how each person's pay changes over years, which data helps?"
+    ],
+    [
+     "What data shows changes in many people across time?",
+     "Which data follows the same group over several dates?"
+    ],
+    [
+     "What do we call data on the same units at many times?",
+     "Visiting the same homes yearly gives what kind of data?"
+    ],
+    [
+     "Ten families, measured every year. What is the data called?",
+     "Which data lets us watch many individuals grow and change?"
+    ],
+    [
+     "How does each family change over ten years? Which data shows it?",
+     "Same people, many years. What kind of data is that?"
+    ],
+    [
+     "Which data combines many units with many dates for each?",
+     "Following a set of families annually creates which data?"
+    ],
+    [
+     "What kind of data comes from the same families tracked each year?",
+     "What kind of data tracks change for each person over time?"
+    ],
+    [
+     "Which data tells how different units change year by year?",
+     "Name the data that watches the same units over time."
+    ]
+   ]
+  },
+  {
+   "id": "trend",
+   "term": "trend",
+   "forms": [
+    "trend",
+    "trends"
+   ],
+   "rivals": [
+    "seasonality",
+    "lag",
+    "forecast"
+   ],
+   "meaning": "What is a lasting direction in data?",
+   "statements": [
+    "What is a lasting direction in data?",
+    "What lasting direction in data may rise and may fall?",
+    "Short jumps can hide a steady what?"
+   ],
+   "teach": [
+    [
+     "What is a lasting direction in data?",
+     "Which word means a lasting direction in data?",
+     "Name a lasting direction in data."
+    ],
+    [
+     "What lasting direction in data may rise and may fall?",
+     "Which lasting pattern in data can go up and can go down?",
+     "Name the lasting direction that may go up and may go down."
+    ],
+    [
+     "Short jumps can hide a steady what?",
+     "What can short jumps in data hide?",
+     "Name the steady thing short jumps can hide."
+    ]
+   ],
+   "lessons": [
+    [
+     "A kid's height goes up a little every year. What is the long, steady upward direction called?",
+     "The overall direction data moves over a long time is called what?",
+     "What is the long-run direction of a time series called?"
+    ],
+    [
+     "A town's population keeps slowly rising over 30 years. What is that steady direction called?",
+     "Slow, steady growth in data over many years is called what?",
+     "What do we call the general upward or downward path of data over time?"
+    ],
+    [
+     "Prices go up a bit each year, with small wiggles. The overall upward movement is called what?",
+     "Ignoring the wiggles, the main direction of the data is called what?",
+     "What is the smooth long-term movement in data called?"
+    ],
+    [
+     "Seasonality repeats every year. The long, steady direction over many years is called what?",
+     "A lag uses an earlier value. The overall direction of data over time is called what?",
+     "Ice cream sales spike every summer, which is seasonality. Their slow rise over many years is called what?"
+    ]
+   ],
+   "practice": [
+    "What do we call a lasting direction in data?",
+    "Sales rise steadily for years. What is this?"
+   ],
+   "sealed": [
+    [
+     "Data keeps heading the same way for years. What is that called?",
+     "Prices keep going up over many years. What is this upward pattern?"
+    ],
+    [
+     "A lasting drop in sales over years is a downward what?",
+     "Daily ups and downs can cover up which steady pattern?"
+    ],
+    [
+     "What steady direction can be hidden by quick jumps?",
+     "What do we call the long-run direction of data?"
+    ],
+    [
+     "Which pattern shows where data is heading over a long time?",
+     "What can be upward and can also be downward?"
+    ],
+    [
+     "Which pattern in data can point up and can point down?",
+     "Noisy short jumps make it hard to see what?"
+    ],
+    [
+     "Which lasting pattern may be masked by brief spikes?",
+     "Sales slowly climb for ten years. What do we see?"
+    ],
+    [
+     "What is the steady path data follows over time?",
+     "Ticket sales fall year after year. What do we call this falling pattern?"
+    ],
+    [
+     "A lasting direction, upward and also possibly downward, is called what?",
+     "Under the bumps, the data still has a steady what?"
+    ],
+    [
+     "Short swings can hide which long-run direction?",
+     "Name the long-lasting direction in a set of data."
+    ]
+   ]
+  },
+  {
+   "id": "seasonality",
+   "term": "seasonality",
+   "forms": [
+    "seasonality",
+    "seasonal",
+    "seasonal pattern",
+    "seasonal effect"
+   ],
+   "rivals": [
+    "trend",
+    "lag",
+    "time series"
+   ],
+   "meaning": "What is a pattern that repeats at regular calendar times?",
+   "statements": [
+    "What is a pattern that repeats at regular calendar times?",
+    "Ice cream sales may show what each summer?",
+    "What can also happen on the same day each week?"
+   ],
+   "teach": [
+    [
+     "What is a pattern that repeats at regular calendar times?",
+     "Which pattern repeats at regular times on the calendar?",
+     "Name the pattern that repeats at regular calendar times."
+    ],
+    [
+     "Ice cream sales may show what each summer?",
+     "What may ice cream sales show each summer?",
+     "Name what ice cream sales may show every summer."
+    ],
+    [
+     "What can also happen on the same day each week?",
+     "Which repeating pattern can happen on the same day each week?",
+     "Name the pattern that can happen on the same day each week."
+    ]
+   ],
+   "lessons": [
+    [
+     "Ice cream sales go up every summer and down every winter, year after year. What is this pattern called?",
+     "A pattern that repeats at the same time each year is called what?",
+     "What is a regular pattern that repeats each year called?"
+    ],
+    [
+     "Toy stores sell the most every December. What is this yearly pattern called?",
+     "Sales that jump at the same time every year show what?",
+     "What do we call ups and downs that come back on the calendar every year?"
+    ],
+    [
+     "Pool visits rise every July and drop every January. What is this called?",
+     "A repeating yearly rise and fall in data is called what?",
+     "What is the calendar-based repeating pattern in a time series called?"
+    ],
+    [
+     "A trend is the long-run direction. A pattern that repeats at the same time every year is called what?",
+     "The business cycle lasts years and isn't regular. A pattern that comes back every summer is called what?",
+     "A slow rise over 20 years is a trend. A jump every December is called what?"
+    ]
+   ],
+   "practice": [
+    "What do we call a pattern that repeats at regular calendar times?",
+    "Ice cream sales rise each summer. What does that show?"
+   ],
+   "sealed": [
+    [
+     "Sales jump every December. What kind of pattern is that?",
+     "Ice cream sells most every summer. What does that show?"
+    ],
+    [
+     "Which pattern makes ice cream sales climb each summer?",
+     "Stores are busiest every Saturday. What pattern is that?"
+    ],
+    [
+     "Which pattern can repeat on the same weekday?",
+     "What do we call a pattern that comes back at the same calendar times?"
+    ],
+    [
+     "Which pattern repeats each year at the same months?",
+     "Every summer, ice cream shops get busy. What is this pattern?"
+    ],
+    [
+     "What do summer ice cream peaks each year show?",
+     "Traffic is light every Sunday. What kind of pattern is this?"
+    ],
+    [
+     "What pattern shows up each Monday in sales data?",
+     "A rise every spring and a dip every fall show what?"
+    ],
+    [
+     "What repeats on a regular calendar schedule in data?",
+     "Ice cream sales rise in summer and fall in winter. What is this?"
+    ],
+    [
+     "Which pattern explains more ice cream sold every July?",
+     "A spike every Friday is an example of what?"
+    ],
+    [
+     "Which pattern can come back on the same day every week?",
+     "Name a repeating pattern tied to the calendar."
+    ]
+   ]
+  },
+  {
+   "id": "lag",
+   "term": "lag",
+   "forms": [
+    "lag",
+    "lags",
+    "lagged",
+    "lagged value"
+   ],
+   "rivals": [
+    "forecast",
+    "trend",
+    "residual"
+   ],
+   "meaning": "What uses a value from an earlier time?",
+   "statements": [
+    "What uses a value from an earlier time?",
+    "Yesterday's price is a one-day what of today's price series?",
+    "What can help us study delayed effects?"
+   ],
+   "teach": [
+    [
+     "What uses a value from an earlier time?",
+     "Which term means using a value from an earlier time?",
+     "Name what uses a value from an earlier time."
+    ],
+    [
+     "Yesterday's price is a one-day what of today's price series?",
+     "What is yesterday's price to today's price series?",
+     "Name what yesterday's price is for today's price series."
+    ],
+    [
+     "What can help us study delayed effects?",
+     "Which tool helps study delayed effects?",
+     "Name what can help us study delayed effects."
+    ]
+   ],
+   "lessons": [
+    [
+     "This month's sales are used to explain next month's hiring. Using an earlier value like that is called what?",
+     "Using last month's number to help explain this month's number is called what?",
+     "What is the earlier value of a variable used in a time series model called?"
+    ],
+    [
+     "A farmer uses last year's rain to explain this year's crop. What is last year's rain called in the model?",
+     "A variable from one period back is called what?",
+     "What do we call a past value of a variable used in a regression?"
+    ],
+    [
+     "Rates are cut today, but jobs grow only months later. What is the delay called?",
+     "The time between a cause and its effect is called what?",
+     "What is the delay between a change and its effect called in a time series?"
+    ],
+    [
+     "A forecast looks ahead. Using a past value, like yesterday's price, is called what?",
+     "A trend is long-run direction. Yesterday's value used today is called what?",
+     "Seasonality repeats each year. A value from one step back in time is called what?"
+    ]
+   ],
+   "practice": [
+    "What do we call a value from an earlier time used in a model?",
+    "Yesterday's price is what of today's price?"
+   ],
+   "sealed": [
+    [
+     "We use last month's number in place of this month's. What is that?",
+     "Last week's sales are a one-week what of this week's sales?"
+    ],
+    [
+     "What is last year's income to this year's income series?",
+     "An ad today may raise sales next month. What helps study this delay?"
+    ],
+    [
+     "Which tool shows effects that show up later?",
+     "What do we call a value taken from an earlier time?"
+    ],
+    [
+     "Which tool looks back to an earlier value in a series?",
+     "Yesterday's temperature is a one-day what?"
+    ],
+    [
+     "A price from two days ago is a two-day what?",
+     "Rain today may help crops weeks later. What helps study that?"
+    ],
+    [
+     "To see a slow, delayed effect, what do we add to a model?",
+     "Using a past value of a series is called what?"
+    ],
+    [
+     "What is an earlier time's value used in a model?",
+     "Last month's rent is a one-month what of rent?"
+    ],
+    [
+     "What is the value from one day before called in a series?",
+     "What helps measure effects that take time to appear?"
+    ],
+    [
+     "Name the tool for delayed effects in data.",
+     "Name the earlier value of a series used now."
+    ]
+   ]
+  },
+  {
+   "id": "forecast",
+   "term": "forecast",
+   "forms": [
+    "forecast",
+    "forecasts",
+    "forecasting",
+    "prediction",
+    "predictions"
+   ],
+   "rivals": [
+    "lag",
+    "trend",
+    "regression"
+   ],
+   "meaning": "What estimates a future value?",
+   "statements": [
+    "What estimates a future value?",
+    "Past data can help us make what?",
+    "What can miss when conditions change?"
+   ],
+   "teach": [
+    [
+     "What estimates a future value?",
+     "Which estimate is about a future value?",
+     "Name the estimate of a future value."
+    ],
+    [
+     "Past data can help us make what?",
+     "What can past data help us make?",
+     "Name what past data can help us make."
+    ],
+    [
+     "What can miss when conditions change?",
+     "Which future estimate can miss when conditions change?",
+     "Name the estimate that can miss when conditions change."
+    ]
+   ],
+   "lessons": [
+    [
+     "A store owner uses past sales to guess how many toys will sell next month. What is that guess called?",
+     "A data-based guess about a future value is called what?",
+     "What is an estimate of a future value made from data called?"
+    ],
+    [
+     "A weather reporter says tomorrow will be 75 degrees. What is that called?",
+     "Telling what will likely happen later, using data, is called what?",
+     "What do we call a statement of what a future number will be?"
+    ],
+    [
+     "An economist says GDP will grow 2 percent next year. What is that called?",
+     "A future GDP number from a model is called what?",
+     "What is a model's guess about next year called?"
+    ],
+    [
+     "A lag looks back at the past. A guess about the future is called what?",
+     "A residual is a past miss. A guess about what comes next is called what?",
+     "A trend is the direction so far. A guess of next year's value is called what?"
+    ]
+   ],
+   "practice": [
+    "What do we call an estimate of a future value?",
+    "Which estimate uses past data to look ahead?"
+   ],
+   "sealed": [
+    [
+     "We guess next year's sales from data. What is that guess?",
+     "We use ten years of sales to guess next year. What are we making?"
+    ],
+    [
+     "Which future estimate is built from past data?",
+     "A storm nobody expected made the estimate wrong. What missed?"
+    ],
+    [
+     "When things change, which future estimate can be off?",
+     "What do we call an estimate of what will happen later?"
+    ],
+    [
+     "Which estimate looks ahead to a future number?",
+     "Old numbers can help us make what about the future?"
+    ],
+    [
+     "What do we build from history to estimate what comes next?",
+     "What can turn out wrong if the world changes suddenly?"
+    ],
+    [
+     "New conditions can make what miss?",
+     "Tomorrow's weather estimate is an example of what?"
+    ],
+    [
+     "What is an estimate of a value not yet seen?",
+     "Looking at past prices helps make what?"
+    ],
+    [
+     "Past records feed into which estimate of the future?",
+     "Which estimate of the future can fail after a big change?"
+    ],
+    [
+     "A sudden change in conditions can throw off what?",
+     "Name an estimate made about the future."
+    ]
+   ]
+  },
+  {
+   "id": "omitted_variable_bias",
+   "term": "omitted variable bias",
+   "forms": [
+    "omitted variable bias",
+    "omitted-variable bias",
+    "omitted variables bias",
+    "missing variable bias"
+   ],
+   "rivals": [
+    "multicollinearity",
+    "residual",
+    "seasonality"
+   ],
+   "meaning": "What can arise when a missing factor affects the outcome and is linked to a predictor?",
+   "statements": [
+    "What can arise when a missing factor affects the outcome and is linked to a predictor?",
+    "Leaving out house size may skew a model of price and room count. What bias is this?",
+    "Accounting for a missing common factor can reduce what?"
+   ],
+   "teach": [
+    [
+     "What can arise when a missing factor affects the outcome and is linked to a predictor?",
+     "Which bias can come from a missing factor that affects the outcome and links to a predictor?",
+     "Name the bias from a missing factor tied to both the outcome and a predictor."
+    ],
+    [
+     "Leaving out house size may skew a model of price and room count. What bias is this?",
+     "Which bias may come from leaving house size out of a price and room count model?",
+     "Name the bias when house size is left out of a model of price and room count."
+    ],
+    [
+     "Accounting for a missing common factor can reduce what?",
+     "What can be reduced by accounting for a missing common factor?",
+     "Name the bias that accounting for a missing common factor can reduce."
+    ]
+   ],
+   "lessons": [
+    [
+     "A study finds kids who carry umbrellas get wet more, but it leaves out rain. What error is that?",
+     "Leaving rain out makes umbrellas look like they cause getting wet. What is this error called?",
+     "What is the error from leaving out an important variable that affects both sides called?"
+    ],
+    [
+     "A study says ice cream causes sunburns, but forgot sunny weather. What error is that?",
+     "Missing the sunny weather that drives both ice cream and sunburn makes what problem?",
+     "What do we call a wrong estimate caused by a left-out variable?"
+    ],
+    [
+     "A study says bigger shoes make kids read better, but it ignores age. What error is that?",
+     "Older kids have bigger feet and read better, so leaving out age causes what?",
+     "What is the bias from forgetting to include a key variable called?"
+    ],
+    [
+     "Multicollinearity is when the included variables are too alike. Leaving out an important variable causes what?",
+     "A residual is one point's miss. A wrong estimate caused by a missing variable is called what?",
+     "Bias from a bad sample is one kind. Bias from a variable left out of the regression is called what?"
+    ]
+   ],
+   "practice": [
+    "What bias comes from a missing factor that affects the outcome and a predictor?",
+    "Which bias can adding the missing common factor reduce?"
+   ],
+   "sealed": [
+    [
+     "A factor left out of a model affects the result and a predictor. What problem is this?",
+     "A price model uses rooms but forgets house size. What bias may appear?"
+    ],
+    [
+     "Room count gets credit that belongs to house size. Which bias is this?",
+     "Adding the left-out factor to the model can shrink which bias?"
+    ],
+    [
+     "What bias goes down when we include the missing common factor?",
+     "Which bias comes from leaving out a factor that matters?"
+    ],
+    [
+     "What do we call the error from a missing variable that links to a predictor?",
+     "What bias may skew a home price model missing house size?"
+    ],
+    [
+     "Forgetting house size can twist the room count effect. What is this bias?",
+     "Putting house size back into the model can cut which bias?"
+    ],
+    [
+     "Which bias can we lower by adding a factor we forgot?",
+     "A hidden factor drives both the outcome and a predictor. What bias can result?"
+    ],
+    [
+     "Leaving out an important variable can cause which bias?",
+     "A model of rent leaves out floor space but keeps rooms. Which bias could happen?"
+    ],
+    [
+     "Bigger houses have more rooms, but size is left out. What bias follows?",
+     "Including a shared hidden factor helps fix what?"
+    ],
+    [
+     "What bias gets smaller when the common factor is measured?",
+     "Name the bias caused by a missing factor in a model."
+    ]
+   ]
+  },
+  {
+   "id": "multicollinearity",
+   "term": "multicollinearity",
+   "forms": [
+    "multicollinearity",
+    "collinearity",
+    "multi-collinearity",
+    "multicollinear"
+   ],
+   "rivals": [
+    "omitted variable bias",
+    "regression",
+    "R-squared"
+   ],
+   "meaning": "What occurs when predictors are strongly linked in a linear way?",
+   "statements": [
+    "What occurs when predictors are strongly linked in a linear way?",
+    "What can make separate effects hard to measure?",
+    "Using height in feet and inches as two predictors creates perfect what?"
+   ],
+   "teach": [
+    [
+     "What occurs when predictors are strongly linked in a linear way?",
+     "Which problem happens when predictors are strongly linked in a straight-line way?",
+     "Name the problem of predictors strongly linked in a linear way."
+    ],
+    [
+     "What can make separate effects hard to measure?",
+     "Which problem can make separate effects hard to measure?",
+     "Name the problem that can make separate effects hard to measure."
+    ],
+    [
+     "Using height in feet and inches as two predictors creates perfect what?",
+     "What does using height in feet and in inches as two predictors create?",
+     "Name what you create by using height in feet and inches as two predictors."
+    ]
+   ],
+   "lessons": [
+    [
+     "A study uses both height in inches and height in centimeters to explain shoe size. What problem is that?",
+     "Two explaining variables that carry almost the same information cause what problem?",
+     "What is it called when independent variables in a regression are highly related to each other?"
+    ],
+    [
+     "A study uses both age in years and grade in school to explain reading, and they move almost together. What problem is that?",
+     "When x variables move almost in lockstep, the regression can't tell them apart. What is this called?",
+     "What do we call strong links among the explaining variables?"
+    ],
+    [
+     "A model uses both money spent on TV ads and on radio ads, which always rise together. What problem is that?",
+     "Inputs so alike that their separate effects can't be told apart cause what?",
+     "What is the problem of overlapping independent variables called?"
+    ],
+    [
+     "Omitted variable bias comes from leaving a variable out. Putting in two variables that are almost the same causes what?",
+     "Correlation between y and x is fine. High correlation among the x variables is called what?",
+     "R-squared tells fit. Explaining variables that are too closely tied to each other is called what?"
+    ]
+   ],
+   "practice": [
+    "What problem happens when predictors are strongly linked?",
+    "Height in feet and height in inches are both predictors. What problem is this?"
+   ],
+   "sealed": [
+    [
+     "Two predictors move almost together in a straight line. What is this problem?",
+     "We cannot tell which predictor matters because they move together. What problem is this?"
+    ],
+    [
+     "What makes it hard to pull apart the effects of two predictors?",
+     "A model uses weight in pounds and in kilograms. What problem does it create?"
+    ],
+    [
+     "Temperature in Celsius and in Fahrenheit as two predictors causes what?",
+     "What do we call strong linear links among predictors?"
+    ],
+    [
+     "Which issue arises when predictors are closely tied in a linear way?",
+     "Which problem blurs the separate effect of each predictor?"
+    ],
+    [
+     "Effects get tangled when predictors are linked. What is this called?",
+     "Putting the same height twice, in feet and in inches, causes which problem?"
+    ],
+    [
+     "Two predictors that are the same thing in different units create perfect what?",
+     "Height and arm length are both used and rise together. What problem may appear?"
+    ],
+    [
+     "When predictors track each other closely, what problem is present?",
+     "What problem makes each predictor's own effect hard to pin down?"
+    ],
+    [
+     "Name the problem that mixes up the effects of linked predictors.",
+     "Distance in miles and in kilometers as two predictors gives what problem?"
+    ],
+    [
+     "Which problem is perfect when one predictor is just another in new units?",
+     "Name the problem of predictors that are strongly related in a line."
+    ]
+   ]
+  }
+ ]
+}

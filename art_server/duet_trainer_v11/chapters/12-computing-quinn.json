@@ -1,0 +1,1586 @@
+{
+ "title": "MMLU 12: Computing",
+ "level": "second grade",
+ "concepts": [
+  {
+   "id": "hardware",
+   "term": "hardware",
+   "forms": [
+    "hardware"
+   ],
+   "rivals": [
+    "software",
+    "program",
+    "programs"
+   ],
+   "meaning": "What do we call the parts of a computer you can touch?",
+   "statements": [
+    "What do we call the parts of a computer you can touch?",
+    "A computer's screen and the chips inside it are both what?",
+    "When you replace a broken key on a laptop, you fix a piece of what?"
+   ],
+   "teach": [
+    [
+     "What do we call the parts of a computer you can touch?",
+     "You can touch some parts of a computer. What are those parts called?",
+     "Name the word for the parts of a computer that you can touch."
+    ],
+    [
+     "A computer's screen and the chips inside it are both what?",
+     "What are a computer's screen and the chips inside it both called?",
+     "The screen of a computer and its inside chips are both examples of what?"
+    ],
+    [
+     "When you replace a broken key on a laptop, you fix a piece of what?",
+     "You replace a broken key on a laptop. What kind of computer part did you fix?",
+     "Replacing a broken key on a laptop is fixing a piece of what?"
+    ]
+   ],
+   "lessons": [
+    [
+     "A kid can touch the keyboard, the screen, and the case of a computer. What are these physical parts called?",
+     "The keys, the screen, and the box of a computer are parts you can hold and touch. What do we call them?",
+     "What are the physical parts of a computer that you can touch called?"
+    ],
+    [
+     "Inside a computer there is a chip and wires you could pick up. What are these touchable parts called?",
+     "The chips and wires inside a computer are real things you can hold. What do we call them?",
+     "If you open a computer, the parts you see and can touch are called what?"
+    ],
+    [
+     "A tablet has a glass screen, buttons, and a battery. What are these physical parts called?",
+     "The tablet's screen, buttons, and battery are parts you can touch. What do we call them?",
+     "Parts of a tablet you can hold in your hand are called what?"
+    ],
+    [
+     "A drawing app is software you cannot touch. The tablet you hold in your hands is what?",
+     "Software is the programs on a computer. What do we call the computer parts you can touch?",
+     "A game is software. The keyboard and screen you use to play it are called what?"
+    ]
+   ],
+   "practice": [
+    "The parts of a computer you can touch are called what?",
+    "A broken key on a laptop gets replaced. That fixes a piece of what?"
+   ],
+   "sealed": [
+    [
+     "Which word means the parts of a computer you can touch?",
+     "A computer has a screen and chips inside. What one word names both?"
+    ],
+    [
+     "A laptop key breaks and you replace it. You have fixed a piece of what?",
+     "Some parts of a computer can be touched with your hands. What is the name for them?"
+    ],
+    [
+     "Name what a computer's screen and its chips both are.",
+     "What do you fix a piece of when you replace a broken laptop key?"
+    ],
+    [
+     "What is the word for all the computer parts you are able to touch?",
+     "The chips inside a computer and its screen both belong to what group?"
+    ],
+    [
+     "Name what you are fixing a piece of when you put a new key on a laptop.",
+     "If you can touch a part of a computer, that part is called what?"
+    ],
+    [
+     "Screen and chips: both of these computer parts are what?",
+     "A broken key on a laptop is a broken piece of what?"
+    ],
+    [
+     "Give the computer word for the parts you can touch.",
+     "What do we call things like a computer's screen and the chips inside it?"
+    ],
+    [
+     "Putting a new key where a broken one was on a laptop fixes a piece of what?",
+     "Touchable parts of a computer have one name. What is it?"
+    ],
+    [
+     "A computer's chips sit inside it, and it also has a screen. Both are what?",
+     "You swap a broken laptop key for a new one. Which word names what you fixed a piece of?"
+    ]
+   ]
+  },
+  {
+   "id": "software",
+   "term": "software",
+   "forms": [
+    "software"
+   ],
+   "rivals": [
+    "hardware",
+    "input",
+    "output"
+   ],
+   "meaning": "What is the collection of programs that tell a computer what to do called?",
+   "statements": [
+    "What is the collection of programs that tell a computer what to do called?",
+    "Drawing apps and video games are examples of what?",
+    "Installing a new version of a program is a way to update what?"
+   ],
+   "teach": [
+    [
+     "What is the collection of programs that tell a computer what to do called?",
+     "Programs tell a computer what to do. What is the whole collection of them called?",
+     "Name the collection of programs that tell a computer what to do."
+    ],
+    [
+     "Drawing apps and video games are examples of what?",
+     "What are drawing apps and video games both examples of?",
+     "A drawing app and a video game are two examples of what?"
+    ],
+    [
+     "Installing a new version of a program is a way to update what?",
+     "What can you update by installing a new version of a program?",
+     "You install a new version of a program. What have you updated?"
+    ]
+   ],
+   "lessons": [
+    [
+     "A kid opens a drawing app on the computer. You cannot touch the app. What is the app called?",
+     "The drawing app runs on the computer but is not something you can hold. What do we call programs like it?",
+     "What are programs and apps that run on a computer called?"
+    ],
+    [
+     "A game on the school computer is a program that runs on it. What is the game called?",
+     "The math game is a set of instructions the computer runs. What do we call it?",
+     "Programs like games that run on a computer are called what?"
+    ],
+    [
+     "A web browser and a word app both run on a laptop. What are they called?",
+     "The browser and word app are programs, not parts you can touch. What do we call them?",
+     "What are the apps that tell a laptop what to do called?"
+    ],
+    [
+     "The keyboard and screen are hardware you can touch. The game you play on them is called what?",
+     "Hardware is the parts you can hold. What do we call the programs and apps on a computer?",
+     "A mouse is hardware. A drawing app is called what?"
+    ]
+   ],
+   "practice": [
+    "The collection of programs that tell a computer what to do is called what?",
+    "You can update what by installing a new version of a program?"
+   ],
+   "sealed": [
+    [
+     "Which word means the collection of programs that tell a computer what to do?",
+     "Name what drawing apps and video games are examples of."
+    ],
+    [
+     "Name what gets updated when you install a new version of a program.",
+     "A computer is told what to do by a collection of programs. What is that collection?"
+    ],
+    [
+     "Video games and drawing apps both belong to what group?",
+     "A new version of a program is installed. What does this update?"
+    ],
+    [
+     "What do we call all the programs that tell a computer what to do?",
+     "Which computer word covers both drawing apps and video games?"
+    ],
+    [
+     "By installing a new version of a program, you update your what?",
+     "Give the computer word for the programs that tell a computer what to do."
+    ],
+    [
+     "A video game is one example. A drawing app is another. Examples of what?",
+     "When a new version of a program goes onto a computer, what is being updated?"
+    ],
+    [
+     "All the programs telling a computer what to do, taken together, are called what?",
+     "What do we call things like drawing apps and video games on a computer?"
+    ],
+    [
+     "What part of a computer do you update when you install a newer version of a program?",
+     "There is one word for the programs that tell a computer what to do. What is it?"
+    ],
+    [
+     "Drawing apps are one kind and video games are another kind of what?",
+     "To update this, you install a new version of a program. What is it?"
+    ]
+   ]
+  },
+  {
+   "id": "input",
+   "term": "input",
+   "forms": [
+    "input",
+    "inputs"
+   ],
+   "rivals": [
+    "output",
+    "outputs"
+   ],
+   "meaning": "What is information sent into a computer or program called?",
+   "statements": [
+    "What is information sent into a computer or program called?",
+    "The words you type are what to a writing app?",
+    "A robot can use a light reading as what to decide when to turn on a lamp?"
+   ],
+   "teach": [
+    [
+     "What is information sent into a computer or program called?",
+     "Information is sent into a computer or program. What is that information called?",
+     "Name the information that is sent into a computer or program."
+    ],
+    [
+     "The words you type are what to a writing app?",
+     "You type words into a writing app. What are those words to the app?",
+     "To a writing app, the words you type are what?"
+    ],
+    [
+     "A robot can use a light reading as what to decide when to turn on a lamp?",
+     "A robot uses a light reading to decide when to turn on a lamp. What is the reading to the robot?",
+     "What is a light reading to a robot that uses it to decide when to turn on a lamp?"
+    ]
+   ],
+   "lessons": [
+    [
+     "A kid types their name into the computer. What is the information they put in called?",
+     "The letters you type go into the computer. What do we call information you put into a computer?",
+     "When you give the computer your name by typing, what is that called?"
+    ],
+    [
+     "You click a button with the mouse to tell the computer what to do. What is that click called?",
+     "A mouse click sends information into the computer. What do we call it?",
+     "What is the information you send into a computer with a click called?"
+    ],
+    [
+     "You talk into a microphone and the computer hears your voice. What is your voice called?",
+     "Your voice goes into the computer through a microphone. What do we call information going in?",
+     "What is the sound you put into a computer by speaking called?"
+    ],
+    [
+     "The picture on the screen is output. The words you type into the computer are called what?",
+     "Output comes out of a computer. What do we call information you put into it?",
+     "A printed page is output. What is the click you give the computer called?"
+    ]
+   ],
+   "practice": [
+    "Information sent into a computer or program is called what?",
+    "A robot takes in a light reading to decide when to turn on a lamp. The reading is its what?"
+   ],
+   "sealed": [
+    [
+     "Which word means information sent into a computer or program?",
+     "Name what your typed words are to a writing app."
+    ],
+    [
+     "To decide when to turn on a lamp, a robot can use a light reading as its what?",
+     "What do we call information that goes into a computer or program?"
+    ],
+    [
+     "A writing app gets the words you type. What do we call those words?",
+     "Name what a light reading is for a robot that decides when to turn on a lamp."
+    ],
+    [
+     "A computer or program is sent some information. What is the name for it?",
+     "When you type words, the writing app takes them in as what?"
+    ],
+    [
+     "A light reading goes into a robot, which then decides when to turn on a lamp. What is the reading called?",
+     "Give the computer word for information sent into a program."
+    ],
+    [
+     "What computer word names the words you type into a writing app?",
+     "A robot decides when to turn on a lamp from a light reading. The light reading is the robot's what?"
+    ],
+    [
+     "When information is sent into a computer, that information is the what?",
+     "You type a sentence in a writing app. To the app, that sentence is what?"
+    ],
+    [
+     "What do we call the light reading a robot uses to decide when to switch on a lamp?",
+     "There is a word for information a computer or program is sent. What is it?"
+    ],
+    [
+     "For a writing app, the typed words it takes in are its what?",
+     "A lamp robot takes a light reading and uses it to decide. Which computer word names the reading?"
+    ]
+   ]
+  },
+  {
+   "id": "output",
+   "term": "output",
+   "forms": [
+    "output",
+    "outputs"
+   ],
+   "rivals": [
+    "input",
+    "inputs"
+   ],
+   "meaning": "What is information a computer gives back called?",
+   "statements": [
+    "What is information a computer gives back called?",
+    "A song from the speakers is one kind of what?",
+    "The total a calculator shows after adding is its what?"
+   ],
+   "teach": [
+    [
+     "What is information a computer gives back called?",
+     "A computer gives back information. What is that information called?",
+     "Name the information that a computer gives back."
+    ],
+    [
+     "A song from the speakers is one kind of what?",
+     "A computer plays a song from its speakers. In computer words, what is the song one kind of?",
+     "In computer words, what is a song from the speakers one kind of?"
+    ],
+    [
+     "The total a calculator shows after adding is its what?",
+     "A calculator adds and then shows a total. In computer words, what is that total?",
+     "What computer word names the total a calculator shows after adding?"
+    ]
+   ],
+   "lessons": [
+    [
+     "The computer shows a picture on the screen. What is the picture called?",
+     "Words appear on the screen after you type. What do we call information the computer gives back?",
+     "What is the information that comes out of a computer called?"
+    ],
+    [
+     "Music plays from the computer's speakers. What is the music called?",
+     "The speakers send sound out of the computer. What do we call it?",
+     "What is the sound a computer gives back to you called?"
+    ],
+    [
+     "A page comes out of the printer with your story on it. What is the page called?",
+     "The computer gives back your story on paper. What do we call that?",
+     "What is information the computer gives back on paper called?"
+    ],
+    [
+     "Typing is input. The words the computer shows on the screen are called what?",
+     "Input goes into a computer. What do we call information that comes out of it?",
+     "A mouse click is input. What is the sound from the speakers called?"
+    ]
+   ],
+   "practice": [
+    "Information a computer gives back is called what?",
+    "After adding, a calculator shows a total. The total is the calculator's what?"
+   ],
+   "sealed": [
+    [
+     "Which word means information a computer gives back?",
+     "Name what a song from the speakers is one kind of, in computer words."
+    ],
+    [
+     "Name what the total shown by a calculator after adding is, in computer words.",
+     "What do we call the information that comes back from a computer?"
+    ],
+    [
+     "A song comes from the speakers. What computer word names this?",
+     "A calculator finishes adding and shows the total. That total is its what?"
+    ],
+    [
+     "A computer gives some information back to you. What is the name for it?",
+     "The speakers play a song the computer gives back. The song is one kind of what?"
+    ],
+    [
+     "The calculator gives back a total after adding. Which computer word names the total?",
+     "Give the computer word for information that a computer gives back."
+    ],
+    [
+     "What do we call a song from the speakers, since the computer is giving something back?",
+     "What is the total on a calculator after adding, in computer words?"
+    ],
+    [
+     "When a computer gives back information, that information is the what?",
+     "One kind of this is a song from the speakers. What is this?"
+    ],
+    [
+     "You add on a calculator and it shows a total. The shown total is the calculator's what?",
+     "There is a word for the information a computer gives back. What is it?"
+    ],
+    [
+     "When a song plays from the speakers, the song is the computer's what?",
+     "After a calculator adds, it shows the total. What do we call what it shows?"
+    ]
+   ]
+  },
+  {
+   "id": "keyboard",
+   "term": "keyboard",
+   "forms": [
+    "keyboard",
+    "keyboards"
+   ],
+   "rivals": [
+    "mouse",
+    "monitor",
+    "printer"
+   ],
+   "meaning": "What has rows of keys for typing?",
+   "statements": [
+    "What has rows of keys for typing?",
+    "What computer part can you use to enter letters and numbers?",
+    "The space bar puts a space between words. What is the space bar on?"
+   ],
+   "teach": [
+    [
+     "What has rows of keys for typing?",
+     "It has rows of keys, and the keys are for typing. What is it?",
+     "Which computer part has rows of keys for typing?"
+    ],
+    [
+     "What computer part can you use to enter letters and numbers?",
+     "You want to enter letters and numbers into a computer. What do you use?",
+     "Letters and numbers can be entered with which computer part?"
+    ],
+    [
+     "The space bar puts a space between words. What is the space bar on?",
+     "On what computer part do you find the space bar that puts a space between words?",
+     "Where is the space bar that puts a space between words?"
+    ]
+   ],
+   "lessons": [
+    [
+     "A kid presses keys with letters on them to type a story. What is this device called?",
+     "You type words by pressing keys on this device. What is it called?",
+     "What is the input device with letter keys for typing called?"
+    ],
+    [
+     "At school you press the A, B, and C keys to write your name. What device are you using?",
+     "The device with rows of letter and number keys is called what?",
+     "What do we call the device you press keys on to type?"
+    ],
+    [
+     "You press the space bar and the enter key while typing. What device are these keys on?",
+     "The space bar and enter key are part of what typing device?",
+     "What is the device with a space bar and letter keys called?"
+    ],
+    [
+     "A mouse is moved to point and click. What is the device you press keys on to type?",
+     "You point with the mouse. What do we call the device with letter keys for typing?",
+     "A monitor shows pictures. What is the device you type on?"
+    ]
+   ],
+   "practice": [
+    "Rows of keys for typing are found on a what?",
+    "The space bar that puts a space between words is part of a what?"
+   ],
+   "sealed": [
+    [
+     "Name the computer part that has rows of keys for typing.",
+     "Name the computer part you can use to enter letters and numbers."
+    ],
+    [
+     "Name the computer part that has the space bar for putting a space between words.",
+     "Rows of keys for typing make up what computer part?"
+    ],
+    [
+     "To enter letters and numbers, you can use a what?",
+     "A space bar puts a space between words. Which computer part is it on?"
+    ],
+    [
+     "What do we call the part of a computer with rows of keys for typing?",
+     "Which part of a computer lets you enter letters and numbers?"
+    ],
+    [
+     "What computer part holds the space bar, which puts a space between words?",
+     "You see rows of keys made for typing. What are you looking at?"
+    ],
+    [
+     "Entering letters and numbers is a job for which computer part?",
+     "You press the space bar to put a space between words. What part are you using?"
+    ],
+    [
+     "Which word names the thing with rows of typing keys?",
+     "What do we call the computer part used for entering letters and numbers?"
+    ],
+    [
+     "The bar that puts a space between words is found on which computer part?",
+     "Keys in rows, used for typing, are on what computer part?"
+    ],
+    [
+     "You enter letters and numbers into a computer by using its what?",
+     "To put a space between words, you press the space bar on a what?"
+    ]
+   ]
+  },
+  {
+   "id": "mouse",
+   "term": "mouse",
+   "forms": [
+    "mouse",
+    "mice"
+   ],
+   "rivals": [
+    "keyboard",
+    "monitor",
+    "printer"
+   ],
+   "meaning": "What hand tool do you slide to move a pointer on the screen?",
+   "statements": [
+    "What hand tool do you slide to move a pointer on the screen?",
+    "You can click a button on what to pick an item?",
+    "Dragging means moving what while holding a button down?"
+   ],
+   "teach": [
+    [
+     "What hand tool do you slide to move a pointer on the screen?",
+     "You slide a hand tool to move a pointer on the screen. What is the tool called?",
+     "Name the hand tool that you slide to move a pointer on the screen."
+    ],
+    [
+     "You can click a button on what to pick an item?",
+     "To pick an item, you click a button on which computer tool?",
+     "Which hand tool has a button you click to pick an item?"
+    ],
+    [
+     "Dragging means moving what while holding a button down?",
+     "You drag by moving a hand tool while holding its button down. What is the tool?",
+     "Which computer tool do you move while holding a button down when you drag?"
+    ]
+   ],
+   "lessons": [
+    [
+     "A kid moves a small device on the desk to move the arrow on the screen and click. What is it called?",
+     "You slide this small device on the table and press its button to click. What is it called?",
+     "What is the input device you move to point and click?"
+    ],
+    [
+     "You roll this device on a pad and click to open a game. What device are you using?",
+     "To open an app, you point with this hand-held device and click. What is it called?",
+     "What do we call the small device that moves the pointer when you slide it?"
+    ],
+    [
+     "This device has a left button and a right button, and you move it by hand. What is it called?",
+     "The device with a scroll wheel and buttons that you slide around is called what?",
+     "What is the pointing device with buttons that you move on the desk?"
+    ],
+    [
+     "A keyboard is for typing. What is the device you move to point and click?",
+     "You type on the keyboard. What do we call the device you slide to move the pointer?",
+     "A printer puts words on paper. What is the device you click with?"
+    ]
+   ],
+   "practice": [
+    "The hand tool you slide to move a pointer on the screen is called a what?",
+    "To drag, you move which tool while holding a button down?"
+   ],
+   "sealed": [
+    [
+     "Which word names the hand tool you slide to move the pointer on the screen?",
+     "Name the computer tool whose button you click to pick an item."
+    ],
+    [
+     "Name the tool you move while holding a button down when dragging.",
+     "A pointer on the screen moves when you slide this hand tool. What is it?"
+    ],
+    [
+     "You pick an item by clicking a button. What tool is the button on?",
+     "Dragging is done by holding a button down and moving a what?"
+    ],
+    [
+     "What do we call the hand tool that moves a pointer on the screen when you slide it?",
+     "Clicking its button picks an item. What computer tool is it?"
+    ],
+    [
+     "What tool are you moving with its button held down when you drag something?",
+     "To move a pointer on the screen, you slide which hand tool?"
+    ],
+    [
+     "What do we call the hand tool with a button you can click to pick an item?",
+     "Hold a button down and move the tool: that is dragging. Which tool is it?"
+    ],
+    [
+     "Sliding this hand tool moves the pointer on the screen. Name the tool.",
+     "An item gets picked when you click the button of a what?"
+    ],
+    [
+     "What do we call the hand tool used for dragging, moved with a button held down?",
+     "Which computer part is a hand tool that you slide to move a pointer on the screen?"
+    ],
+    [
+     "Which computer part has a button that you click when you want to pick an item?",
+     "When you drag, a button stays down while you move which computer part?"
+    ]
+   ]
+  },
+  {
+   "id": "monitor",
+   "term": "monitor",
+   "forms": [
+    "monitor",
+    "monitors",
+    "screen",
+    "display"
+   ],
+   "rivals": [
+    "printer",
+    "keyboard",
+    "mouse"
+   ],
+   "meaning": "What shows a computer's pictures and words?",
+   "statements": [
+    "What shows a computer's pictures and words?",
+    "A desktop computer can send video to a separate what?",
+    "Two of what can give you room to see a map and a story side by side?"
+   ],
+   "teach": [
+    [
+     "What shows a computer's pictures and words?",
+     "A computer's pictures and words are shown on a part you look at. What is that part called?",
+     "Name the computer part that shows the computer's pictures and words."
+    ],
+    [
+     "A desktop computer can send video to a separate what?",
+     "What separate part can a desktop computer send video to?",
+     "Video from a desktop computer can go to a separate what?"
+    ],
+    [
+     "Two of what can give you room to see a map and a story side by side?",
+     "You want to see a map and a story side by side. Two of which computer part give you room?",
+     "Which computer part, when you have two, gives room for a map and a story side by side?"
+    ]
+   ],
+   "lessons": [
+    [
+     "You look at this device to see your game and your typing. What is it called?"
+    ]
+   ],
+   "practice": [
+    "The part that shows a computer's pictures and words is called a what?",
+    "Having two of which computer part gives you room to see a map and a story side by side?"
+   ],
+   "sealed": [
+    [
+     "Which computer part shows the computer's pictures and words?",
+     "Name the separate part that a desktop computer can send video to."
+    ],
+    [
+     "Name the computer part that, with two of them, lets you see a map and a story side by side.",
+     "You look at it to see a computer's pictures and words. What is it?"
+    ],
+    [
+     "A desktop computer sends its video out to a separate part. Which part?",
+     "A map is on one and a story is on the other, side by side. Two of what?"
+    ],
+    [
+     "What do we call the part of a computer that shows its pictures and words?",
+     "Where can a desktop computer send its video, to a separate what?"
+    ],
+    [
+     "Room to see a map and a story side by side can come from two what?",
+     "Pictures and words from a computer are shown on its what?"
+    ],
+    [
+     "The video from a desktop computer is sent to a separate part for viewing. What is that part?",
+     "What can you have two of so a map and a story fit side by side?"
+    ],
+    [
+     "Which word names the part where a computer's pictures and words are shown?",
+     "What do we call the separate part a desktop computer sends video to?"
+    ],
+    [
+     "With two of these, you have room for a map and a story side by side. What are they?",
+     "A computer's words and pictures show up on one part. Name that part."
+    ],
+    [
+     "Which separate computer part gets video sent from a desktop computer?",
+     "Two of this computer part give you room to view a map next to a story. Which part?"
+    ]
+   ]
+  },
+  {
+   "id": "printer",
+   "term": "printer",
+   "forms": [
+    "printer",
+    "printers"
+   ],
+   "rivals": [
+    "monitor",
+    "scanner",
+    "keyboard"
+   ],
+   "meaning": "What puts words or pictures from a computer onto paper?",
+   "statements": [
+    "What puts words or pictures from a computer onto paper?",
+    "What kind of machine can spray tiny drops of ink to make a picture?",
+    "What one machine can make several paper copies of a class story?"
+   ],
+   "teach": [
+    [
+     "What puts words or pictures from a computer onto paper?",
+     "Words or pictures from a computer are put onto paper. What machine does that?",
+     "Name the machine that puts a computer's words or pictures onto paper."
+    ],
+    [
+     "What kind of machine can spray tiny drops of ink to make a picture?",
+     "Some of these machines spray tiny drops of ink to make a picture. What machines are they?",
+     "Tiny drops of ink are sprayed to make a picture by some what?"
+    ],
+    [
+     "What one machine can make several paper copies of a class story?",
+     "You need several paper copies of a class story. Which computer machine can make them?",
+     "Several paper copies of a class story can come from one what?"
+    ]
+   ],
+   "lessons": [
+    [
+     "A kid sends a story from the computer and it comes out on paper. What device put it on paper?",
+     "This device takes words from the computer and puts them on paper. What is it called?",
+     "What is the output device that puts words and pictures on paper?"
+    ],
+    [
+     "Your drawing comes out on paper so you can take it home. What device made the paper copy?",
+     "The machine next to the computer puts your picture onto paper. What is it called?",
+     "What do we call the device that puts pictures from a computer onto paper?"
+    ],
+    [
+     "The teacher needs paper copies of a worksheet from the computer. What device makes them?",
+     "The worksheet comes out of a machine on paper. What is that machine called?",
+     "What is the device that puts computer pages onto paper called?"
+    ],
+    [
+     "A monitor shows words on a screen. What is the device that puts words on paper?",
+     "The monitor uses a screen. What do we call the output device that uses paper?",
+     "A mouse is for clicking. What device puts your story on paper?"
+    ]
+   ],
+   "practice": [
+    "The machine that puts words or pictures from a computer onto paper is called a what?",
+    "One what can make several paper copies of a class story?"
+   ],
+   "sealed": [
+    [
+     "Which machine puts words or pictures from a computer onto paper?",
+     "Name the machine that may spray tiny drops of ink to make a picture."
+    ],
+    [
+     "Name the computer machine that can make several paper copies of a class story.",
+     "What do we call the machine that puts a computer's words and pictures on paper?"
+    ],
+    [
+     "A machine sprays tiny drops of ink, and a picture forms. What machine is it?",
+     "A class story is on the computer. Which machine can make several paper copies of it?"
+    ],
+    [
+     "A computer's words and pictures can end up on paper. Which machine puts them there?",
+     "Which computer machine can make a picture by spraying tiny drops of ink?"
+    ],
+    [
+     "Several paper copies of a class story are needed. One of which machine can make them all?",
+     "To get words or pictures from a computer onto paper, you use a what?"
+    ],
+    [
+     "Spraying tiny drops of ink to make a picture is how some what work?",
+     "A single machine by the computer makes several paper copies of a class story. What is it?"
+    ],
+    [
+     "Which word names the machine that takes pictures from a computer and puts them on paper?",
+     "What do we call a machine that makes a picture from tiny sprayed drops of ink?"
+    ],
+    [
+     "What do we call the machine that can turn out several paper copies of a class story?",
+     "It puts words from a computer onto paper. What is this machine?"
+    ],
+    [
+     "Some of them make a picture with tiny sprayed ink drops. What are they?",
+     "The class wants several paper copies of its story. What computer machine makes them?"
+    ]
+   ]
+  },
+  {
+   "id": "bit",
+   "term": "bit",
+   "forms": [
+    "bit",
+    "bits"
+   ],
+   "rivals": [
+    "byte",
+    "bytes",
+    "pixel"
+   ],
+   "meaning": "What is one binary digit called?",
+   "statements": [
+    "What is one binary digit called?",
+    "Each what can be either zero or one?",
+    "A single what can record a choice between two states, like on and off?"
+   ],
+   "teach": [
+    [
+     "What is one binary digit called?",
+     "One binary digit has a short name. What is it?",
+     "Name the word for one binary digit."
+    ],
+    [
+     "Each what can be either zero or one?",
+     "It can be either zero or one and nothing else. What is it?",
+     "What computer unit can be either zero or one?"
+    ],
+    [
+     "A single what can record a choice between two states, like on and off?",
+     "What can record a choice between two states, like on and off?",
+     "A choice between two states, like on and off, can be recorded by a single what?"
+    ]
+   ],
+   "lessons": [
+    [
+     "A computer stores data as tiny pieces that are each just one 0 or one 1. What is one of those pieces called?",
+     "One single 0 or 1 in a computer is the smallest piece of data. What do we call it?",
+     "What is the smallest unit of data, just one 0 or one 1, called?"
+    ],
+    [
+     "A light switch can be on or off, like a 1 or a 0. What is one on-or-off piece of computer data called?",
+     "A computer's smallest piece of data is like one light switch, 1 or 0. What is it called?",
+     "What do we call one single on-or-off value, a 1 or a 0, in a computer?"
+    ],
+    [
+     "The number 1 all by itself is one piece of computer data. What is that single piece called?",
+     "A lone 0 stored in a computer is the smallest unit of data. What do we call it?",
+     "What is one 0 or one 1 in computer data called?"
+    ],
+    [
+     "A byte is a group of 8. What is each single 0 or 1 in the byte called?",
+     "A byte holds eight small pieces. What is one of those single 0 or 1 pieces called?",
+     "Bytes are made of smaller pieces. What is the smallest piece, a single 0 or 1, called?"
+    ]
+   ],
+   "practice": [
+    "One binary digit is called a what?",
+    "One what is enough to record a choice between two states, like on and off?"
+   ],
+   "sealed": [
+    [
+     "Which word means one binary digit?",
+     "Name the computer unit that can be either zero or one."
+    ],
+    [
+     "Name the unit that can record a choice between two states, like on and off.",
+     "What do we call a single binary digit?"
+    ],
+    [
+     "A tiny unit in a computer is either zero or one. What is it called?",
+     "A choice between on and off needs just one of these to record it. One what?"
+    ],
+    [
+     "A single binary digit is known as a what?",
+     "What do we call the unit that is always either a zero or a one?"
+    ],
+    [
+     "Which computer unit can record one choice between two states, such as on and off?",
+     "Give the short computer word for one binary digit."
+    ],
+    [
+     "Zero or one: those are the only two things each what can be?",
+     "On and off are two states. A single what can record which one was chosen?"
+    ],
+    [
+     "Just one binary digit: what is its name?",
+     "Which small unit of computer data can be either zero or one?"
+    ],
+    [
+     "What do we call the single unit that records a choice between two states?",
+     "Computers use binary digits. What is one of them called?"
+    ],
+    [
+     "Either zero or one is all it can be. Which computer word names it?",
+     "To record a choice between two states, like on and off, a computer needs only one what?"
+    ]
+   ]
+  },
+  {
+   "id": "byte",
+   "term": "byte",
+   "forms": [
+    "byte",
+    "bytes"
+   ],
+   "rivals": [
+    "bit",
+    "nibble",
+    "pixel"
+   ],
+   "meaning": "What is a group of eight bits called in modern computers?",
+   "statements": [
+    "What is a group of eight bits called in modern computers?",
+    "The eight digits in 10110010 together fill one what?",
+    "Computers often count the size of a file in what?"
+   ],
+   "teach": [
+    [
+     "What is a group of eight bits called in modern computers?",
+     "In modern computers, eight bits make a group. What is the group called?",
+     "Name the group of eight bits in modern computers."
+    ],
+    [
+     "The eight digits in 10110010 together fill one what?",
+     "What do the eight digits in 10110010 fill together?",
+     "Together, the eight digits of 10110010 fill exactly one what?"
+    ],
+    [
+     "Computers often count the size of a file in what?",
+     "What do computers often use to count the size of a file?",
+     "The size of a file is often counted by computers in what units?"
+    ]
+   ],
+   "lessons": [
+    [
+     "A computer groups eight 0s and 1s together. What is that group of 8 called?",
+     "Eight tiny pieces of data, each a 0 or a 1, make one group. What do we call it?",
+     "What is a group of eight 0s and 1s called?"
+    ],
+    [
+     "The letter A is stored in a computer as 01000001, which is eight 0s and 1s. What is that group called?",
+     "A computer saves one letter using a group of eight 0s and 1s. What is that group?",
+     "What do we call the group of eight 0s and 1s that can store one letter?"
+    ],
+    [
+     "11110000 is eight digits of computer data in one group. What is that group called?",
+     "A row of exactly eight 0s and 1s makes one unit. What do we call it?",
+     "What is one unit of eight 0s and 1s called?"
+    ],
+    [
+     "A bit is a single 0 or 1. What is a group of 8 bits called?",
+     "One bit is tiny. What do we call eight bits put together?",
+     "Bits are single 0s and 1s. What is the group of eight of them called?"
+    ]
+   ],
+   "practice": [
+    "A group of eight bits in modern computers is called a what?",
+    "In what units do computers often count the size of a file?"
+   ],
+   "sealed": [
+    [
+     "Which word means a group of eight bits in modern computers?",
+     "Name what the eight digits in 10110010 fill together."
+    ],
+    [
+     "Name the units computers often use to count a file's size.",
+     "What do we call eight bits grouped together in modern computers?"
+    ],
+    [
+     "Look at 10110010. Its eight digits together fill one what?",
+     "A computer tells you the size of a file. What units does it often count in?"
+    ],
+    [
+     "Modern computers group bits by eights. What is one such group?",
+     "The digits in 10110010 number eight. Together they fill one what?"
+    ],
+    [
+     "File size is often counted by computers in which units?",
+     "Eight bits together form one what in modern computers?"
+    ],
+    [
+     "What is filled by the eight digits in 10110010 taken together?",
+     "How big is a file? Computers often count that in what?"
+    ],
+    [
+     "Give the computer word for a group of eight bits.",
+     "Eight digits, as in 10110010, are enough to fill one what?"
+    ],
+    [
+     "What units do computers often count in when they give the size of a file?",
+     "Put eight bits in a group in a modern computer. What do you have?"
+    ],
+    [
+     "Which computer unit is filled by the eight digits in 10110010?",
+     "To give the size of a file, computers often count its what?"
+    ]
+   ]
+  },
+  {
+   "id": "binary",
+   "term": "binary",
+   "forms": [
+    "binary"
+   ],
+   "rivals": [
+    "decimal",
+    "base ten",
+    "hexadecimal"
+   ],
+   "meaning": "What number system uses only zero and one?",
+   "statements": [
+    "What number system uses only zero and one?",
+    "What number system do people also call base two?",
+    "In which number system does counting start with 0, 1, 10 and 11?"
+   ],
+   "teach": [
+    [
+     "What number system uses only zero and one?",
+     "A number system uses only zero and one. What is it called?",
+     "Name the number system that uses only zero and one."
+    ],
+    [
+     "What number system do people also call base two?",
+     "Base two is another name for which number system?",
+     "People also call a number system base two. What is its other name?"
+    ],
+    [
+     "In which number system does counting start with 0, 1, 10 and 11?",
+     "Counting starts with 0, 1, 10 and 11. What number system is that?",
+     "Name the number system where counting starts 0, 1, 10 and 11."
+    ]
+   ],
+   "lessons": [
+    [
+     "Computers count using only two digits, 0 and 1. What is this number system called?",
+     "In this number system, every number is written with only 0s and 1s. What is it called?",
+     "What is the number system that uses only 0 and 1?"
+    ],
+    [
+     "The number 5 written with only 0s and 1s is 101. What number system is that?",
+     "Writing numbers like 101 and 110 using only 0 and 1 is which number system?",
+     "What is the number system called where 2 is written as 10?"
+    ],
+    [
+     "A computer turns your game into only 0s and 1s. What number system is it using?",
+     "Inside a computer everything is stored as 0s and 1s. What is that number system called?",
+     "What do we call the 0s-and-1s number system computers use?"
+    ],
+    [
+     "We count with ten digits, 0 to 9. What is the number system that uses only 0 and 1?",
+     "Our normal numbers use ten digits. What do we call the system with just two digits, 0 and 1?",
+     "A bit is one 0 or 1. What is the whole number system built on only 0 and 1 called?"
+    ]
+   ],
+   "practice": [
+    "The number system that uses only zero and one is called what?",
+    "Counting that starts with 0, 1, 10 and 11 is counting in what?"
+   ],
+   "sealed": [
+    [
+     "Which number system has just zero and one to work with?",
+     "Name the number system that is also called base two."
+    ],
+    [
+     "You count 0, 1, 10, 11 to start. Which number system are you using?",
+     "Which word means a number system with only zero and one?"
+    ],
+    [
+     "Which number system has the other name base two?",
+     "What number system starts its counting with 0, 1, 10 and 11?"
+    ],
+    [
+     "What do we call the number system where the only digits are zero and one?",
+     "Some people say base two. What is the usual name for that number system?"
+    ],
+    [
+     "The first counting numbers are 0, 1, 10 and 11 in which number system?",
+     "Only zero and one are used in this number system. What is its name?"
+    ],
+    [
+     "What is base two also called?",
+     "A count begins 0, 1, 10, 11. What do we call this way of counting?"
+    ],
+    [
+     "Give the name of the number system that uses nothing but zero and one.",
+     "The number system known as base two goes by what other name?"
+    ],
+    [
+     "Which number system begins counting with 0, then 1, then 10, then 11?",
+     "Zero and one are the only digits it uses. Which number system is it?"
+    ],
+    [
+     "Base two and this word mean the same number system. What is the word?",
+     "If counting starts with 0, 1, 10 and 11, the number system is called what?"
+    ]
+   ]
+  },
+  {
+   "id": "algorithm",
+   "term": "algorithm",
+   "forms": [
+    "algorithm",
+    "algorithms"
+   ],
+   "rivals": [
+    "loop",
+    "variable",
+    "bug"
+   ],
+   "meaning": "What is a clear set of steps for solving a problem called?",
+   "statements": [
+    "What is a clear set of steps for solving a problem called?",
+    "What can you write in plain words before you write code?",
+    "A list of steps for putting names in order is what?"
+   ],
+   "teach": [
+    [
+     "What is a clear set of steps for solving a problem called?",
+     "A clear set of steps solves a problem. What is the set of steps called?",
+     "Name a clear set of steps for solving a problem."
+    ],
+    [
+     "What can you write in plain words before you write code?",
+     "Before you write code, you can write this in plain words. What is it?",
+     "Plain words can be used to write what before you write code?"
+    ],
+    [
+     "A list of steps for putting names in order is what?",
+     "What do we call a list of steps for putting names in order?",
+     "You have a list of steps for putting names in order. What is that list?"
+    ]
+   ],
+   "lessons": [
+    [
+     "To make a sandwich: get bread, add peanut butter, add jelly, close it. What are step-by-step instructions like these called?",
+     "A list of steps that tells you how to make a sandwich, in order, is called what?",
+     "What do we call step-by-step instructions to solve a problem?"
+    ],
+    [
+     "To brush your teeth: wet the brush, add toothpaste, brush, rinse. What are steps like these called?",
+     "The exact steps for brushing your teeth, one after another, are called what?",
+     "What is a set of ordered steps that gets a job done called?"
+    ],
+    [
+     "A robot gets the steps: move forward 2, turn left, move forward 1. What are these step-by-step instructions called?",
+     "A kid writes steps for a robot to follow in order to reach the goal. What do we call those steps?",
+     "What is a step-by-step plan a computer or robot follows called?"
+    ],
+    [
+     "A loop repeats steps. What do we call the whole set of step-by-step instructions that solves a problem?",
+     "A variable stores a value. What are the ordered steps that solve a problem called?",
+     "A bug is a mistake in a program. What is the step-by-step plan for solving a problem called?"
+    ]
+   ],
+   "practice": [
+    "A clear set of steps for solving a problem is called what?",
+    "A list of steps for putting names in order is an example of what?"
+   ],
+   "sealed": [
+    [
+     "Which word means a clear set of steps for solving a problem?",
+     "Name what you can write in plain words before writing code."
+    ],
+    [
+     "Name what a list of steps for putting names in order is.",
+     "What do we call a clear set of steps that solves a problem?"
+    ],
+    [
+     "You write it in plain words first, and code comes after. What is it?",
+     "Steps for putting names in order are written in a list. What is the list called?"
+    ],
+    [
+     "You follow a clear set of steps to solve a problem. What is that set called?",
+     "Before any code, you can write this out in plain words. What is it called?"
+    ],
+    [
+     "To put names in order, you follow a list of steps. What is that list of steps?",
+     "Give the computer word for a clear set of steps for solving a problem."
+    ],
+    [
+     "What do we call the thing you can write in plain words before the code?",
+     "Which computer word names a list of steps for putting names in order?"
+    ],
+    [
+     "To solve a problem, you can use a clear set of steps known as what?",
+     "First plain words, then code. What can you write in those plain words?"
+    ],
+    [
+     "Someone writes a list of steps that puts names in order. What have they written?",
+     "Clear steps, set out for solving a problem, make up what?"
+    ],
+    [
+     "Which computer word names what you can write in plain words before you write code?",
+     "A list of steps puts names in order. What kind of thing is the list?"
+    ]
+   ]
+  },
+  {
+   "id": "loop",
+   "term": "loop",
+   "forms": [
+    "loop",
+    "loops"
+   ],
+   "rivals": [
+    "variable",
+    "algorithm",
+    "bug"
+   ],
+   "meaning": "What tells a program to repeat a set of steps?",
+   "statements": [
+    "What tells a program to repeat a set of steps?",
+    "One what can make a character jump ten times?",
+    "What can keep running until a rule tells it to stop?"
+   ],
+   "teach": [
+    [
+     "What tells a program to repeat a set of steps?",
+     "A program is told to repeat a set of steps. What tells it to do that?",
+     "Name the thing that tells a program to repeat a set of steps."
+    ],
+    [
+     "One what can make a character jump ten times?",
+     "What single piece of code can make a character jump ten times?",
+     "A character jumps ten times because of one what?"
+    ],
+    [
+     "What can keep running until a rule tells it to stop?",
+     "It keeps running until a rule tells it to stop. What part of a program is it?",
+     "Which part of a program can keep running until a rule tells it to stop?"
+    ]
+   ],
+   "lessons": [
+    [
+     "A program tells the robot to jump 10 times by repeating one jump step. What are repeating instructions called?",
+     "Instead of writing jump ten times, you tell the computer to repeat jump 10 times. What is that called?",
+     "What do we call instructions in a program that repeat?"
+    ],
+    [
+     "In a game, the music plays again and again from the start. What are instructions that repeat called?",
+     "A program keeps playing the same song over and over. What do we call the repeating part?",
+     "What is the part of a program that runs the same steps again and again?"
+    ],
+    [
+     "A kid's program draws a square: move forward, turn right, and repeat that 4 times. What is the repeating part called?",
+     "To draw a square, the program repeats move and turn four times. What do we call that?",
+     "What are steps called that a program does over and over?"
+    ],
+    [
+     "A variable stores a value. What do we call instructions that repeat again and again?",
+     "An algorithm is a list of steps. What is the part that repeats some steps many times?",
+     "A bug is a mistake. What is it called when a program repeats the same steps?"
+    ]
+   ],
+   "practice": [
+    "The part of code that tells a program to repeat a set of steps is called a what?",
+    "A rule tells it when to stop, and until then it keeps running. What is it?"
+   ],
+   "sealed": [
+    [
+     "Which word names what tells a program to repeat a set of steps?",
+     "Name the piece of code that can make a character jump ten times."
+    ],
+    [
+     "Name the part of a program that can keep running until a rule tells it to stop.",
+     "What do we call the thing in code that makes a program repeat a set of steps?"
+    ],
+    [
+     "A character needs to jump ten times. One of what can make that happen?",
+     "A part of a program runs on and on until a rule says stop. What is that part?"
+    ],
+    [
+     "It tells a program to do a set of steps again and again. What is it?",
+     "Ten jumps by a character can come from just one what?"
+    ],
+    [
+     "What do we call the piece of code that keeps running until a rule stops it?",
+     "To have a program repeat a set of steps, a coder uses a what?"
+    ],
+    [
+     "What do we call the one piece of code that makes a character jump ten times?",
+     "Until a rule tells it to stop, this part of a program keeps running. Which part?"
+    ],
+    [
+     "A set of steps is repeated by a program because of what?",
+     "Just one of these in a program can make a character jump ten times. One what?"
+    ],
+    [
+     "Which coding word names something that keeps running until a rule tells it to stop?",
+     "Give the coding word for what tells a program to repeat a set of steps."
+    ],
+    [
+     "Which coding word names the thing that can make a character jump ten times?",
+     "It runs and runs, and only a rule tells it to stop. What is this piece of code?"
+    ]
+   ]
+  },
+  {
+   "id": "variable",
+   "term": "variable",
+   "forms": [
+    "variable",
+    "variables"
+   ],
+   "rivals": [
+    "loop",
+    "constant",
+    "bug"
+   ],
+   "meaning": "What is a name a program uses to keep track of a value called?",
+   "statements": [
+    "What is a name a program uses to keep track of a value called?",
+    "A game can use a what called score to remember your points?",
+    "The value of a what can change while a program runs?"
+   ],
+   "teach": [
+    [
+     "What is a name a program uses to keep track of a value called?",
+     "A program uses a name to keep track of a value. What is that name called?",
+     "Give the word for a name that a program uses to keep track of a value."
+    ],
+    [
+     "A game can use a what called score to remember your points?",
+     "A game remembers your points with something called score. What kind of thing is score?",
+     "What can a game use, called score, to remember your points?"
+    ],
+    [
+     "The value of a what can change while a program runs?",
+     "Its value can change while a program runs. What is it?",
+     "What has a value that can change while a program runs?"
+    ]
+   ],
+   "lessons": [
+    [
+     "A game keeps your score in a box named score, and it goes up as you play. What is the named box called?",
+     "Your points are stored under the name score, and the number changes. What do we call that?",
+     "What is a named place in a program that stores a value that can change?"
+    ],
+    [
+     "A program saves your name in a spot called playerName. What is that named spot called?",
+     "The name you type is kept in a place called playerName. What do we call a named place that holds a value?",
+     "What is a named place that stores information in a program called?"
+    ],
+    [
+     "A game counts your lives in a place called lives. It goes from 3 to 2 when you get hit. What is that called?",
+     "The number of lives is stored under one name and changes during the game. What do we call it?",
+     "What is a named storage spot whose value can change called?"
+    ],
+    [
+     "A loop repeats steps. What is the named place in a program that stores a value, like a score?",
+     "An algorithm is a list of steps. What do we call a named box that holds a changing number?",
+     "A bug is a mistake. What is a named place that stores a value that can change?"
+    ]
+   ],
+   "practice": [
+    "A name that a program uses to keep track of a value is called a what?",
+    "While a program runs, the value of a what can change?"
+   ],
+   "sealed": [
+    [
+     "Which word means a name a program uses to keep track of a value?",
+     "In a game, score remembers your points. What kind of thing in the program is score?"
+    ],
+    [
+     "Name the thing whose value can change while a program runs.",
+     "What do we call a name in a program that keeps track of a value?"
+    ],
+    [
+     "Name what a game uses, under the name score, to remember your points.",
+     "A program is running, and a value it tracks changes. The value belongs to a what?"
+    ],
+    [
+     "To keep track of a value, a program uses a name. What is this kind of name?",
+     "Your points are remembered by a game in something called score. What is score?"
+    ],
+    [
+     "Which part of a program holds a value that can change as the program runs?",
+     "A value is kept track of in a program by a name known as a what?"
+    ],
+    [
+     "A game's score remembers your points. Which coding word names what score is?",
+     "What do we call something in a program whose value can change while it runs?"
+    ],
+    [
+     "Programs keep track of values with names. What is one of these names called?",
+     "To remember your points, a game can use one of these and call it score. One of what?"
+    ],
+    [
+     "As a program runs, the value kept under this name can change. What is the name called?",
+     "In coding, what is the term for a name that keeps track of a value?"
+    ],
+    [
+     "What do we call the thing named score that a game uses to remember your points?",
+     "Which coding word names a thing with a value that can change during a run of the program?"
+    ]
+   ]
+  },
+  {
+   "id": "bug",
+   "term": "bug",
+   "forms": [
+    "bug",
+    "bugs"
+   ],
+   "rivals": [
+    "debugging",
+    "debug",
+    "virus"
+   ],
+   "meaning": "What is a mistake in a program called?",
+   "statements": [
+    "What is a mistake in a program called?",
+    "What can make a game give the wrong number of points?",
+    "Some of what only show up when a user tries a certain step?"
+   ],
+   "teach": [
+    [
+     "What is a mistake in a program called?",
+     "A program has a mistake in it. What is the mistake called?",
+     "Name the word for a mistake in a program."
+    ],
+    [
+     "What can make a game give the wrong number of points?",
+     "A game gives the wrong number of points. What in its program can cause that?",
+     "The wrong number of points in a game can be caused by a what?"
+    ],
+    [
+     "Some of what only show up when a user tries a certain step?",
+     "What can stay hidden and only show up when a user tries a certain step?",
+     "Which program problems may only show up when a user tries a certain step?"
+    ]
+   ],
+   "lessons": [
+    [
+     "A kid's game shows the wrong score because the program adds wrong. What is that mistake called?",
+     "The program has a mistake that makes the score wrong. What do we call a mistake in a program?",
+     "What is a mistake in a computer program called?"
+    ],
+    [
+     "The robot turns right when the program meant left. What is that mistake in the program called?",
+     "A wrong step in the robot's program makes it go the wrong way. What do we call it?",
+     "What is an error in a program that makes it do the wrong thing called?"
+    ],
+    [
+     "An app closes every time you press start because of a mistake in its code. What is the mistake called?",
+     "A coding error makes the app crash. What do we call that error?",
+     "What is a mistake hiding in an app's code called?"
+    ],
+    [
+     "Debugging is finding and fixing mistakes. What is the mistake itself called?",
+     "You do debugging to fix it. What is the mistake in the program called?",
+     "When you are debugging, what is the error you are looking for called?"
+    ]
+   ],
+   "practice": [
+    "A mistake in a program is called a what?",
+    "Some program mistakes only show up when a user tries a certain step. What are they called?"
+   ],
+   "sealed": [
+    [
+     "Which word means a mistake in a program?",
+     "Name the thing in a program that can make a game give the wrong number of points."
+    ],
+    [
+     "Name the program mistakes that sometimes only show up when a user tries a certain step.",
+     "What do we call a mistake that is in a program?"
+    ],
+    [
+     "A game gives you the wrong number of points. What does its program have?",
+     "A user tries a certain step, and only then does one of these show up. One of what?"
+    ],
+    [
+     "Coders have a short word for a mistake in a program. What is it?",
+     "What do we call the problem in code that makes a game give the wrong number of points?"
+    ],
+    [
+     "What do we call program mistakes that show up only at a certain step a user tries?",
+     "When a program has a mistake, the mistake is known as a what?"
+    ],
+    [
+     "Wrong points in a game can come from a what in the program?",
+     "Until a user tries a certain step, some of these do not show up. Some what?"
+    ],
+    [
+     "Give the coding word for a mistake in a program.",
+     "Which coding word names what can make a game give the wrong number of points?"
+    ],
+    [
+     "Which coding word names mistakes that only show up when a user tries a certain step?",
+     "Something is wrong in a program because of a mistake. What is that mistake called?"
+    ],
+    [
+     "If a game gives the wrong number of points, its code may have a what?",
+     "Some stay out of sight until a user tries a certain step. What are they?"
+    ]
+   ]
+  },
+  {
+   "id": "debugging",
+   "term": "debugging",
+   "forms": [
+    "debugging",
+    "debug"
+   ],
+   "rivals": [
+    "bug",
+    "bugs",
+    "loop"
+   ],
+   "meaning": "What is finding and fixing mistakes in code called?",
+   "statements": [
+    "What is finding and fixing mistakes in code called?",
+    "A coder may check one step at a time while doing what?",
+    "After a fix, running the same test again to check the repair is part of what?"
+   ],
+   "teach": [
+    [
+     "What is finding and fixing mistakes in code called?",
+     "A coder finds and fixes mistakes in code. What is this work called?",
+     "Name the work of finding and fixing mistakes in code."
+    ],
+    [
+     "A coder may check one step at a time while doing what?",
+     "To find a mistake, a coder may check one step at a time. What is this work called?",
+     "Checking one step at a time is something a coder may do during what?"
+    ],
+    [
+     "After a fix, running the same test again to check the repair is part of what?",
+     "A coder fixes a mistake, then runs the same test again to check the repair. What work is this part of?",
+     "Running the same test again after a fix helps check the repair. Which coding job is that a step in?"
+    ]
+   ],
+   "lessons": [
+    [
+     "A kid finds the mistake that makes the score wrong and fixes it. What is finding and fixing mistakes called?",
+     "The game had a mistake, and you found it and fixed it. What do we call that work?",
+     "What is it called when you find and fix mistakes in a program?"
+    ],
+    [
+     "The robot went the wrong way. You check each step, find the wrong turn, and fix it. What is that called?",
+     "Checking a program step by step to find and fix the wrong part is called what?",
+     "What do we call looking for a program's mistake and fixing it?"
+    ],
+    [
+     "An app keeps crashing, so the programmer hunts for the problem and fixes the code. What is that called?",
+     "Finding why an app crashes and fixing the code is called what?",
+     "What is the job of finding and fixing errors in code called?"
+    ],
+    [
+     "A bug is a mistake in a program. What is it called when you find and fix the bug?",
+     "The bug is the mistake. What do we call the work of finding it and fixing it?",
+     "A program has a bug. What is the fixing work called?"
+    ]
+   ],
+   "practice": [
+    "Finding and fixing mistakes in code is called what?",
+    "A coder runs the same test again after a fix to check the repair. This is a step in what?"
+   ],
+   "sealed": [
+    [
+     "Which word means finding and fixing mistakes in code?",
+     "Name the work in which a coder may check one step at a time to find mistakes."
+    ],
+    [
+     "Name the work that includes running the same test again after a fix to check the repair.",
+     "What do we call the job of finding mistakes in code and fixing them?"
+    ],
+    [
+     "A coder goes through the code one step at a time, checking each. What is the coder doing?",
+     "After a fix, a coder runs the same test again. This check of the repair belongs to what work?"
+    ],
+    [
+     "Mistakes in code get found and fixed. What is the name for doing this?",
+     "What is a coder doing when checking one step at a time for mistakes?"
+    ],
+    [
+     "What is a coder doing when a fix is made and the same test is run again to check it?",
+     "Give the coding word for finding and fixing mistakes in code."
+    ],
+    [
+     "One step at a time, a coder checks the code for a mistake. Which coding word names this work?",
+     "The same test is run again after a fix to check the repair. What do we call this whole job?"
+    ],
+    [
+     "When you find and fix the mistakes in your code, you are doing what?",
+     "During what kind of work may a coder check just one step at a time?"
+    ],
+    [
+     "Fix a mistake, then run the same test again to check the repair. What is this work called?",
+     "Coders have a word for finding and fixing mistakes in code. What is it?"
+    ],
+    [
+     "What do we call it when a coder hunts for a mistake by checking one step at a time?",
+     "Which coding word names the work where you fix code and run the same test again to check?"
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1621 @@
+{
+ "title": "MMLU 24: Electrical Engineering",
+ "level": "second grade",
+ "concepts": [
+  {
+   "id": "current",
+   "term": "current",
+   "forms": [
+    "current",
+    "electric current",
+    "electrical current",
+    "amperage"
+   ],
+   "rivals": [
+    "voltage",
+    "resistance",
+    "power"
+   ],
+   "meaning": "It is the flow of electric charge per second. What is it?",
+   "statements": [
+    "It is the flow of electric charge per second. What is it?",
+    "It is measured in amperes. What is it?",
+    "It can flow through a closed wire loop. What is it?"
+   ],
+   "teach": [
+    [
+     "It is the flow of electric charge per second. What is it?",
+     "Which word means the flow of electric charge per second?",
+     "Name the flow of electric charge per second."
+    ],
+    [
+     "It is measured in amperes. What is it?",
+     "Which quantity is measured in amperes?",
+     "Name what is measured in amperes."
+    ],
+    [
+     "It can flow through a closed wire loop. What is it?",
+     "What can flow through a closed wire loop?",
+     "Name what can flow through a closed wire loop."
+    ]
+   ],
+   "lessons": [
+    [
+     "A kid turns on a flashlight, and electric charge flows through the wires to the bulb. What is that flow called?",
+     "The flow of electric charge through a wire is called what?",
+     "What is the flow of electric charge called?"
+    ],
+    [
+     "Like water flowing through a hose, electrons move through a wire. What is the moving electricity called?",
+     "How much charge moves past a point each second is called what?",
+     "What do we call electricity moving through a wire, measured in amps?"
+    ],
+    [
+     "A toaster gets hot because lots of electric charge flows through it. What is that flow called?",
+     "What is measured in amperes?",
+     "What is the rate of flow of charge in a circuit called?"
+    ],
+    [
+     "Voltage is the push. The flow of charge that the push causes is called what?",
+     "Resistance slows it down. What is the flow of electric charge called?",
+     "In a water hose, pressure is like voltage. The water flowing is like what?"
+    ]
+   ],
+   "practice": [
+    "What is the flow of electric charge each second called?",
+    "What is measured in amperes?"
+   ],
+   "sealed": [
+    [
+     "Electric charge flows past a point every second. What is that flow called?",
+     "Which quantity uses amperes, also called amps?"
+    ],
+    [
+     "What can flow around a closed loop of wire?",
+     "Name the charge flow per second in a wire."
+    ],
+    [
+     "Amperes are the unit for what?",
+     "A wire loop is closed. What can now flow through it?"
+    ],
+    [
+     "What do we call how much charge flows each second?",
+     "Which quantity does an ammeter read in amperes?"
+    ],
+    [
+     "Name what flows through a complete wire loop.",
+     "Two amperes is an amount of what?"
+    ],
+    [
+     "Which quantity is charge flowing per second?",
+     "What moves through a closed loop of wire when it is connected?"
+    ],
+    [
+     "What is measured in amps?",
+     "The flow rate of electric charge has what name?"
+    ],
+    [
+     "What flows in a wire loop that has no gap?",
+     "Charge per second moving along a wire is called what?"
+    ],
+    [
+     "An amp is one unit of what?",
+     "What kind of flow happens in a closed wire loop?"
+    ]
+   ]
+  },
+  {
+   "id": "voltage",
+   "term": "voltage",
+   "forms": [
+    "voltage",
+    "potential difference",
+    "electric potential difference"
+   ],
+   "rivals": [
+    "current",
+    "resistance",
+    "power"
+   ],
+   "meaning": "It is the difference in electric potential between two points. What is it?",
+   "statements": [
+    "It is the difference in electric potential between two points. What is it?",
+    "It is measured in volts. What is it?",
+    "It tells how much energy is transferred per unit of charge. What is it?"
+   ],
+   "teach": [
+    [
+     "It is the difference in electric potential between two points. What is it?",
+     "Which word means the difference in electric potential between two points?",
+     "Name the difference in electric potential between two points."
+    ],
+    [
+     "It is measured in volts. What is it?",
+     "What quantity is measured in volts?",
+     "Name the quantity measured in volts."
+    ],
+    [
+     "It tells how much energy is transferred per unit of charge. What is it?",
+     "Which quantity tells how much energy is transferred per unit of charge?",
+     "Name what tells how much energy is transferred per unit of charge."
+    ]
+   ],
+   "lessons": [
+    [
+     "A battery has a label that says 9 volts. That number tells how hard it pushes charge. What is that push called?",
+     "The electric push that makes charge flow is called what?",
+     "What is the electrical push measured in volts called?"
+    ],
+    [
+     "A wall outlet gives a bigger push than a small AA battery. What is bigger at the outlet?",
+     "The difference in electric pressure between two points is called what?",
+     "What do we call the force-like push that drives current through a circuit?"
+    ],
+    [
+     "Like water pressure pushing water through a hose, something pushes electrons through a wire. What is it called?",
+     "What is measured in volts?",
+     "What is the energy per charge between two points called?"
+    ],
+    [
+     "Current is the flow. The push that makes it flow is called what?",
+     "Resistance holds charge back. What pushes it forward?",
+     "Amps measure current. Volts measure what?"
+    ]
+   ],
+   "practice": [
+    "What is the difference in electric potential between two points called?",
+    "What is measured in volts?"
+   ],
+   "sealed": [
+    [
+     "Two points have different electric potential. What is the difference called?",
+     "Which quantity tells how much energy each unit of charge carries over?"
+    ],
+    [
+     "Volts are the unit for what?",
+     "What tells the energy moved per unit of charge?"
+    ],
+    [
+     "A battery is labeled nine volts. What does that number tell?",
+     "Name the electric difference between two points in a circuit."
+    ],
+    [
+     "What do we call energy transferred per unit of charge?",
+     "A meter reads in volts. What does it show?"
+    ],
+    [
+     "Name the quantity whose unit is the volt.",
+     "The electric potential at one point differs from another. Name that difference."
+    ],
+    [
+     "Which quantity is the difference in electric potential across two points?",
+     "How much energy does each unit of charge transfer? What quantity tells this?"
+    ],
+    [
+     "A wall outlet gives 120 volts. 120 volts of what?",
+     "What measures the energy given to each unit of charge?"
+    ],
+    [
+     "Between two points in a circuit there is a difference in electric potential. What is it called?",
+     "What does a voltmeter measure in volts?"
+    ],
+    [
+     "Energy per unit of charge is called what?",
+     "What is 1.5 volts on a small battery a measure of?"
+    ]
+   ]
+  },
+  {
+   "id": "resistance",
+   "term": "resistance",
+   "forms": [
+    "resistance",
+    "electrical resistance",
+    "electric resistance"
+   ],
+   "rivals": [
+    "resistor",
+    "insulator",
+    "current"
+   ],
+   "meaning": "It is opposition to electric current. What is it?",
+   "statements": [
+    "It is opposition to electric current. What is it?",
+    "It is measured in ohms. What is it?",
+    "It limits how much current passes at a given voltage. What is it?"
+   ],
+   "teach": [
+    [
+     "It is opposition to electric current. What is it?",
+     "Which word means opposition to electric current?",
+     "Name the opposition to electric current."
+    ],
+    [
+     "It is measured in ohms. What is it?",
+     "Which quantity is measured in ohms?",
+     "Name what is measured in ohms."
+    ],
+    [
+     "It limits how much current passes at a given voltage. What is it?",
+     "What limits how much current passes at a given voltage?",
+     "Name what limits how much current passes at a given voltage."
+    ]
+   ],
+   "lessons": [
+    [
+     "A thin, long wire lets less electricity through than a thick, short one. What does the thin wire have more of?",
+     "How much a material holds back the flow of charge is called what?",
+     "What is the opposition to the flow of electric current called?"
+    ],
+    [
+     "A toaster wire gets red hot because it fights the flow of electricity. What is that fighting called?",
+     "Holding back the flow and turning some of it into heat is called what?",
+     "What do we call how hard it is for current to pass through something?"
+    ],
+    [
+     "Rubber barely lets electricity through, and copper lets it through easily. Which property is high in rubber?",
+     "What is measured in ohms?",
+     "What is the property of slowing down electric flow called?"
+    ],
+    [
+     "A resistor is the part. The property of holding back current is called what?",
+     "Current is the flow. What is the opposition to the flow called?",
+     "Voltage is the push. What is it called when a material pushes back against the flow?"
+    ]
+   ],
+   "practice": [
+    "What is opposition to electric current called?",
+    "What is measured in ohms?"
+   ],
+   "sealed": [
+    [
+     "Something opposes the flow of electric current. What is that opposing called?",
+     "At a set voltage, what limits how much current gets through?"
+    ],
+    [
+     "Ohms are the unit for what?",
+     "What do we call the way a material fights electric current?"
+    ],
+    [
+     "Raise this and less current passes at the same voltage. What is it?",
+     "Which electric property is given in ohms?"
+    ],
+    [
+     "Which quantity tells how much a wire opposes current?",
+     "A lamp has 100 ohms of what?"
+    ],
+    [
+     "What holds back current when the voltage stays the same?",
+     "Name the opposition a material gives to electric current."
+    ],
+    [
+     "What quantity has ohms as its unit?",
+     "Which property sets how much current flows at a given voltage?"
+    ],
+    [
+     "Opposition to the flow of current is called what?",
+     "Ten ohms measures what?"
+    ],
+    [
+     "What makes it harder for current to pass through a wire?",
+     "What does an ohmmeter measure?"
+    ],
+    [
+     "At the same voltage, more of this means less current. What is it?",
+     "Which property opposes current flowing in a circuit?"
+    ]
+   ]
+  },
+  {
+   "id": "circuit",
+   "term": "circuit",
+   "forms": [
+    "circuit",
+    "circuits",
+    "electric circuit",
+    "closed circuit"
+   ],
+   "rivals": [
+    "switch",
+    "battery",
+    "series circuit"
+   ],
+   "meaning": "It is a path that electric current can follow. What is it?",
+   "statements": [
+    "It is a path that electric current can follow. What is it?",
+    "It must make a complete path for steady current. What is it?",
+    "It can contain wires and a battery and a bulb. What is it?"
+   ],
+   "teach": [
+    [
+     "It is a path that electric current can follow. What is it?",
+     "Which word means a path that electric current can follow?",
+     "Name a path that electric current can follow."
+    ],
+    [
+     "It must make a complete path for steady current. What is it?",
+     "What must make a complete path for steady current?",
+     "Name what must make a complete path for steady current."
+    ],
+    [
+     "It can contain wires and a battery and a bulb. What is it?",
+     "What can contain wires and a battery and a bulb?",
+     "Name what can contain wires and a battery and a bulb."
+    ]
+   ],
+   "lessons": [
+    [
+     "A kid connects a battery, wires, and a bulb in a loop, and the bulb lights. What is the loop called?",
+     "A complete path that electricity flows around is called what?",
+     "What is a closed loop that electric current flows through called?"
+    ],
+    [
+     "If one wire in a flashlight comes loose, the light goes out because the path is broken. What path is broken?",
+     "The full loop from the battery, through the bulb, and back is called what?",
+     "What do we call the path electricity takes from a source and back?"
+    ],
+    [
+     "A toy car has a battery, a switch, a motor, and wires all joined in a loop. What is that loop called?",
+     "Parts joined in a closed path for electricity make what?",
+     "What is a complete electrical path called?"
+    ],
+    [
+     "A switch opens and closes it. What is the complete loop for electricity called?",
+     "A wire is one part. The whole loop of wires and parts is called what?",
+     "A battery gives the push and a bulb uses it. The full loop they sit in is called what?"
+    ]
+   ],
+   "practice": [
+    "What is a path that electric current can follow?",
+    "Wires, a battery and a bulb can be joined to make what?"
+   ],
+   "sealed": [
+    [
+     "Current needs a path to follow. What is that path called?",
+     "Steady current needs a complete one of these. What is it?"
+    ],
+    [
+     "A battery, wires and a bulb are hooked together. What did you build?",
+     "What do we call a loop that electric current can travel through?"
+    ],
+    [
+     "Current goes around a loop. What is that loop called?",
+     "What must be complete for current to stay steady?"
+    ],
+    [
+     "What can hold wires, a battery and a bulb?",
+     "Which path lets electric current flow around?"
+    ],
+    [
+     "A gap in this stops steady current. What is it?",
+     "Name the thing made of a battery, wires and a bulb joined together."
+    ],
+    [
+     "What is the route that current follows called?",
+     "For steady current, what must be a full path?"
+    ],
+    [
+     "Hook a bulb to a battery with wires. What have you made?",
+     "What gives electric current a path to travel?"
+    ],
+    [
+     "Name the complete path current needs to flow steadily.",
+     "A flashlight has a battery, a bulb and wires in a loop. What is the loop called?"
+    ],
+    [
+     "Electric current travels along a path. Name it.",
+     "What contains wires, a battery and a bulb in one loop?"
+    ]
+   ]
+  },
+  {
+   "id": "switch",
+   "term": "switch",
+   "forms": [
+    "switch",
+    "switches",
+    "light switch"
+   ],
+   "rivals": [
+    "diode",
+    "resistor",
+    "battery"
+   ],
+   "meaning": "It is a part that opens or closes a circuit. What is it?",
+   "statements": [
+    "It is a part that opens or closes a circuit. What is it?",
+    "It can turn a lamp on or off. What is it?",
+    "It can stop current by breaking the path. What is it?"
+   ],
+   "teach": [
+    [
+     "It is a part that opens or closes a circuit. What is it?",
+     "Which part opens or closes a circuit?",
+     "Name the part that opens or closes a circuit."
+    ],
+    [
+     "It can turn a lamp on or off. What is it?",
+     "Which part can turn a lamp on or off?",
+     "Name the part that can turn a lamp on or off."
+    ],
+    [
+     "It can stop current by breaking the path. What is it?",
+     "Which part can stop current by breaking the path?",
+     "Name the part that can stop current by breaking the path."
+    ]
+   ],
+   "lessons": [
+    [
+     "A kid flips a button on the wall to turn the room light on and off. What is that button called?",
+     "The part that opens or closes a circuit to turn things on and off is called what?",
+     "What is a device that opens or closes an electric circuit called?"
+    ],
+    [
+     "A flashlight has a slider that turns it on and off by connecting the path. What is it called?",
+     "The part you push to complete or break a flashlight's path is called what?",
+     "What do we call the on-off control in a circuit?"
+    ],
+    [
+     "A toy robot has a little on-off button underneath. What is that part called?",
+     "The on-off part that breaks the electric path is called what?",
+     "What is the part that lets you turn a circuit on and off called?"
+    ],
+    [
+     "A battery gives the push. The part that turns the circuit on and off is called what?",
+     "A fuse breaks the circuit when too much current flows. The part you use on purpose to turn it on and off is called what?",
+     "A wire carries current. The part you flip to stop or start the current is called what?"
+    ]
+   ],
+   "practice": [
+    "What part opens or closes a circuit?",
+    "What can turn a lamp on or off?"
+   ],
+   "sealed": [
+    [
+     "You flip something on the wall and the light comes on. What did you flip?",
+     "By breaking the path, which part stops the flow of current?"
+    ],
+    [
+     "What part can open a circuit and close it again?",
+     "A lamp clicks on and off with what part?"
+    ],
+    [
+     "What breaks the path so current stops?",
+     "A circuit is opened by which part?"
+    ],
+    [
+     "Which part lets you turn a lamp off?",
+     "What do we call the part that closes a circuit?"
+    ],
+    [
+     "Name a part that can break the path of current.",
+     "A lamp goes on when you press what?"
+    ],
+    [
+     "What opens a circuit to stop the current?",
+     "Which part do you use to turn a lamp on?"
+    ],
+    [
+     "What part makes or breaks the circuit when you press it?",
+     "Current stops when this part breaks the path. What is it?"
+    ],
+    [
+     "Closing this part lets current flow again. Name it.",
+     "To light the lamp, you close what?"
+    ],
+    [
+     "Which part can stop the current by opening the path?",
+     "What on the wall turns the lamp on and off?"
+    ]
+   ]
+  },
+  {
+   "id": "battery",
+   "term": "battery",
+   "forms": [
+    "battery",
+    "batteries",
+    "cell",
+    "electric cell"
+   ],
+   "rivals": [
+    "capacitor",
+    "switch",
+    "transformer"
+   ],
+   "meaning": "It is a source of electricity that stores energy in chemicals. What is it?",
+   "statements": [
+    "It is a source of electricity that stores energy in chemicals. What is it?",
+    "It can power a toy without a wall plug. What is it?",
+    "It has a positive end and a negative end. What is it?"
+   ],
+   "teach": [
+    [
+     "It is a source of electricity that stores energy in chemicals. What is it?",
+     "Which source of electricity stores energy in chemicals?",
+     "Name the source of electricity that stores energy in chemicals."
+    ],
+    [
+     "It can power a toy without a wall plug. What is it?",
+     "What can power a toy without a wall plug?",
+     "Name what can power a toy without a wall plug."
+    ],
+    [
+     "It has a positive end and a negative end. What is it?",
+     "Which power source has a positive end and a negative end?",
+     "Name the source with a positive end and a negative end."
+    ]
+   ],
+   "lessons": [
+    [
+     "A kid puts two AA things into a remote control so it can work. What are they called?",
+     "A small device that stores chemical energy and gives electric power is called what?",
+     "What is a device that turns stored chemical energy into electricity called?"
+    ],
+    [
+     "A phone runs all day on a power source inside it that you recharge at night. What is that source called?",
+     "The part inside a phone that stores energy is called what?",
+     "What do we call a portable source of electric power?"
+    ],
+    [
+     "A flashlight goes dim when its power source runs low. What needs replacing?",
+     "The thing in a flashlight with a plus and a minus end is called what?",
+     "What is the source of voltage in a simple flashlight circuit called?"
+    ],
+    [
+     "A wall outlet gives power from the power plant. The power source you can carry around is called what?",
+     "A switch turns it on. The part that provides the voltage is called what?",
+     "A capacitor stores a small charge for a moment. What stores energy for hours using chemicals?"
+    ]
+   ],
+   "practice": [
+    "What source of electricity stores energy in chemicals?",
+    "What lets a toy run with no cord to the wall?"
+   ],
+   "sealed": [
+    [
+     "Chemicals inside it store energy for electricity. What is it?",
+     "It has a plus end and a minus end. What is it?"
+    ],
+    [
+     "A toy runs with no plug in the wall. What powers it?",
+     "Which source of electricity keeps its energy in chemicals?"
+    ],
+    [
+     "Name the part with a positive end and a negative end that powers a flashlight.",
+     "What do we put in a remote control to make it work without a plug?"
+    ],
+    [
+     "What stores chemical energy and gives electricity?",
+     "Plus on one end, minus on the other: what is it?"
+    ],
+    [
+     "Without a wall plug, what can make a toy go?",
+     "Name a source of electricity that holds energy in chemicals."
+    ],
+    [
+     "One end is positive and one end is negative. What has these ends?",
+     "What do we call a chemical store of energy that makes electricity?"
+    ],
+    [
+     "Which power source lets a toy car work away from the wall?",
+     "What source of electricity has a plus end and a minus end?"
+    ],
+    [
+     "Name the source that keeps energy in chemicals to make electricity.",
+     "A clock runs with no cord. What is inside it?"
+    ],
+    [
+     "What has a negative end and a positive end and stores energy?",
+     "A toy needs no plug because it has what?"
+    ]
+   ]
+  },
+  {
+   "id": "conductor",
+   "term": "conductor",
+   "forms": [
+    "conductor",
+    "conductors",
+    "electrical conductor"
+   ],
+   "rivals": [
+    "insulator",
+    "resistor",
+    "semiconductor"
+   ],
+   "meaning": "It is a material that lets charge flow easily. What is it?",
+   "statements": [
+    "It is a material that lets charge flow easily. What is it?",
+    "It can carry current with little resistance. What is it?",
+    "It is often a metal like copper. What is it?"
+   ],
+   "teach": [
+    [
+     "It is a material that lets charge flow easily. What is it?",
+     "Which material lets charge flow easily?",
+     "Name a material that lets charge flow easily."
+    ],
+    [
+     "It can carry current with little resistance. What is it?",
+     "Which material can carry current with little resistance?",
+     "Name the material that can carry current with little resistance."
+    ],
+    [
+     "It is often a metal like copper. What is it?",
+     "What kind of material is often a metal like copper?",
+     "Name the material that is often a metal like copper."
+    ]
+   ],
+   "lessons": [
+    [
+     "Wires are made of copper because electricity moves through copper easily. What is copper called?",
+     "A material that lets electricity flow through it easily is called what?",
+     "What is a material that allows electric current to pass easily called?"
+    ],
+    [
+     "A metal spoon gets hot fast in soup because heat moves through it easily. What is the spoon?",
+     "Metals that let electricity and heat pass are called what?",
+     "What do we call a material that carries electricity well?"
+    ],
+    [
+     "Aluminum foil can carry electricity from a battery to a bulb. What is the foil acting as?",
+     "Silver, copper, and aluminum are all good what?",
+     "What is a good path for electricity called?"
+    ],
+    [
+     "An insulator blocks electricity. A material that lets it through easily is called what?",
+     "Rubber is an insulator. Copper is a what?",
+     "The plastic coating on a wire is an insulator. The metal inside is called what?"
+    ]
+   ],
+   "practice": [
+    "Through what kind of material does charge flow with ease?",
+    "Copper is a good example of what kind of material?"
+   ],
+   "sealed": [
+    [
+     "Charge moves easily through this material. What is it called?",
+     "Current passes this material with little resistance. What is it?"
+    ],
+    [
+     "Copper wire is used because copper is a good what?",
+     "What do we call a material that lets electric charge pass easily?"
+    ],
+    [
+     "Name a material with little resistance to current.",
+     "Metals like copper are often what kind of material?"
+    ],
+    [
+     "What kind of material lets current through with little resistance?",
+     "Electric charge flows easily in what?"
+    ],
+    [
+     "What is copper, since charge flows through it easily?",
+     "Name the material that charge flows through easily."
+    ],
+    [
+     "Which material lets current pass with almost no opposition?",
+     "A metal like copper is usually a what?"
+    ],
+    [
+     "Charge slides easily through which kind of material?",
+     "A wire carries current with little resistance. The wire is made of a what?"
+    ],
+    [
+     "What material is often a metal and lets charge flow?",
+     "Which kind of material has little resistance to electric current?"
+    ],
+    [
+     "Name what copper is in an electric wire.",
+     "What material gives easy flow to charge?"
+    ]
+   ]
+  },
+  {
+   "id": "insulator",
+   "term": "insulator",
+   "forms": [
+    "insulator",
+    "insulators",
+    "insulation",
+    "insulating material"
+   ],
+   "rivals": [
+    "conductor",
+    "resistor",
+    "resistance"
+   ],
+   "meaning": "It is a material that strongly resists electric flow. What is it?",
+   "statements": [
+    "It is a material that strongly resists electric flow. What is it?",
+    "It can cover a wire to keep charge from flowing out. What is it?",
+    "It is often rubber or plastic. What is it?"
+   ],
+   "teach": [
+    [
+     "It is a material that strongly resists electric flow. What is it?",
+     "Which material strongly resists electric flow?",
+     "Name a material that strongly resists electric flow."
+    ],
+    [
+     "It can cover a wire to keep charge from flowing out. What is it?",
+     "What can cover a wire to keep charge from flowing out?",
+     "Name what can cover a wire to keep charge from flowing out."
+    ],
+    [
+     "It is often rubber or plastic. What is it?",
+     "What kind of material is often rubber or plastic?",
+     "Name the material that is often rubber or plastic."
+    ]
+   ],
+   "lessons": [
+    [
+     "Wires are covered in plastic so you don't get shocked. What is the plastic called?",
+     "A material that does not let electricity flow through easily is called what?",
+     "What is a material that blocks electric current called?"
+    ],
+    [
+     "An electrician wears rubber gloves to stay safe. What is rubber called?",
+     "Rubber, plastic, and glass block electricity. What are they called?",
+     "What do we call a material that is a poor conductor of electricity?"
+    ],
+    [
+     "A pot has a plastic handle so it doesn't get hot to touch. What is the handle made of?",
+     "A material that keeps heat or electricity from passing through is called what?",
+     "What is the opposite of a conductor called?"
+    ],
+    [
+     "A conductor lets electricity through. A material that blocks it is called what?",
+     "Copper is a conductor. Rubber is a what?",
+     "The metal inside a wire is a conductor. The plastic coating is called what?"
+    ]
+   ],
+   "practice": [
+    "Electric flow is strongly resisted by what kind of material?",
+    "Rubber and plastic are often what kind of material?"
+   ],
+   "sealed": [
+    [
+     "Electric charge cannot flow well through this material. What is it?",
+     "What kind of material goes around a wire to stop charge leaking out?"
+    ],
+    [
+     "Plastic around a wire is a good what?",
+     "What do we call a material that blocks electric flow?"
+    ],
+    [
+     "Name a material like rubber that resists electric flow.",
+     "What wraps around wires so charge stays inside?"
+    ],
+    [
+     "Which kind of material strongly resists the flow of electricity?",
+     "Rubber is usually what kind of material?"
+    ],
+    [
+     "What keeps charge from escaping out of a wire?",
+     "Name the material that electric flow has a hard time passing through."
+    ],
+    [
+     "The plastic coat on a cord is a what?",
+     "Which material is strongly against electric flow?"
+    ],
+    [
+     "Gloves made of rubber are this kind of material. What is it?",
+     "What do we call a cover that stops charge from leaving a wire?"
+    ],
+    [
+     "Name what plastic usually is when it comes to electricity.",
+     "Which material does not let charge flow easily?"
+    ],
+    [
+     "What material strongly holds back electric flow?",
+     "Rubber and plastic covers on wires are called what?"
+    ]
+   ]
+  },
+  {
+   "id": "resistor",
+   "term": "resistor",
+   "forms": [
+    "resistor",
+    "resistors"
+   ],
+   "rivals": [
+    "resistance",
+    "capacitor",
+    "diode"
+   ],
+   "meaning": "It is a component made to limit electric current. What is it?",
+   "statements": [
+    "It is a component made to limit electric current. What is it?",
+    "It often has colored bands showing its value. What is it?",
+    "It has a set value in ohms when fixed. What is it?"
+   ],
+   "teach": [
+    [
+     "It is a component made to limit electric current. What is it?",
+     "Which component is made to limit electric current?",
+     "Name the component made to limit electric current."
+    ],
+    [
+     "It often has colored bands showing its value. What is it?",
+     "Which part often has colored bands showing its value?",
+     "Name the part that often has colored bands showing its value."
+    ],
+    [
+     "It has a set value in ohms when fixed. What is it?",
+     "Which component has a set value in ohms when fixed?",
+     "Name the component with a set value in ohms when fixed."
+    ]
+   ],
+   "lessons": [
+    [
+     "A kid adds a small striped part to a circuit so the LED doesn't burn out. What is the striped part called?",
+     "A part that limits the current in a circuit is called what?",
+     "What is an electronic part that adds resistance to a circuit called?"
+    ],
+    [
+     "A small part with colored bands slows down the electricity going to a light. What is it called?",
+     "A part made to resist the flow of current is called what?",
+     "What do we call the part that controls how much current flows?"
+    ],
+    [
+     "A dimmer knob uses a part that adds more or less resistance. What is that kind of part called?",
+     "The part measured in ohms that you put in a circuit is called what?",
+     "What is the part whose job is to resist current called?"
+    ],
+    [
+     "Resistance is the property. The part you add to a circuit to provide it is called what?",
+     "A capacitor stores charge. A part that limits current is called what?",
+     "A diode lets current go one way. A part that just slows current down is called what?"
+    ]
+   ],
+   "practice": [
+    "What do we add to a circuit to limit electric current on purpose?",
+    "Bands of color tell the value of what part?"
+   ],
+   "sealed": [
+    [
+     "A part is built to hold current down. What is it?",
+     "Colored stripes on a small part show its value. What is the part?"
+    ],
+    [
+     "A fixed one has a set value in ohms. What is this component?",
+     "What do we call a part made to limit current?"
+    ],
+    [
+     "Which component often wears colored bands?",
+     "Name a part made to keep current low."
+    ],
+    [
+     "What part has a set number of ohms when it is fixed?",
+     "Which component limits the flow of electric current on purpose?"
+    ],
+    [
+     "Name the component with color bands showing its value.",
+     "What fixed part has a value set in ohms?"
+    ],
+    [
+     "What component do builders add to limit current?",
+     "Read the colored bands to learn the value of what?"
+    ],
+    [
+     "Which part is made just to cut down current?",
+     "A fixed part reads 220 ohms. What is it?"
+    ],
+    [
+     "What small component often shows its value with colored bands?",
+     "Name the fixed part whose value is given in ohms."
+    ],
+    [
+     "What part limits current in a circuit by design?",
+     "Colored bands mark the value of which component?"
+    ]
+   ]
+  },
+  {
+   "id": "capacitor",
+   "term": "capacitor",
+   "forms": [
+    "capacitor",
+    "capacitors"
+   ],
+   "rivals": [
+    "battery",
+    "inductor",
+    "resistor"
+   ],
+   "meaning": "It is a part that stores energy in an electric field. What is it?",
+   "statements": [
+    "It is a part that stores energy in an electric field. What is it?",
+    "It holds opposite charges on separated surfaces. What is it?",
+    "It has a value measured in farads. What is it?"
+   ],
+   "teach": [
+    [
+     "It is a part that stores energy in an electric field. What is it?",
+     "Which part stores energy in an electric field?",
+     "Name the part that stores energy in an electric field."
+    ],
+    [
+     "It holds opposite charges on separated surfaces. What is it?",
+     "Which part holds opposite charges on separated surfaces?",
+     "Name the part that holds opposite charges on separated surfaces."
+    ],
+    [
+     "It has a value measured in farads. What is it?",
+     "Which part has a value measured in farads?",
+     "Name the part with a value measured in farads."
+    ]
+   ],
+   "lessons": [
+    [
+     "A camera flash saves up electric charge and lets it all out in one bright burst. What part stores that charge?",
+     "A part that stores electric charge for a short time is called what?",
+     "What is an electronic part that stores charge between two plates called?"
+    ],
+    [
+     "A part with two metal plates and a gap between them holds charge. What is it called?",
+     "Two plates separated by an insulator that store charge make what?",
+     "What do we call a device that stores electrical energy in an electric field?"
+    ],
+    [
+     "Some toys keep a light on for a second after you turn them off because a part stored charge. What part is that?",
+     "The part that fills up with charge and then empties is called what?",
+     "What is the part measured in farads called?"
+    ],
+    [
+     "An inductor stores energy in a magnetic field. A part that stores charge on plates is called what?",
+     "A battery stores energy using chemicals. A part that stores charge on two plates is called what?",
+     "A resistor limits current. A part that stores charge is called what?"
+    ]
+   ],
+   "practice": [
+    "An electric field stores energy in what part?",
+    "Farads measure the value of what part?"
+   ],
+   "sealed": [
+    [
+     "Energy is kept in an electric field by which part?",
+     "Opposite charges sit on two separated surfaces. What part is this?"
+    ],
+    [
+     "Farads are the unit for which part's value?",
+     "What do we call a part that holds energy in an electric field?"
+    ],
+    [
+     "Inside an electric field, which part keeps energy?",
+     "Which part keeps opposite charges on surfaces set apart?"
+    ],
+    [
+     "A part is rated in farads. What is it?",
+     "What holds plus and minus charges on surfaces kept apart?"
+    ],
+    [
+     "Which part saves energy in an electric field?",
+     "Name the part whose value is given in farads."
+    ],
+    [
+     "Two separated surfaces hold opposite charges in what part?",
+     "A part has a value of ten farads. What is it?"
+    ],
+    [
+     "What stores electric field energy?",
+     "Which part uses farads to give its value?"
+    ],
+    [
+     "What part has opposite charges on surfaces that do not touch?",
+     "An electric field holds energy inside which part?"
+    ],
+    [
+     "Name the part rated in farads.",
+     "What keeps charges of opposite signs on two separate surfaces?"
+    ]
+   ]
+  },
+  {
+   "id": "inductor",
+   "term": "inductor",
+   "forms": [
+    "inductor",
+    "inductors"
+   ],
+   "rivals": [
+    "capacitor",
+    "transformer",
+    "resistor"
+   ],
+   "meaning": "It is a component that stores energy in a magnetic field. What is it?",
+   "statements": [
+    "It is a component that stores energy in a magnetic field. What is it?",
+    "It is often a coil of wire. What is it?",
+    "It opposes changes in current. What is it?"
+   ],
+   "teach": [
+    [
+     "It is a component that stores energy in a magnetic field. What is it?",
+     "Which component stores energy in a magnetic field?",
+     "Name the component that stores energy in a magnetic field."
+    ],
+    [
+     "It is often a coil of wire. What is it?",
+     "Which component is often a coil of wire?",
+     "Name the component that is often a coil of wire."
+    ],
+    [
+     "It opposes changes in current. What is it?",
+     "Which component opposes changes in current?",
+     "Name the component that opposes changes in current."
+    ]
+   ],
+   "lessons": [
+    [
+     "A coil of wire in a radio stores energy in a magnetic field when current flows. What is the coil part called?",
+     "A coil of wire used to store energy in a magnetic field is called what?",
+     "What is an electronic part made of a coiled wire called?"
+    ],
+    [
+     "Wrap wire around a nail, send current through it, and it makes a magnetic field. As a circuit part that resists changes in current, what is it called?",
+     "A coil that fights sudden changes in current is called what?",
+     "What do we call a coil that stores magnetic energy?"
+    ],
+    [
+     "Some power supplies have a small doughnut wrapped in wire to smooth the current. What is that part called?",
+     "The part measured in henrys is called what?",
+     "What is the coil part used in filters and power supplies called?"
+    ],
+    [
+     "A capacitor stores energy in an electric field. A coil that stores energy in a magnetic field is called what?",
+     "A transformer has two coils. A single coil used as a circuit part is called what?",
+     "A resistor limits current. A coil that resists changes in current is called what?"
+    ]
+   ],
+   "practice": [
+    "What part puts away energy in a magnetic field?",
+    "What part is often just a coil of wire?"
+   ],
+   "sealed": [
+    [
+     "Energy is kept in a magnetic field by which component?",
+     "Which part fights changes in current?"
+    ],
+    [
+     "A coil of wire is often which component?",
+     "What do we call a component that holds energy in a magnetic field?"
+    ],
+    [
+     "Changes in current are opposed by what part?",
+     "Wire wound in a coil makes what part?"
+    ],
+    [
+     "Which part stores magnetic field energy?",
+     "Current tries to change, and this part resists. What is it?"
+    ],
+    [
+     "What part is usually a wire wound into a coil?",
+     "Name a component that saves energy in a magnetic field."
+    ],
+    [
+     "Which component works against any change in current?",
+     "A magnetic field holds energy inside which part?"
+    ],
+    [
+     "What coil of wire stores energy in a magnetic field?",
+     "What part pushes back when current changes?"
+    ],
+    [
+     "Name a part often made as a coil of wire.",
+     "What component keeps energy in a magnetic field?"
+    ],
+    [
+     "When current speeds up or slows down, which coil part resists?",
+     "Many turns of wire in a coil make which part?"
+    ]
+   ]
+  },
+  {
+   "id": "diode",
+   "term": "diode",
+   "forms": [
+    "diode",
+    "diodes"
+   ],
+   "rivals": [
+    "switch",
+    "resistor",
+    "transistor"
+   ],
+   "meaning": "It is a part that lets current pass mainly one way. What is it?",
+   "statements": [
+    "It is a part that lets current pass mainly one way. What is it?",
+    "It has an anode and a cathode. What is it?",
+    "It can block current in the reverse direction. What is it?"
+   ],
+   "teach": [
+    [
+     "It is a part that lets current pass mainly one way. What is it?",
+     "Which part lets current pass mainly one way?",
+     "Name the part that lets current pass mainly one way."
+    ],
+    [
+     "It has an anode and a cathode. What is it?",
+     "Which part has an anode and a cathode?",
+     "Name the part that has an anode and a cathode."
+    ],
+    [
+     "It can block current in the reverse direction. What is it?",
+     "Which part can block current in the reverse direction?",
+     "Name the part that can block current in the reverse direction."
+    ]
+   ],
+   "lessons": [
+    [
+     "An LED lights up only if you put the battery in the right way around. What kind of part lets current go just one way?",
+     "A part that lets current flow in only one direction is called what?",
+     "What is an electronic part that acts like a one-way gate for current called?"
+    ],
+    [
+     "Like a one-way door at a store, a part lets electricity through one way only. What is it called?",
+     "The one-way valve of electronics is called what?",
+     "What do we call a part that blocks current in the reverse direction?"
+    ],
+    [
+     "A phone charger has parts that turn back-and-forth power into one-way power by letting it pass one way. What are those parts called?",
+     "A part used to change two-way current into one-way current is called what?",
+     "What is the two-lead part that conducts in one direction only called?"
+    ],
+    [
+     "A resistor slows current both ways. A part that lets current go only one way is called what?",
+     "A switch blocks current when it's off. A part that always blocks it in one direction is called what?",
+     "A transistor can amplify signals. A simpler part that only lets current go one way is called what?"
+    ]
+   ],
+   "practice": [
+    "What part lets current pass mainly in one direction?",
+    "What part has an anode and a cathode?"
+   ],
+   "sealed": [
+    [
+     "Current can go through this part one way but not back. What is it?",
+     "Reverse current is stopped by which part?"
+    ],
+    [
+     "An anode and a cathode are the two ends of what part?",
+     "What do we call a one-way part for current?"
+    ],
+    [
+     "Name the part that stops current flowing backward.",
+     "Which part has a cathode on one side?"
+    ],
+    [
+     "What lets current go mostly in one direction?",
+     "Current tries to flow the wrong way and gets blocked. What part did that?"
+    ],
+    [
+     "Which part has an anode?",
+     "Name a part that passes current mainly one way."
+    ],
+    [
+     "What part can block reverse current?",
+     "One end is the anode, the other is the cathode. What part is it?"
+    ],
+    [
+     "Which part is a one-way street for current?",
+     "What do we call a part that refuses current in the reverse direction?"
+    ],
+    [
+     "Anode and cathode are found on what part?",
+     "What part allows current mostly in a single direction?"
+    ],
+    [
+     "What part keeps current from running in reverse?",
+     "An anode leads into which part?"
+    ]
+   ]
+  },
+  {
+   "id": "transformer",
+   "term": "transformer",
+   "forms": [
+    "transformer",
+    "transformers"
+   ],
+   "rivals": [
+    "inductor",
+    "battery",
+    "generator"
+   ],
+   "meaning": "It is a device that changes alternating voltage using magnetism. What is it?",
+   "statements": [
+    "It is a device that changes alternating voltage using magnetism. What is it?",
+    "It uses coils linked by a changing magnetic field. What is it?",
+    "It can raise or lower AC voltage. What is it?"
+   ],
+   "teach": [
+    [
+     "It is a device that changes alternating voltage using magnetism. What is it?",
+     "Which device changes alternating voltage using magnetism?",
+     "Name the device that changes alternating voltage using magnetism."
+    ],
+    [
+     "It uses coils linked by a changing magnetic field. What is it?",
+     "Which device uses coils linked by a changing magnetic field?",
+     "Name the device that uses coils linked by a changing magnetic field."
+    ],
+    [
+     "It can raise or lower AC voltage. What is it?",
+     "Which device can raise or lower AC voltage?",
+     "Name the device that can raise or lower AC voltage."
+    ]
+   ],
+   "lessons": [
+    [
+     "The gray box on a power pole lowers the high voltage from the power lines before it reaches homes. What is it called?",
+     "A device that changes voltage up or down using two coils is called what?",
+     "What is a device that steps voltage up or down called?"
+    ],
+    [
+     "A toy train set plugs into the wall through a box that lowers the voltage for the train. What is the box called?",
+     "A part that takes high voltage in and gives low voltage out is called what?",
+     "What do we call the device with two coils that changes voltage?"
+    ],
+    [
+     "Power plants raise the voltage very high to send electricity far away. What device raises it?",
+     "Stepping voltage up for power lines is done with what?",
+     "What is the device used in power grids to change voltage levels called?"
+    ],
+    [
+     "An inductor is one coil. A device with two coils that changes voltage is called what?",
+     "A diode changes the direction of flow. A device that changes the voltage is called what?",
+     "A battery makes voltage. What device changes voltage from one level to another?"
+    ]
+   ],
+   "practice": [
+    "Magnetism lets which device change alternating voltage?",
+    "To change AC voltage up or down, what device is used?"
+   ],
+   "sealed": [
+    [
+     "A device uses magnetism to change alternating voltage. What is it?",
+     "Two coils are linked by a changing magnetic field. What device is this?"
+    ],
+    [
+     "Which device can step AC voltage up?",
+     "What do we call a device that changes alternating voltage?"
+    ],
+    [
+     "Name the device that lowers AC voltage for a home.",
+     "What device uses coils joined by a changing magnetic field?"
+    ],
+    [
+     "What changes alternating voltage with the help of magnetism?",
+     "Which device can make AC voltage higher or lower?"
+    ],
+    [
+     "Coils linked by a changing magnetic field make up which device?",
+     "Name a device that can step AC voltage down."
+    ],
+    [
+     "What device turns one alternating voltage into another using magnetism?",
+     "Which device raises AC voltage?"
+    ],
+    [
+     "What uses a changing magnetic field between coils?",
+     "Which device can lower AC voltage?"
+    ],
+    [
+     "Name a device that uses magnetism to change AC voltage.",
+     "What has coils tied together by a changing magnetic field?"
+    ],
+    [
+     "Power lines use this device to raise AC voltage. What is it?",
+     "Alternating voltage goes in at one level and out at another. What device did that?"
+    ]
+   ]
+  },
+  {
+   "id": "series_circuit",
+   "term": "series circuit",
+   "forms": [
+    "series circuit",
+    "series",
+    "in series"
+   ],
+   "rivals": [
+    "parallel circuit",
+    "parallel",
+    "circuit"
+   ],
+   "meaning": "It is a circuit with a single path for all the current. What is it?",
+   "statements": [
+    "It is a circuit with a single path for all the current. What is it?",
+    "It sends the same current through each part. What circuit is it?",
+    "It puts components one after another. What circuit is it?"
+   ],
+   "teach": [
+    [
+     "It is a circuit with a single path for all the current. What is it?",
+     "Which circuit has a single path for all the current?",
+     "Name the circuit with a single path for all the current."
+    ],
+    [
+     "It sends the same current through each part. What circuit is it?",
+     "Which circuit sends the same current through each part?",
+     "Name the circuit that sends the same current through each part."
+    ],
+    [
+     "It puts components one after another. What circuit is it?",
+     "Which circuit puts components one after another?",
+     "Name the circuit that puts components one after another."
+    ]
+   ],
+   "lessons": [
+    [
+     "A kid hooks three bulbs one after another in a single loop. If one bulb breaks, all go out. What kind of circuit is that?",
+     "A circuit where parts are connected one after another along one path is called what?",
+     "What is a circuit with only one path for current called?"
+    ],
+    [
+     "Old holiday lights all went dark when one bulb burned out because there was only one path. What kind of circuit was that?",
+     "One path, so one break stops everything. What circuit is that?",
+     "What do we call a circuit where the same current goes through every part in a line?"
+    ],
+    [
+     "Two batteries placed end to end in a flashlight, plus to minus, are connected how?",
+     "Parts joined in a single chain, end to end, make what circuit?",
+     "What is a single-loop circuit called?"
+    ],
+    [
+     "A parallel circuit has many paths. A circuit with just one path is called what?",
+     "In a house, outlets keep working if one lamp breaks because they have separate paths. A circuit where one break stops everything is called what?",
+     "Branches make a parallel circuit. One single line of parts makes what?"
+    ]
+   ],
+   "practice": [
+    "What circuit has one single path for all the current?",
+    "In what circuit are parts placed one after another?"
+   ],
+   "sealed": [
+    [
+     "All the current must go along just one path. What kind of circuit is that?",
+     "The same current flows through every part. Which circuit is it?"
+    ],
+    [
+     "Bulbs are lined up one after another. What kind of circuit is this?",
+     "What do we call a circuit with only one path?"
+    ],
+    [
+     "Which circuit sends equal current through each part?",
+     "Name a circuit where parts sit one after the next."
+    ],
+    [
+     "What circuit gives current only one road to travel?",
+     "Each part gets the same current. What circuit is this?"
+    ],
+    [
+     "Parts follow one another in a single line. What circuit is this?",
+     "Which circuit has a lone path for current?"
+    ],
+    [
+     "Same current in every part: which circuit is that?",
+     "A chain of lights joined end to end makes what circuit?"
+    ],
+    [
+     "Which circuit has just one path for every bit of current?",
+     "What circuit puts components in a row, one by one?"
+    ],
+    [
+     "In which circuit is the current the same everywhere?",
+     "One path carries all the current here. What circuit is it?"
+    ],
+    [
+     "What circuit connects its parts one after the other?",
+     "Which circuit has no branches, only one path?"
+    ]
+   ]
+  },
+  {
+   "id": "parallel_circuit",
+   "term": "parallel circuit",
+   "forms": [
+    "parallel circuit",
+    "parallel",
+    "in parallel"
+   ],
+   "rivals": [
+    "series circuit",
+    "series",
+    "circuit"
+   ],
+   "meaning": "It is a circuit with branches across the same two points. What is it?",
+   "statements": [
+    "It is a circuit with branches across the same two points. What is it?",
+    "It offers current more than one route. What circuit is it?",
+    "It has the same voltage across each branch. What circuit is it?"
+   ],
+   "teach": [
+    [
+     "It is a circuit with branches across the same two points. What is it?",
+     "Which circuit has branches across the same two points?",
+     "Name the circuit with branches across the same two points."
+    ],
+    [
+     "It offers current more than one route. What circuit is it?",
+     "Which circuit offers current more than one route?",
+     "Name the circuit that offers current more than one route."
+    ],
+    [
+     "It has the same voltage across each branch. What circuit is it?",
+     "Which circuit has the same voltage across each branch?",
+     "Name the circuit with the same voltage across each branch."
+    ]
+   ],
+   "lessons": [
+    [
+     "In a house, one lamp can break and the others stay on because each has its own path. What kind of circuit is that?",
+     "A circuit with more than one path for current is called what?",
+     "What is a circuit with separate branches for each part called?"
+    ],
+    [
+     "A kid wires two bulbs so each has its own loop back to the battery. If one goes out, the other stays lit. What circuit is that?",
+     "Each bulb on its own branch makes what kind of circuit?",
+     "What do we call a circuit where each part gets the full voltage on its own path?"
+    ],
+    [
+     "Modern holiday lights stay on when one bulb breaks because of the many paths. What circuit is that?",
+     "Many paths, so one break doesn't stop the others. What circuit is that?",
+     "What is a branching circuit called?"
+    ],
+    [
+     "A series circuit has one path. A circuit with several paths is called what?",
+     "In a series circuit one break turns everything off. In what circuit do the other parts stay on?",
+     "One line of parts makes a series circuit. Side-by-side branches make what?"
+    ]
+   ],
+   "practice": [
+    "Branches across two shared points form what circuit?",
+    "In which circuit does current have more than one route?"
+   ],
+   "sealed": [
+    [
+     "A circuit splits into branches between the same two points. What kind is it?",
+     "Each branch has the same voltage across it. Which circuit is this?"
+    ],
+    [
+     "Current can take more than one route. What circuit is this?",
+     "What do we call a circuit with branches?"
+    ],
+    [
+     "Which circuit gives every branch the same voltage?",
+     "Name a circuit with several routes for current."
+    ],
+    [
+     "What circuit offers current many paths?",
+     "Branches connect to the same two points. Name the circuit."
+    ],
+    [
+     "Every branch gets equal voltage in which circuit?",
+     "Which circuit lets current choose among routes?"
+    ],
+    [
+     "Name the circuit with more than one path for current.",
+     "Voltage is equal on all branches of which circuit?"
+    ],
+    [
+     "Home outlets are wired in branches across the same two points. What circuit is that?",
+     "Which circuit has branches, not one single path?"
+    ],
+    [
+     "In which circuit does each branch share the same voltage?",
+     "What circuit gives current more than one way to go?"
+    ],
+    [
+     "Name the circuit whose branches join the same two points.",
+     "Several routes for current make which circuit?"
+    ]
+   ]
+  },
+  {
+   "id": "alternating_current",
+   "term": "alternating current",
+   "forms": [
+    "alternating current",
+    "AC",
+    "alternating"
+   ],
+   "rivals": [
+    "direct current",
+    "DC",
+    "current"
+   ],
+   "meaning": "It is a flow of electric charge that reverses direction again and again. What is it?",
+   "statements": [
+    "It is a flow of electric charge that reverses direction again and again. What is it?",
+    "It often has a wave shape over time. What current is it?",
+    "It is commonly delivered to homes by power lines. What is it?"
+   ],
+   "teach": [
+    [
+     "It is a flow of electric charge that reverses direction again and again. What is it?",
+     "Which current reverses direction again and again?",
+     "Name the flow of charge that reverses direction again and again."
+    ],
+    [
+     "It often has a wave shape over time. What current is it?",
+     "Which current often has a wave shape over time?",
+     "Name the current that often has a wave shape over time."
+    ],
+    [
+     "It is commonly delivered to homes by power lines. What is it?",
+     "Which current is commonly delivered to homes by power lines?",
+     "Name the current commonly delivered to homes by power lines."
+    ]
+   ],
+   "lessons": [
+    [
+     "The plugs in a kid's house give electricity that flows back and forth many times a second. What is that kind of electricity called?",
+     "Electric flow that keeps switching direction is called what?",
+     "What is electric current that changes direction again and again called?"
+    ],
+    [
+     "In the US, wall outlets give current that switches direction 60 times a second. What is it called?",
+     "Current that reverses direction many times each second is called what?",
+     "What do we call the kind of current from power lines and wall outlets?"
+    ],
+    [
+     "Power plants send electricity that flows one way and then the other, over and over. What is it called?",
+     "The back-and-forth current used in power grids is called what?",
+     "What is the current that transformers can step up and down called?"
+    ],
+    [
+     "Direct current flows one way only, like from a battery. Current that keeps changing direction is called what?",
+     "A battery gives DC. A wall outlet gives what?",
+     "DC goes one way. What is the back-and-forth kind called?"
+    ]
+   ],
+   "practice": [
+    "What flow of charge keeps changing direction back and forth?",
+    "What kind of current do power lines bring to homes?"
+   ],
+   "sealed": [
+    [
+     "Charge flows one way, then the other, again and again. What is this current?",
+     "Which current makes wavy lines on a time chart?"
+    ],
+    [
+     "Which current reaches houses through power lines?",
+     "What do we call current that keeps reversing direction?"
+    ],
+    [
+     "Its graph over time looks like a wave. Which current is it?",
+     "What current comes into homes from power lines?"
+    ],
+    [
+     "What current flips direction over and over?",
+     "Electric companies send which current to homes?"
+    ],
+    [
+     "A wave shape over time is typical of which current?",
+     "Name the current that turns around again and again."
+    ],
+    [
+     "What kind of current do wall outlets in homes usually give?",
+     "Which current reverses its flow many times each second?"
+    ],
+    [
+     "What current is drawn as a wave over time?",
+     "Power lines deliver which current to houses?"
+    ],
+    [
+     "Name a flow of charge that keeps reversing.",
+     "What current shows a wave pattern over time?"
+    ],
+    [
+     "Which current goes back and forth instead of one way?",
+     "Your house gets which current from the power lines?"
+    ]
+   ]
+  }
+ ]
+}

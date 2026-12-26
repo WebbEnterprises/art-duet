@@ -1,0 +1,1623 @@
+{
+ "title": "MMLU 28: Miscellaneous",
+ "level": "second grade",
+ "concepts": [
+  {
+   "id": "thermometer",
+   "term": "thermometer",
+   "forms": [
+    "thermometer",
+    "thermometers"
+   ],
+   "rivals": [
+    "barometer",
+    "rain gauge",
+    "anemometer"
+   ],
+   "meaning": "What tool do we use to measure temperature?",
+   "statements": [
+    "What tool do we use to measure temperature?",
+    "Which tool tells how hot or cold a thing is?",
+    "Which tool may have degrees Celsius written on it?"
+   ],
+   "teach": [
+    [
+     "What tool do we use to measure temperature?",
+     "Temperature is measured with which tool?",
+     "Name the tool for measuring temperature."
+    ],
+    [
+     "Which tool tells how hot or cold a thing is?",
+     "You want to know how hot or cold the water is. What tool do you use?",
+     "Name the tool that tells if something is hot or cold."
+    ],
+    [
+     "Which tool may have degrees Celsius written on it?",
+     "Degrees Celsius are the marks on which tool?",
+     "Name a tool with marks for degrees Celsius."
+    ]
+   ],
+   "lessons": [
+    [
+     "What tool measures how hot or cold something is?",
+     "Grandpa dips a tool into the fish tank to make sure the water is warm enough for the fish. What tool is it?",
+     "What tool shows degrees of hot and cold?"
+    ],
+    [
+     "Mom checks if you have a fever. What tool does she put under your tongue?",
+     "Your class checks how warm it is outside. What tool do you read?",
+     "A cook checks if the turkey is hot enough inside. What tool is used?"
+    ],
+    [
+     "A thin glass tube with red liquid that rises when it is warm is what?",
+     "What tool tells you it is 70 degrees today?",
+     "Which tool shows Fahrenheit or Celsius?"
+    ],
+    [
+     "A barometer measures air pressure. What measures temperature?",
+     "A rain gauge measures rain. What measures how hot it is?",
+     "A speedometer shows speed. What shows degrees of heat?"
+    ]
+   ],
+   "practice": [
+    "Which tool tells you the temperature?",
+    "What tool would show whether your soup is hot or cold?"
+   ],
+   "sealed": [
+    [
+     "What tool reads the temperature?",
+     "Is it hot or cold today? Which tool can tell you?"
+    ],
+    [
+     "Which tool has marks for degrees Celsius?",
+     "We measure temperature with a what?"
+    ],
+    [
+     "How hot is the bath? Which tool shows you?",
+     "Degrees Celsius can be written on which measuring tool?"
+    ],
+    [
+     "Name the tool that gives you the temperature.",
+     "Which tool lets you see how warm or cold something is?"
+    ],
+    [
+     "What tool might show 20 degrees Celsius on a warm day?",
+     "To find the temperature, which tool do you need?"
+    ],
+    [
+     "A tool tells how cold the snow is. What tool is it?",
+     "Which tool can count temperature in degrees Celsius?"
+    ],
+    [
+     "What is the tool for finding out the temperature called?",
+     "Which tool shows if your milk is warm or cold?"
+    ],
+    [
+     "Celsius degrees are marked on what tool?",
+     "Which tool would you read to learn the temperature outside?"
+    ],
+    [
+     "A tool measures how hot the oven is. Which tool?",
+     "What tool can show temperature using degrees Celsius?"
+    ]
+   ]
+  },
+  {
+   "id": "barometer",
+   "term": "barometer",
+   "forms": [
+    "barometer",
+    "barometers"
+   ],
+   "rivals": [
+    "thermometer",
+    "anemometer",
+    "rain gauge"
+   ],
+   "meaning": "Which tool measures air pressure?",
+   "statements": [
+    "Which tool measures air pressure?",
+    "Which tool can tell you if air pressure is going up?",
+    "Weather watchers follow changes in the air's weight with which tool?"
+   ],
+   "teach": [
+    [
+     "Which tool measures air pressure?",
+     "Air pressure is measured with what tool?",
+     "Name the tool for measuring air pressure."
+    ],
+    [
+     "Which tool can tell you if air pressure is going up?",
+     "Is the air pressure rising? What tool can show you?",
+     "Name the tool that shows rising air pressure."
+    ],
+    [
+     "Weather watchers follow changes in the air's weight with which tool?",
+     "What tool helps weather watchers see the weight of the air change?",
+     "Name the tool that tracks how hard the air presses down."
+    ]
+   ],
+   "lessons": [
+    [
+     "What tool measures air pressure?",
+     "What tool tells how hard the air is pressing down?",
+     "Which weather tool reads the pressure of the air?"
+    ],
+    [
+     "A weather reporter says the air pressure is falling, so rain may come. What tool showed that?",
+     "Grandpa taps a dial on the wall that reads air pressure to see if a storm is coming. What is the dial?",
+     "Your class weather station has a tool for air pressure. What is it called?"
+    ],
+    [
+     "Falling air pressure often means stormy weather. Which tool shows it falling?",
+     "What tool measures pressure in units like inches of mercury?",
+     "Which tool helps forecast weather by reading pressure?"
+    ],
+    [
+     "A thermometer measures heat. What measures air pressure?",
+     "An anemometer measures wind speed. What measures the push of the air?",
+     "A rain gauge counts rain. Which tool counts air pressure?"
+    ]
+   ],
+   "practice": [
+    "What tool tells weather watchers the air pressure?",
+    "Which tool shows when air pressure climbs?"
+   ],
+   "sealed": [
+    [
+     "What tool do we use for air pressure?",
+     "The air pressing down gets heavier. Which tool tracks that change?"
+    ],
+    [
+     "Which weather tool shows whether air pressure is going up?",
+     "Name the tool that measures the pressure of the air."
+    ],
+    [
+     "What tool helps people who watch the weather track air pressure changes?",
+     "Air pressure is rising. Which tool would show it?"
+    ],
+    [
+     "Which tool is made for measuring air pressure?",
+     "How heavy is the air pressing on us? Which tool helps track it?"
+    ],
+    [
+     "Name the tool that can show air pressure rising.",
+     "Weather watchers use which tool to follow air pressure?"
+    ],
+    [
+     "A tool tells you the air pressure. What is it called?",
+     "Which tool shows changes in the weight of the air above us?"
+    ],
+    [
+     "What tool can tell if the air pressure is climbing?",
+     "Which tool measures how much the air presses down?"
+    ],
+    [
+     "To measure air pressure, which tool do you need?",
+     "Which tool lets weather watchers see the air pressure change?"
+    ],
+    [
+     "Rising air pressure shows up on which tool?",
+     "What weather tool measures the push of the air?"
+    ]
+   ]
+  },
+  {
+   "id": "rain_gauge",
+   "term": "rain gauge",
+   "forms": [
+    "rain gauge",
+    "rain gage",
+    "rain meter"
+   ],
+   "rivals": [
+    "thermometer",
+    "barometer",
+    "anemometer"
+   ],
+   "meaning": "Which tool measures how much rain falls?",
+   "statements": [
+    "Which tool measures how much rain falls?",
+    "Which tool catches rainwater in a marked container?",
+    "Which tool shows rainfall in inches?"
+   ],
+   "teach": [
+    [
+     "Which tool measures how much rain falls?",
+     "How much rain fell today? What tool tells you?",
+     "Name the tool for measuring rain."
+    ],
+    [
+     "Which tool catches rainwater in a marked container?",
+     "A marked container collects water falling from the sky. What tool is it?",
+     "Name the tool that gathers rain in a container with marks."
+    ],
+    [
+     "Which tool shows rainfall in inches?",
+     "What tool can give rainfall in millimeters?",
+     "Name the tool that tells rainfall in inches or millimeters."
+    ]
+   ],
+   "lessons": [
+    [
+     "What tool measures how much rain falls?",
+     "What tube with marks catches rain to measure it?",
+     "Which weather tool tells inches of rainfall?"
+    ],
+    [
+     "After a storm, you check a clear tube in the garden. It shows 1 inch of rain. What is the tube?",
+     "A farmer wants to know how much rain fell on the crops. What tool does the farmer check?",
+     "Your class puts a marked cup outside to catch rain. What tool is that?"
+    ],
+    [
+     "Which tool would show that 2 inches of rain fell overnight?",
+     "What tool is like a measuring cup left out in the weather?",
+     "Which tool collects falling water so we can measure it?"
+    ],
+    [
+     "A thermometer measures temperature. What measures rainfall?",
+     "Air pressure is read on a barometer. Rainfall is read on what?",
+     "A wind vane shows wind direction. What shows how much rain fell?"
+    ]
+   ],
+   "practice": [
+    "What tool tells how much rain came down?",
+    "Which tool collects rain so you can measure it?"
+   ],
+   "sealed": [
+    [
+     "What tool do farmers use to see how much it rained?",
+     "Which tool might show 2 inches of rain?"
+    ],
+    [
+     "Rain falls into a marked container. What is this tool?",
+     "Which tool measures the amount of rain?"
+    ],
+    [
+     "Name the tool that measures rainfall in millimeters.",
+     "What tool holds rainwater so you can read how much fell?"
+    ],
+    [
+     "Which tool catches water from the sky to measure it?",
+     "How many inches of rain fell? Which tool shows that?"
+    ],
+    [
+     "What weather tool tells the amount of rain that fell?",
+     "Which tool has a container with marks to catch rain?"
+    ],
+    [
+     "Which tool can show 10 millimeters of rain?",
+     "What tool collects falling rain and measures it?"
+    ],
+    [
+     "To know how much rain fell, which tool do you check?",
+     "Water from the sky fills a marked cup. Which tool is it?"
+    ],
+    [
+     "Name the tool that gathers rain to measure it.",
+     "Rainfall in inches is read from which tool?"
+    ],
+    [
+     "What tool measures rain in inches or millimeters?",
+     "Which tool tells you how much rain came down last night?"
+    ]
+   ]
+  },
+  {
+   "id": "anemometer",
+   "term": "anemometer",
+   "forms": [
+    "anemometer",
+    "anemometers",
+    "wind meter",
+    "wind gauge"
+   ],
+   "rivals": [
+    "wind vane",
+    "barometer",
+    "speedometer"
+   ],
+   "meaning": "Which tool measures wind speed?",
+   "statements": [
+    "Which tool measures wind speed?",
+    "Which tool has little cups that the wind spins?",
+    "Which tool helps you know how fast the air moves?"
+   ],
+   "teach": [
+    [
+     "Which tool measures wind speed?",
+     "Wind speed is measured with what tool?",
+     "Name the tool for measuring the speed of the wind."
+    ],
+    [
+     "Which tool has little cups that the wind spins?",
+     "Small cups on this tool spin when the wind blows. What is it?",
+     "Name the wind tool with spinning cups."
+    ],
+    [
+     "Which tool helps you know how fast the air moves?",
+     "How fast is the air moving? What tool can tell you?",
+     "Name the tool that shows how quickly air moves."
+    ]
+   ],
+   "lessons": [
+    [
+     "Ruby wants to fly her kite and checks how many miles an hour the breeze is going. What tool tells her that?",
+     "What tool with spinning cups measures wind speed?",
+     "A thermometer reads heat and a rain gauge catches rain. Which tool reads how quickly the air is rushing by?"
+    ],
+    [
+     "On the school roof, little cups spin faster when it is windy. What tool is that?",
+     "A sailor wants to know how strong the wind is. What tool measures wind speed?",
+     "A weather station shows the wind at 20 miles an hour. What tool measured that?"
+    ],
+    [
+     "Which tool's cups spin round and round in the breeze to count speed?",
+     "Ruby's school weather station has little cups that spin faster when it gets windier. What is that tool?",
+     "What tool tells by speed if the wind is a gentle breeze or a strong gust?"
+    ],
+    [
+     "A wind vane shows which way the wind blows. What shows how fast it blows?",
+     "A speedometer shows a car's speed. What shows the wind's speed?",
+     "A barometer measures pressure. What measures wind speed?"
+    ]
+   ],
+   "practice": [
+    "What tool measures how fast the wind blows?",
+    "Which weather tool has cups that turn in the wind?"
+   ],
+   "sealed": [
+    [
+     "What tool tells the speed of the wind?",
+     "Little cups go round and round in the wind. What tool is this?"
+    ],
+    [
+     "Which tool shows how fast the wind is going?",
+     "Name the tool whose cups spin when the wind blows."
+    ],
+    [
+     "How fast is the wind? Which tool measures it?",
+     "What tool uses spinning cups to measure wind?"
+    ],
+    [
+     "Which tool is made to measure wind speed?",
+     "The faster the air moves, the faster its cups spin. What tool is it?"
+    ],
+    [
+     "Name the tool that measures the speed of moving air.",
+     "Which tool has cups that the wind turns?"
+    ],
+    [
+     "What weather tool tells how quickly the wind blows?",
+     "Small spinning cups are part of which tool?"
+    ],
+    [
+     "To find the wind speed, which tool would you use?",
+     "What tool helps tell the speed of the air?"
+    ],
+    [
+     "Which tool's cups whirl in the wind?",
+     "What do we call a tool for measuring wind speed?"
+    ],
+    [
+     "A tool shows how fast the air moves past. What is it?",
+     "Which tool spins its small cups to measure the wind?"
+    ]
+   ]
+  },
+  {
+   "id": "wind_vane",
+   "term": "wind vane",
+   "forms": [
+    "wind vane",
+    "weather vane",
+    "weathervane"
+   ],
+   "rivals": [
+    "anemometer",
+    "compass",
+    "barometer"
+   ],
+   "meaning": "Which tool shows the direction the wind comes from?",
+   "statements": [
+    "Which tool shows the direction the wind comes from?",
+    "Which tool can look like an arrow on top of a roof?",
+    "Which tool turns to face into the wind?"
+   ],
+   "teach": [
+    [
+     "Which tool shows the direction the wind comes from?",
+     "What tool tells which way the wind is coming from?",
+     "Name the tool that shows where the wind comes from."
+    ],
+    [
+     "Which tool can look like an arrow on top of a roof?",
+     "An arrow on a roof turns with the wind. What is it?",
+     "Name the roof tool shaped like an arrow."
+    ],
+    [
+     "Which tool turns to face into the wind?",
+     "What tool swings around to point into the wind?",
+     "Name the tool that points into the wind."
+    ]
+   ],
+   "lessons": [
+    [
+     "Before a sailboat race, Omar looks up at a tall pole where a metal arrow swings to tell him where the breeze is coming from. What is it?",
+     "What tool points to show wind direction?",
+     "Which weather tool tells wind direction?"
+    ],
+    [
+     "A metal rooster on a barn roof turns to show where the wind comes from. What is it?",
+     "On the school roof, an arrow swings to point into the wind. What is it?",
+     "A farmer looks at an arrow on the barn to see if the wind comes from the north. What is it?"
+    ],
+    [
+     "Which tool has an arrow and N, S, E, W letters on a roof?",
+     "What tool turns so its arrow points into the wind?",
+     "Which tool shows wind direction but not wind speed?"
+    ],
+    [
+     "An anemometer shows wind speed. What shows wind direction?",
+     "A compass shows north. What shows where the wind blows from?",
+     "Spinning cups measure wind speed. What turning arrow shows wind direction?"
+    ]
+   ],
+   "practice": [
+    "What tool shows which way the wind is blowing from?",
+    "Which tool on a roof swings to face the wind?"
+   ],
+   "sealed": [
+    [
+     "Where is the wind coming from? Which tool shows you?",
+     "What arrow-shaped tool sits on a roof and turns with the wind?"
+    ],
+    [
+     "Which tool points into the wind?",
+     "Name the tool that tells wind direction."
+    ],
+    [
+     "An arrow on a barn roof swings in the wind. What is it called?",
+     "Which tool tells the direction of the wind?"
+    ],
+    [
+     "What tool turns until it points into the wind?",
+     "Which roof tool looks like an arrow?"
+    ],
+    [
+     "Name the tool that shows the wind's direction.",
+     "What tool can be an arrow that turns on a rooftop?"
+    ],
+    [
+     "Which tool swings to face the wind?",
+     "What tool shows the side the wind blows from?"
+    ],
+    [
+     "What do we call a tool that shows which way the wind comes from?",
+     "An arrow on a roof points into the wind. What is that tool?"
+    ],
+    [
+     "Which tool shows wind direction from the top of a roof?",
+     "Name the tool that turns to point toward the wind."
+    ],
+    [
+     "The wind blows from the north. Which tool points that way?",
+     "Which weather tool can look like a big arrow?"
+    ]
+   ]
+  },
+  {
+   "id": "compass",
+   "term": "compass",
+   "forms": [
+    "compass",
+    "compasses"
+   ],
+   "rivals": [
+    "wind vane",
+    "sundial",
+    "protractor"
+   ],
+   "meaning": "Which tool has a needle that helps you find north?",
+   "statements": [
+    "Which tool has a needle that helps you find north?",
+    "What tool uses the magnet power of Earth to show directions?",
+    "A hiker needs to find east. Which tool helps?"
+   ],
+   "teach": [
+    [
+     "Which tool has a needle that helps you find north?",
+     "What tool's needle points you to the north?",
+     "Name the tool with a needle for finding north."
+    ],
+    [
+     "What tool uses the magnet power of Earth to show directions?",
+     "Earth's magnetic field moves the needle of which tool?",
+     "Name the tool that shows direction with help from Earth's magnetic field."
+    ],
+    [
+     "A hiker needs to find east. Which tool helps?",
+     "What tool shows a hiker which way is west?",
+     "Name the tool hikers use to find east and west."
+    ]
+   ],
+   "lessons": [
+    [
+     "What tool shows which way is north?",
+     "The sun rises in the east, but on a cloudy day, what tool can still show you which way is north?",
+     "What tool helps you find directions with a magnet needle?"
+    ],
+    [
+     "Hikers lost in the woods use what tool to find north?",
+     "A scout holds a tool with a spinning needle to find the way. What is it?",
+     "A sailor at sea finds east and west with what tool?"
+    ],
+    [
+     "Which tool has a magnet needle and the letters N, E, S, W?",
+     "Which tool works because Earth is like a big magnet?",
+     "What tool points north so you can find your way?"
+    ],
+    [
+     "A map shows places. What tool shows which way is north?",
+     "A wind vane points into the wind. What tool points north?",
+     "A telescope helps you see far. What tool helps you tell north from south?"
+    ]
+   ],
+   "practice": [
+    "Which tool helps you find north?",
+    "What tool would a hiker carry to know which way is east?"
+   ],
+   "sealed": [
+    [
+     "What tool has a needle that points north?",
+     "Earth's magnetic field turns the needle on which tool?"
+    ],
+    [
+     "Which tool tells you which way is north?",
+     "A lost hiker wants to go west. What tool helps?"
+    ],
+    [
+     "Name the tool that shows directions with a needle.",
+     "What tool works because Earth has a magnetic field?"
+    ],
+    [
+     "Which tool helps you find east, west, north and south?",
+     "The needle of this tool points north. What is it?"
+    ],
+    [
+     "What direction tool does a hiker use in the woods?",
+     "Which tool uses a magnetic needle to show direction?"
+    ],
+    [
+     "To find north, which tool would you use?",
+     "What tool shows direction using Earth's magnet pull?"
+    ],
+    [
+     "Which tool shows a hiker where east is?",
+     "Name the tool whose needle helps find north."
+    ],
+    [
+     "What tool's needle is moved by Earth's magnetic field?",
+     "Which tool tells which way to walk to go west?"
+    ],
+    [
+     "A tool with a needle shows you north. What is it called?",
+     "Which tool helps hikers find their direction?"
+    ]
+   ]
+  },
+  {
+   "id": "telescope",
+   "term": "telescope",
+   "forms": [
+    "telescope",
+    "telescopes"
+   ],
+   "rivals": [
+    "microscope",
+    "compass",
+    "sundial"
+   ],
+   "meaning": "Which instrument helps us see faraway things in more detail?",
+   "statements": [
+    "Which instrument helps us see faraway things in more detail?",
+    "Which instrument can show far-off planets at night?",
+    "Which instrument gathers light from faraway stars?"
+   ],
+   "teach": [
+    [
+     "Which instrument helps us see faraway things in more detail?",
+     "What instrument makes far-off objects look clearer?",
+     "Name the instrument for seeing faraway objects up close."
+    ],
+    [
+     "Which instrument can show far-off planets at night?",
+     "You want to see distant planets in the night sky. What do you use?",
+     "Name the instrument that shows planets far away."
+    ],
+    [
+     "Which instrument gathers light from faraway stars?",
+     "What instrument collects the light of distant stars?",
+     "Name the instrument that gathers starlight."
+    ]
+   ],
+   "lessons": [
+    [
+     "What tool makes far away things look closer?",
+     "What tool do we use to look at stars and planets?",
+     "Which tool helps you see the moon's craters up close?"
+    ],
+    [
+     "At night, a kid looks at Saturn's rings through a long tube. What tool is it?",
+     "Astronomers look at faraway galaxies with what tool?",
+     "A sailor looks at a distant ship through a tube with lenses. What tool is it?"
+    ],
+    [
+     "Galileo used which tool to see Jupiter's moons?",
+     "Hubble is a famous what that floats in space?",
+     "Which tool uses lenses or mirrors to see things very far away?"
+    ],
+    [
+     "A microscope shows tiny things. What tool shows far away things?",
+     "A microscope looks at germs. What tool looks at stars?",
+     "Binoculars use two eyes. What one-tube tool shows planets?"
+    ]
+   ],
+   "practice": [
+    "What instrument helps you see faraway stars?",
+    "Which instrument makes a distant planet look bigger?"
+   ],
+   "sealed": [
+    [
+     "What do astronomers look through to see faraway things?",
+     "Which instrument can show Saturn's rings in the night sky?"
+    ],
+    [
+     "Name the instrument that collects light from far-off stars.",
+     "Which instrument shows faraway objects in greater detail?"
+    ],
+    [
+     "What instrument lets you look at distant planets?",
+     "Which instrument gathers starlight so we can see stars better?"
+    ],
+    [
+     "Which instrument would you point at the night sky to see planets?",
+     "What instrument helps you see things that are very far away?"
+    ],
+    [
+     "Light from faraway stars is gathered by which instrument?",
+     "Name the instrument that makes faraway objects look clear."
+    ],
+    [
+     "What instrument shows details of things far away?",
+     "Which instrument can help you see a planet far out in space?"
+    ],
+    [
+     "To see distant planets at night, what instrument do you need?",
+     "Which instrument gathers light from stars far away?"
+    ],
+    [
+     "Name the instrument used to look at faraway planets.",
+     "Which instrument makes distant objects look more detailed?"
+    ],
+    [
+     "What instrument catches light from distant stars?",
+     "Which instrument helps us see far-off things better?"
+    ]
+   ]
+  },
+  {
+   "id": "microscope",
+   "term": "microscope",
+   "forms": [
+    "microscope",
+    "microscopes"
+   ],
+   "rivals": [
+    "telescope",
+    "ruler",
+    "magnifying glass"
+   ],
+   "meaning": "Which instrument makes tiny things look much bigger?",
+   "statements": [
+    "Which instrument makes tiny things look much bigger?",
+    "Which instrument can show cells we cannot see with our eyes alone?",
+    "Which instrument has a stage for a glass slide?"
+   ],
+   "teach": [
+    [
+     "Which instrument makes tiny things look much bigger?",
+     "What instrument helps tiny things appear larger?",
+     "Name the instrument that makes very small things look big."
+    ],
+    [
+     "Which instrument can show cells we cannot see with our eyes alone?",
+     "Cells are too small to see by ourselves. What instrument shows them?",
+     "Name the instrument that lets us see cells."
+    ],
+    [
+     "Which instrument has a stage for a glass slide?",
+     "A small glass slide sits on the stage of which instrument?",
+     "Name the instrument with a stage for slides."
+    ]
+   ],
+   "lessons": [
+    [
+     "What tool makes tiny things look big?",
+     "What tool lets you see germs and cells?",
+     "Which tool helps you see things too small for your eyes?"
+    ],
+    [
+     "In science class, you look at onion skin up close with what tool?",
+     "A doctor looks at a drop of blood to see the cells. What tool is used?",
+     "A kid sees the tiny hairs on an ant's leg through a lens tool. What tool is it?"
+    ],
+    [
+     "Which tool has a glass slide, a stage and lenses to see small things?",
+     "Scientists find bacteria with what tool?",
+     "Which tool helped people first see living cells?"
+    ],
+    [
+     "A telescope shows far away things. What shows tiny things?",
+     "A telescope looks at stars. What looks at germs?",
+     "A magnifying glass makes things a little bigger. What tool makes cells look really big?"
+    ]
+   ],
+   "practice": [
+    "What instrument lets you see tiny cells?",
+    "Which instrument makes a small bug look very large?"
+   ],
+   "sealed": [
+    [
+     "What instrument do scientists use to look at cells?",
+     "You put a glass slide on its stage. What is this instrument?"
+    ],
+    [
+     "Which instrument makes tiny things look huge?",
+     "Name the instrument for seeing cells."
+    ],
+    [
+     "What instrument helps you see things too small for your eyes?",
+     "A slide goes on the stage of what instrument?"
+    ],
+    [
+     "Which instrument has a stage where a slide sits?",
+     "What instrument makes a grain of salt look large?"
+    ],
+    [
+     "Name the instrument that shows tiny cells.",
+     "Which instrument makes small things appear much larger?"
+    ],
+    [
+     "What instrument would you use to see cells in a leaf?",
+     "Which instrument has a small stage for glass slides?"
+    ],
+    [
+     "Which science instrument makes little things look big?",
+     "Cells can be seen with which instrument?"
+    ],
+    [
+     "What instrument holds a glass slide on its stage?",
+     "Which instrument lets us see things our eyes alone cannot?"
+    ],
+    [
+     "To see a tiny cell, which instrument do you need?",
+     "What instrument makes tiny objects look much bigger?"
+    ]
+   ]
+  },
+  {
+   "id": "stopwatch",
+   "term": "stopwatch",
+   "forms": [
+    "stopwatch",
+    "stopwatches",
+    "stop watch"
+   ],
+   "rivals": [
+    "hourglass",
+    "sundial",
+    "metronome",
+    "speedometer"
+   ],
+   "meaning": "Which clock measures how long something takes?",
+   "statements": [
+    "Which clock measures how long something takes?",
+    "Which clock starts and stops when you press a button?",
+    "Which clock records a runner's time in parts of a second?"
+   ],
+   "teach": [
+    [
+     "Which clock measures how long something takes?",
+     "What clock is made to time how long a thing lasts?",
+     "Name the clock for timing how long something takes."
+    ],
+    [
+     "Which clock starts and stops when you press a button?",
+     "You press a button to start it and press again to stop it. What is it?",
+     "Name the clock that starts and stops with a button."
+    ],
+    [
+     "Which clock records a runner's time in parts of a second?",
+     "A runner's race time is often recorded with what?",
+     "Name the clock that times runners to a fraction of a second."
+    ]
+   ],
+   "lessons": [
+    [
+     "What tool times how long something takes, with start and stop buttons?",
+     "What tool do coaches use to time a race?",
+     "Which timer starts at zero and counts up when you press a button?"
+    ],
+    [
+     "At field day, a teacher times your 50-yard dash. What tool is clicked?",
+     "A swim coach times each lap. What tool does the coach hold?",
+     "You time how long you can hold your breath with a start button. What tool is it?"
+    ],
+    [
+     "Which tool shows minutes, seconds and parts of a second for a race?",
+     "What tool can measure that a runner took 12.5 seconds?",
+     "What do you click to start and click again to stop timing?"
+    ],
+    [
+     "An hourglass uses sand to time. What button timer is used for races?",
+     "A clock tells the time of day. What tool times how long a race took?",
+     "A sundial uses shadows. What hand-held tool times a race?"
+    ]
+   ],
+   "practice": [
+    "What clock does a coach use to time a race?",
+    "Which clock can be stopped with the press of a button?"
+   ],
+   "sealed": [
+    [
+     "What clock times how long it takes to run a race?",
+     "Press a button and it starts timing. What is it?"
+    ],
+    [
+     "Which clock measures time down to fractions of a second?",
+     "Name the clock that times how long something lasts."
+    ],
+    [
+     "A coach clicks a button to time a runner. What is the coach holding?",
+     "Which clock can start and stop at a click?"
+    ],
+    [
+     "What clock tells how many seconds a race took?",
+     "Which clock is made to measure how long things take?"
+    ],
+    [
+     "Name the clock with a start and stop button.",
+     "What clock shows a runner's time in tenths of a second?"
+    ],
+    [
+     "Which clock would you use to time how long you can hop?",
+     "What clock begins timing when you push its button?"
+    ],
+    [
+     "How long did the race take? Which clock tells you?",
+     "Name the clock that records times in parts of a second."
+    ],
+    [
+     "What clock is used to time swimmers and runners?",
+     "Which clock stops when you press the button a second time?"
+    ],
+    [
+     "To time a race, what kind of clock do you need?",
+     "Which clock can measure fractions of a second for a runner?"
+    ]
+   ]
+  },
+  {
+   "id": "protractor",
+   "term": "protractor",
+   "forms": [
+    "protractor",
+    "protractors"
+   ],
+   "rivals": [
+    "ruler",
+    "compass",
+    "thermometer"
+   ],
+   "meaning": "Which tool measures angles?",
+   "statements": [
+    "Which tool measures angles?",
+    "Which tool is shaped like half a circle with degree marks?",
+    "Which tool helps you draw a 45 degree angle?"
+   ],
+   "teach": [
+    [
+     "Which tool measures angles?",
+     "Angles are measured with what tool?",
+     "Name the tool for measuring angles."
+    ],
+    [
+     "Which tool is shaped like half a circle with degree marks?",
+     "A half circle marked in degrees is which tool?",
+     "Name the half-circle tool marked with degrees."
+    ],
+    [
+     "Which tool helps you draw a 45 degree angle?",
+     "You need to draw a 45 degree angle. What tool helps?",
+     "Name the tool that can help draw an angle of 45 degrees."
+    ]
+   ],
+   "lessons": [
+    [
+     "What tool measures angles?",
+     "What half-circle tool shows degrees from 0 to 180?",
+     "What tool do we use to measure an angle in degrees?"
+    ],
+    [
+     "In maths class, you measure the corner of a triangle. What half-circle tool do you use?",
+     "To draw a 45 degree angle, what tool do you line up on the paper?",
+     "A builder checks the angle of a roof drawing with what clear half-circle tool?"
+    ],
+    [
+     "Which tool shows that a square's corner is 90 degrees?",
+     "Which clear plastic tool has numbers around a curved edge for angles?",
+     "Which tool would you use to see if an angle is 30 or 60 degrees?"
+    ],
+    [
+     "A ruler measures length. What measures angles?",
+     "A compass draws circles. What tool measures angles?",
+     "A thermometer shows degrees of heat. What shows degrees of an angle?"
+    ]
+   ],
+   "practice": [
+    "What tool tells how big an angle is?",
+    "Which math tool looks like half a circle?"
+   ],
+   "sealed": [
+    [
+     "What tool do you use to measure an angle in math class?",
+     "Which tool has degree marks around a half circle?"
+    ],
+    [
+     "Name the tool that measures angles in degrees.",
+     "What tool helps you draw an angle of exactly 45 degrees?"
+    ],
+    [
+     "How many degrees is this angle? Which tool can tell you?",
+     "Which tool is a half circle with marks on it?"
+    ],
+    [
+     "What tool can help you make a 45 degree angle on paper?",
+     "Which tool is made for measuring angles?"
+    ],
+    [
+     "Name the half-circle tool used in math.",
+     "What tool shows the size of an angle?"
+    ],
+    [
+     "Which tool helps draw angles like 45 degrees?",
+     "A tool shaped like half a circle measures angles. What is it?"
+    ],
+    [
+     "To measure a corner's angle, which tool do you use?",
+     "What tool has degrees marked along its curved edge?"
+    ],
+    [
+     "Which tool would you use to check a 90 degree angle?",
+     "Name the tool shaped like half a circle with degrees on it."
+    ],
+    [
+     "What do we call a tool for measuring angles?",
+     "Drawing a 45 degree angle is easy with which tool?"
+    ]
+   ]
+  },
+  {
+   "id": "ruler",
+   "term": "ruler",
+   "forms": [
+    "ruler",
+    "rulers",
+    "yardstick",
+    "meter stick",
+    "measuring stick"
+   ],
+   "rivals": [
+    "protractor",
+    "odometer",
+    "compass"
+   ],
+   "meaning": "Which straight tool is marked in units of length?",
+   "statements": [
+    "Which straight tool is marked in units of length?",
+    "Which tool tells a pencil's length in centimeters?",
+    "Which tool helps you draw a straight line?"
+   ],
+   "teach": [
+    [
+     "Which straight tool is marked in units of length?",
+     "What tool is straight and has length marks?",
+     "Name the straight tool marked with units of length."
+    ],
+    [
+     "Which tool tells a pencil's length in centimeters?",
+     "How many centimeters long is your pencil? Which tool tells you?",
+     "Name the tool for measuring a pencil in centimeters."
+    ],
+    [
+     "Which tool helps you draw a straight line?",
+     "You want a straight line on paper. What tool do you use?",
+     "Name the tool for drawing straight lines."
+    ]
+   ],
+   "lessons": [
+    [
+     "What straight tool measures length?",
+     "What tool shows inches or centimeters along an edge?",
+     "What do you use to draw a straight line and measure it?"
+    ],
+    [
+     "You measure your pencil and it is 6 inches long. What tool did you use?",
+     "In art class, you draw a straight line with a flat stick that has numbers. What is it?",
+     "A 12-inch tool on your school desk is called what?"
+    ],
+    [
+     "Which flat tool has marks for inches and centimeters?",
+     "What tool would show that a book is 20 centimeters long?",
+     "Which tool measures how long a line is, in a straight line?"
+    ],
+    [
+     "A protractor measures angles. What measures length?",
+     "A scale measures weight. What measures how long?",
+     "An odometer measures miles driven. What measures a short length on paper?"
+    ]
+   ],
+   "practice": [
+    "What tool measures how long your pencil is?",
+    "Which tool do you trace along to make a straight line?"
+   ],
+   "sealed": [
+    [
+     "What straight tool has marks for centimeters?",
+     "Which tool helps you draw a line that is not wobbly?"
+    ],
+    [
+     "Name the tool that measures length in centimeters.",
+     "What tool is a straight stick with length marks?"
+    ],
+    [
+     "Which tool tells how many centimeters long a crayon is?",
+     "What tool keeps your pencil line straight?"
+    ],
+    [
+     "What tool do you use to measure the length of a book?",
+     "Which straight tool has units of length on it?"
+    ],
+    [
+     "Name the tool that makes it easy to draw a straight edge.",
+     "What tool can show that a pencil is 15 centimeters long?"
+    ],
+    [
+     "Which tool is marked with inches or centimeters?",
+     "Draw a straight line with which tool?"
+    ],
+    [
+     "What tool measures how long something is?",
+     "Which tool lets you check the length of a pencil?"
+    ],
+    [
+     "How long is your eraser? Which tool would you use?",
+     "What straight tool helps you draw neat lines?"
+    ],
+    [
+     "Which school tool is straight and marked in units of length?",
+     "Name the tool for measuring short lengths."
+    ]
+   ]
+  },
+  {
+   "id": "odometer",
+   "term": "odometer",
+   "forms": [
+    "odometer",
+    "odometers",
+    "mileage meter"
+   ],
+   "rivals": [
+    "speedometer",
+    "stopwatch",
+    "ruler"
+   ],
+   "meaning": "Which meter records how far a vehicle has gone?",
+   "statements": [
+    "Which meter records how far a vehicle has gone?",
+    "Which meter adds up the miles a car has driven?",
+    "Which meter can tell the total kilometers a vehicle has gone?"
+   ],
+   "teach": [
+    [
+     "Which meter records how far a vehicle has gone?",
+     "What meter keeps track of the distance a vehicle traveled?",
+     "Name the meter that keeps count of how far a vehicle went."
+    ],
+    [
+     "Which meter adds up the miles a car has driven?",
+     "The miles a car drives are added up by what?",
+     "Name the meter that counts a car's miles."
+    ],
+    [
+     "Which meter can tell the total kilometers a vehicle has gone?",
+     "A car has gone 50,000 kilometers in all. Which meter shows that?",
+     "Name the meter for a vehicle's total distance."
+    ]
+   ],
+   "lessons": [
+    [
+     "What tool in a car shows how many miles it has driven?",
+     "What counts the total distance a car has gone?",
+     "Which car dial shows total miles traveled?"
+    ],
+    [
+     "Dad's car shows 50,000 miles driven in all. What part shows that?",
+     "After a road trip, the car's total miles went up by 300. What counted them?",
+     "A used car seller shows how far the car has gone. What tool shows that?"
+    ],
+    [
+     "Which car meter keeps adding up the miles the car has driven?",
+     "A bike can have a counter for distance ridden. What is it called?",
+     "Which tool measures how far, not how fast?"
+    ],
+    [
+     "A speedometer shows how fast. What shows how far the car has gone?",
+     "A ruler measures short lengths. What measures the miles a car drove?",
+     "A stopwatch measures time. What measures distance driven?"
+    ]
+   ],
+   "practice": [
+    "What meter in a car shows how many miles it has gone?",
+    "Which car meter keeps adding up the distance traveled?"
+   ],
+   "sealed": [
+    [
+     "How far has this car traveled in all? Which meter tells you?",
+     "What meter counts up miles as a car drives?"
+    ],
+    [
+     "Name the car meter that records total distance.",
+     "Which meter shows how many kilometers a truck has traveled?"
+    ],
+    [
+     "What meter adds miles each time the car is driven?",
+     "Which meter tells the total distance a vehicle has gone?"
+    ],
+    [
+     "A used car has 80,000 miles on it. Which meter shows that?",
+     "What meter records the distance a vehicle travels?"
+    ],
+    [
+     "Which meter in a vehicle counts kilometers traveled?",
+     "Name the meter that adds up how far a car has been driven."
+    ],
+    [
+     "What car meter keeps a record of distance?",
+     "Which meter tells how many miles a bus has driven?"
+    ],
+    [
+     "The total miles a car drove show up on which meter?",
+     "What meter measures how far a vehicle has gone?"
+    ],
+    [
+     "Which dashboard meter tracks distance, not speed?",
+     "Name the meter that keeps adding up miles."
+    ],
+    [
+     "What meter would show how far you drove on a trip?",
+     "Which meter gives a car's total distance in miles or kilometers?"
+    ]
+   ]
+  },
+  {
+   "id": "speedometer",
+   "term": "speedometer",
+   "forms": [
+    "speedometer",
+    "speedometers",
+    "speed gauge"
+   ],
+   "rivals": [
+    "odometer",
+    "anemometer",
+    "stopwatch"
+   ],
+   "meaning": "Which gauge shows how fast a vehicle is going right now?",
+   "statements": [
+    "Which gauge shows how fast a vehicle is going right now?",
+    "Which gauge can show miles per hour on a dashboard?",
+    "Which gauge shows zero when the car is parked?"
+   ],
+   "teach": [
+    [
+     "Which gauge shows how fast a vehicle is going right now?",
+     "What gauge tells the speed of a car at this moment?",
+     "Name the gauge that shows a vehicle's speed."
+    ],
+    [
+     "Which gauge can show miles per hour on a dashboard?",
+     "Miles per hour appear on which dashboard gauge?",
+     "Name the dashboard gauge that shows miles per hour."
+    ],
+    [
+     "Which gauge shows zero when the car is parked?",
+     "A car is parked. Which gauge points to zero?",
+     "Name the gauge that reads zero when a car is not moving."
+    ]
+   ],
+   "lessons": [
+    [
+     "What dial in a car shows how fast it is going?",
+     "What tool shows miles per hour in a car?",
+     "Which car tool shows the speed right now?"
+    ],
+    [
+     "Mom checks that the car is going 30 miles an hour near school. What dial does she look at?",
+     "A driver must not go too fast. What dial in the car should the driver watch?",
+     "A bike computer shows you are going 10 miles an hour. What part shows speed?"
+    ],
+    [
+     "Which dial's needle moves up when the car goes faster?",
+     "What tool shows kilometers per hour on a car's dashboard?",
+     "Which car meter tells speed, not distance?"
+    ],
+    [
+     "An odometer shows how far. What shows how fast?",
+     "An anemometer shows wind speed. What shows a car's speed?",
+     "A stopwatch times a race. What shows a car's speed?"
+    ]
+   ],
+   "practice": [
+    "What gauge tells a driver how fast the car is going?",
+    "Which gauge shows 0 when a car sits still?"
+   ],
+   "sealed": [
+    [
+     "How fast is the car going right now? Which gauge shows it?",
+     "What dashboard gauge might show 30 miles per hour?"
+    ],
+    [
+     "Name the gauge that tells a driver's speed.",
+     "Which gauge reads zero in a parked car?"
+    ],
+    [
+     "What gauge shows miles per hour to the driver?",
+     "Which gauge tells how fast a bus is moving now?"
+    ],
+    [
+     "The car is stopped. What gauge shows zero?",
+     "Which gauge shows a vehicle's speed on the dashboard?"
+    ],
+    [
+     "What gauge helps a driver stay under the speed limit?",
+     "Name the gauge that shows miles per hour."
+    ],
+    [
+     "Which gauge on the dashboard tells speed?",
+     "What gauge points at zero when the car is parked?"
+    ],
+    [
+     "Name the gauge that shows how fast you are driving.",
+     "Which gauge shows 60 miles per hour on a highway?"
+    ],
+    [
+     "What gauge tells the current speed of a vehicle?",
+     "In a parked car, which gauge shows no speed at all?"
+    ],
+    [
+     "Which gauge measures how fast a car moves at this moment?",
+     "What gauge displays miles per hour in a car?"
+    ]
+   ]
+  },
+  {
+   "id": "hourglass",
+   "term": "hourglass",
+   "forms": [
+    "hourglass",
+    "hourglasses",
+    "hour glass",
+    "sand timer",
+    "sandglass",
+    "egg timer"
+   ],
+   "rivals": [
+    "sundial",
+    "stopwatch",
+    "metronome"
+   ],
+   "meaning": "Which timer uses falling sand?",
+   "statements": [
+    "Which timer uses falling sand?",
+    "Which timer has two glass bulbs joined by a narrow neck?",
+    "Which timer can be flipped over to start timing again?"
+   ],
+   "teach": [
+    [
+     "Which timer uses falling sand?",
+     "What timer keeps time with sand that falls?",
+     "Name the timer that runs on falling sand."
+    ],
+    [
+     "Which timer has two glass bulbs joined by a narrow neck?",
+     "Two glass bulbs meet at a narrow opening. What timer is this?",
+     "Name the timer made of two glass bulbs."
+    ],
+    [
+     "Which timer can be flipped over to start timing again?",
+     "You turn it upside down to time again. What is it?",
+     "Name the timer you flip upside down to restart."
+    ]
+   ],
+   "lessons": [
+    [
+     "What timer uses sand falling from a top glass bulb to a bottom bulb?",
+     "What old timer has two glass bulbs and a thin neck with sand?",
+     "What do you flip over to let sand run and measure time?"
+    ],
+    [
+     "In a board game, sand runs down a little glass timer. What is it?",
+     "You brush your teeth until the sand runs out of the glass. What timer is that?",
+     "A cook times boiled eggs with sand running through glass. What is it?"
+    ],
+    [
+     "Which timer works by gravity pulling sand down?",
+     "Which timer needs no battery, only sand and glass?",
+     "What timer shape looks like the number 8, with sand inside?"
+    ],
+    [
+     "A sundial uses shadows. What timer uses falling sand?",
+     "A stopwatch uses buttons. What timer uses sand?",
+     "A metronome keeps a beat. What tool counts time with sand?"
+    ]
+   ],
+   "practice": [
+    "What timer has sand falling from top to bottom?",
+    "Which timer do you turn over to start again?"
+   ],
+   "sealed": [
+    [
+     "Sand trickles down to keep time. What timer is this?",
+     "Which timer is made of two glass bulbs?"
+    ],
+    [
+     "Name the timer that uses sand.",
+     "What timer do you flip upside down to time once more?"
+    ],
+    [
+     "Which timer has a narrow middle where sand passes?",
+     "When the sand runs out, you turn it over. What is it?"
+    ],
+    [
+     "What old timer measures time with falling sand?",
+     "Which timer has two bulbs of glass joined together?"
+    ],
+    [
+     "Name the glass timer that you turn upside down.",
+     "What timer uses sand dropping through a small opening?"
+    ],
+    [
+     "Which timer has sand in two glass bulbs?",
+     "What timer starts again when you flip it?"
+    ],
+    [
+     "Sand falls from one bulb to the other. What timer is it?",
+     "Which timer can be turned over to restart timing?"
+    ],
+    [
+     "What timer has a narrow opening between two glass parts?",
+     "Name the timer that keeps time with sand."
+    ],
+    [
+     "Which timer would you flip over for a new game turn?",
+     "What timer works with falling grains of sand?"
+    ]
+   ]
+  },
+  {
+   "id": "sundial",
+   "term": "sundial",
+   "forms": [
+    "sundial",
+    "sundials",
+    "sun dial",
+    "sun clock"
+   ],
+   "rivals": [
+    "hourglass",
+    "compass",
+    "stopwatch"
+   ],
+   "meaning": "Which timekeeper uses the Sun's shadow?",
+   "statements": [
+    "Which timekeeper uses the Sun's shadow?",
+    "Which timekeeper has hour marks for a shadow to fall on?",
+    "Which timekeeper works outside in bright sunlight?"
+   ],
+   "teach": [
+    [
+     "Which timekeeper uses the Sun's shadow?",
+     "What tells time with a shadow made by the Sun?",
+     "Name the timekeeper that uses a shadow from the Sun."
+    ],
+    [
+     "Which timekeeper has hour marks for a shadow to fall on?",
+     "A shadow falls on hour marks. What timekeeper is this?",
+     "Name the timekeeper with hour marks for a shadow."
+    ],
+    [
+     "Which timekeeper works outside in bright sunlight?",
+     "What timekeeper needs direct sunlight to work?",
+     "Name the timekeeper that only works outdoors in the sun."
+    ]
+   ],
+   "lessons": [
+    [
+     "What tells the time with a shadow from the sun?",
+     "What old clock uses the sun's shadow on a flat dial?",
+     "Which time tool only works when the sun shines?"
+    ],
+    [
+     "In a park, a stone has a pointer whose shadow lands on numbers. What is it?",
+     "A garden clock with a shadow pointer tells time. What is it called?",
+     "On a sunny day, the shadow on a stone plate points to 3. What tool is it?"
+    ],
+    [
+     "Which time tool stops working at night?",
+     "What tool has a pointer called a gnomon?",
+     "Which clock did people use long ago, with only sunlight and a shadow?"
+    ],
+    [
+     "An hourglass uses sand. What uses a shadow?",
+     "A wristwatch uses gears. What clock uses the sun?",
+     "A stopwatch times races. What old tool tells time by shadows?"
+    ]
+   ],
+   "practice": [
+    "What tells time using a shadow?",
+    "Which timekeeper stops working on a cloudy day?"
+   ],
+   "sealed": [
+    [
+     "What timekeeper in a garden uses the Sun to tell time?",
+     "A shadow points to the 3 mark. What timekeeper is this?"
+    ],
+    [
+     "Name the timekeeper that needs sunshine.",
+     "Which timekeeper reads the time from a shadow?"
+    ],
+    [
+     "What timekeeper has marks for each hour and a shadow?",
+     "Which timekeeper works only outdoors in the sun?"
+    ],
+    [
+     "The Sun makes a shadow that tells the time. On what?",
+     "Name the timekeeper that uses shadows."
+    ],
+    [
+     "Which timekeeper cannot work indoors?",
+     "What timekeeper shows the hour with a shadow?"
+    ],
+    [
+     "Name the old timekeeper that uses sunlight and shadow.",
+     "Hour marks wait for a shadow to land on them. On what?"
+    ],
+    [
+     "Which timekeeper works best in direct sunlight?",
+     "What tells the hour by where a shadow falls?"
+    ],
+    [
+     "What timekeeper would you put outside in a sunny spot?",
+     "Which timekeeper uses the Sun's shadow on hour marks?"
+    ],
+    [
+     "What do we call a timekeeper that works with the Sun's shadow?",
+     "Which timekeeper is useless at night?"
+    ]
+   ]
+  },
+  {
+   "id": "metronome",
+   "term": "metronome",
+   "forms": [
+    "metronome",
+    "metronomes"
+   ],
+   "rivals": [
+    "stopwatch",
+    "hourglass",
+    "sundial"
+   ],
+   "meaning": "Which tool keeps a steady beat for musicians?",
+   "statements": [
+    "Which tool keeps a steady beat for musicians?",
+    "Which tool can click a set number of beats per minute?",
+    "Which tool helps players practice at an even speed?"
+   ],
+   "teach": [
+    [
+     "Which tool keeps a steady beat for musicians?",
+     "What tool helps musicians by keeping a steady beat?",
+     "Name the tool that keeps a steady beat for music."
+    ],
+    [
+     "Which tool can click a set number of beats per minute?",
+     "You choose how many beats per minute and it clicks. What is it?",
+     "Name the tool that clicks at the beats per minute you pick."
+    ],
+    [
+     "Which tool helps players practice at an even speed?",
+     "What tool helps music players keep an even pace?",
+     "Name the tool that helps musicians practice evenly."
+    ]
+   ],
+   "lessons": [
+    [
+     "What tool ticks to keep a steady beat for music?",
+     "What tool helps musicians keep time with clicks?",
+     "Which tool sets the beat speed for playing music?"
+    ],
+    [
+     "A piano student hears tick, tick, tick to play in time. What tool makes the ticks?",
+     "In band class, a clicking tool keeps everyone at the same beat. What is it?",
+     "A swinging arm on top of the piano ticks back and forth. What is it?"
+    ],
+    [
+     "Which tool can be set to 60 beats per minute for music?",
+     "Which tool has a swinging arm with a sliding weight to set the beat?",
+     "What tool helps a drummer play not too fast and not too slow?"
+    ],
+    [
+     "A stopwatch times a race. What tool keeps a music beat?",
+     "An hourglass counts minutes. What counts beats for music?",
+     "A clock ticks the seconds. What ticks a beat you can set for songs?"
+    ]
+   ],
+   "practice": [
+    "What tool clicks to keep a steady beat?",
+    "Which tool helps a piano player keep an even pace?"
+   ],
+   "sealed": [
+    [
+     "What tool does a piano student use to keep the beat?",
+     "Which tool clicks 60 beats per minute if you set it?"
+    ],
+    [
+     "Name the tool that ticks out a steady beat.",
+     "What tool helps a band practice at an even pace?"
+    ],
+    [
+     "Which tool keeps musicians playing at the same speed?",
+     "What tool clicks at the number of beats you choose?"
+    ],
+    [
+     "Tick, tick, tick, a steady beat for music. What tool is it?",
+     "Which tool lets you set beats per minute?"
+    ],
+    [
+     "Name the tool musicians use to practice keeping time.",
+     "What tool makes clicks at an even pace?"
+    ],
+    [
+     "Which tool helps a drummer keep a steady beat?",
+     "What tool can be set to 100 beats per minute?"
+    ],
+    [
+     "What tool clicks so musicians do not speed up?",
+     "Name the tool that helps players stay at an even pace."
+    ],
+    [
+     "Which music tool clicks a steady beat?",
+     "What tool sets the beats per minute for practice?"
+    ],
+    [
+     "To practice at an even pace, what tool helps a violin player?",
+     "Which tool keeps the beat steady for musicians?"
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1639 @@
+{
+ "title": "MMLU 44: Professional Law",
+ "level": "second grade",
+ "concepts": [
+  {
+   "id": "judge",
+   "term": "judge",
+   "forms": [
+    "judge",
+    "judges",
+    "magistrate"
+   ],
+   "rivals": [
+    "jury",
+    "attorney",
+    "witness"
+   ],
+   "meaning": "What court official oversees a case?",
+   "statements": [
+    "What court official oversees a case?",
+    "Who is the official leading a trial in court?",
+    "Who rules on legal questions during a trial?"
+   ],
+   "teach": [
+    [
+     "What court official oversees a case?",
+     "Which court official is in charge of a case?",
+     "Name the court official who oversees a case."
+    ],
+    [
+     "Who is the official leading a trial in court?",
+     "An official leads the trial in court. Who is that?",
+     "Name the official who leads a trial in a courtroom."
+    ],
+    [
+     "Who rules on legal questions during a trial?",
+     "Which person decides the legal questions in a trial?",
+     "Name the person who rules on legal questions in a trial."
+    ]
+   ],
+   "lessons": [
+    [
+     "In a courtroom, a person in a black robe sits up high and runs the trial. What is this person called?",
+     "A person in a black robe bangs a small wooden hammer and keeps order in court. Who is that?",
+     "What do we call the person who is in charge of a courtroom and a trial?"
+    ],
+    [
+     "Two neighbors argue about a fence. In court, one person listens to both and decides the law. Who is that?",
+     "The person in court who listens to both sides and says what the law means is called what?",
+     "Who is the court official that decides questions of law in a case?"
+    ],
+    [
+     "In court everyone stands up when the person in the robe walks in. People call this person \"Your Honor.\" Who is it?",
+     "People in court say \"Your Honor\" to the person who runs the room. What is that person called?",
+     "What is the title of the court officer people call \"Your Honor\"?"
+    ],
+    [
+     "A jury is a group of citizens who decide the facts. The one official in a robe who runs the court is called what?",
+     "A lawyer speaks for one side. The person in a robe who runs the whole trial is called what?",
+     "Not the jury and not the lawyer: who is the person in charge of the courtroom?"
+    ]
+   ],
+   "practice": [
+    "Who wears a robe and runs the courtroom?",
+    "Which person in court decides questions about the law?"
+   ],
+   "sealed": [
+    [
+     "Who is in charge of a courtroom during a trial?",
+     "Which official oversees a court case?"
+    ],
+    [
+     "Who decides questions of law in a trial?",
+     "A person bangs a gavel and leads the trial. Who is that?"
+    ],
+    [
+     "Name the official who runs a trial.",
+     "Who rules on legal questions in court?"
+    ],
+    [
+     "Which court official leads the trial?",
+     "Who says yes or no to legal questions during a trial?"
+    ],
+    [
+     "Name the person who oversees a case in court.",
+     "Which person leads a trial and rules on the law?"
+    ],
+    [
+     "Who is the official at the front of the courtroom?",
+     "What do we call the official who oversees a trial?"
+    ],
+    [
+     "Who decides if a question in court follows the law?",
+     "Name the court official in charge of a trial."
+    ],
+    [
+     "Which official keeps order in the courtroom?",
+     "Who makes rulings on the law during a case?"
+    ],
+    [
+     "Name the official leading a court case.",
+     "What is the court official who rules on the law called?"
+    ]
+   ]
+  },
+  {
+   "id": "jury",
+   "term": "jury",
+   "forms": [
+    "jury",
+    "juries",
+    "juror",
+    "jurors"
+   ],
+   "rivals": [
+    "judge",
+    "witness",
+    "verdict"
+   ],
+   "meaning": "What group is chosen to decide the facts in a trial?",
+   "statements": [
+    "What group is chosen to decide the facts in a trial?",
+    "A panel of citizens decides a case from the evidence. What is the panel?",
+    "What group hears a trial and gives a verdict?"
+   ],
+   "teach": [
+    [
+     "What group is chosen to decide the facts in a trial?",
+     "Which group is picked to decide facts at a trial?",
+     "Name the group chosen to decide the facts of a trial."
+    ],
+    [
+     "A panel of citizens decides a case from the evidence. What is the panel?",
+     "Which panel of citizens decides a case using the evidence?",
+     "Name the citizens who decide a case from the evidence."
+    ],
+    [
+     "What group hears a trial and gives a verdict?",
+     "Which group listens to a trial and then gives a verdict?",
+     "Name the group that hears the trial and returns a verdict."
+    ]
+   ],
+   "lessons": [
+    [
+     "Twelve ordinary people sit in a box in court and listen to the case. Then they decide what happened. What is this group called?",
+     "A group of regular citizens listens in court and decides the facts. What is the group called?",
+     "What do we call the group of citizens who hear a trial and decide the facts?"
+    ],
+    [
+     "A teacher's neighbor gets a letter asking her to come to court and sit with others to decide a case. What group will she be part of?",
+     "Ordinary grown-ups are picked to come to court and decide a case together. What is that group called?",
+     "What is a group of people chosen from the town to decide a court case called?"
+    ],
+    [
+     "After the trial, twelve people go to a quiet room to talk and vote on what happened. Who are they?",
+     "The people who go to a back room to talk and vote on the case are called what?",
+     "In a trial, what group meets in private to vote on the result?"
+    ],
+    [
+     "The person in the robe runs the court. The group of citizens who decide the facts is called what?",
+     "A witness tells what they saw. The group that listens and decides is called what?",
+     "Not the judge, but the group of ordinary people who decide a case is called what?"
+    ]
+   ],
+   "practice": [
+    "Twelve citizens listen to a trial and decide. What are they called?",
+    "What group of people decides the facts at a trial?"
+   ],
+   "sealed": [
+    [
+     "Who decides the facts at a trial?",
+     "Which group gives the verdict after a trial?"
+    ],
+    [
+     "Citizens sit in a box and hear the evidence. What group are they?",
+     "What group is picked to decide what happened in a case?"
+    ],
+    [
+     "Name the panel that decides a case from evidence.",
+     "Which group hears every witness and then decides?"
+    ],
+    [
+     "What do we call citizens chosen to decide a trial?",
+     "Who returns a verdict at the end of a trial?"
+    ],
+    [
+     "Name the group chosen to settle the facts.",
+     "Which panel of ordinary people decides a case?"
+    ],
+    [
+     "What is the group that listens to the evidence and decides?",
+     "A group meets in a back room to agree on a verdict. What group is it?"
+    ],
+    [
+     "Name the group that hears a trial.",
+     "Which group decides from the evidence whether claims are true?"
+    ],
+    [
+     "What do we call the citizens deciding the facts in court?",
+     "Who gives the verdict in a trial?"
+    ],
+    [
+     "Name the group of citizens who hear a trial.",
+     "What group decides what the facts are at trial?"
+    ]
+   ]
+  },
+  {
+   "id": "witness",
+   "term": "witness",
+   "forms": [
+    "witness",
+    "witnesses",
+    "eyewitness",
+    "eye witness"
+   ],
+   "rivals": [
+    "testimony",
+    "evidence",
+    "defendant",
+    "jury"
+   ],
+   "meaning": "Who gives evidence about what they know?",
+   "statements": [
+    "Who gives evidence about what they know?",
+    "A person tells the court what they saw. Who is that?",
+    "Who answers questions about events at a trial?"
+   ],
+   "teach": [
+    [
+     "Who gives evidence about what they know?",
+     "Which person gives evidence about things they know?",
+     "Name a person who gives evidence about what they know."
+    ],
+    [
+     "A person tells the court what they saw. Who is that?",
+     "Who tells a court what they saw happen?",
+     "Name the person who tells the court what they saw."
+    ],
+    [
+     "Who answers questions about events at a trial?",
+     "Which person answers questions at a trial about what happened?",
+     "Name someone who answers questions about events at a trial."
+    ]
+   ],
+   "lessons": [
+    [
+     "A boy saw a bike crash on his street. Later he tells the court what he saw. What is he called?",
+     "Someone saw a crash and then tells the court about it. What do we call that person?",
+     "What is a person who saw something happen and tells about it in court called?"
+    ],
+    [
+     "A lady was at the shop when a window broke. She is asked to come to court and tell what she saw. What is she?",
+     "The lady who saw the window break and tells the court is called what?",
+     "In court, what do we call a person who tells what they saw or know?"
+    ],
+    [
+     "In court, a man sits in a special chair next to the judge and answers questions about what he saw. What is he called?",
+     "A person sits in the stand and answers questions about what they saw. Who is that?",
+     "Who sits on the stand in court to tell what they saw?"
+    ],
+    [
+     "The jury decides the case. The person who tells the court what they saw is called what?",
+     "A lawyer asks questions. The person who answers about what they saw is called what?",
+     "Not the lawyer and not the jury: what is the person who saw the event and tells the court?"
+    ]
+   ],
+   "practice": [
+    "A person saw the crash and tells the court about it. Who is that?",
+    "Who sits in the stand and answers questions in court?"
+   ],
+   "sealed": [
+    [
+     "Who tells the court about events they saw?",
+     "Which person shares what they know in a trial?"
+    ],
+    [
+     "A neighbor saw the robbery and speaks in court. Who is the neighbor?",
+     "What do we call a person who answers questions about what happened?"
+    ],
+    [
+     "Name a person who gives evidence at a trial.",
+     "Who is called to the stand to tell what they know?"
+    ],
+    [
+     "Which person describes what they saw to the court?",
+     "Who answers lawyers' questions about events in a case?"
+    ],
+    [
+     "Name the person who tells a court what they know.",
+     "What is a person who saw something and reports it in court?"
+    ],
+    [
+     "Who speaks in court about events they know about?",
+     "Which person gives evidence by telling what they saw?"
+    ],
+    [
+     "Name someone called to answer questions at a trial.",
+     "A teacher tells the court what happened at recess. What is the teacher?"
+    ],
+    [
+     "Who gives the court facts from what they saw?",
+     "What do we call someone called to court to tell what they know?"
+    ],
+    [
+     "Name the person who reports what they saw in court.",
+     "Which person answers questions about the events?"
+    ]
+   ]
+  },
+  {
+   "id": "testimony",
+   "term": "testimony",
+   "forms": [
+    "testimony",
+    "testimonies",
+    "testify",
+    "testifying"
+   ],
+   "rivals": [
+    "witness",
+    "evidence",
+    "verdict"
+   ],
+   "meaning": "What is evidence a person gives a court in words?",
+   "statements": [
+    "What is evidence a person gives a court in words?",
+    "A witness describes events under oath. What is the witness giving?",
+    "What is a witness's formal account of what happened?"
+   ],
+   "teach": [
+    [
+     "What is evidence a person gives a court in words?",
+     "Which word names spoken evidence given to a court?",
+     "Name the evidence a person gives to a court in words."
+    ],
+    [
+     "A witness describes events under oath. What is the witness giving?",
+     "What does a witness give when describing events under oath?",
+     "Name what a witness gives by describing events under oath."
+    ],
+    [
+     "What is a witness's formal account of what happened?",
+     "Which word names the formal account a witness gives?",
+     "Name a witness's formal account of what happened."
+    ]
+   ],
+   "lessons": [
+    [
+     "A girl promises to tell the truth and then tells the court what she saw. What are her spoken words in court called?",
+     "The words a person says in court about what they saw, after promising to tell the truth, are called what?",
+     "What is the statement a person gives under oath in court called?"
+    ],
+    [
+     "A shop owner tells the judge, \"I saw the man take the candy.\" What is this spoken account in court called?",
+     "\"I saw the man take the candy,\" said under oath in court, is called what?",
+     "What do we call what someone says as proof in a courtroom?"
+    ],
+    [
+     "A man answers the lawyer's questions about the car crash while he sits on the stand. What are his answers called?",
+     "The answers a person gives on the stand are called their what?",
+     "What is the spoken account given by someone on the stand called?"
+    ],
+    [
+     "A witness is the person. What the witness says in court is called what?",
+     "A photo is a thing shown in court. Words someone says under oath in court are called what?",
+     "Not the person but the words they speak in court under oath: what are those called?"
+    ]
+   ],
+   "practice": [
+    "A witness promises to tell the truth and then speaks. What is the speech called?",
+    "What do we call what a witness says in court?"
+   ],
+   "sealed": [
+    [
+     "What is the spoken evidence of a witness?",
+     "A witness swears an oath and tells the story. What is that?"
+    ],
+    [
+     "Which word means a formal account given in court?",
+     "What does a witness give in words?"
+    ],
+    [
+     "Name the evidence given by speaking to a court.",
+     "What is a witness's account under oath called?"
+    ],
+    [
+     "Which word names what a witness says about events?",
+     "The jury hears a witness describe the night. What is the jury hearing?"
+    ],
+    [
+     "Name what a witness provides under oath.",
+     "What do we call evidence given out loud in court?"
+    ],
+    [
+     "Which word names the formal story a witness tells?",
+     "What is the account a witness gives under oath?"
+    ],
+    [
+     "Name the words of a witness given as evidence.",
+     "What do we call a sworn account told in court?"
+    ],
+    [
+     "Which word means evidence in words from a person?",
+     "A witness answers questions under oath. What are the answers called?"
+    ],
+    [
+     "Name the formal account a witness gives the court.",
+     "What is evidence spoken by a witness called?"
+    ]
+   ]
+  },
+  {
+   "id": "evidence",
+   "term": "evidence",
+   "forms": [
+    "evidence",
+    "proof"
+   ],
+   "rivals": [
+    "testimony",
+    "witness",
+    "verdict"
+   ],
+   "meaning": "What is information used to show what happened in a case?",
+   "statements": [
+    "What is information used to show what happened in a case?",
+    "A photo is offered to help prove a claim. What is the photo?",
+    "What facts or objects support or challenge a claim?"
+   ],
+   "teach": [
+    [
+     "What is information used to show what happened in a case?",
+     "Which word names information that shows what happened in a case?",
+     "Name the information used to show what happened in a case."
+    ],
+    [
+     "A photo is offered to help prove a claim. What is the photo?",
+     "What is a photograph offered in court to help prove a claim?",
+     "Name what a photo is when it is offered to help prove a claim."
+    ],
+    [
+     "What facts or objects support or challenge a claim?",
+     "Which word names facts and objects that back up or argue against a claim?",
+     "Name the facts and objects that support or challenge a claim."
+    ]
+   ],
+   "lessons": [
+    [
+     "In court, a lawyer shows a photo of the broken window and a muddy shoe. What are these things that help show what happened?",
+     "A photo, a video, and a muddy shoe are shown in court to help find the truth. What are they called?",
+     "What do we call the facts and things shown in court to help show what happened?"
+    ],
+    [
+     "Mom finds cookie crumbs on her son's shirt. The crumbs help show who ate the cookies. In law, what are the crumbs?",
+     "Crumbs on a shirt help show who took the cookies. What are clues like that called in court?",
+     "What is the name for things that help show something is true?"
+    ],
+    [
+     "A video from the shop camera is shown to the jury. What is the video in the case?",
+     "The jury watches a shop camera video to learn what happened. What is the video called?",
+     "Things like videos, papers, and fingerprints used in a trial are called what?"
+    ],
+    [
+     "Testimony is what a witness says. A glove or a photo shown in court is called what?",
+     "A witness speaks. A fingerprint or a receipt shown to the jury is called what?",
+     "Not the words of a witness, but things like photos and papers that help show the truth are called what?"
+    ]
+   ],
+   "practice": [
+    "A lawyer shows a muddy shoe to the jury. What is the shoe?",
+    "What do we call facts used to show what happened?"
+   ],
+   "sealed": [
+    [
+     "What is the information a court uses to learn what happened?",
+     "A video is shown to prove a claim. What is it?"
+    ],
+    [
+     "Which word means facts that support a claim?",
+     "Fingerprints are shown in court. What are they?"
+    ],
+    [
+     "Name the facts and objects used in a case.",
+     "What do we call things that help show what happened?"
+    ],
+    [
+     "Which word names objects that challenge a claim in court?",
+     "A receipt is offered to show a payment was made. What is it?"
+    ],
+    [
+     "Name the information that shows what happened.",
+     "What is a photo used to help prove something called?"
+    ],
+    [
+     "Which word names facts used to back up a claim?",
+     "What does a lawyer offer to prove a point?"
+    ],
+    [
+     "Name what a jury looks at to decide what happened.",
+     "A letter is shown to the court to prove a claim. What is the letter?"
+    ],
+    [
+     "What do we call facts that support or go against a claim?",
+     "Which word names the things that show what happened?"
+    ],
+    [
+     "Name the objects and facts brought to court to prove a claim.",
+     "What helps a court see what really happened?"
+    ]
+   ]
+  },
+  {
+   "id": "plaintiff",
+   "term": "plaintiff",
+   "forms": [
+    "plaintiff",
+    "plaintiffs",
+    "claimant",
+    "complainant"
+   ],
+   "rivals": [
+    "defendant",
+    "attorney",
+    "witness"
+   ],
+   "meaning": "Who is the party that starts a civil lawsuit?",
+   "statements": [
+    "Who is the party that starts a civil lawsuit?",
+    "A shop owner files a civil suit against a supplier. What is the shop owner?",
+    "Who brings a claim in civil court?"
+   ],
+   "teach": [
+    [
+     "Who is the party that starts a civil lawsuit?",
+     "Which party starts a civil lawsuit?",
+     "Name the party that starts a civil lawsuit."
+    ],
+    [
+     "A shop owner files a civil suit against a supplier. What is the shop owner?",
+     "Who is the shop owner who files a civil suit against a supplier?",
+     "Name the role of a shop owner who files a civil suit against a supplier."
+    ],
+    [
+     "Who brings a claim in civil court?",
+     "Which person brings a claim to civil court?",
+     "Name the person bringing a claim in civil court."
+    ]
+   ],
+   "lessons": [
+    [
+     "Sam's neighbor's dog dug up Sam's garden. Sam goes to court to ask for help. Sam started the case. What is Sam called?",
+     "The person who starts a court case because they say they were hurt is called what?",
+     "In a lawsuit, what is the person who brings the case to court called?"
+    ],
+    [
+     "A lady says a store sold her a broken TV. She takes the store to court. What is she called in the case?",
+     "The lady who takes the store to court over a broken TV is called what?",
+     "What is the person who sues someone called?"
+    ],
+    [
+     "In a case named \"Lee v. Shop,\" Lee is the one who sued. What is Lee called?",
+     "In \"Lee v. Shop,\" Lee brought the case. What is that side called?",
+     "What do we call the side that files a lawsuit?"
+    ],
+    [
+     "The defendant is the one being sued. The one who starts the lawsuit is called what?",
+     "One side starts the case, and the other side answers it. What is the side that starts it called?",
+     "Not the defendant, but the person who brings the case to court is called what?"
+    ]
+   ],
+   "practice": [
+    "A tenant sues a landlord. What is the tenant called in the case?",
+    "Which side starts a civil case?"
+   ],
+   "sealed": [
+    [
+     "Who starts a lawsuit in civil court?",
+     "A driver sues a company. What is the driver called?"
+    ],
+    [
+     "Which party files the civil suit?",
+     "What do we call the side bringing a civil claim?"
+    ],
+    [
+     "Name the party who begins a civil case.",
+     "A baker files a suit against a farmer. What is the baker in the case?"
+    ],
+    [
+     "Who brings the claim in a civil lawsuit?",
+     "Which side starts the suit in civil court?"
+    ],
+    [
+     "Name the person who sues in a civil case.",
+     "What is the party that files a civil lawsuit called?"
+    ],
+    [
+     "A homeowner sues a builder. What role does the homeowner have?",
+     "Who is the one suing in a civil case?"
+    ],
+    [
+     "Name the side that brings a civil claim.",
+     "What do we call the person who files a civil suit?"
+    ],
+    [
+     "Which party brings the case to civil court?",
+     "A family sues a hospital. What is the family called?"
+    ],
+    [
+     "Name the side that begins a civil lawsuit.",
+     "Who starts the legal claim in civil court?"
+    ]
+   ]
+  },
+  {
+   "id": "defendant",
+   "term": "defendant",
+   "forms": [
+    "defendant",
+    "defendants",
+    "the accused",
+    "accused",
+    "respondent"
+   ],
+   "rivals": [
+    "plaintiff",
+    "witness",
+    "attorney"
+   ],
+   "meaning": "Who is the party that is sued or charged?",
+   "statements": [
+    "Who is the party that is sued or charged?",
+    "A business is being sued in court. What is the business?",
+    "Who is the person facing a claim in a lawsuit?"
+   ],
+   "teach": [
+    [
+     "Who is the party that is sued or charged?",
+     "Which party is sued or charged in a case?",
+     "Name the party that is sued or charged with a wrong."
+    ],
+    [
+     "A business is being sued in court. What is the business?",
+     "What is a business called when it is sued in court?",
+     "Name the role of a business that is being sued."
+    ],
+    [
+     "Who is the person facing a claim in a lawsuit?",
+     "Which person faces the claim in a lawsuit?",
+     "Name the person facing a claim in a lawsuit."
+    ]
+   ],
+   "lessons": [
+    [
+     "A store is taken to court for selling a broken toy. The store has to answer in court. What is the store called?",
+     "The side that is being sued and must answer in court is called what?",
+     "In a court case, what is the person or company being sued called?"
+    ],
+    [
+     "A man is said to have taken a bike that was not his. He sits at a table in court with his lawyer. What is he called?",
+     "The man in court who is said to have taken the bike is called what?",
+     "In a criminal trial, what is the person charged with a crime called?"
+    ],
+    [
+     "In the case \"Lee v. Shop,\" the shop is the one being sued. What is the shop called?",
+     "In \"Lee v. Shop,\" the shop must defend itself. What is that side called?",
+     "What do we call the side that defends itself in a case?"
+    ],
+    [
+     "The plaintiff starts the case. The one who must answer the case is called what?",
+     "One side sues and the other side is sued. What is the side being sued called?",
+     "Not the plaintiff, but the person a case is brought against is called what?"
+    ]
+   ],
+   "practice": [
+    "A company gets sued by a customer. What is the company called?",
+    "Which side must answer the claim in a lawsuit?"
+   ],
+   "sealed": [
+    [
+     "Who is being sued in a case?",
+     "A person is charged with a crime and goes to trial. What is that person called?"
+    ],
+    [
+     "Which party faces the claim in court?",
+     "What do we call the side that is sued?"
+    ],
+    [
+     "Name the party who must answer a lawsuit.",
+     "A store is sued by a shopper. What is the store?"
+    ],
+    [
+     "Who is on trial for a crime?",
+     "Which side has to respond to the claim?"
+    ],
+    [
+     "Name the person facing a lawsuit.",
+     "What is the party being sued called?"
+    ],
+    [
+     "A driver is sued after a crash. What is the driver in the case?",
+     "Who sits in court to face the charges?"
+    ],
+    [
+     "Name the side that a lawsuit is brought against.",
+     "What do we call the person a claim is made against?"
+    ],
+    [
+     "Which party is charged in a criminal case?",
+     "A landlord gets sued by a tenant. What is the landlord?"
+    ],
+    [
+     "Name the party the case is against.",
+     "Who faces the claim in a lawsuit?"
+    ]
+   ]
+  },
+  {
+   "id": "attorney",
+   "term": "attorney",
+   "forms": [
+    "attorney",
+    "attorneys",
+    "lawyer",
+    "lawyers",
+    "counsel",
+    "attorney at law"
+   ],
+   "rivals": [
+    "judge",
+    "witness",
+    "plaintiff"
+   ],
+   "meaning": "What is a trained legal professional who represents clients?",
+   "statements": [
+    "What is a trained legal professional who represents clients?",
+    "Someone speaks for a client at a hearing. Who is that?",
+    "Who is qualified to act for others in legal matters?"
+   ],
+   "teach": [
+    [
+     "What is a trained legal professional who represents clients?",
+     "Which trained legal professional represents clients?",
+     "Name the trained legal professional who represents clients."
+    ],
+    [
+     "Someone speaks for a client at a hearing. Who is that?",
+     "Who speaks for a client at a court hearing?",
+     "Name the person who speaks for a client at a hearing."
+    ],
+    [
+     "Who is qualified to act for others in legal matters?",
+     "Which person is qualified to act for others in law?",
+     "Name a person qualified to act for others in legal matters."
+    ]
+   ],
+   "lessons": [
+    [
+     "Dad needs help in court, so he hires a person who knows the law to speak for him. What is that helper called?",
+     "A person who went to law school and speaks for you in court is called what?",
+     "What do we call a person trained in law who helps people with legal problems?"
+    ],
+    [
+     "Grandma wants to write a will, so she visits a law office for help. Who helps her?",
+     "The person at a law office who helps Grandma with her will is called what?",
+     "What is a person whose job is to give legal advice called?"
+    ],
+    [
+     "In court, a woman in a suit stands up and argues for her client. What is her job?",
+     "The person who argues for a client in court has what job?",
+     "Which helper speaks for a person in front of the judge?"
+    ],
+    [
+     "The judge runs the court. The person who speaks for one side is called what?",
+     "A witness tells what they saw. The trained person who argues for one side is called what?",
+     "Not the judge, but the person who argues for a client is called what?"
+    ]
+   ],
+   "practice": [
+    "You hire someone to speak for you in court. Who is that?",
+    "Who went to law school to help clients with legal problems?"
+   ],
+   "sealed": [
+    [
+     "Who represents a client in court?",
+     "Which professional gives legal help to clients?"
+    ],
+    [
+     "A person argues for a client before the judge. Who is that?",
+     "What do we call someone trained to act for others in law?"
+    ],
+    [
+     "Name the professional who speaks for clients at hearings.",
+     "Who do you hire for help with a legal case?"
+    ],
+    [
+     "Which person is trained in law to represent people?",
+     "What professional stands up in court for a client?"
+    ],
+    [
+     "Name a person qualified to handle legal matters for others.",
+     "Who argues a case for a client?"
+    ],
+    [
+     "What is a trained professional who acts for clients in law?",
+     "A company hires someone to handle its lawsuit. Who is hired?"
+    ],
+    [
+     "Name the person who represents you in a legal matter.",
+     "Which professional acts for others in legal matters?"
+    ],
+    [
+     "Who gives advice and speaks for a client in court?",
+     "What do we call the client's legal helper at a hearing?"
+    ],
+    [
+     "Name a trained legal professional for clients.",
+     "Who is the person trained to represent others in court?"
+    ]
+   ]
+  },
+  {
+   "id": "verdict",
+   "term": "verdict",
+   "forms": [
+    "verdict",
+    "verdicts"
+   ],
+   "rivals": [
+    "jury",
+    "appeal",
+    "settlement",
+    "injunction"
+   ],
+   "meaning": "What is the formal finding reached by a jury?",
+   "statements": [
+    "What is the formal finding reached by a jury?",
+    "After a trial, a jury finds a person guilty. What is that finding?",
+    "What is the formal answer a jury reaches in a case?"
+   ],
+   "teach": [
+    [
+     "What is the formal finding reached by a jury?",
+     "Which word names the formal finding a jury reaches?",
+     "Name the formal finding that a jury reaches."
+    ],
+    [
+     "After a trial, a jury finds a person guilty. What is that finding?",
+     "What is a jury's finding of guilt after a trial called?",
+     "Name a jury's finding of guilt after a trial."
+    ],
+    [
+     "What is the formal answer a jury reaches in a case?",
+     "Which word names the formal answer from a jury?",
+     "Name the formal answer a jury gives in a case."
+    ]
+   ],
+   "lessons": [
+    [
+     "At the end of the trial, the jury comes back and says \"not guilty.\" What is that decision called?",
+     "The jury's final answer of \"guilty\" or \"not guilty\" is called what?",
+     "What do we call the jury's decision at the end of a trial?"
+    ],
+    [
+     "Everyone waits quietly as the jury leader stands to read the decision. What is being read?",
+     "The jury leader reads the final decision to the court. What is it called?",
+     "What is the final finding a jury announces called?"
+    ],
+    [
+     "After two days, the jury agrees that the store must pay. What is their final decision called?",
+     "The jury agrees on how the case ends. That decision is called what?",
+     "What is the result a jury reaches after a trial called?"
+    ],
+    [
+     "An appeal asks a higher court to look again. The jury's first final decision is called what?",
+     "Testimony comes during the trial. The decision that comes at the end is called what?",
+     "Not the evidence, but the final decision of the jury is called what?"
+    ]
+   ],
+   "practice": [
+    "The jury says not guilty. What is that decision called?",
+    "What does a jury announce at the end of a trial?"
+   ],
+   "sealed": [
+    [
+     "What does a jury decide at the end of a trial?",
+     "The jury says guilty. What is that called?"
+    ],
+    [
+     "Which word means a jury's formal finding?",
+     "What is read aloud after the jury agrees?"
+    ],
+    [
+     "Name the formal decision of a jury.",
+     "What do we call the answer a jury reaches?"
+    ],
+    [
+     "Which word names a jury's finding of not guilty?",
+     "After hours of talking, the jury reaches a decision. What is it?"
+    ],
+    [
+     "Name the finding a jury gives after a trial.",
+     "What is the jury's final answer in a case called?"
+    ],
+    [
+     "Which word names the formal result a jury gives?",
+     "The foreman stands to give the jury's decision. What is it?"
+    ],
+    [
+     "Name a jury's formal finding of guilt.",
+     "What do we call the decision a jury returns?"
+    ],
+    [
+     "Which word names a jury's finding in a case?",
+     "What does the jury hand to the judge at the end?"
+    ],
+    [
+     "Name the formal finding at the close of a jury trial.",
+     "What is the word for a jury's decision?"
+    ]
+   ]
+  },
+  {
+   "id": "appeal",
+   "term": "appeal",
+   "forms": [
+    "appeal",
+    "appeals",
+    "appealing",
+    "appealed"
+   ],
+   "rivals": [
+    "verdict",
+    "injunction",
+    "settlement"
+   ],
+   "meaning": "What is a request for a higher court to review a decision?",
+   "statements": [
+    "What is a request for a higher court to review a decision?",
+    "Someone asks a higher court to check a trial ruling. What is that?",
+    "What is seeking review of a lower court's decision called?"
+   ],
+   "teach": [
+    [
+     "What is a request for a higher court to review a decision?",
+     "Which word names asking a higher court to review a decision?",
+     "Name a request that a higher court review a decision."
+    ],
+    [
+     "Someone asks a higher court to check a trial ruling. What is that?",
+     "What is it called to ask a higher court to check a trial ruling?",
+     "Name the act of asking a higher court to check a trial ruling."
+    ],
+    [
+     "What is seeking review of a lower court's decision called?",
+     "Which word names seeking a review of a lower court's ruling?",
+     "Name the act of seeking review of a lower court's decision."
+    ]
+   ],
+   "lessons": [
+    [
+     "A man loses his case and thinks the judge made a mistake. He asks a higher court to look again. What is this called?",
+     "Asking a higher court to check a lower court's decision is called what?",
+     "What is it called when the losing side asks a higher court to review a case?"
+    ],
+    [
+     "A company loses in court and says the law was used wrongly. It takes the case to a higher court. What is this step called?",
+     "Taking a lost case up to a higher court is called what?",
+     "What do we call a request for a higher court to change a decision?"
+    ],
+    [
+     "A family thinks the trial was not done right, so they ask the next court up to fix it. What are they doing?",
+     "Asking the next court up to fix a mistake in a trial is called what?",
+     "What is the legal step of going to a higher court after losing?"
+    ],
+    [
+     "The verdict is the first decision. Asking a higher court to change it is called what?",
+     "Settling ends a case with a deal. Asking a higher court to look again is called what?",
+     "Not a settlement, but a request to a higher court after a loss is called what?"
+    ]
+   ],
+   "practice": [
+    "A person loses a trial and asks a bigger court to look again. What is that?",
+    "What lets a higher court look at a lower court's ruling?"
+   ],
+   "sealed": [
+    [
+     "What do you file to have a higher court look at your case?",
+     "A losing side asks a higher court to review. What is that request?"
+    ],
+    [
+     "Which word means asking for a review of a court ruling?",
+     "What takes a case from a lower court to a higher one?"
+    ],
+    [
+     "Name the request for a higher court to check a decision.",
+     "What do we call seeking a second look from a higher court?"
+    ],
+    [
+     "Which word names a request to review a trial ruling?",
+     "Unhappy with the ruling, a company asks a higher court to review it. What did it file?"
+    ],
+    [
+     "Name the way to ask a higher court to change a decision.",
+     "What is a request to a higher court called?"
+    ],
+    [
+     "Which word means taking a lost case up to a higher court?",
+     "What does a lawyer file to have a ruling checked by a higher court?"
+    ],
+    [
+     "Name what a person seeks to get a decision reviewed.",
+     "What do we call asking a higher court to fix a ruling?"
+    ],
+    [
+     "Which word names a request for review by a higher court?",
+     "A decision is sent up for review. What is this called?"
+    ],
+    [
+     "Name the request asking a higher court to look at a ruling.",
+     "What is it called to ask for a lower court's decision to be checked?"
+    ]
+   ]
+  },
+  {
+   "id": "contract",
+   "term": "contract",
+   "forms": [
+    "contract",
+    "contracts",
+    "binding contract"
+   ],
+   "rivals": [
+    "breach of contract",
+    "settlement",
+    "mediation"
+   ],
+   "meaning": "What is an agreement that the law can enforce?",
+   "statements": [
+    "What is an agreement that the law can enforce?",
+    "Two people make a binding agreement to trade goods for money. What is it?",
+    "What is an enforceable promise between parties?"
+   ],
+   "teach": [
+    [
+     "What is an agreement that the law can enforce?",
+     "Which word names an agreement the law will enforce?",
+     "Name an agreement that the law can enforce."
+    ],
+    [
+     "Two people make a binding agreement to trade goods for money. What is it?",
+     "What is a binding agreement to swap goods for money?",
+     "Name a binding agreement to trade goods for money."
+    ],
+    [
+     "What is an enforceable promise between parties?",
+     "Which word names a promise between parties that can be enforced?",
+     "Name an enforceable promise made between parties."
+    ]
+   ],
+   "lessons": [
+    [
+     "Mom hires a painter. They both sign a paper that says the painter paints the house and Mom pays $500. What is the paper?",
+     "A signed paper where two people agree to do things for each other is called what?",
+     "What do we call an agreement that the law will enforce?"
+    ],
+    [
+     "A family rents an apartment and signs a paper that says they pay rent each month. What is that signed agreement?",
+     "The signed rent agreement for an apartment is called what?",
+     "What is a promise between two sides that the law backs up called?"
+    ],
+    [
+     "A soccer coach signs an agreement to coach the team for one year for a set pay. What did the coach sign?",
+     "The coach signed an agreement to work one year for set pay. What is it called?",
+     "In law, what is a deal where each side agrees to give something called?"
+    ],
+    [
+     "Breaking the deal is a breach. The deal itself, that both sides signed, is called what?",
+     "A settlement ends a fight. The signed deal people make before any fight is called what?",
+     "Not the breach, but the agreement the law enforces, is called what?"
+    ]
+   ],
+   "practice": [
+    "You sign a paper promising to pay for a bike. What did you sign?",
+    "What do we call a deal that a court will make people keep?"
+   ],
+   "sealed": [
+    [
+     "What is a deal the law will make people keep?",
+     "A baker agrees in writing to sell bread to a cafe. What is the agreement?"
+    ],
+    [
+     "Which word names a binding promise between two sides?",
+     "What do two parties sign when they make an enforceable deal?"
+    ],
+    [
+     "Name an agreement a court can enforce.",
+     "What do we call a binding deal to buy and sell?"
+    ],
+    [
+     "Which word means a promise the law will back up?",
+     "A worker and a boss agree on pay in a binding deal. What is it?"
+    ],
+    [
+     "Name a promise between parties that the law enforces.",
+     "What is the word for a legally binding agreement?"
+    ],
+    [
+     "Which word names a deal that is binding by law?",
+     "Two companies agree to trade parts for cash. What do they make?"
+    ],
+    [
+     "Name a binding agreement between parties.",
+     "What do we call a promise that can be enforced in court?"
+    ],
+    [
+     "Which word names an agreement that is enforceable?",
+     "What paper holds an agreement the law will enforce?"
+    ],
+    [
+     "Name the kind of agreement the law makes binding.",
+     "What is a binding deal to trade goods for money called?"
+    ]
+   ]
+  },
+  {
+   "id": "breach_of_contract",
+   "term": "breach of contract",
+   "forms": [
+    "breach of contract",
+    "breach",
+    "breaching a contract",
+    "breaking a contract",
+    "broken contract"
+   ],
+   "rivals": [
+    "contract",
+    "damages",
+    "settlement"
+   ],
+   "meaning": "What is failing a duty under a binding agreement called?",
+   "statements": [
+    "What is failing a duty under a binding agreement called?",
+    "A seller fails, with no excuse, to deliver goods promised in a binding deal. What is that?",
+    "What is not doing what an enforceable agreement requires?"
+   ],
+   "teach": [
+    [
+     "What is failing a duty under a binding agreement called?",
+     "Which term names breaking a duty in a binding agreement?",
+     "Name the breaking of a duty under a binding agreement."
+    ],
+    [
+     "A seller fails, with no excuse, to deliver goods promised in a binding deal. What is that?",
+     "What is it called when promised goods are not delivered under a binding deal, with no excuse?",
+     "Name the wrong when goods promised in a binding deal are never delivered."
+    ],
+    [
+     "What is not doing what an enforceable agreement requires?",
+     "Which term names failing to do what an enforceable agreement requires?",
+     "Name the failure to do what an enforceable agreement says."
+    ]
+   ],
+   "lessons": [
+    [
+     "A painter signed a deal to paint a house by Friday but never came. In law, what is it called when one side fails to do what the deal says?",
+     "Someone signed a deal and then did not do their part. What is that called in law?",
+     "What is it called when one side does not keep the terms of a signed deal?"
+    ],
+    [
+     "A shop agreed in writing to deliver a couch but never delivered it. What did the shop commit?",
+     "The shop promised in a signed deal to deliver a couch and did not. What is that called?",
+     "What is the legal name for failing to do what a written agreement requires?"
+    ],
+    [
+     "A renter signed to pay rent each month but stopped paying. What is this called in law?",
+     "Not paying rent that you signed to pay is called what in law?",
+     "In law, what is it called when a person does not follow their signed deal?"
+    ],
+    [
+     "A contract is the deal. Not doing what the deal says is called what?",
+     "Damages are the money paid after harm. The failure to keep the signed deal is called what?",
+     "Not the deal itself, but failing to keep it, is called what?"
+    ]
+   ],
+   "practice": [
+    "A painter signs a deal to paint a house but never shows up. What is this?",
+    "What is it called when one side does not keep a binding agreement?"
+   ],
+   "sealed": [
+    [
+     "What happens when someone breaks a binding agreement?",
+     "A store was paid but never sent the goods it promised. What is that?"
+    ],
+    [
+     "Which term means not doing what a binding deal requires?",
+     "What do we call failing to keep an enforceable promise?"
+    ],
+    [
+     "Name the wrong of not keeping a binding agreement.",
+     "A builder signs to finish a deck by June and does not. What is this?"
+    ],
+    [
+     "Which term names failing a duty in a binding deal?",
+     "What is it called when one party ignores what the agreement requires?"
+    ],
+    [
+     "Name the failure to deliver what a binding deal promised.",
+     "What wrong is done when a party fails a duty in a contract?"
+    ],
+    [
+     "Which term names breaking the terms of a binding agreement?",
+     "A supplier fails to deliver without any excuse. What has happened?"
+    ],
+    [
+     "Name what happens when a party does not keep a contract.",
+     "What do we call failing to do what a contract says?"
+    ],
+    [
+     "Which term means not living up to an enforceable deal?",
+     "A band takes the money and never plays the show. What is that?"
+    ],
+    [
+     "Name the wrong of failing a duty under an agreement.",
+     "What is it called to fall short of what a binding deal requires?"
+    ]
+   ]
+  },
+  {
+   "id": "damages",
+   "term": "damages",
+   "forms": [
+    "damages",
+    "money damages",
+    "compensation",
+    "compensatory damages"
+   ],
+   "rivals": [
+    "settlement",
+    "injunction",
+    "verdict"
+   ],
+   "meaning": "What is money awarded for a legal wrong called?",
+   "statements": [
+    "What is money awarded for a legal wrong called?",
+    "A court orders a payment for a person's loss. What is the payment?",
+    "What is a money award to make up for harm?"
+   ],
+   "teach": [
+    [
+     "What is money awarded for a legal wrong called?",
+     "Which word names money given for a legal wrong?",
+     "Name the money awarded for a legal wrong."
+    ],
+    [
+     "A court orders a payment for a person's loss. What is the payment?",
+     "What is a court-ordered payment for someone's loss called?",
+     "Name the payment a court orders for a person's loss."
+    ],
+    [
+     "What is a money award to make up for harm?",
+     "Which word names money awarded to make up for harm?",
+     "Name a money award that makes up for harm."
+    ]
+   ],
+   "lessons": [
+    [
+     "A store's truck broke Ana's fence. The court says the store must pay Ana money for the fence. What is that money called?",
+     "Money a court orders someone to pay to make up for harm is called what?",
+     "What is the money paid to a person who was harmed, ordered by a court, called?"
+    ],
+    [
+     "A painter did a bad job, so the court orders him to pay the family to fix it. What is the money called?",
+     "The money the painter must pay the family to fix the harm is called what?",
+     "In law, what is money that makes up for a loss called?"
+    ],
+    [
+     "A man slipped on a wet store floor and got hurt. The court says the store pays his doctor bills. What is that payment called?",
+     "The money the store must pay for the man's doctor bills is called what?",
+     "What is the money a court awards for an injury or loss called?"
+    ],
+    [
+     "An injunction is an order to stop doing something. An order to pay money for harm is called what?",
+     "A settlement is a deal. Money a court orders paid for harm is called what?",
+     "Not an injunction, but money ordered to make up for harm, is called what?"
+    ]
+   ],
+   "practice": [
+    "A court makes a company pay a hurt worker. What is the money called?",
+    "What do we call money a court awards for a loss?"
+   ],
+   "sealed": [
+    [
+     "What does a court award to make up for a loss?",
+     "A driver must pay for the crash they caused. What is the money called?"
+    ],
+    [
+     "Which word means money given because of harm?",
+     "What do we call money ordered by a court for a wrong?"
+    ],
+    [
+     "Name the money a person wins for being harmed.",
+     "What is the award paid to someone who was wronged?"
+    ],
+    [
+     "Which word names money a court orders to pay for harm?",
+     "A jury says the company must pay the family for their loss. What is that money?"
+    ],
+    [
+     "Name a payment ordered to make up for a wrong.",
+     "What is the word for money awarded by a court for harm?"
+    ],
+    [
+     "Which word names money paid for a legal wrong?",
+     "What do we call money that makes up for someone's loss?"
+    ],
+    [
+     "Name what a court orders paid for a person's harm.",
+     "A neighbor's tree falls on a car, and a court orders payment. What is the payment?"
+    ],
+    [
+     "What money can a winner get after a legal wrong?",
+     "Which word names an award of money for harm done?"
+    ],
+    [
+     "Name the money a court gives to make up for a loss.",
+     "What is money paid for a harm under court order?"
+    ]
+   ]
+  },
+  {
+   "id": "settlement",
+   "term": "settlement",
+   "forms": [
+    "settlement",
+    "settlements",
+    "settle",
+    "settling",
+    "settled"
+   ],
+   "rivals": [
+    "mediation",
+    "verdict",
+    "damages",
+    "contract"
+   ],
+   "meaning": "What is an agreement that ends a dispute?",
+   "statements": [
+    "What is an agreement that ends a dispute?",
+    "Two sides agree on a payment to end a lawsuit. What is that?",
+    "What is a deal that resolves a legal claim?"
+   ],
+   "teach": [
+    [
+     "What is an agreement that ends a dispute?",
+     "Which word names an agreement ending a dispute?",
+     "Name an agreement that ends a dispute."
+    ],
+    [
+     "Two sides agree on a payment to end a lawsuit. What is that?",
+     "What is it called when both sides agree on payment to end a lawsuit?",
+     "Name the deal where two sides agree on payment to end a lawsuit."
+    ],
+    [
+     "What is a deal that resolves a legal claim?",
+     "Which word names a deal resolving a legal claim?",
+     "Name a deal that resolves a legal claim."
+    ]
+   ],
+   "lessons": [
+    [
+     "Two neighbors are in a court case about a tree. Before the trial ends, they agree on a deal and stop the case. What is that deal called?",
+     "When both sides agree on a deal so the case ends without a verdict, what is it called?",
+     "What is an agreement that ends a lawsuit before trial called?"
+    ],
+    [
+     "A store agrees to pay a customer $200 so the customer drops the case. What is that agreement?",
+     "The store pays and the customer drops the case. What is this deal called?",
+     "What do we call a deal that ends a legal fight out of court?"
+    ],
+    [
+     "Two companies decide to stop fighting in court and sign a deal instead. What did they reach?",
+     "Two sides sign a deal so they do not need a trial. What is that called?",
+     "In law, what is the end of a dispute by agreement called?"
+    ],
+    [
+     "A verdict comes from a jury. A deal both sides agree to by themselves is called what?",
+     "Mediation is the talk with a helper. The deal that ends the case is called what?",
+     "Not a verdict, but an agreement between the two sides to end the case, is called what?"
+    ]
+   ],
+   "practice": [
+    "Two sides agree to stop the lawsuit and one pays the other. What is that deal?",
+    "What ends a legal fight without a trial?"
+   ],
+   "sealed": [
+    [
+     "What deal ends a lawsuit before trial?",
+     "Both sides agree, and the dispute is over. What is the agreement?"
+    ],
+    [
+     "Which word means a deal that ends a legal claim?",
+     "What do we call an agreement to end a dispute with a payment?"
+    ],
+    [
+     "Name a deal that closes a legal claim.",
+     "A company pays a customer to drop the lawsuit. What is that?"
+    ],
+    [
+     "Which word names the agreement that finishes a dispute?",
+     "What ends a lawsuit when both sides agree to terms?"
+    ],
+    [
+     "Name an agreement that resolves a dispute.",
+     "What is the word for a deal that ends a lawsuit?"
+    ],
+    [
+     "Which word names a payment deal that ends a case?",
+     "The two sides shake hands on a deal and the case is dropped. What is the deal?"
+    ],
+    [
+     "Name the agreement that ends a legal fight.",
+     "What do we call a deal that stops a dispute?"
+    ],
+    [
+     "Which word names an agreement to resolve a claim?",
+     "What agreement brings a legal dispute to an end?"
+    ],
+    [
+     "Name the deal two sides make to end their lawsuit.",
+     "What is the agreement that ends a claim without a verdict?"
+    ]
+   ]
+  },
+  {
+   "id": "mediation",
+   "term": "mediation",
+   "forms": [
+    "mediation",
+    "mediating",
+    "mediate",
+    "mediator",
+    "mediators"
+   ],
+   "rivals": [
+    "settlement",
+    "judge",
+    "jury"
+   ],
+   "meaning": "What process has a neutral helper guide the talks?",
+   "statements": [
+    "What process has a neutral helper guide the talks?",
+    "A neutral person helps neighbors agree but does not decide for them. What is this?",
+    "What is guided talks where the parties choose their own solution?"
+   ],
+   "teach": [
+    [
+     "What process has a neutral helper guide the talks?",
+     "Which word names a process where a neutral helper guides talks?",
+     "Name the process in which a neutral helper guides talks."
+    ],
+    [
+     "A neutral person helps neighbors agree but does not decide for them. What is this?",
+     "What is it called when a neutral person helps neighbors agree without deciding?",
+     "Name the process where a neutral helper helps neighbors reach agreement."
+    ],
+    [
+     "What is guided talks where the parties choose their own solution?",
+     "Which word names guided talks in which the sides pick their own solution?",
+     "Name guided talks where the parties find their own solution."
+    ]
+   ],
+   "lessons": [
+    [
+     "Two neighbors fight about a noisy dog. A calm helper sits with them and helps them talk and find a deal. What is this called?",
+     "A neutral helper helps two sides talk and agree, without a judge deciding. What is that called?",
+     "What is it called when a neutral person helps two sides reach their own agreement?"
+    ],
+    [
+     "Two business owners do not go to court. Instead, a trained helper meets with them to work things out. What is this?",
+     "Meeting with a trained helper to work out a fight instead of going to court is called what?",
+     "What is a way to settle a dispute with the help of a neutral third person called?"
+    ],
+    [
+     "At school, a counselor helps two kids talk about their fight and find a fix together. What is this kind of help called?",
+     "A helper in the middle helps two people talk and find their own fix. What is this called?",
+     "What do we call helping two sides solve a dispute by talking, with a go-between?"
+    ],
+    [
+     "In a trial, the judge decides. When a helper only helps the two sides agree, what is it called?",
+     "A settlement is the deal. The talks led by a neutral helper are called what?",
+     "Not a trial, but talks with a neutral helper to reach a deal, is called what?"
+    ]
+   ],
+   "practice": [
+    "A calm helper leads two sides to talk it out and agree. What is this called?",
+    "What process uses a neutral person to guide talks?"
+   ],
+   "sealed": [
+    [
+     "What process brings in a neutral helper to guide talks?",
+     "Two friends argue, and a neutral person helps them talk. What is that?"
+    ],
+    [
+     "Which word means guided talks where the sides decide?",
+     "What do we call talks led by a helper who does not decide?"
+    ],
+    [
+     "Name the process where the parties choose their own answer with a guide.",
+     "A helper guides two parents to agree on a plan. What is this?"
+    ],
+    [
+     "Which word names talks guided by a neutral person?",
+     "What process lets the sides find a solution with help?"
+    ],
+    [
+     "Name guided talks with a neutral helper.",
+     "What is the word for a process with a neutral guide for talks?"
+    ],
+    [
+     "Which process helps people agree without anyone deciding for them?",
+     "A neutral helper keeps neighbors talking until they agree. What is it called?"
+    ],
+    [
+     "Name the process where a helper guides but does not decide.",
+     "What do we call guided talks to solve a dispute?"
+    ],
+    [
+     "Which word names the process with a neutral guide?",
+     "What process has the parties choose the solution while a neutral person helps?"
+    ],
+    [
+     "Name the kind of guided talks used to end disagreements.",
+     "What is a process of guided talks with a neutral helper called?"
+    ]
+   ]
+  },
+  {
+   "id": "injunction",
+   "term": "injunction",
+   "forms": [
+    "injunction",
+    "injunctions"
+   ],
+   "rivals": [
+    "verdict",
+    "damages",
+    "appeal"
+   ],
+   "meaning": "What is a court order to do something or stop doing it?",
+   "statements": [
+    "What is a court order to do something or stop doing it?",
+    "A court orders a harmful activity to stop. What is that order?",
+    "What is a judge's order requiring an action or a halt?"
+   ],
+   "teach": [
+    [
+     "What is a court order to do something or stop doing it?",
+     "Which word names a court order to act or to stop acting?",
+     "Name a court order to do something or quit doing it."
+    ],
+    [
+     "A court orders a harmful activity to stop. What is that order?",
+     "What is a court order that stops a harmful activity?",
+     "Name a court order to stop a harmful activity."
+    ],
+    [
+     "What is a judge's order requiring an action or a halt?",
+     "Which word names a judge's order that requires an action or a stop?",
+     "Name a judge's order that requires an act or a halt."
+    ]
+   ],
+   "lessons": [
+    [
+     "A company is about to cut down a park's old trees. A court orders it to stop. What is that court order called?",
+     "A court order that tells someone to stop doing something is called what?",
+     "What is a court order that makes someone do or stop doing an act called?"
+    ],
+    [
+     "A neighbor keeps playing loud music at night. The court orders him to stop. What is that order called?",
+     "The court tells the neighbor to stop the loud music. What is this kind of order called?",
+     "In law, what is an order from a judge to stop an action called?"
+    ],
+    [
+     "A shop keeps using another shop's logo. A judge orders it to stop using it. What is the order called?",
+     "A judge orders a shop to stop using a logo that is not its own. What is the order called?",
+     "What is a court's order forbidding a certain action called?"
+    ],
+    [
+     "Damages means paying money. A court order to stop doing something is called what?",
+     "A verdict is a jury's decision. A judge's order to stop an action is called what?",
+     "Not money damages, but an order to stop an act, is called what?"
+    ]
+   ],
+   "practice": [
+    "A judge orders a factory to stop polluting a river. What is that order?",
+    "What court order tells someone to stop doing something?"
+   ],
+   "sealed": [
+    [
+     "What order from a judge says to stop an action?",
+     "A court tells a company to quit dumping waste. What is that order?"
+    ],
+    [
+     "Which word means a court order to act?",
+     "What do we call a judge's order to halt something?"
+    ],
+    [
+     "Name a court order that stops harm.",
+     "A judge orders a neighbor to stop building a wall. What is the order?"
+    ],
+    [
+     "Which word names an order to stop a harmful activity?",
+     "What does a court issue to make someone stop?"
+    ],
+    [
+     "Name a judge's order that requires an action.",
+     "What is the word for a court order to halt an activity?"
+    ],
+    [
+     "Which word names a judge's order to do something?",
+     "A court orders a business to stop loud music at night. What is that?"
+    ],
+    [
+     "Name a court order requiring someone to act.",
+     "What do we call an order from court to stop something harmful?"
+    ],
+    [
+     "Which word names a court order to halt?",
+     "What can a judge issue to stop harmful actions?"
+    ],
+    [
+     "Name the court order that requires an action or a stop.",
+     "What court order makes someone do something or stop?"
+    ]
+   ]
+  }
+ ]
+}

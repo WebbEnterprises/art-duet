@@ -1,0 +1,626 @@
+{
+ "title": "MMLU 5: Waves",
+ "level": "second grade",
+ "concepts": [
+  {
+   "id": "reflection",
+   "term": "reflection",
+   "forms": [
+    "reflection",
+    "reflect",
+    "reflecting"
+   ],
+   "rivals": [
+    "refraction",
+    "refract",
+    "refracting"
+   ],
+   "meaning": "A wave bounces off a surface. What is that called?",
+   "statements": [
+    "A wave bounces off a surface. What is that called?",
+    "Light returns from a mirror. What is this an example of?",
+    "An echo can be made by the what of sound from a cliff?"
+   ],
+   "teach": [
+    [
+     "A wave bounces off a surface. What is that called?",
+     "Which word names a wave bouncing off a surface?",
+     "The bouncing of a wave off a surface has a name. What is it?"
+    ],
+    [
+     "Light returns from a mirror. What is this an example of?",
+     "What is light coming back from a mirror an example of?",
+     "An example of this wave behavior is light returning from a mirror. What is the behavior called?"
+    ],
+    [
+     "An echo can be made by the what of sound from a cliff?",
+     "What happens to sound at a cliff that can make an echo? Give the wave word.",
+     "If you hear an echo from a cliff, which wave behavior of sound made it?"
+    ]
+   ],
+   "lessons": [],
+   "practice": [
+    "What occurs when a wave bounces off a surface?",
+    "Light returning from a mirror is an example of what?"
+   ],
+   "sealed": [
+    [
+     "A wave bounces off a surface. Name what has occurred.",
+     "Light comes back from a mirror. Name what this is an example of."
+    ],
+    [
+     "Sound comes off a cliff and can make an echo. What is that called?",
+     "A wave hits a surface and bounces off. What do we call this?"
+    ],
+    [
+     "Which wave behavior is light returning from a mirror an example of?",
+     "Which wave behavior of sound from a cliff can make an echo?"
+    ],
+    [
+     "Which wave behavior is a wave bouncing off a surface?",
+     "A mirror returns light. What is that an example of?"
+    ],
+    [
+     "An echo from a cliff is made by the what of sound?",
+     "When a wave bounces off a surface, what has occurred?"
+    ],
+    [
+     "When light returns from a mirror, what is it an example of?",
+     "What is it called when sound from a cliff makes an echo?"
+    ],
+    [
+     "What is the word for the bouncing of a wave off a surface?",
+     "Light returning from a mirror shows what wave behavior?"
+    ],
+    [
+     "Name the thing that happens to sound at a cliff and can make an echo.",
+     "A surface makes a wave bounce off it. What is this called?"
+    ],
+    [
+     "Name the wave behavior shown by light that returns from a mirror.",
+     "A cliff can turn sound into an echo. Name this wave behavior."
+    ]
+   ]
+  },
+  {
+   "id": "refraction",
+   "term": "refraction",
+   "forms": [
+    "refraction",
+    "refract",
+    "refracting"
+   ],
+   "rivals": [
+    "reflection",
+    "reflect",
+    "reflecting"
+   ],
+   "meaning": "A wave bends because its speed changes. What is that bending called?",
+   "statements": [
+    "A wave bends because its speed changes. What is that bending called?",
+    "Light can change direction as it enters glass at an angle. Because of what?",
+    "A straw in water can look bent. Which wave behavior causes that?"
+   ],
+   "teach": [
+    [
+     "A wave bends because its speed changes. What is that bending called?",
+     "Which word names the bending of a wave when its speed changes?",
+     "If a change in speed makes a wave bend, what is the name for this bending?"
+    ],
+    [
+     "Light can change direction as it enters glass at an angle. Because of what?",
+     "Why can light change direction when it enters glass at an angle? Name the cause.",
+     "If light enters glass at an angle and changes direction, which wave behavior is the cause?"
+    ],
+    [
+     "A straw in water can look bent. Which wave behavior causes that?",
+     "Why can a straw look bent in water? Give the wave word.",
+     "When a straw looks bent in water, which wave behavior are you seeing?"
+    ]
+   ],
+   "lessons": [],
+   "practice": [
+    "What is the bending of a wave caused by a change in its speed called?",
+    "A straw can look bent in water because of what?"
+   ],
+   "sealed": [
+    [
+     "Name the bending of a wave caused by a change in its speed.",
+     "Light enters glass at an angle and changes direction. Name the cause."
+    ],
+    [
+     "What wave behavior makes a straw look bent in water?",
+     "A change in speed makes a wave bend. What do we call this?"
+    ],
+    [
+     "Which wave behavior makes light change direction as it enters glass at an angle?",
+     "In water, a straw can look bent. Name the cause."
+    ],
+    [
+     "Which wave behavior is bending caused by a change in speed?",
+     "Light can change direction going into glass at an angle. What is that because of?"
+    ],
+    [
+     "Which wave behavior is the reason a straw can look bent in water?",
+     "A wave changes speed and bends. What is the bending called?"
+    ],
+    [
+     "When light enters glass at an angle, it can change direction because of what?",
+     "You see a straw that looks bent in water. What is this because of?"
+    ],
+    [
+     "What is the word for a wave bending due to a change in its speed?",
+     "Light entering glass at an angle can turn in a new direction. What wave behavior is this?"
+    ],
+    [
+     "A straw can seem bent when it is in water. What do we call the cause?",
+     "The speed of a wave changes, so the wave bends. What is this called?"
+    ],
+    [
+     "Name the wave behavior that changes the direction of light entering glass at an angle.",
+     "The bent look of a straw in water comes from what wave behavior?"
+    ]
+   ]
+  },
+  {
+   "id": "frequency",
+   "term": "frequency",
+   "forms": [
+    "frequency"
+   ],
+   "rivals": [
+    "wavelength",
+    "wave length"
+   ],
+   "meaning": "The number of complete wave cycles per second has a name. What is it?",
+   "statements": [
+    "The number of complete wave cycles per second has a name. What is it?",
+    "What do we call the rate at which waves pass a point?",
+    "A string vibrating 200 times each second has a what of 200 hertz?"
+   ],
+   "teach": [
+    [
+     "The number of complete wave cycles per second has a name. What is it?",
+     "Which word means how many complete wave cycles happen per second?",
+     "If you count the complete wave cycles in one second, which wave measure do you get?"
+    ],
+    [
+     "What do we call the rate at which waves pass a point?",
+     "Waves pass a point at some rate. What is that rate called?",
+     "If you find the rate at which waves pass a point, which wave measure have you found?"
+    ],
+    [
+     "A string vibrating 200 times each second has a what of 200 hertz?",
+     "A string vibrates 200 times each second. Which wave measure is 200 hertz?",
+     "You say 200 hertz for a string that vibrates 200 times each second. Which wave measure are you giving?"
+    ]
+   ],
+   "lessons": [],
+   "practice": [
+    "What is the number of complete wave cycles per second called?",
+    "The rate at which waves pass a point is their what?"
+   ],
+   "sealed": [
+    [
+     "Name the number of complete wave cycles per second.",
+     "Name the rate at which waves pass a point."
+    ],
+    [
+     "A string vibrates 200 times each second. 200 hertz is its what?",
+     "You count the complete wave cycles in each second. What is that number called?"
+    ],
+    [
+     "Waves go past a point at a certain rate. What is this rate?",
+     "For a string vibrating 200 times each second, what measure is 200 hertz?"
+    ],
+    [
+     "How many complete wave cycles happen per second? Name that measure.",
+     "Which wave measure is the rate at which waves pass a point?"
+    ],
+    [
+     "200 hertz is which measure of a string vibrating 200 times each second?",
+     "What is the word for the count of complete wave cycles per second?"
+    ],
+    [
+     "The rate of waves passing a point is called what?",
+     "Vibrating 200 times each second gives a string a what of 200 hertz?"
+    ],
+    [
+     "A wave makes some number of complete cycles per second. What is that number called?",
+     "What is the word for the rate at which waves pass by a point?"
+    ],
+    [
+     "A string that vibrates 200 times each second has 200 hertz as its what?",
+     "Complete wave cycles per second: which wave measure is that?"
+    ],
+    [
+     "Watch waves pass a point. The rate at which they pass is their what?",
+     "Each second a string vibrates 200 times. What do we call its 200 hertz?"
+    ]
+   ]
+  },
+  {
+   "id": "wavelength",
+   "term": "wavelength",
+   "forms": [
+    "wavelength",
+    "wave length"
+   ],
+   "rivals": [
+    "frequency"
+   ],
+   "meaning": "The distance covered by one complete wave cycle has a name. What is it?",
+   "statements": [
+    "The distance covered by one complete wave cycle has a name. What is it?",
+    "What do we call the spacing between neighboring peaks of a repeating wave?",
+    "A ripple pattern with peaks ten centimeters apart has a what of ten centimeters?"
+   ],
+   "teach": [
+    [
+     "The distance covered by one complete wave cycle has a name. What is it?",
+     "Which word means the distance one complete wave cycle covers?",
+     "If you measure the distance covered by one complete wave cycle, which wave measure do you get?"
+    ],
+    [
+     "What do we call the spacing between neighboring peaks of a repeating wave?",
+     "A repeating wave has spacing between neighboring peaks. What is that spacing called?",
+     "If you find the spacing between neighboring peaks of a repeating wave, which wave measure have you found?"
+    ],
+    [
+     "A ripple pattern with peaks ten centimeters apart has a what of ten centimeters?",
+     "The peaks of a ripple pattern are ten centimeters apart. Which wave measure is ten centimeters?",
+     "You say ten centimeters for a ripple pattern with peaks ten centimeters apart. Which wave measure are you giving?"
+    ]
+   ],
+   "lessons": [],
+   "practice": [
+    "What is the distance covered by one complete wave cycle called?",
+    "The spacing between neighboring peaks of a repeating wave is its what?"
+   ],
+   "sealed": [
+    [
+     "Name the distance covered by one complete wave cycle.",
+     "Name the spacing between neighboring peaks of a repeating wave."
+    ],
+    [
+     "A ripple pattern has peaks ten centimeters apart. Ten centimeters is its what?",
+     "You measure the distance one complete wave cycle covers. What is that distance called?"
+    ],
+    [
+     "Neighboring peaks of a repeating wave are spaced apart. What is this spacing?",
+     "For a ripple pattern with peaks ten centimeters apart, what measure is ten centimeters?"
+    ],
+    [
+     "How far does one complete wave cycle reach? Name that measure.",
+     "Which wave measure is the spacing between neighboring peaks of a repeating wave?"
+    ],
+    [
+     "Ten centimeters is which measure of a ripple pattern with peaks ten centimeters apart?",
+     "What is the word for the distance of one complete wave cycle?"
+    ],
+    [
+     "The spacing from one peak to the neighboring peak of a repeating wave is called what?",
+     "Peaks ten centimeters apart give a ripple pattern a what of ten centimeters?"
+    ],
+    [
+     "One complete wave cycle covers some distance. What is that distance called?",
+     "What is the word for the spacing between a repeating wave's neighboring peaks?"
+    ],
+    [
+     "A ripple pattern whose peaks are ten centimeters apart has ten centimeters as its what?",
+     "Distance covered by one complete wave cycle: which wave measure is that?"
+    ],
+    [
+     "Look at two neighboring peaks of a repeating wave. The spacing between them is the wave's what?",
+     "In a ripple pattern the peaks are ten centimeters apart. What do we call that ten centimeters?"
+    ]
+   ]
+  },
+  {
+   "id": "pitch",
+   "term": "pitch",
+   "forms": [
+    "pitch"
+   ],
+   "rivals": [
+    "loudness",
+    "volume"
+   ],
+   "meaning": "How high or low a sound seems has a name. What is it?",
+   "statements": [
+    "How high or low a sound seems has a name. What is it?",
+    "Which quality of a sound lets you tell a high note from a low note?",
+    "A piccolo can play a note with a much higher what than a tuba?"
+   ],
+   "teach": [
+    [
+     "How high or low a sound seems has a name. What is it?",
+     "Which word means how high or low a sound seems?",
+     "If you tell how high or low a sound seems, which sound quality are you telling about?"
+    ],
+    [
+     "Which quality of a sound lets you tell a high note from a low note?",
+     "A high note and a low note differ in one sound quality. What is it called?",
+     "To tell a high note from a low note, you listen for one sound quality. What is its name?"
+    ],
+    [
+     "A piccolo can play a note with a much higher what than a tuba?",
+     "A piccolo's note can be much higher than a tuba's. Higher in what?",
+     "If a piccolo plays a note much higher than a tuba can, which sound quality is higher?"
+    ]
+   ],
+   "lessons": [],
+   "practice": [
+    "What do we call how high or low a sound seems?",
+    "Which sound quality distinguishes a high note from a low note?"
+   ],
+   "sealed": [
+    [
+     "Name the word for how high or low a sound seems.",
+     "Name the sound quality that distinguishes a high note from a low note."
+    ],
+    [
+     "Compared with a tuba, a piccolo can play a note with a much higher what?",
+     "A sound can seem high or low. What is that called?"
+    ],
+    [
+     "One sound quality sets a high note apart from a low note. What is it?",
+     "A piccolo's note can have a much higher what than a tuba's note?"
+    ],
+    [
+     "What is it called, how high or low a sound seems to be?",
+     "A high note differs from a low note. Which sound quality tells them apart?"
+    ],
+    [
+     "Which sound quality can be much higher for a piccolo note than for a tuba?",
+     "A sound seems high, or it seems low. Which sound word names this?"
+    ],
+    [
+     "What is the word for the sound quality that separates high notes from low notes?",
+     "A note from a piccolo can be much higher than one from a tuba. Much higher in what sound quality?"
+    ],
+    [
+     "How high or low does a sound seem? Name this part of a sound.",
+     "High notes and low notes are told apart by what sound quality?"
+    ],
+    [
+     "What can be much higher in a piccolo's note than in a tuba's?",
+     "Sounds seem high or low. What do we call this feature of a sound?"
+    ],
+    [
+     "What do you call the quality of sound that makes a high note unlike a low note?",
+     "A piccolo and a tuba each play a note. The piccolo's can be much higher in what?"
+    ]
+   ]
+  },
+  {
+   "id": "loudness",
+   "term": "loudness",
+   "forms": [
+    "loudness",
+    "volume"
+   ],
+   "rivals": [
+    "pitch"
+   ],
+   "meaning": "How strong or soft a sound seems to a listener has a name. What is it?",
+   "statements": [
+    "How strong or soft a sound seems to a listener has a name. What is it?",
+    "What is the difference you hear between a quiet tone and a loud one called?",
+    "When you turn up a radio, what usually increases in the music?"
+   ],
+   "teach": [
+    [
+     "How strong or soft a sound seems to a listener has a name. What is it?",
+     "Which word means how strong or soft a sound seems to someone listening?",
+     "If you tell how strong or soft a sound seems to a listener, which sound quality are you telling about?"
+    ],
+    [
+     "What is the difference you hear between a quiet tone and a loud one called?",
+     "A quiet tone and a loud one differ in what sound quality?",
+     "To hear how a quiet tone differs from a loud one, you listen for which sound quality?"
+    ],
+    [
+     "When you turn up a radio, what usually increases in the music?",
+     "Turning a radio up usually makes which sound quality of the music increase?",
+     "If a radio is turned up, the music usually has more of which sound quality?"
+    ]
+   ],
+   "lessons": [],
+   "practice": [
+    "What do we call how strong or soft a sound seems to a listener?",
+    "Turning up a radio usually increases what about the music?"
+   ],
+   "sealed": [
+    [
+     "Name the word for how strong or soft a sound seems to a listener.",
+     "Name the difference you hear between a quiet tone and a loud one."
+    ],
+    [
+     "Someone turns a radio up. Which sound quality of the music usually goes up?",
+     "A sound can seem strong or soft to a listener. What is that called?"
+    ],
+    [
+     "One tone is quiet and another is loud. What is the difference you hear called?",
+     "What does turning up a radio usually increase in the music you hear?"
+    ],
+    [
+     "To a listener, a sound seems strong or soft. Which sound word names this?",
+     "You hear a quiet tone, then a loud one. They differ in what?"
+    ],
+    [
+     "Turning up a radio usually gives the music more of what?",
+     "How strong or soft does a sound seem to a listener? Name this part of a sound."
+    ],
+    [
+     "What is the word for the difference heard between a loud tone and a quiet tone?",
+     "The music's what usually increases when a radio is turned up?"
+    ],
+    [
+     "Sounds seem strong or soft to the person listening. What do we call this feature?",
+     "A loud tone and a quiet tone sound different. Which sound quality is the difference?"
+    ],
+    [
+     "Name the sound quality of music that usually increases as a radio is turned up.",
+     "What is it called, how soft or strong a sound seems to a listener?"
+    ],
+    [
+     "The difference your ears pick up between a quiet tone and a loud one has a name. What is it?",
+     "A radio gets turned up, and something about the music usually increases. What is it called?"
+    ]
+   ]
+  },
+  {
+   "id": "crest",
+   "term": "crest",
+   "forms": [
+    "crest"
+   ],
+   "rivals": [
+    "trough"
+   ],
+   "meaning": "The highest point of a wave above its resting level has a name. What is it?",
+   "statements": [
+    "The highest point of a wave above its resting level has a name. What is it?",
+    "A water wave has a peak. What is the peak called?",
+    "A cork rises as which part of a ripple passes under it?"
+   ],
+   "teach": [
+    [
+     "The highest point of a wave above its resting level has a name. What is it?",
+     "Which word means the highest point of a wave above its resting level?",
+     "If you point to the highest point of a wave above its resting level, which part are you pointing to?"
+    ],
+    [
+     "A water wave has a peak. What is the peak called?",
+     "What name do we give to the peak of a water wave?",
+     "If someone asks what the peak of a water wave is called, what should you say?"
+    ],
+    [
+     "A cork rises as which part of a ripple passes under it?",
+     "Which part of a ripple passes under a cork when the cork rises?",
+     "One part of a ripple passes under a cork, and the cork rises. Tell the name of that part."
+    ]
+   ],
+   "lessons": [],
+   "practice": [
+    "What is the highest point of a wave above its resting level called?",
+    "What is the peak of a water wave called?"
+   ],
+   "sealed": [
+    [
+     "Name the highest point of a wave above its resting level.",
+     "Name the peak of a water wave."
+    ],
+    [
+     "A cork rises on the water. Which part of a ripple is passing under it?",
+     "A wave has a highest point above its resting level. What is that point called?"
+    ],
+    [
+     "The peak of a water wave goes by what name?",
+     "What part of a ripple makes a cork rise as it passes under?"
+    ],
+    [
+     "Which part of a wave is its highest point above the resting level?",
+     "Which wave word names the peak of a water wave?"
+    ],
+    [
+     "A ripple passes under a cork and the cork rises. Which part of the ripple is under it?",
+     "What is the word for the top point of a wave above its resting level?"
+    ],
+    [
+     "What do we call a water wave's peak?",
+     "Name the part of a ripple that passes under a cork as the cork rises."
+    ],
+    [
+     "Above its resting level, a wave reaches a highest point. What is this point called?",
+     "Look at the peak of a water wave. What is it called?"
+    ],
+    [
+     "When a cork rises, what part of a ripple is passing under the cork?",
+     "The point where a wave is highest above its resting level is called what?"
+    ],
+    [
+     "A water wave's peak is known as its what?",
+     "The cork goes up as a part of a ripple passes under it. Which part?"
+    ]
+   ]
+  },
+  {
+   "id": "trough",
+   "term": "trough",
+   "forms": [
+    "trough"
+   ],
+   "rivals": [
+    "crest"
+   ],
+   "meaning": "The lowest point of a wave below its resting level has a name. What is it?",
+   "statements": [
+    "The lowest point of a wave below its resting level has a name. What is it?",
+    "Two neighboring wave peaks have a valley between them. What is the valley called?",
+    "A floating toy dips as which part of a wave passes beneath it?"
+   ],
+   "teach": [
+    [
+     "The lowest point of a wave below its resting level has a name. What is it?",
+     "Which word means the lowest point of a wave below its resting level?",
+     "If you point to the lowest point of a wave below its resting level, which part are you pointing to?"
+    ],
+    [
+     "Two neighboring wave peaks have a valley between them. What is the valley called?",
+     "What name do we give to the valley between two neighboring wave peaks?",
+     "If someone asks what the valley between two neighboring wave peaks is called, what should you say?"
+    ],
+    [
+     "A floating toy dips as which part of a wave passes beneath it?",
+     "Which part of a wave passes beneath a floating toy when the toy dips?",
+     "One part of a wave passes beneath a floating toy, and the toy dips. Tell the name of that part."
+    ]
+   ],
+   "lessons": [],
+   "practice": [
+    "What is the lowest point of a wave below its resting level called?",
+    "What is the valley between two neighboring wave peaks called?"
+   ],
+   "sealed": [
+    [
+     "Name the lowest point of a wave below its resting level.",
+     "Name the valley between two neighboring wave peaks."
+    ],
+    [
+     "A floating toy dips on the water. Which part of a wave is passing beneath it?",
+     "A wave has a lowest point below its resting level. What is that point called?"
+    ],
+    [
+     "The valley between two neighboring wave peaks goes by what name?",
+     "What part of a wave makes a floating toy dip as it passes beneath?"
+    ],
+    [
+     "Which part of a wave is its lowest point below the resting level?",
+     "Which wave word names the valley between two neighboring peaks?"
+    ],
+    [
+     "A wave passes beneath a floating toy and the toy dips. Which part of the wave is beneath it?",
+     "What is the word for the bottom point of a wave below its resting level?"
+    ],
+    [
+     "What do we call the valley that lies between two neighboring wave peaks?",
+     "Name the part of a wave that passes beneath a floating toy as the toy dips."
+    ],
+    [
+     "Below its resting level, a wave reaches a lowest point. What is this point called?",
+     "Look at the valley between two neighboring wave peaks. What is it called?"
+    ],
+    [
+     "When a floating toy dips, what part of a wave is passing beneath the toy?",
+     "The point where a wave is lowest below its resting level is called what?"
+    ],
+    [
+     "Between two neighboring wave peaks there is a valley known as a what?",
+     "The floating toy goes down as a part of a wave passes beneath it. Which part?"
+    ]
+   ]
+  }
+ ]
+}

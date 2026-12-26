@@ -1,0 +1,1794 @@
+{
+ "title": "MMLU 13: Formal Logic",
+ "level": "second grade",
+ "concepts": [
+  {
+   "id": "statement",
+   "term": "statement",
+   "forms": [
+    "statement",
+    "claim",
+    "proposition",
+    "declarative sentence"
+   ],
+   "rivals": [
+    "question",
+    "truth value",
+    "negation"
+   ],
+   "meaning": "A sentence says something that can be true or false. What is that sentence called?",
+   "statements": [
+    "A sentence says something that can be true or false. What is that sentence called?",
+    "The sentence 'Snow is white' is an example of what?",
+    "A question asks for information. What does it not make?"
+   ],
+   "teach": [
+    [
+     "A sentence says something that can be true or false. What is that sentence called?",
+     "What do we call a sentence that can be either true or false?",
+     "Name the kind of sentence that says something true or false."
+    ],
+    [
+     "The sentence 'Snow is white' is an example of what?",
+     "'Snow is white' says something we can check. What kind of sentence is it?",
+     "Name what 'Snow is white' is in logic."
+    ],
+    [
+     "A question asks for information. What does it not make?",
+     "Instead of asking for information, this sentence tells something. What is it?",
+     "Asking for information is different from making a what?"
+    ]
+   ],
+   "lessons": [
+    [
+     "A kid says, \"The sky is blue.\" It is a sentence that is either true or false. What is it called?",
+     "\"The sky is blue\" is a sentence that can be true or false. What do we call a sentence like that?",
+     "What is a sentence that is either true or false called in logic?"
+    ],
+    [
+     "Mom says, \"The milk is in the fridge.\" We can check if it is true or false. What is her sentence called?",
+     "\"The milk is in the fridge\" tells something that is true or false. What do we call it in logic?",
+     "A telling sentence about the fridge that is true or false is called what?"
+    ],
+    [
+     "On the playground a girl says, \"I have two shoes.\" That sentence is true or false. What is it called?",
+     "\"I have two shoes\" can be checked as true or false. What kind of sentence is it in logic?",
+     "In logic, what is a telling sentence that has to be true or false called?"
+    ],
+    [
+     "\"Shut the door!\" is a command, not true or false. \"The door is shut\" is true or false. What is that second sentence called?",
+     "A question cannot be true or false. A telling sentence that is true or false is called what?",
+     "\"Is it raining?\" is a question. \"It is raining\" can be true or false. What is \"It is raining\" called?"
+    ]
+   ],
+   "practice": [
+    "In logic, what is a sentence that can be true or false?",
+    "Which kind of sentence tells something rather than asking for information?"
+   ],
+   "sealed": [
+    [
+     "What is a sentence called that is either true or false?",
+     "'Snow is white' tells us something. In logic, it is called a what?"
+    ],
+    [
+     "A sentence can be judged true or false. What kind of sentence is it?",
+     "What kind of sentence is 'Snow is white'?"
+    ],
+    [
+     "Which sentence type tells something instead of asking for information?",
+     "Sentences that say something true or false are called what?"
+    ],
+    [
+     "Snow is white. What do logic students call this sentence?",
+     "A question is not one of these, because it asks for information. What is it?"
+    ],
+    [
+     "In logic, a sentence that can be true or false is a what?",
+     "Is 'Snow is white' a question? No. What is it?"
+    ],
+    [
+     "What kind of sentence makes a point we can check as true or false?",
+     "Which kind of sentence is 'Snow is white' in logic class?"
+    ],
+    [
+     "A sentence that tells something, not one that asks for information, is called what?",
+     "Name the kind of sentence that can be either true or false."
+    ],
+    [
+     "'Snow is white' can be true or false. So it is a what?",
+     "What does a speaker make when telling something, instead of asking a question?"
+    ],
+    [
+     "Which kind of sentence has to be true or false?",
+     "A sentence asks for nothing and tells something. What is it called?"
+    ]
+   ]
+  },
+  {
+   "id": "truth_value",
+   "term": "truth value",
+   "forms": [
+    "truth value",
+    "truth values"
+   ],
+   "rivals": [
+    "statement",
+    "validity",
+    "negation"
+   ],
+   "meaning": "What tells us whether a claim is true or false?",
+   "statements": [
+    "What tells us whether a claim is true or false?",
+    "In ordinary two-value logic, each statement has exactly one of what?",
+    "False is the what of 'Two is odd'?"
+   ],
+   "teach": [
+    [
+     "What tells us whether a claim is true or false?",
+     "A claim is true or false. What do we call that label?",
+     "Name what tells if a claim is true or false."
+    ],
+    [
+     "In ordinary two-value logic, each statement has exactly one of what?",
+     "Two-value logic gives each statement just one of these. What are they?",
+     "Each statement in two-value logic gets just one what?"
+    ],
+    [
+     "False is the what of 'Two is odd'?",
+     "'Two is odd' gets false as its what?",
+     "Name what false is for the claim 'Two is odd'."
+    ]
+   ],
+   "lessons": [
+    [
+     "\"Dogs can bark\" is true. Being true or being false is called the sentence's what?",
+     "The sentence \"Dogs can bark\" gets the label true. What is that true or false label called?",
+     "In logic, what is the true or false label of a sentence called?"
+    ],
+    [
+     "\"A cat is a fish\" is false. The word false here is the sentence's what?",
+     "We mark \"A cat is a fish\" as false. What do we call that true or false mark?",
+     "What is it called when we say whether a sentence is true or false?"
+    ],
+    [
+     "A teacher writes T or F next to each sentence on the board. What do the T and F show?",
+     "T means true and F means false next to each sentence. What are T and F called?",
+     "The T or F given to a sentence in logic is called what?"
+    ],
+    [
+     "\"Snow is cold\" is a statement. Its answer, true, is called its what?",
+     "A statement is the sentence. Whether it is true or false is called its what?",
+     "A sentence is the statement. The true or false that goes with it is called what?"
+    ],
+    [
+     "A tautology is a whole sentence that is always true. The true or false label on any sentence is called its what?",
+     "\"It rains or it does not rain\" is a tautology. The label true that it gets is called its what?",
+     "Tautology names a kind of sentence. What do we call the true or false that a sentence has?"
+    ],
+    [
+     "\"The cup is full and not full\" is a contradiction. Its label, false, is called its what?",
+     "A contradiction is a kind of sentence. The word false that it always gets is called its what?",
+     "A contradiction is always false. Being true or being false is called a sentence's what?"
+    ],
+    [
+     "A conclusion is the end of an argument. Whether that ending is true or false is called its what?",
+     "\"So we stay inside\" is a conclusion. Its true or false label is called its what?",
+     "A conclusion is a sentence. True or false is not a sentence. True or false is a sentence's what?"
+    ]
+   ],
+   "practice": [
+    "What is the true-or-false label of a claim called?",
+    "In two-value logic, a statement has only one what?"
+   ],
+   "sealed": [
+    [
+     "True and false are the two kinds of what?",
+     "For 'Two is odd', false is its what?"
+    ],
+    [
+     "A claim can be marked true or false. What is that mark called?",
+     "What does each statement have just one of in two-value logic?"
+    ],
+    [
+     "'Two is odd' is false. False is that claim's what?",
+     "Which label says whether a claim is true or false?"
+    ],
+    [
+     "Ordinary two-value logic gives every statement exactly one what?",
+     "We check 'Two is odd' and find false. What did we find?"
+    ],
+    [
+     "Is the claim true? The answer to that is the claim's what?",
+     "In two-value logic, can a statement have two of these? No. What are they?"
+    ],
+    [
+     "What do we call the false that belongs to 'Two is odd'?",
+     "What tells if a claim is right or wrong in logic?"
+    ],
+    [
+     "Each claim in ordinary logic holds one of these, true or false. Name it.",
+     "The claim 'Two is odd' has a what of false?"
+    ],
+    [
+     "Whether a claim is true or false is told by its what?",
+     "One per statement is the rule in two-value logic. One what?"
+    ],
+    [
+     "False is what kind of value for 'Two is odd'?",
+     "What do we call true or false when it is given to a claim?"
+    ]
+   ]
+  },
+  {
+   "id": "negation",
+   "term": "negation",
+   "forms": [
+    "negation",
+    "negate",
+    "negated",
+    "negating",
+    "denial"
+   ],
+   "rivals": [
+    "contradiction",
+    "converse",
+    "contrapositive"
+   ],
+   "meaning": "What says the opposite of a claim?",
+   "statements": [
+    "What says the opposite of a claim?",
+    "Putting 'not' in the right place can form what?",
+    "A true claim has a false what?"
+   ],
+   "teach": [
+    [
+     "What says the opposite of a claim?",
+     "A new claim says the opposite of the first one. What is it called?",
+     "Name the claim that says the opposite of another claim."
+    ],
+    [
+     "Putting 'not' in the right place can form what?",
+     "What can you make by adding 'not' in the right spot?",
+     "Adding the word 'not' correctly makes which kind of claim?"
+    ],
+    [
+     "A true claim has a false what?",
+     "If a claim is true, what made from it is false?",
+     "What is always false when the claim it comes from is true?"
+    ]
+   ],
+   "lessons": [
+    [
+     "\"The door is open\" becomes \"The door is not open.\" What is adding not called in logic?",
+     "A kid turns \"It is hot\" into \"It is not hot.\" What is the new sentence called?",
+     "In logic, what is it called when you put not in front of a sentence to flip it?"
+    ],
+    [
+     "\"I like peas\" changes to \"I do not like peas.\" What is the new sentence called?",
+     "If \"I like peas\" is true, then \"I do not like peas\" is false. What is the not sentence called?",
+     "What is the flip of a sentence made by adding not called?"
+    ],
+    [
+     "\"The light is on\" becomes \"It is not true that the light is on.\" What is that called?",
+     "Saying the opposite with \"it is not true that\" is called what in logic?",
+     "What is the logic word for making a true sentence false by adding not?"
+    ],
+    [
+     "Joining two sentences with and is a conjunction. Putting not in front of one sentence is called what?",
+     "\"A and B\" is a conjunction. \"Not A\" is called what?",
+     "A conjunction uses and. What is it called when you use not to flip a sentence?"
+    ]
+   ],
+   "practice": [
+    "What do we call the opposite of a claim?",
+    "'The cat is not black' is made from 'The cat is black'. What is it?"
+   ],
+   "sealed": [
+    [
+     "Which claim states the exact opposite of another claim?",
+     "Put 'not' in the right spot of a claim. What do you get?"
+    ],
+    [
+     "A claim is true, so this one made from it is false. What is it?",
+     "What is the opposite of a claim called in logic?"
+    ],
+    [
+     "'Dogs bark' becomes 'Dogs do not bark'. What did we make?",
+     "What made from a true claim must be false?"
+    ],
+    [
+     "Saying the opposite of a claim gives us what?",
+     "Which word names a claim with 'not' added in the right place?"
+    ],
+    [
+     "If 'It is hot' is true, then 'It is not hot' is false. What is the second claim?",
+     "What turns a claim into its opposite?"
+    ],
+    [
+     "Adding 'not' to 'I am tired' makes 'I am not tired'. What is that?",
+     "The claim is true. Its opposite, made with 'not', is false. What is that opposite called?"
+    ],
+    [
+     "Name the claim that says just the opposite.",
+     "What can the little word 'not' build when it goes in the right place?"
+    ],
+    [
+     "Which kind of claim is false whenever the first claim is true?",
+     "What is it called when we say the opposite of what a claim says?"
+    ],
+    [
+     "'Snow is white' is true. 'Snow is not white' is its false what?",
+     "One small 'not' in the right place makes what kind of claim?"
+    ]
+   ]
+  },
+  {
+   "id": "conjunction",
+   "term": "conjunction",
+   "forms": [
+    "conjunction"
+   ],
+   "rivals": [
+    "disjunction",
+    "exclusive or",
+    "conditional"
+   ],
+   "meaning": "What links claims with the word 'and'?",
+   "statements": [
+    "What links claims with the word 'and'?",
+    "Which joined claim is true when both of its parts are true?",
+    "One false part makes the whole what false?"
+   ],
+   "teach": [
+    [
+     "What links claims with the word 'and'?",
+     "Two claims are joined by 'and'. What is the joined claim called?",
+     "Name the claim that uses 'and' to link its parts."
+    ],
+    [
+     "Which joined claim is true when both of its parts are true?",
+     "Both parts are true, so the whole is true. What kind of joined claim is this?",
+     "Name the joined claim that needs both parts true to be true."
+    ],
+    [
+     "One false part makes the whole what false?",
+     "If just one part is false, which joined claim is false?",
+     "A single false part spoils which kind of joined claim?"
+    ]
+   ],
+   "lessons": [
+    [
+     "\"I have a hat and I have a coat.\" Two sentences joined by and make what in logic?",
+     "A kid says, \"I ate lunch and I drank milk.\" What is an and sentence called in logic?",
+     "In logic, what is two sentences joined with and called?"
+    ],
+    [
+     "\"It is sunny and it is warm\" is true only when both parts are true. What is it called?",
+     "An and sentence needs both parts true. What do we call it in logic?",
+     "What is the logic name for a sentence that is true only if both parts are true?"
+    ],
+    [
+     "Mom says, \"Brush your teeth and wash your face.\" In logic, what is joining with and called?",
+     "Linking two ideas with the word and is called what in logic?",
+     "What is the and joining of two sentences called?"
+    ],
+    [
+     "\"Cake or pie\" uses or and is a disjunction. \"Cake and pie\" uses and. What is that called?",
+     "A disjunction uses or. A sentence that uses and is called what?",
+     "Or makes a disjunction. What does and make in logic?"
+    ],
+    [
+     "\"I want a snack or a nap\" is a disjunction. \"I want a snack and a nap\" asks for both. What is the and sentence called?",
+     "A disjunction is true if one part is true. A sentence that needs both parts to be true is called what?",
+     "Or makes a disjunction. What does joining \"I have a cat\" and \"I have a dog\" with and make?"
+    ],
+    [
+     "\"If it rains, then I get wet\" is a conditional. \"It rains and I get wet\" joins with and. What is that called?",
+     "A conditional uses if and then. A sentence that joins two parts with just and is called what?",
+     "\"If the bell rings, then we line up\" is a conditional. What is \"The bell rings and we line up\" called?"
+    ],
+    [
+     "\"It is sunny and it is not sunny\" is a contradiction. \"It is sunny and it is warm\" can be true. What is any and sentence called?",
+     "A contradiction is always false. A plain and sentence that is true when both parts are true is called what?",
+     "Not every and sentence is a contradiction. What is the name for every sentence that joins two parts with and?"
+    ]
+   ],
+   "practice": [
+    "What is a claim made by joining two claims with 'and'?",
+    "Which joined claim is false if even one part is false?"
+   ],
+   "sealed": [
+    [
+     "'It is sunny and it is warm' is which kind of claim?",
+     "Which joined claim is true only when every part is true?"
+    ],
+    [
+     "One part is false. Which whole 'and' claim becomes false?",
+     "What do we call two claims linked by the word 'and'?"
+    ],
+    [
+     "Both parts must be true for this joined claim to be true. What is it?",
+     "Which claim fails as a whole if one part is false?"
+    ],
+    [
+     "The word 'and' joins two claims. What does it make?",
+     "Which kind of claim is true when its first and second parts are both true?"
+    ],
+    [
+     "If one part is false, the whole of this joined claim is false. Name it.",
+     "Name a claim built from two claims and the word 'and'."
+    ],
+    [
+     "What joined claim needs every part true?",
+     "Which 'and' claim is ruined by one false part?"
+    ],
+    [
+     "What kind of claim is 'I am tall and I am fast'?",
+     "Two true parts make which joined claim true?"
+    ],
+    [
+     "A false part makes the whole false in which joined claim?",
+     "Which kind of joined claim uses 'and' as its link?"
+    ],
+    [
+     "What is true when both of its parts are true, joined with 'and'?",
+     "Just one false part makes which claim false all over?"
+    ]
+   ]
+  },
+  {
+   "id": "disjunction",
+   "term": "disjunction",
+   "forms": [
+    "disjunction",
+    "inclusive or"
+   ],
+   "rivals": [
+    "conjunction",
+    "exclusive or",
+    "conditional"
+   ],
+   "meaning": "What joins claims with an 'or' that allows both?",
+   "statements": [
+    "What joins claims with an 'or' that allows both?",
+    "One true part is enough to make what true?",
+    "Both parts are true. Which 'or' claim still holds?"
+   ],
+   "teach": [
+    [
+     "What joins claims with an 'or' that allows both?",
+     "Two claims are joined by 'or', and both may be true. What is this called?",
+     "Name the claim that links its parts with an 'or' that lets both be true."
+    ],
+    [
+     "One true part is enough to make what true?",
+     "Which 'or' claim is true if just one part is true?",
+     "Name the joined claim that needs only one true part."
+    ],
+    [
+     "Both parts are true. Which 'or' claim still holds?",
+     "What still holds when both of its parts are true, joined with 'or'?",
+     "Which 'or' claim stays true even when both parts are true?"
+    ]
+   ],
+   "lessons": [
+    [
+     "\"I will play tag or I will swing.\" Two sentences joined by or make what in logic?",
+     "A kid says, \"I will read or I will draw.\" What is an or sentence called in logic?",
+     "In logic, what is two sentences joined with or called?"
+    ],
+    [
+     "\"It is raining or it is cloudy\" is true if at least one part is true. What is it called?",
+     "An or sentence is true when one or both parts are true. What is it called in logic?",
+     "What is the logic name for a sentence that is true if at least one part is true?"
+    ],
+    [
+     "\"You can have milk or juice, or even both.\" What is this or sentence called in logic?",
+     "When or lets you pick one, the other, or both, what do we call the sentence?",
+     "What is the or sentence that allows both parts to be true called?"
+    ],
+    [
+     "\"A and B\" is a conjunction. \"A or B\" is called what?",
+     "A conjunction uses and. A sentence that uses or is called what?",
+     "And makes a conjunction. What does or make in logic?"
+    ],
+    [
+     "\"I have a cat and a dog\" is a conjunction. \"I have a cat or a dog\" uses or. What is it called?",
+     "A conjunction needs both parts true. An or sentence that needs at least one part true is called what?",
+     "And makes a conjunction. What do we call \"We go to the park or we go to the pool\"?"
+    ],
+    [
+     "Exclusive or means one part but not both. What is the or that lets one part or both parts be true called?",
+     "\"Apple or banana, but not both\" is exclusive or. \"Apple or banana, or both\" is called what?",
+     "Exclusive or is false when both parts are true. What is the plain or that is still true when both parts are true called?"
+    ],
+    [
+     "\"It is raining or it is not raining\" is a tautology. \"It is raining or it is windy\" can be false. What is any or sentence called?",
+     "A tautology is true every time. A plain or sentence that is true when at least one part is true is called what?",
+     "Not every or sentence is a tautology. What is the name for every sentence that joins two parts with or?"
+    ]
+   ],
+   "practice": [
+    "What is a claim made by joining two claims with 'or'?",
+    "Which joined claim needs just one true part to be true?"
+   ],
+   "sealed": [
+    [
+     "'I will read or I will draw' is which kind of claim?",
+     "Which 'or' claim is true when at least one part is true?"
+    ],
+    [
+     "If both parts are true, this 'or' claim is still true. Name it.",
+     "What do we call two claims linked by the word 'or'?"
+    ],
+    [
+     "Only one part needs to be true for this joined claim. What is it?",
+     "Which joined claim is still true when both parts are true?"
+    ],
+    [
+     "The word 'or' joins two claims, and both can be true. What does it make?",
+     "Which claim with 'or' is true as long as one part is true?"
+    ],
+    [
+     "Both parts being true does not break which 'or' claim?",
+     "Name a claim built from two claims and the word 'or'."
+    ],
+    [
+     "One true part makes the whole true in which 'or' claim?",
+     "Which kind of claim allows both parts to be true at once, using 'or'?"
+    ],
+    [
+     "What kind of claim is 'It is cold or it is windy'?",
+     "A single true part is enough for what kind of joined claim?"
+    ],
+    [
+     "What 'or' claim holds when it is cold and windy at the same time?",
+     "Which kind of claim uses 'or' as its link and lets both be true?"
+    ],
+    [
+     "What joined claim is true if either part is true?",
+     "Two true parts still leave which 'or' claim true?"
+    ]
+   ]
+  },
+  {
+   "id": "exclusive_or",
+   "term": "exclusive or",
+   "forms": [
+    "exclusive or",
+    "xor",
+    "exclusive disjunction"
+   ],
+   "rivals": [
+    "disjunction",
+    "conjunction",
+    "inclusive or"
+   ],
+   "meaning": "What kind of 'or' means exactly one of two claims is true?",
+   "statements": [
+    "What kind of 'or' means exactly one of two claims is true?",
+    "Which 'or' rules out having both choices?",
+    "When both claims are false, which kind of 'or' is false too?"
+   ],
+   "teach": [
+    [
+     "What kind of 'or' means exactly one of two claims is true?",
+     "Exactly one of two claims is true. Which 'or' is this?",
+     "Name the 'or' that needs exactly one claim true."
+    ],
+    [
+     "Which 'or' rules out having both choices?",
+     "What kind of 'or' does not allow both choices at once?",
+     "Name the 'or' that forbids picking both."
+    ],
+    [
+     "When both claims are false, which kind of 'or' is false too?",
+     "Both claims are false. What 'or' claim is then false?",
+     "Name the 'or' that is false when neither claim is true."
+    ]
+   ],
+   "lessons": [
+    [
+     "\"You get the red cup or the blue cup, not both.\" What kind of or is that?",
+     "A kid can pick the red cup or the blue cup but never both. What is this or called?",
+     "What is the or that means one or the other but not both called?"
+    ],
+    [
+     "A coin lands heads or tails, never both. What kind of or is this?",
+     "Heads or tails, and only one of them. What do we call that kind of or?",
+     "What is the logic name for an or that is true when exactly one part is true?"
+    ],
+    [
+     "\"Stay home or go to the park, but you can't do both.\" What is that or called?",
+     "One choice or the other, not both at the same time. What kind of or is it?",
+     "What do we call the or that is false when both parts are true?"
+    ],
+    [
+     "A disjunction lets both parts be true. An or that allows only one part to be true is called what?",
+     "Inclusive or allows both. What is the or that allows only one called?",
+     "\"Milk or juice, or both\" is a disjunction. \"Milk or juice, but not both\" is called what?"
+    ],
+    [
+     "A disjunction is still true when both parts are true. An or that is false when both parts are true is called what?",
+     "\"Recess or lunch, or both\" is a disjunction. \"Recess or lunch, but only one\" is called what kind of or?",
+     "A disjunction lets you have both. What is the or that says exactly one, never both?"
+    ],
+    [
+     "A conjunction says both parts are true. An or that says exactly one part is true is called what?",
+     "\"I get a snack and a drink\" is a conjunction. \"I get a snack or a drink, not both\" is called what kind of or?",
+     "Conjunction means both. What is the or that means one but not both called?"
+    ],
+    [
+     "A contradiction is always false. An or sentence that is true when exactly one part is true is called what?",
+     "\"I am at home and not at home\" is a contradiction. \"I am at home or at school, but not both\" uses which kind of or?",
+     "A contradiction is never true. What is the or that is true only when one part is true and the other is false?"
+    ]
+   ],
+   "practice": [
+    "Which 'or' is true only when one claim, and not both, is true?",
+    "Soup or salad, but not both. Which kind of 'or' is that?"
+   ],
+   "sealed": [
+    [
+     "Which 'or' wants one claim true and the other false?",
+     "You may have cake or pie, not both. What kind of 'or' is this?"
+    ],
+    [
+     "Neither claim is true. Which 'or' comes out false?",
+     "Which 'or' is true for exactly one true claim?"
+    ],
+    [
+     "What kind of 'or' says having both choices is not allowed?",
+     "If both parts are false, which 'or' is false?"
+    ],
+    [
+     "Name the 'or' that means one, but only one, is true.",
+     "Which 'or' becomes false when both choices are taken?"
+    ],
+    [
+     "Both false gives false for which kind of 'or'?",
+     "What do we call an 'or' where just one claim may be true?"
+    ],
+    [
+     "Which 'or' leaves out the case where both happen?",
+     "Two false claims make which 'or' false?"
+    ],
+    [
+     "What 'or' needs exactly one of its two claims to be true?",
+     "Heads or tails, but never both. Which 'or' is that?"
+    ],
+    [
+     "Which 'or' fails when neither choice is true?",
+     "One claim true, one claim false: which 'or' is true then?"
+    ],
+    [
+     "What 'or' rules out choosing both options?",
+     "With both claims false, what kind of 'or' is also false?"
+    ]
+   ]
+  },
+  {
+   "id": "conditional",
+   "term": "conditional",
+   "forms": [
+    "conditional",
+    "conditional statement",
+    "implication"
+   ],
+   "rivals": [
+    "converse",
+    "contrapositive",
+    "conjunction",
+    "antecedent"
+   ],
+   "meaning": "What states an if-then rule?",
+   "statements": [
+    "What states an if-then rule?",
+    "What links a condition to a result?",
+    "Its if part is true and its result is false. What claim fails then?"
+   ],
+   "teach": [
+    [
+     "What states an if-then rule?",
+     "A claim states an if-then rule. What is it called?",
+     "Name the claim that gives an if-then rule."
+    ],
+    [
+     "What links a condition to a result?",
+     "Which claim connects a condition with a result?",
+     "Name the claim that ties a condition to a result."
+    ],
+    [
+     "Its if part is true and its result is false. What claim fails then?",
+     "In basic logic, what fails when the if part is true but the result is false?",
+     "Name the rule that is false when a true if part comes with a false result."
+    ]
+   ],
+   "lessons": [
+    [
+     "\"If it rains, then the grass gets wet.\" What is an if-then sentence called?",
+     "A kid says, \"If I eat my peas, then I get dessert.\" What is this kind of sentence called?",
+     "In logic, what is a sentence of the form if this, then that called?"
+    ],
+    [
+     "\"If you drop the glass, then it will break.\" What is this if-then sentence called?",
+     "A sentence that says if one thing happens then another happens is called what?",
+     "What is the logic name for an if-then sentence?"
+    ],
+    [
+     "\"If the light is green, then we can go.\" What is this sentence called in logic?",
+     "Mom says, \"If you finish homework, then you can play.\" What is that called in logic?",
+     "What do we call a sentence that joins two parts with if and then?"
+    ],
+    [
+     "\"A and B\" is a conjunction. \"If A, then B\" is called what?",
+     "A disjunction uses or. A sentence that uses if and then is called what?",
+     "And makes a conjunction. What does if-then make?"
+    ],
+    [
+     "\"If the dog is hungry, then it barks\" came first. Its converse is \"If it barks, then the dog is hungry.\" What is the first if-then sentence called?",
+     "The converse is made by swapping the parts. What is the starting if-then sentence called, before any swap?",
+     "\"If it snows, then school is closed\" is the starting sentence. Swapping it makes the converse. What is the starting sentence called?"
+    ],
+    [
+     "\"We play and we laugh\" is a conjunction. \"If we play, then we laugh\" is called what?",
+     "A conjunction uses and. What is a sentence that says if one thing is true, then another thing is true called?",
+     "\"It rains and it is windy\" is a conjunction. \"If it rains, then it is windy\" is called what?"
+    ],
+    [
+     "In \"If I clean my room, then I get a treat,\" the consequent is \"I get a treat.\" What is the whole if-then sentence called?",
+     "The consequent is only the then part. What is the whole sentence with both the if part and the then part called?",
+     "\"I can go outside\" is the consequent of \"If it stops raining, then I can go outside.\" What is the whole sentence called?"
+    ]
+   ],
+   "practice": [
+    "What is an if-then claim called?",
+    "'If it rains, the grass gets wet' is which kind of claim?"
+   ],
+   "sealed": [
+    [
+     "Which claim has the form 'if this, then that'?",
+     "A condition leads to a result in which kind of claim?"
+    ],
+    [
+     "A true if part and a false result make which claim false?",
+     "What do we call a rule that says 'if' and then 'then'?"
+    ],
+    [
+     "Which claim says a result follows a condition?",
+     "Which if-then claim breaks when the condition happens but the result does not?"
+    ],
+    [
+     "'If you drop it, it falls' is what kind of claim?",
+     "What joins a condition and a result into one rule?"
+    ],
+    [
+     "The if part is true, the then part is false. What claim is false?",
+     "Name a claim built as an if-then rule."
+    ],
+    [
+     "Which claim promises a result once a condition is met?",
+     "What claim is broken by a true condition with a false result?"
+    ],
+    [
+     "What kind of claim is 'If I study, I pass'?",
+     "A condition and its result, linked in one rule, make what?"
+    ],
+    [
+     "The condition happens but the promised result fails. What claim is false?",
+     "Which claim is written with 'if' and 'then'?"
+    ],
+    [
+     "What do we call a claim that tells what happens when a condition holds?",
+     "In basic logic, which rule is false only when a true if part gives a false result?"
+    ]
+   ]
+  },
+  {
+   "id": "antecedent",
+   "term": "antecedent",
+   "forms": [
+    "antecedent",
+    "hypothesis"
+   ],
+   "rivals": [
+    "consequent",
+    "conclusion",
+    "premise",
+    "conditional"
+   ],
+   "meaning": "What is the if part of a logic rule called?",
+   "statements": [
+    "What is the if part of a logic rule called?",
+    "What names the condition that starts an if-then rule?",
+    "In 'If I run, I sweat,' what is running?"
+   ],
+   "teach": [
+    [
+     "What is the if part of a logic rule called?",
+     "Which part of an if-then rule is the if part?",
+     "Name the if part of a logic rule."
+    ],
+    [
+     "What names the condition that starts an if-then rule?",
+     "The condition that begins a rule is called what?",
+     "Name the part of a rule that states the starting condition."
+    ],
+    [
+     "In 'If I run, I sweat,' what is running?",
+     "'If I run, I sweat.' Running is which part?",
+     "Running is what part of the rule 'If I run, I sweat'?"
+    ]
+   ],
+   "lessons": [
+    [
+     "\"If it rains, then the grass gets wet.\" What is the part \"it rains\" called?",
+     "In \"If it rains, then the grass gets wet,\" the if part is called what?",
+     "What is the part right after if in an if-then sentence called?"
+    ],
+    [
+     "\"If I eat my peas, then I get dessert.\" What is \"I eat my peas\" called?",
+     "In the dessert sentence, what is the if part called?",
+     "The first part of an if-then sentence is called what?"
+    ],
+    [
+     "\"If the bell rings, then recess starts.\" What is \"the bell rings\" called?",
+     "In the recess sentence, what is the part that comes after if called?",
+     "What is the if part of a conditional called?"
+    ],
+    [
+     "In \"If A, then B,\" B is the consequent. What is A called?",
+     "The then part is the consequent. What is the if part called?",
+     "\"If you smile, then I smile.\" \"I smile\" is the consequent. What is \"you smile\" called?"
+    ],
+    [
+     "In \"If the puppy is tired, then it sleeps,\" \"it sleeps\" is the consequent. What is \"the puppy is tired\" called?",
+     "The consequent comes after then. What is the part that comes after if called?",
+     "\"If I finish my snack, then I go out.\" The then part is the consequent. What is \"I finish my snack\" called?"
+    ],
+    [
+     "\"If it is windy, then the kite flies\" is a conditional, the whole sentence. What is just \"it is windy\" called?",
+     "The conditional is the whole if-then sentence. What is only its if part called?",
+     "\"If the cat purrs, then it is happy\" is a conditional. Its first part, \"the cat purrs,\" is called what?"
+    ],
+    [
+     "The converse is a whole swapped sentence. In \"If it rains, then we stay in,\" what is the one piece \"it rains\" called?",
+     "\"If we stay in, then it rains\" is the converse of \"If it rains, then we stay in.\" In the first sentence, what is \"it rains\" called?",
+     "A converse is a whole sentence. What is the single piece after if in an if-then sentence called?"
+    ]
+   ],
+   "practice": [
+    "Which part of an if-then rule comes after 'if'?",
+    "In 'If it snows, school closes,' what is 'it snows'?"
+   ],
+   "sealed": [
+    [
+     "What do we call the part of an if-then rule that follows the word 'if'?",
+     "In 'If I run, I sweat,' which part is 'I run'?"
+    ],
+    [
+     "The condition at the start of a rule is named by what part?",
+     "What part of a rule holds the 'if'?"
+    ],
+    [
+     "Which part of 'If I run, I sweat' is about running?",
+     "What starts an if-then rule by naming its condition?"
+    ],
+    [
+     "What is the name for a rule's if part?",
+     "Running is the condition in 'If I run, I sweat.' What is that part called?"
+    ],
+    [
+     "Which part of a rule names the condition?",
+     "In logic, the if part has what name?"
+    ],
+    [
+     "'If I run, I sweat': what do we call 'I run'?",
+     "The starting condition in a rule is its what?"
+    ],
+    [
+     "In 'If it rains, we stay in,' what is 'it rains'?",
+     "Name the part of a rule that begins with 'if'."
+    ],
+    [
+     "Which part of 'If I run, I sweat' starts the rule?",
+     "What part of an if-then rule gives the condition?"
+    ],
+    [
+     "In an if-then rule, what is the if part called?",
+     "What is 'I run' in the rule 'If I run, I sweat'?"
+    ]
+   ]
+  },
+  {
+   "id": "consequent",
+   "term": "consequent",
+   "forms": [
+    "consequent"
+   ],
+   "rivals": [
+    "antecedent",
+    "conclusion",
+    "converse"
+   ],
+   "meaning": "What is the then part of a rule called?",
+   "statements": [
+    "What is the then part of a rule called?",
+    "What names the result a rule promises?",
+    "In 'If I run, I sweat,' what is sweating?"
+   ],
+   "teach": [
+    [
+     "What is the then part of a rule called?",
+     "Which part of an if-then rule is the then part?",
+     "Name the then part of a rule."
+    ],
+    [
+     "What names the result a rule promises?",
+     "The result promised by a rule is called what?",
+     "Name the part of a rule that states the promised result."
+    ],
+    [
+     "In 'If I run, I sweat,' what is sweating?",
+     "'If I run, I sweat.' Sweating is which part?",
+     "Sweating is what part of the rule 'If I run, I sweat'?"
+    ]
+   ],
+   "lessons": [
+    [
+     "\"If it rains, then the grass gets wet.\" What is the part \"the grass gets wet\" called?",
+     "In \"If it rains, then the grass gets wet,\" the then part is called what?",
+     "What is the part after then in an if-then sentence called?"
+    ],
+    [
+     "\"If I eat my peas, then I get dessert.\" What is \"I get dessert\" called?",
+     "In the dessert sentence, what is the then part called?",
+     "The second part of an if-then sentence is called what?"
+    ],
+    [
+     "\"If the bell rings, then recess starts.\" What is \"recess starts\" called?",
+     "In the recess sentence, what is the part that comes after then called?",
+     "What is the then part of a conditional called?"
+    ],
+    [
+     "In \"If A, then B,\" A is the antecedent. What is B called?",
+     "The if part is the antecedent. What is the then part called?",
+     "\"If you smile, then I smile.\" \"You smile\" is the antecedent. What is \"I smile\" called?"
+    ],
+    [
+     "In \"If the cat is hungry, then it meows,\" \"the cat is hungry\" is the antecedent. What is \"it meows\" called?",
+     "The antecedent comes after if. What do we call the part that comes after then?",
+     "\"If we have recess, then we play ball.\" The if part is the antecedent. What is \"we play ball\" called?"
+    ],
+    [
+     "A conclusion is the end of an argument, after so. In one if-then sentence, what is the part after then called?",
+     "In the argument \"It rained, so the slide is wet,\" \"the slide is wet\" is a conclusion. In \"If it rains, then the slide is wet,\" what is it called?",
+     "Conclusion goes with so in an argument. What is the then part of an if-then sentence called?"
+    ],
+    [
+     "\"If you feed the fish, then it swims up\" is a conditional, the whole sentence. What is just \"it swims up\" called?",
+     "The conditional is the whole if-then sentence. What is only its then part called?",
+     "\"If the sun is out, then we go to the pool\" is a conditional. Its last part, \"we go to the pool,\" is called what?"
+    ]
+   ],
+   "practice": [
+    "Which part of an if-then rule comes after 'then'?",
+    "In 'If it snows, school closes,' what is 'school closes'?"
+   ],
+   "sealed": [
+    [
+     "What do we call the part of an if-then rule that follows the word 'then'?",
+     "In 'If I run, I sweat,' which part is 'I sweat'?"
+    ],
+    [
+     "The result at the end of a rule is named by what part?",
+     "What part of a rule holds the 'then'?"
+    ],
+    [
+     "Which part of 'If I run, I sweat' is about sweating?",
+     "What part of a rule tells the result it promises?"
+    ],
+    [
+     "What is the name for a rule's then part?",
+     "Sweating is the result in 'If I run, I sweat.' What is that part called?"
+    ],
+    [
+     "Which part of a rule names the result?",
+     "In logic, the then part has what name?"
+    ],
+    [
+     "'If I run, I sweat': what do we call 'I sweat'?",
+     "The promised result in a rule is its what?"
+    ],
+    [
+     "In 'If it rains, we stay in,' what is 'we stay in'?",
+     "Name the part of a rule that comes after 'then'."
+    ],
+    [
+     "Which part of 'If I run, I sweat' ends the rule?",
+     "What part of an if-then rule gives the result?"
+    ],
+    [
+     "In an if-then rule, what is the then part called?",
+     "What is 'I sweat' in the rule 'If I run, I sweat'?"
+    ]
+   ]
+  },
+  {
+   "id": "converse",
+   "term": "converse",
+   "forms": [
+    "converse"
+   ],
+   "rivals": [
+    "contrapositive",
+    "negation",
+    "conditional"
+   ],
+   "meaning": "What swaps the parts of an if-then rule?",
+   "statements": [
+    "What swaps the parts of an if-then rule?",
+    "'If Q then P' is what of 'If P then Q'?",
+    "A true rule can have a false what?"
+   ],
+   "teach": [
+    [
+     "What swaps the parts of an if-then rule?",
+     "The two parts of an if-then rule trade places. What is the new rule called?",
+     "Name the rule you get by swapping the parts of an if-then rule."
+    ],
+    [
+     "'If Q then P' is what of 'If P then Q'?",
+     "What is 'If Q then P' called when it comes from 'If P then Q'?",
+     "From 'If P then Q' we make 'If Q then P.' What is it?"
+    ],
+    [
+     "A true rule can have a false what?",
+     "What made by swapping a true rule's parts can be false?",
+     "Even when a rule is true, which swapped rule may be false?"
+    ]
+   ],
+   "lessons": [
+    [
+     "\"If it is a dog, then it has fur\" becomes \"If it has fur, then it is a dog.\" What is the switched one called?",
+     "A kid swaps the two parts of \"If it is a dog, then it has fur.\" What is the new sentence called?",
+     "In logic, what is it called when you swap the if part and the then part?"
+    ],
+    [
+     "\"If it rains, the grass is wet\" turned into \"If the grass is wet, it rains.\" What is that called?",
+     "Flipping the order of the two parts of an if-then sentence makes what?",
+     "What is \"If B, then A\" called when you start with \"If A, then B\"?"
+    ],
+    [
+     "\"If I am at school, I am in a building\" becomes \"If I am in a building, I am at school.\" What is the new one called?",
+     "Swapping the parts of the school sentence gives what?",
+     "What do we call the if-then sentence with its two parts traded?"
+    ],
+    [
+     "The contrapositive swaps the parts and adds not to both. Just swapping the parts with no not is called what?",
+     "\"If not B, then not A\" is the contrapositive. \"If B, then A\" is called what?",
+     "Swap and flip both is the contrapositive. Swap only is called what?"
+    ],
+    [
+     "\"If it is a cat, then it has whiskers.\" Swapping and adding not gives the contrapositive. What is the swap only, \"If it has whiskers, then it is a cat,\" called?",
+     "\"If I have a snack, then I am happy.\" Swap and add not is the contrapositive. What is the swap only, \"If I am happy, then I have a snack,\" called?",
+     "One flip trades the if part and the then part and adds no not. The contrapositive adds not. What is the flip with no not called?"
+    ],
+    [
+     "\"If it rains, then we stay inside\" is a conditional. Trading its parts to get \"If we stay inside, then it rains\" gives what?",
+     "A conditional is the first if-then sentence. The new sentence where the then part moves to the if spot is called what?",
+     "\"If it is recess, then we play\" is the conditional. What is \"If we play, then it is recess\" called?"
+    ],
+    [
+     "In \"If the dog barks, then the cat runs,\" \"the cat runs\" is the consequent. What is the new sentence \"If the cat runs, then the dog barks\" called?",
+     "The consequent is just one part. What is the whole new if-then sentence you get when the two parts trade places called?",
+     "The consequent is the then part only. Moving it to the front to make a new if-then sentence makes what?"
+    ]
+   ],
+   "practice": [
+    "What do we call an if-then rule with its parts switched?",
+    "'If it is a dog, it is an animal' is true. What is 'If it is an animal, it is a dog'?"
+   ],
+   "sealed": [
+    [
+     "Switch the if part and the then part. What rule do you get?",
+     "What does 'If P then Q' become when written 'If Q then P'?"
+    ],
+    [
+     "Which swapped rule might be false even when the first rule is true?",
+     "What is it called when the parts of a rule trade places?"
+    ],
+    [
+     "'If Q then P' comes from 'If P then Q' by a swap. Name it.",
+     "A rule is true, but its swapped form is false. What is the swapped form?"
+    ],
+    [
+     "Which new rule just swaps the two parts?",
+     "P and Q change places in 'If P then Q'. What is made?"
+    ],
+    [
+     "Can a true rule have a false one of these? Yes. What is it?",
+     "Name the swap of an if-then rule's parts."
+    ],
+    [
+     "Turn 'If P then Q' into 'If Q then P.' What did you write?",
+     "Which swapped rule does not have to be true when the original is true?"
+    ],
+    [
+     "What do we call trading the if part and then part of a rule?",
+     "'If Q then P' is the what of the rule 'If P then Q'?"
+    ],
+    [
+     "A swapped rule can be false while the first is true. What is it called?",
+     "Which rule simply flips the order of the if and then parts?"
+    ],
+    [
+     "What is 'If Q then P' compared with 'If P then Q'?",
+     "What swapped rule should we not trust just because the first rule is true?"
+    ]
+   ]
+  },
+  {
+   "id": "contrapositive",
+   "term": "contrapositive",
+   "forms": [
+    "contrapositive"
+   ],
+   "rivals": [
+    "converse",
+    "negation",
+    "inverse"
+   ],
+   "meaning": "What swaps and denies both parts of an if-then rule?",
+   "statements": [
+    "What swaps and denies both parts of an if-then rule?",
+    "'If not Q then not P' is what of 'If P then Q'?",
+    "A rule and its what always match in truth?"
+   ],
+   "teach": [
+    [
+     "What swaps and denies both parts of an if-then rule?",
+     "Both parts of a rule are swapped and made 'not'. What is the new rule?",
+     "Name the rule made by swapping and denying both parts of an if-then rule."
+    ],
+    [
+     "'If not Q then not P' is what of 'If P then Q'?",
+     "What is 'If not Q then not P' called when it comes from 'If P then Q'?",
+     "From 'If P then Q' we get 'If not Q then not P.' What is it?"
+    ],
+    [
+     "A rule and its what always match in truth?",
+     "Which new rule is always true when the first rule is true?",
+     "In basic logic, what always has the same truth as the rule it comes from?"
+    ]
+   ],
+   "lessons": [
+    [
+     "\"If it is a dog, then it has fur\" becomes \"If it has no fur, then it is not a dog.\" What is that called?",
+     "A kid swaps the parts and adds not to both. What is the new sentence called?",
+     "In logic, what is it called when you swap the parts of an if-then sentence and put not on both?"
+    ],
+    [
+     "\"If it rains, the grass is wet\" becomes \"If the grass is not wet, it did not rain.\" What is that called?",
+     "Turning \"If A, then B\" into \"If not B, then not A\" makes what?",
+     "What is \"If not B, then not A\" called?"
+    ],
+    [
+     "\"If I am at school, I am in a building\" becomes \"If I am not in a building, I am not at school.\" What is that called?",
+     "The swapped and flipped version of an if-then sentence, which is always just as true, is called what?",
+     "What do we call the if-then sentence with parts swapped and both made not?"
+    ],
+    [
+     "The converse only swaps the two parts. Swapping them and adding not to both is called what?",
+     "\"If B, then A\" is the converse. \"If not B, then not A\" is called what?",
+     "Swap only is the converse. Swap and flip both is called what?"
+    ],
+    [
+     "\"If it is a fish, then it can swim.\" The converse is \"If it can swim, then it is a fish.\" What is \"If it cannot swim, then it is not a fish\" called?",
+     "The converse just swaps the parts. Which flip swaps the parts and also puts not on both of them?",
+     "\"If I eat my snack, then I am full.\" Swap only gives the converse. What is \"If I am not full, then I did not eat my snack\" called?"
+    ],
+    [
+     "A contradiction says a thing and its opposite at once, so it is always false. What is a swapped if-then sentence with not on both parts called?",
+     "\"If it is recess, then we are outside.\" What is \"If we are not outside, then it is not recess\" called? It is not a contradiction.",
+     "Always false is a contradiction. The if-then that swaps the parts, adds not to both, and stays just as true is called what?"
+    ],
+    [
+     "\"If it rains, then the slide is wet\" is the conditional. What is \"If the slide is not wet, then it did not rain\" called?",
+     "The conditional is the first if-then sentence. A new if-then with the parts swapped and not on both is called what?",
+     "\"If my pet is a puppy, then it is a dog\" is the conditional. What is \"If my pet is not a dog, then it is not a puppy\" called?"
+    ]
+   ],
+   "practice": [
+    "What do we call a rule with its parts swapped and both denied?",
+    "'If it is a dog, it is an animal.' What is 'If it is not an animal, it is not a dog'?"
+   ],
+   "sealed": [
+    [
+     "Swap the parts and add 'not' to both. What rule do you get?",
+     "What does 'If P then Q' become as 'If not Q then not P'?"
+    ],
+    [
+     "Which changed rule always has the same truth value as the first rule?",
+     "What is it called when both parts trade places and are both denied?"
+    ],
+    [
+     "'If not Q then not P' comes from 'If P then Q'. Name it.",
+     "A true rule always has a true one of these. What is it?"
+    ],
+    [
+     "Which new rule swaps the two parts and says 'not' to each?",
+     "Write 'If P then Q' as 'If not Q then not P.' What did you make?"
+    ],
+    [
+     "Which partner rule is true exactly when the original rule is true?",
+     "Name the swap-and-deny form of an if-then rule."
+    ],
+    [
+     "Which form of 'If P then Q' reads 'If not Q then not P'?",
+     "A rule is false. What made by swapping and denying is false too?"
+    ],
+    [
+     "What do we call flipping both parts of a rule and putting 'not' on each?",
+     "In basic logic, which rule always shares its truth with the original?"
+    ],
+    [
+     "If 'If P then Q' is true, which 'not' version must also be true?",
+     "Which rule both reverses and denies the parts of an if-then rule?"
+    ],
+    [
+     "What is 'If not Q then not P' compared with 'If P then Q'?",
+     "Which rule can we trust exactly as much as the rule it came from?"
+    ]
+   ]
+  },
+  {
+   "id": "tautology",
+   "term": "tautology",
+   "forms": [
+    "tautology",
+    "tautologies"
+   ],
+   "rivals": [
+    "contradiction",
+    "validity",
+    "disjunction"
+   ],
+   "meaning": "What is true for every possible truth setting?",
+   "statements": [
+    "What is true for every possible truth setting?",
+    "'It rains or it does not rain' is what in basic logic?",
+    "What has a true result on every row of its truth table?"
+   ],
+   "teach": [
+    [
+     "What is true for every possible truth setting?",
+     "A claim is true no matter how its parts are set. What is it called?",
+     "Name the claim that is true under every truth setting."
+    ],
+    [
+     "'It rains or it does not rain' is what in basic logic?",
+     "What kind of claim is 'It rains or it does not rain'?",
+     "Name what 'It rains or it does not rain' is in basic logic."
+    ],
+    [
+     "What has a true result on every row of its truth table?",
+     "Every row of its truth table ends true. What is the claim?",
+     "Name the claim whose truth table shows true on every row."
+    ]
+   ],
+   "lessons": [
+    [
+     "A kid says, \"It is raining or it is not raining.\" That is always true. What is it called?",
+     "\"Either it is raining or it is not\" can never be false. What is a sentence like that called?",
+     "In logic, what is a sentence that is always true no matter what called?"
+    ],
+    [
+     "\"The cookie is in the jar or it is not in the jar.\" This is true every time. What is it called?",
+     "A sentence that is true in every case is called what?",
+     "What is the logic name for a sentence that can never be false?"
+    ],
+    [
+     "\"Today is Monday or today is not Monday\" is true on every day. What is it called?",
+     "A sentence that is true on every day of the week, whatever happens, is called what?",
+     "What do we call a statement that is true in every possible case?"
+    ],
+    [
+     "A contradiction is always false. A sentence that is always true is called what?",
+     "\"It is hot and not hot\" is a contradiction. \"It is hot or not hot\" is called what?",
+     "Always false is a contradiction. Always true is called what?"
+    ],
+    [
+     "\"My pet is wet and not wet\" is a contradiction. \"My pet is wet or not wet\" is always true. What is it called?",
+     "A contradiction can never be true. What is a sentence that can never be false called?",
+     "Contradiction is false every time. What do we call a sentence that is true every time, like \"Recess is now or recess is not now\"?"
+    ],
+    [
+     "True is a truth value, just a label. A sentence whose label is true in every case is called what?",
+     "Every sentence has a truth value, true or false. What is a sentence whose truth value is always true called?",
+     "A truth value is the true or false mark. What is the name for a sentence that gets the mark true no matter what?"
+    ],
+    [
+     "\"It is sunny or it is windy\" is a disjunction that can be false. \"It is sunny or it is not sunny\" can never be false. What is it called?",
+     "Some or sentences can be false. An or sentence like \"The dog barks or it does not bark\" is always true. What is it called?",
+     "A disjunction just uses or. A sentence that is true in every possible case is called what?"
+    ]
+   ],
+   "practice": [
+    "What do we call a claim that can never be false?",
+    "'The light is on or the light is not on' is which kind of claim?"
+   ],
+   "sealed": [
+    [
+     "Which claim comes out true for every truth setting?",
+     "'It snows or it does not snow' is what kind of claim?"
+    ],
+    [
+     "Its truth table shows true in every row. What is it?",
+     "What is a claim that is always true called?"
+    ],
+    [
+     "Name a claim like 'I win or I do not win'.",
+     "Every row of the truth table says true. Name the claim."
+    ],
+    [
+     "No truth setting can make it false. What is it?",
+     "What is 'It rains or it does not rain' called?"
+    ],
+    [
+     "Which claim has only true results in its truth table?",
+     "True in every case: what kind of claim is that?"
+    ],
+    [
+     "'Either it rains or it does not' is which kind of claim?",
+     "A truth table with true on every result row belongs to what?"
+    ],
+    [
+     "What claim stays true however its parts are set?",
+     "Which kind of claim is 'The door is open or it is not open'?"
+    ],
+    [
+     "What do we call a claim that is true on each row of its truth table?",
+     "Which claim is true for all possible truth settings?"
+    ],
+    [
+     "'It rains or it does not rain' can never be false. What is it?",
+     "What fills every result row of its truth table with true?"
+    ]
+   ]
+  },
+  {
+   "id": "contradiction",
+   "term": "contradiction",
+   "forms": [
+    "contradiction",
+    "contradictory",
+    "self contradiction"
+   ],
+   "rivals": [
+    "tautology",
+    "negation",
+    "conjunction"
+   ],
+   "meaning": "What cannot be true in basic logic?",
+   "statements": [
+    "What cannot be true in basic logic?",
+    "A claim and its exact opposite joined by 'and' form what?",
+    "What shows false in every result row of a truth table?"
+   ],
+   "teach": [
+    [
+     "What cannot be true in basic logic?",
+     "A claim can never be true in basic logic. What is it called?",
+     "Name the claim that can never be true in basic logic."
+    ],
+    [
+     "A claim and its exact opposite joined by 'and' form what?",
+     "What do you get when you join a claim and its exact opposite with 'and'?",
+     "Name what forms when a claim and its exact opposite are linked by 'and'."
+    ],
+    [
+     "What shows false in every result row of a truth table?",
+     "Every result row of its truth table shows false. What is the claim?",
+     "Name the claim whose truth table is false on every result row."
+    ]
+   ],
+   "lessons": [
+    [
+     "A kid says, \"It is raining and it is not raining.\" That is always false. What is it called?",
+     "\"The cat is black and the cat is not black\" can never be true. What is it called?",
+     "In logic, what is a sentence that is always false called?"
+    ],
+    [
+     "\"I am in the kitchen and I am not in the kitchen\" is false every time. What is it called?",
+     "A sentence that says something and its opposite both at once is called what?",
+     "What is the logic name for a sentence that can never be true?"
+    ],
+    [
+     "\"The box is empty and the box is not empty.\" What do we call a sentence like that?",
+     "A sentence that is false in every case is called what?",
+     "What do we call a statement that is false in every possible case?"
+    ],
+    [
+     "A tautology is always true. A sentence that is always false is called what?",
+     "\"It is hot or not hot\" is a tautology. \"It is hot and not hot\" is called what?",
+     "Always true is a tautology. Always false is called what?"
+    ],
+    [
+     "\"The pet is a dog or it is not a dog\" is a tautology, always true. \"The pet is a dog and it is not a dog\" is always false. What is it called?",
+     "A tautology is true every time. A sentence that is false every time is called what?",
+     "Tautology means always true. What do we call a sentence like \"Recess is now and recess is not now,\" which is always false?"
+    ],
+    [
+     "\"I have a snack and I have juice\" is a conjunction that can be true. \"I have a snack and I do not have a snack\" is never true. What is it called?",
+     "Any and sentence is a conjunction. An and sentence that says a thing and its opposite, so it is always false, is called what?",
+     "A conjunction joins two parts with and. When the two parts fight each other and the sentence is always false, what is it called?"
+    ],
+    [
+     "A contrapositive is a swapped if-then with not on both parts. A sentence that is false no matter what is called what?",
+     "\"If the grass is not wet, it did not rain\" is a contrapositive. \"It rained and it did not rain\" is always false. What is that called?",
+     "The contrapositive can be true. A sentence that can never be true at all is called what?"
+    ]
+   ],
+   "practice": [
+    "What do we call a claim that is always false?",
+    "'The light is on and the light is not on' is which kind of claim?"
+   ],
+   "sealed": [
+    [
+     "Which claim comes out false for every truth setting?",
+     "'It snows and it does not snow' is what kind of claim?"
+    ],
+    [
+     "Its truth table shows false in every row. What is it?",
+     "What is a claim that is never true called?"
+    ],
+    [
+     "Name a claim like 'I win and I do not win'.",
+     "Every row of the truth table says false. Name the claim."
+    ],
+    [
+     "No truth setting can make it true. What is it?",
+     "What is 'It rains and it does not rain' called?"
+    ],
+    [
+     "Which claim has only false results in its truth table?",
+     "False in every case: what kind of claim is that?"
+    ],
+    [
+     "A claim joined with 'and' to its exact opposite makes what?",
+     "A truth table with false on every result row belongs to what?"
+    ],
+    [
+     "What claim stays false however its parts are set?",
+     "Which kind of claim is 'The door is open and it is not open'?"
+    ],
+    [
+     "What do we call a claim that is false on each row of its truth table?",
+     "Which claim is impossible to make true in basic logic?"
+    ],
+    [
+     "'It rains and it does not rain' can never be true. What is it?",
+     "What fills every result row of its truth table with false?"
+    ]
+   ]
+  },
+  {
+   "id": "premise",
+   "term": "premise",
+   "forms": [
+    "premise",
+    "premiss"
+   ],
+   "rivals": [
+    "conclusion",
+    "antecedent",
+    "validity"
+   ],
+   "meaning": "What is a statement given as a reason in an argument?",
+   "statements": [
+    "What is a statement given as a reason in an argument?",
+    "Several of what can support one point?",
+    "What is a starting claim, even if someone doubts it?"
+   ],
+   "teach": [
+    [
+     "What is a statement given as a reason in an argument?",
+     "In an argument, a statement is offered as a reason. What is it called?",
+     "Name a statement that an argument gives as a reason."
+    ],
+    [
+     "Several of what can support one point?",
+     "One point can be backed by several of these reasons. What are they?",
+     "What can work together, several at a time, to support one point?"
+    ],
+    [
+     "What is a starting claim, even if someone doubts it?",
+     "Someone doubts a starting claim of an argument. What is it still called?",
+     "Name the starting claim of an argument, doubted or not."
+    ]
+   ],
+   "lessons": [
+    [
+     "\"All dogs bark. Rex is a dog. So Rex barks.\" What is \"All dogs bark\" called?",
+     "In the Rex argument, the starting reasons are \"All dogs bark\" and \"Rex is a dog.\" What is each one called?",
+     "In an argument, what is a reason you start from called?"
+    ],
+    [
+     "\"The store is closed on Sunday. Today is Sunday. So the store is closed.\" What is \"Today is Sunday\" called?",
+     "A starting sentence that gives a reason in an argument is called what?",
+     "What is a sentence that supports the end of an argument called?"
+    ],
+    [
+     "Mom says, \"It is cold, so wear a coat.\" What is \"It is cold\" called?",
+     "In \"It is cold, so wear a coat,\" the reason part is called what?",
+     "What is the reason given before the so in an argument called?"
+    ],
+    [
+     "The conclusion comes at the end of an argument. A reason given at the start is called what?",
+     "\"So Rex barks\" is the conclusion. \"All dogs bark\" is called what?",
+     "The so part is the conclusion. The reason part is called what?"
+    ]
+   ],
+   "practice": [
+    "What do we call a reason given in an argument?",
+    "Which claims does an argument start from?"
+   ],
+   "sealed": [
+    [
+     "An argument gives a reason. What is that reason called?",
+     "One point can rest on several of what?"
+    ],
+    [
+     "Even if you doubt it, a starting claim is still a what?",
+     "What are the reasons in an argument called?"
+    ],
+    [
+     "Many of these can back up a single point. What are they?",
+     "An argument starts from a claim. What do we call that claim?"
+    ],
+    [
+     "Which statements give support in an argument?",
+     "Two or three of these can back the same point. What are they?"
+    ],
+    [
+     "Doubted or not, what is an argument's starting claim called?",
+     "Name the statement used as a reason in an argument."
+    ],
+    [
+     "What do several reasons for one point each count as?",
+     "A claim someone questions can still be the start of an argument. What is it?"
+    ],
+    [
+     "What is a reason in an argument called?",
+     "Which statements, several of them, can hold up one point?"
+    ],
+    [
+     "What is the name of a starting claim in an argument?",
+     "What word names a statement offered as a reason?"
+    ],
+    [
+     "One point, many reasons. What are the reasons called?",
+     "What is a starting claim called, even when people doubt it?"
+    ]
+   ]
+  },
+  {
+   "id": "conclusion",
+   "term": "conclusion",
+   "forms": [
+    "conclusion"
+   ],
+   "rivals": [
+    "premise",
+    "consequent",
+    "validity"
+   ],
+   "meaning": "What is the point an argument tries to support?",
+   "statements": [
+    "What is the point an argument tries to support?",
+    "The word 'therefore' often introduces what?",
+    "What can follow from several reasons?"
+   ],
+   "teach": [
+    [
+     "What is the point an argument tries to support?",
+     "An argument tries to support one point. What is that point called?",
+     "Name the point that an argument works to support."
+    ],
+    [
+     "The word 'therefore' often introduces what?",
+     "What often comes right after the word 'therefore'?",
+     "Which part of an argument does 'therefore' often bring in?"
+    ],
+    [
+     "What can follow from several reasons?",
+     "Several reasons lead to one point. What is that point called?",
+     "Name what can follow from many reasons in an argument."
+    ]
+   ],
+   "lessons": [
+    [
+     "\"All dogs bark. Rex is a dog. So Rex barks.\" What is \"Rex barks\" called?",
+     "In the Rex argument, the part after so is called what?",
+     "In an argument, what is the ending that the reasons lead to called?"
+    ],
+    [
+     "\"The store is closed on Sunday. Today is Sunday. So the store is closed.\" What is \"the store is closed\" called?",
+     "The sentence an argument tries to show at the end is called what?",
+     "What is the end point of an argument called?"
+    ],
+    [
+     "Mom says, \"It is cold, so wear a coat.\" What is \"wear a coat\" called?",
+     "In \"It is cold, so wear a coat,\" the so part is called what?",
+     "What is the part that comes after so in an argument called?"
+    ],
+    [
+     "A premise is a reason at the start. The part the reasons lead to is called what?",
+     "\"All dogs bark\" is a premise. \"So Rex barks\" is called what?",
+     "The reason part is the premise. The so part is called what?"
+    ],
+    [
+     "The consequent is the then part inside one if-then sentence. In an argument, what is the ending that comes after so called?",
+     "\"It is cold. So we wear coats.\" \"We wear coats\" comes after so in an argument. It is not a consequent. What is it called?",
+     "Consequent goes with then. What goes with so at the end of an argument?"
+    ],
+    [
+     "\"If it rains, the grass gets wet\" is a conditional. In the argument \"It rained. So the grass is wet,\" what is \"the grass is wet\" called?",
+     "A conditional is one if-then sentence. In an argument, what is the last sentence that the reasons point to called?",
+     "A conditional uses if and then. An argument uses so. In \"The bus is late, so we will be late,\" what is \"we will be late\" called?"
+    ],
+    [
+     "A contradiction is a sentence that is always false. What is the ending of an argument, after the word so, called?",
+     "\"I am here and I am not here\" is a contradiction. In \"The bell rang. So recess is over,\" what is \"recess is over\" called?",
+     "Contradiction means always false. What is the name for the end of an argument that the reasons lead to?"
+    ]
+   ],
+   "practice": [
+    "What is the main point an argument is trying to prove?",
+    "'So' and 'therefore' often start which part of an argument?"
+   ],
+   "sealed": [
+    [
+     "An argument aims to support a point. What is it called?",
+     "'Therefore, we should go home.' What does 'therefore' introduce?"
+    ],
+    [
+     "Many reasons can lead to one what?",
+     "What is the point that all the reasons support?"
+    ],
+    [
+     "Which part of an argument is often marked by 'therefore'?",
+     "Which part of an argument follows from the reasons?"
+    ],
+    [
+     "What is the end point an argument wants you to accept?",
+     "The word 'therefore' usually comes before what?"
+    ],
+    [
+     "What do several reasons in an argument point to?",
+     "Name the point an argument is built to support."
+    ],
+    [
+     "After 'therefore' we often find which part of an argument?",
+     "From several reasons, what can follow?"
+    ],
+    [
+     "What does an argument try to prove?",
+     "Look for 'therefore' to find what part of an argument?"
+    ],
+    [
+     "Many reasons, one point. What is the point called?",
+     "What is the claim an argument works toward?"
+    ],
+    [
+     "Which part does the word 'therefore' often lead into?",
+     "What can several reasons all support together?"
+    ]
+   ]
+  },
+  {
+   "id": "validity",
+   "term": "validity",
+   "forms": [
+    "validity",
+    "valid",
+    "valid argument",
+    "validness"
+   ],
+   "rivals": [
+    "truth value",
+    "tautology",
+    "conclusion",
+    "soundness"
+   ],
+   "meaning": "What means true premises would guarantee a true conclusion?",
+   "statements": [
+    "What means true premises would guarantee a true conclusion?",
+    "What depends on how the parts of an argument fit together?",
+    "An argument can have what even if one starting claim is false?"
+   ],
+   "teach": [
+    [
+     "What means true premises would guarantee a true conclusion?",
+     "True premises would make the conclusion sure to be true. What is that called?",
+     "Name the quality where true premises would guarantee a true conclusion."
+    ],
+    [
+     "What depends on how the parts of an argument fit together?",
+     "How the parts of an argument fit decides what?",
+     "Name the quality that comes from how an argument's parts fit together."
+    ],
+    [
+     "An argument can have what even if one starting claim is false?",
+     "One premise is false, yet the argument may still have this. What is it?",
+     "Name what an argument can keep even with a false starting claim."
+    ]
+   ],
+   "lessons": [
+    [
+     "\"All cats have tails. Tom is a cat. So Tom has a tail.\" If the reasons are true the ending must be true. What is that property called?",
+     "When true reasons always force a true ending, what does the argument have?",
+     "In logic, what is it called when the ending must be true if the reasons are true?"
+    ],
+    [
+     "\"Every fish swims. Nemo is a fish. So Nemo swims.\" The ending follows for sure. What is that called?",
+     "An argument where the end follows for sure from the reasons has what property?",
+     "What is the logic name for an argument whose form guarantees the ending from the reasons?"
+    ],
+    [
+     "\"All toys go in the box. The ball is a toy. So the ball goes in the box.\" What is this good argument form called?",
+     "When the reasons lock in the ending with no gap, what does the argument have?",
+     "What do we call the quality of an argument whose ending cannot be false when its reasons are true?"
+    ],
+    [
+     "The conclusion is the ending of an argument. The quality that the ending must follow from the reasons is called what?",
+     "A premise is a reason. What is it called when the reasons guarantee the ending?",
+     "A tautology is a sentence that is always true. What is it called when an argument's reasons force its ending?"
+    ]
+   ],
+   "practice": [
+    "What do we call it when true premises must lead to a true conclusion?",
+    "Which quality of an argument is about how its parts fit?"
+   ],
+   "sealed": [
+    [
+     "If the premises were true, the conclusion would have to be true. What is this?",
+     "The fit between an argument's parts decides what?"
+    ],
+    [
+     "A false premise need not take away which quality of an argument?",
+     "What quality guarantees a true conclusion from true premises?"
+    ],
+    [
+     "What comes from the way an argument's parts fit together?",
+     "Even with one false starting claim, an argument can have what?"
+    ],
+    [
+     "Name the quality of an argument whose true premises would force a true conclusion.",
+     "Which quality is about the fit of an argument's pieces?"
+    ],
+    [
+     "An argument has a false starting claim. What can it still have?",
+     "What do we call an argument's power to carry truth from premises to conclusion?"
+    ],
+    [
+     "Which quality looks at how premises and conclusion connect?",
+     "Can an argument with a false premise still have this quality? Yes. What is it?"
+    ],
+    [
+     "True premises would guarantee a true conclusion. Name this quality.",
+     "What is judged by how the parts of an argument fit?"
+    ],
+    [
+     "Which quality can survive a false starting claim?",
+     "Which word means true premises would make the conclusion true for sure?"
+    ],
+    [
+     "The parts of an argument fit well together. What does the argument have?",
+     "One false premise, yet the parts fit. What can the argument still have?"
+    ]
+   ]
+  }
+ ]
+}

@@ -10,8 +10,10 @@ import collections, contextlib, re, time
 from itertools import zip_longest
 import torch, torch.nn.functional as F
 from ..engine.learner import clean, grade
+from . import cpu
 from .longer import mark, most
 from .timing import timed
+from . import recheck as RC, timing
 
 FAMILY_AT = (18 / 24, 20 / 24, 21 / 24)                                    # where in the model a family lesson is written
 TRIAL_AT = (6 / 24, 10 / 24, 14 / 24, 17 / 24, 20 / 24, 22 / 24)           # blocks the tiny edit tries
@@ -78,6 +80,8 @@ class Fast:
 # ---------- answers carried through the model block by block ----------
 class Bank:
     """A set of answers, batched, with the states entering the blocks in `keep` stored, so an edit at block b only re-runs b onward."""
+    work = None   # when someone wants to know: for each kind of work, how many rows went through how many blocks, and how many rows were read
+    lazy = False  # the targeted check leaves batches unread when an edit is kept. With this on, such a batch is brought up to date once, as far as the next read needs, and that is stored
     def __init__(s, L, fast, rows, keep, bs=32, exact=False, label=None, spots=None):
         s.label = label; s.spots, s.whole = spots, None   # spots: with caching off, the blocks a smaller set is read at. whole: where that set's batches were cut from
         s.L, s.fast, s.rows, s.exact = L, fast, rows, exact; s.seqs = [list(r["ids"]) + list(r["tg"][:-1]) for r in rows]; s.keep = sorted(set(keep)); s.bs = bs
@@ -104,8 +108,26 @@ class Bank:
     def ready(s, n, b):
         """The stored states of batch n up to block b, brought up to date first when an edit was kept without reading them."""
         if s.top[n] is not None and s.top[n] < b:
+            if s.lazy: s.reach(n, b); return s.h[n]   # only as far as it is asked for
             with torch.no_grad(), s.fast(not s.exact): s.run(n, s.top[n], store=True)
         return s.h[n]
+
+    def count(s, n, blocks, read=True):
+        """When the work is being counted: batch n went through this many blocks, under whatever kind of work is going on."""
+        if s.work is not None: w = s.work.setdefault(timing._open[-1][0] if timing._open else "untimed", [0, 0]); w[0] += len(s.B[n]) * blocks; w[1] += len(s.B[n]) * bool(read)
+
+    def reach(s, n, b):
+        """Batch n's stored states brought up to date as far as block b, and no further. An edit was kept without reading this batch, so what it
+        stored past that edit's block is out of date. Only the blocks from there to b are run, with nothing on trial in them, and what enters each
+        stored block on the way is stored. A read from block b on a batch like this would otherwise run those same blocks again every time."""
+        t = s.top[n]; c1 = max(c for c in s.keep if c <= b)
+        if t is None or t >= c1: return
+        c0 = max(c for c in s.keep if c <= t); h = s.h[n][c0]; s.count(n, c1 - c0, read=False)
+        with torch.no_grad(), s.fast(not s.exact):
+            for c in range(c0, c1):
+                if c > c0 and c in s.keep: s.h[n][c] = h.detach().clone()
+                h = s.L.layers[c](h, **s.kw[n][c]); h = h[0] if isinstance(h, tuple) else h
+        s.h[n][c1] = h.detach().clone(); s.top[n] = c1
 
     def _pulse(s, what, n):
         """Long passes over the old answers say how far they are."""
@@ -132,7 +154,7 @@ class Bank:
 
     def part(s, ix):
         """A smaller set for these answers alone, cut out of the states already stored here. Nothing is run again."""
-        P = object.__new__(Bank); P.label = None; P.spots, P.whole = s.spots, [] if s.spots else None; P.L, P.fast, P.exact, P.keep, P.bs = s.L, s.fast, s.exact, s.keep, s.bs; P.rows, P.seqs, P.first = [s.rows[i] for i in ix], [s.seqs[i] for i in ix], [s.first[i] for i in ix]
+        P = object.__new__(Bank); P.label = None; P.spots, P.whole = s.spots, [] if s.spots else None; P.L, P.fast, P.exact, P.keep, P.bs = s.L, s.fast, s.exact, s.keep, s.bs; P.rows, P.seqs, P.first = [s.rows[i] for i in ix], [s.seqs[i] for i in ix], [s.first[i] for i in ix]; P.lazy = s.lazy
         P.B, P.h, P.kw, P.pos, P.top, P.nx = [], [], [], [], [], {}; at = {i: k for k, i in enumerate(ix)}
         for n, j in enumerate(s.B):
             mine = [k for k, i in enumerate(j) if i in at]
@@ -186,10 +208,12 @@ class Bank:
 
     def run(s, n, b, store=False, taps=None):
         """Final states of batch n, run from block b. taps[c](layer output) may replace a layer's output."""
+        if s.lazy and taps is None and s.top[n] is not None and s.top[n] < b: s.reach(n, b)
         if s.top[n] is not None: b = min(b, s.top[n])
         c0 = max(c for c in s.keep if c <= b); L = s.L; c1 = max((c for c in s.spots or () if c <= b), default=0) if s.whole else 0
         if c1: c0, h = c1, s._entering(n, c1)
         else: h = s.h[n][c0]
+        s.count(n, L.nb - c0)
         for c in range(c0, L.nb):
             if store and c in s.keep: (s.nx.setdefault(n, {}) if store == "next" else s.h[n])[c] = h.detach().clone()
             h = L.layers[c](h, **s.kw[n][c]); h = h[0] if isinstance(h, tuple) else h
@@ -273,13 +297,16 @@ def same_said(a, b):
 class Desk:
     """The model on the desk: its weights in memory, the protected answers, and quiet text that should stay as it is.
     With `cache` the old answers' halfway results stay in RAM and a check starts at the edited block. Without it every check reads them from the first block. The numbers are the same."""
-    def __init__(s, L, protected, quiet, log=print, tick=lambda *_: None, family_at=FAMILY_AT, trial_at=TRIAL_AT, cache=True, pick="map"):
+    def __init__(s, L, protected, quiet, log=print, tick=lambda *_: None, family_at=FAMILY_AT, trial_at=TRIAL_AT, cache=True, pick="map", recheck="full", once=False):
         s.L, s.log, s.tick = L, log, tick; s.fast = Fast(L) if not hasattr(L, "_duet_fast") else L._duet_fast; L._duet_fast = s.fast
         s.family, s.trial = at(L, family_at), at(L, trial_at); s.pick = pick; listed = set(s.family) | set(s.trial)
         if pick == "map": s.trial = list(range(L.nb)); listed |= {0, *range(3, L.nb, 4)}   # every block may be picked. States are stored at some of them, and a check starts at the nearest one before the edit
         s.scale = min(8., max(.25, L.d_in * L.d_out / (3584 * 1024)))
         rows = [row_of(L, r, r["tokens"], quiet=False) for r in protected] + [row_of(L, r, r["tokens"], quiet=True) for r in quiet]
         s.voice = None; s.note = lambda *a, **k: None; s.cache = cache; s.old = Bank(L, s.fast, rows, listed if cache else {0}, label="answers it must keep", spots=None if cache else sorted(listed)); s.out = set(); s.fine = None; s.at = {}; s.C = {}; s.near = None; s.last = None; s.verdicts = {}; s.checked = None; s.just = None; s.added = 0; s.recent = []; s.work = lambda d: None; s.seen, s.can = None, []; s.now = s._now(list(s.old.first)); s.spare = None; s.heard = {}; s.first = lambda: None; s.team = None; s.show = lambda rows, wins: None   # out: protected answers known to be broken, waiting for repair
+        s.recheck = RC.mode(recheck) if cache else "full"; s.once = bool(once); s.asked = None; s.told = None; s.checks = 0; s.began = time.time()   # recheck: which old answers are asked again after an edit (full, targeted or shadow: see recheck.py). once: the ones most at risk are read once per set of weights. told: where each check is written down, when someone wants to know
+        s.partly = None; s.X = {}; s.unread = set(); s.owed = {}; s.blame = {}; s.known = set(); s.taught_q = set(); s.had = len(rows); s.sigs = {}; s.settles = 0; s.late = int(LATER * L.nb); s.strict = False; s.old.lazy = s.recheck != "full"   # for the targeted check. partly: its result on the weights just checked. X: what the old answers feed into a block's down matrix. unread: answers not read since an edit was kept. owed: the lead that may have cost them. blame: the kept edit that pushed each hardest. known: in shadow mode, moved answers only the silent full check has seen. taught_q, had: what was taught, and how many answers there were when the lesson started. late: the first block where it is used
+        if s.recheck != RC.mode(recheck): log("The targeted check starts from the old answers' halfway results. They are not kept in memory in this lesson, so every old answer is asked after every edit, as before")
 
     def _now(s, l, b=None, among=None, store=False):
         """Full-precision leads for every protected answer the quick pass puts near zero, re-run from the edited block b onward."""
@@ -307,7 +334,7 @@ class Desk:
 
     def tidy(s):
         """Between edits, never during one."""
-        s.old.tidy(); s.fine and s.fine.tidy()
+        s.old.tidy(); s.fine and s.fine.tidy(); cpu.give_back(7e8)
 
     @property
     def rows(s): return s.old.rows
@@ -339,10 +366,13 @@ class Desk:
         """An edit at block b (or later) was kept: carry the stored states forward."""
         if s.seen is not None: s.seen.edits += 1   # the word-by-word inputs kept for the block search are read again after a few of these
         c = s.checked; same = c is not None and c[0] == b and torch.equal(c[1], s.L.dp(b).weight) and s.old.accept(b)   # the full check just ran on these very weights
-        if not same: l = s._now(s.old.leads(b, store=True), b, store="next")
+        p = s.partly; part = not same and p is not None and p[0] == b and p[5] == s.settles and torch.equal(p[1], s.L.dp(b).weight)   # or the targeted check did: the answers it read have their leads, and the rest are read later
+        if part: s.old.nx = {}; s.old.follow(b); l = p[2]
+        elif not same: l = s._now(s.old.leads(b, store=True), b, store="next")
         else: l = c[2]
         if s.fine: s.fine.follow(b)
-        s.now = l; s.C = {k: m for k, m in s.C.items() if k <= b}; s.reseat(b); s.near = s.checked = s.just = None; s.tidy()   # what enters block b and the ones before it hasn't moved
+        s.now = l; s.C = {k: m for k, m in s.C.items() if k <= b}; s.reseat(b); s.near = s.checked = s.just = s.asked = None; s.tidy()   # what enters block b and the ones before it hasn't moved
+        if s.recheck != "full" or s.told: s.settled(b, part)
 
     @timed("mapping how old answers use a block")
     @torch.no_grad()
@@ -360,6 +390,7 @@ class Desk:
                             if i is None: continue
                             w[k, :len(s.old.seqs[i])] = 1.; w[k, len(s.old.rows[i]["ids"]) - 1:len(s.old.seqs[i])] = 4.
                         x = got["x"][w > 0]; C += x.T @ (x * w[w > 0][:, None])
+                        if s.recheck != "full" and b >= s.late and any(i is not None and not s.old.rows[i]["quiet"] for i in j): s.kept_inputs(b, n, j, got["x"])   # the targeted check needs these same inputs
             finally: hk.remove()
             while len(s.C) >= MAPS: s.C.pop(next(iter(s.C)))   # each is some 50 MB, so only the blocks used last keep theirs
             s.C[b] = C
@@ -396,10 +427,20 @@ class Desk:
         if s.near is None: ix = sorted((i for i in s.guarded if i not in s.out), key=lambda i: s.now[i])[:k]; s.near = (ix, s.old.part(ix))
         return s.near
 
+    def near_leads(s, b, bank):
+        """The leads of the answers most at risk, with block b's weights as they are now. With `once`, what these very weights already gave for this
+        very set is not read again: a repair that goes the easy way asks for them three times on the same weights. The memo holds the weights it
+        was read on and the set itself, and every kept edit makes a new set, so it can only ever give back what a new read would give."""
+        w = s.L.dp(b).weight; a = s.asked
+        if s.once and a is not None and a[0] == b and a[2] is bank and torch.equal(a[1], w): return a[3]
+        l = bank.leads(b)
+        if s.once or s.recheck != "full": s.asked = (b, w.detach().clone(), bank, l)   # the targeted check starts from what was just read
+        return l
+
     @timed("checking the old answers most at risk")
     def slips(s, b):
         """The quick look: which of the ones at risk would really give another answer now."""
-        ix, bank = s.risky(); l = bank.leads(b); w = s.L.dp(b).weight
+        ix, bank = s.risky(); l = s.near_leads(b, bank); w = s.L.dp(b).weight
         if s.just is None or s.just[0] != b or not torch.equal(s.just[1], w): s.just = (b, w.detach().clone(), {})   # what these very weights already said isn't asked again
         return s._really([i for i, v in zip(ix, l) if v <= 0], s.just[2])
 
@@ -418,6 +459,213 @@ class Desk:
         if r["stop"] and clean(r["text"]) == clean(s.L.tok.decode(s.rows[i]["tokens"], skip_special_tokens=True)): return True   # the very answer it was held for
         if s.rows[i].get("long"): return bool(r["stop"]) and same_said(r["text"], s.L.tok.decode(s.rows[i]["tokens"], skip_special_tokens=True))   # the same with other little words is not a break
         g = score(r, s.rows[i]); return g["sure"] or g["hit"] and not plain(s.L.tok.decode(s.rows[i]["tokens"], skip_special_tokens=True), s.rows[i]["forms"], s.rows[i]["q"])
+
+    # ---------- the targeted check: only the old answers an edit could have moved. The reasoning is in recheck.py ----------
+    GUARD = (RuntimeError, KeyError, IndexError, TypeError, AttributeError, ValueError, ZeroDivisionError, AssertionError)   # what a slip in the targeted check's own working would raise. A stop, a step's time limit and a switch of ways are none of these, and go on up
+
+    def check(s, b, old=False, was=None):
+        """The check an edit must pass before it is kept, once it gets its rows right. `was`: the block's weights before the edit.
+        In full mode it is the full check and nothing else. In the other modes the targeted check goes first, and the full check still runs
+        whenever that one says it must. Returns what `broken` returns: the moved answers it found, and every lead as far as it is known."""
+        if old or was is None or s.recheck == "full" and s.told is None: return s.broken(b)
+        s.checks += 1; n = s.checks; t0 = time.time(); rec = dict(path="full", near=0, asked=0, why={}, gain=None, drift=0., found=[], late=[]); got = None; s.partly = None
+        if s.recheck != "full":
+            try: got = s.targeted(b, was, rec)
+            except s.GUARD as e:
+                if s.strict: raise
+                rec.update(path="error", error=f"{type(e).__name__}: {e}"[:300], where=RC.where(e)); s.partly = None; s.log(f"The targeted check could not be worked out ({rec['error']}, at {' < '.join(rec['where'][::-1][:3])}), so every old answer is asked")
+        t1 = time.time(); sec = dict(targeted=t1 - t0) if s.recheck != "full" else {}; full = None; more = {}
+        if got is None: got = s.broken(b); rec["late"] = rec["late"] + s.before(b, was, got[0]); full = [i for i in got[0] if i not in s.out]; sec["full"] = time.time() - t1   # one that was already wrong before this edit is not laid at its door
+        elif s.recheck == "shadow":
+            try: full, more = s.shadow(b, got, rec)
+            except s.GUARD as e:
+                if s.strict: raise
+                rec["error"] = f"{type(e).__name__}: {e}"[:300]; rec["where"] = RC.where(e); s.log(f"The silent full check could not be worked out ({rec['error']}, at {' < '.join(rec['where'][::-1][:3])}). The lesson goes on from the targeted check")
+            sec["silent"] = time.time() - t1
+            if getattr(s, "deadline", None): s.deadline += sec["silent"]   # the step's time limit does not pay for a check that is only there to be compared with
+        s.sigs[s._sig(b)] = n
+        if s.told: s.told(RC.record(n, s.recheck, b, int((s.L.dp(b).weight != was).sum()), rec["path"], len(s.guarded), len(s.out), rec["near"], rec["asked"], rec["why"], rec["gain"], rec["drift"], rec["found"], sec, full=full, lost=more.get("lost"), rows=more.get("rows"), error=rec.get("error"), at=round(time.time() - s.began, 1), late=[int(i) for i in rec["late"]], still=more.get("still"), where=rec.get("where")))
+        return got
+
+    @timed("checking the old answers an edit pushes")
+    def targeted(s, b, was, rec):
+        """After an edit that got its rows right: the old answers it could have moved, and no others. The ones most at risk were asked just now.
+        Of the rest it reads the ones the edit pushes hardest for the lead they have, the ones taught last and the ones with no lead to speak of.
+        Then it measures, on everything read so far, how far a lead went for each unit of push, and reads whoever that scale, doubled, could bring
+        to zero, and once more after that. Exact maths decides anything close and a changed reply is asked in full, as in the full check.
+        None when the full check has to run instead: in an early block, while an old answer waits to be adjusted, when a moved answer is found, or
+        when reading the chosen ones would cost nearly as much. Otherwise what `broken` returns, with the unread answers' leads as last read."""
+        W = s.L.dp(b).weight
+        if b < s.late: rec["path"] = "early"; return None
+        if s.out: rec["path"] = "waiting"; return None
+        ix, bank = s.risky(); a = s.asked; near = a[3] if a is not None and a[0] == b and a[2] is bank and torch.equal(a[1], W) else s.near_leads(b, bank)
+        if s.just is None or s.just[0] != b or not torch.equal(s.just[1], W): s.just = (b, W.detach().clone(), {})
+        heard = s.just[2]; after = dict(zip(ix, near)); rec["near"] = len(ix); rec["ix"] = list(ix); bad = s._really([i for i in ix if after[i] <= 0], heard)
+        if bad: rec.update(path="near", found=[int(i) for i in bad]); return None
+        own = list(s.guarded); few = len([i for i in own if i not in after]) <= RC.LEAST; st = s.starts(b); whole = RC.cost([(1, st[i]) for i in own], s.L.nb); spent = 0.; push, g, dr, why, top, fresh = {}, None, 0., {}, 0., []
+        if not few: push = s.pushes(b, was); push = {i: push.get(i, 0.) for i in set(own) | set(after)}; top = max(push.values(), default=0.); fresh = s.taught_ix()[-RC.FRESH:]
+        for turn in range(RC.ROUNDS + 2):
+            if few: pick, w = [i for i in own if i not in after], {}
+            else: r = list(after); g, dr = RC.scale([push[i] for i in r], [s.now[i] for i in r], [after[i] for i in r], most=top); pick, w = RC.choose(own, s.now, push, after, fresh, s.owed, g, dr, first=not turn)
+            if not pick: break
+            spent += RC.cost([(1, st[i]) for i in pick], s.L.nb)
+            if turn > RC.ROUNDS or not few and not RC.worth(spent, whole): rec.update(path="costly", asked=len(after) - len(ix), why=why, gain=g, drift=dr); return None   # the full check is exact and stores what it reads
+            after.update(zip(pick, s.old.part(pick).leads(b))); why.update(w); s.tick()
+        rec.update(path="all" if few else "targeted", asked=len(after) - len(ix), why=why, gain=g, drift=dr); l = list(s.now)
+        for i, v in after.items(): l[i] = v
+        l = s._now(l, b, among=set(after), store="next"); moved = s._really([i for i in after if l[i] <= 0], heard); rec["late"] = s.before(b, was, moved); new = [i for i in moved if i not in s.out]
+        if new: rec.update(path="found", found=[int(i) for i in new]); return None   # it moved one: every answer is asked, so that all it moved are known before it is kept
+        s.partly = (b, W.detach().clone(), l, set(after), dict(n=s.checks, push=push, gain=g, drift=dr), s.settles); return moved, l
+
+    @timed("the silent full check")
+    @torch.no_grad()
+    def silent(s, b):
+        """Shadow mode: today's full check on the weights as they are, for the record alone. Every protected answer is read from block b, exact
+        maths decides anything close, and a reply that changed is asked in full, by the same rules as `broken`. Nothing of it is stored, shown
+        or said: no states, no leads and no replies, so the lesson goes on exactly as it would have without it. Returns what `broken` returns."""
+        B = s.old; own = set(s.guarded); was = B.label, B.lazy; B.label, B.lazy = None, False   # no word to the page, and no state brought up to date on the way
+        try: raw = B.leads(b, only=own)
+        finally: B.label, B.lazy = was
+        l = [v if i in own else s.now[i] for i, v in enumerate(raw)]; low = [i for i in s.guarded if l[i] <= .5]; mine = [i for i in low if i in s.at]; rest = [i for i in low if i not in s.at]
+        if mine:   # exact maths, read off the exact set without storing
+            v = s.fine.leads(b, only={s.at[i] for i in mine})
+            for i in mine: l[i] = v[s.at[i]]
+        if rest:   # the full check would add these to the exact set. Here they are read once in a set of their own, which is then let go
+            for i, v in zip(rest, Bank(s.L, s.fast, [s.rows[i] for i in rest], [0], exact=True).first): l[i] = v
+        ch = [i for i in s.guarded if l[i] <= 0]; seen = dict(s.just[2]) if s.just is not None and s.just[0] == b and torch.equal(s.just[1], s.L.dp(b).weight) else {}; ask = [i for i in ch if i not in seen]
+        if ask: seen.update(zip(ask, s.unseen(ask)))   # off the page
+        return [i for i in ch if not s.held(i, seen[i])], l
+
+    def unseen(s, ids):
+        """The whole replies of these old answers, asked off the page: nothing is shown and nothing is kept. They are the words the full check
+        would hear. When the page's voice speaks for this model it stops a reply that goes round in circles, and a reply that was stopped has
+        not stopped by itself, so it does not count as held. The same reply is stopped at the same word here."""
+        import sys
+        rep = type(s.L).reply_many(s.L, [s.rows[i]["q"] for i in ids], maxnew=max([24] + [2 * len(s.rows[i]["tg"]) for i in ids]))
+        v = getattr(getattr(s.L, "__dict__", {}).get("reply_many"), "__self__", None); loop = getattr(sys.modules.get(type(v).__module__), "looping", None) if v is not None else None   # with no page the model's own replies are the ones the full check reads too
+        for a, r in enumerate(rep if loop else ()):
+            k = RC.cut_short(r["tokens"], loop)
+            if k is not None: rep[a] = dict(text=s.L.tok.decode(r["tokens"][:k]), stop=False, tokens=r["tokens"][:k])
+        return rep
+
+    def shadow(s, b, got, rec):
+        """Shadow mode, after a targeted check that passed: the full check is run silently on the same weights, and what it found that the
+        targeted check did not is worked out for the log. The lesson goes on from the targeted check alone. Returns the moved answers the full
+        check found that the lesson does not know of, and the rest of the log line: the misses, each with where it stood, and every answer's
+        lead and push, so that the same check can be decided again later with other numbers (recheck.replay)."""
+        p = s.partly; read, info = p[3], p[4]; own = list(s.guarded); push = info["push"]; ix = rec.get("ix") or []; moved, l = s.silent(b)
+        new, still, carry = RC.fresh_moves(moved, s.out, s.known); info["carry"] = carry   # one it found at an earlier kept edit is counted there, not again
+        lost = RC.missed(new, got[0], read, own, s.now, push, l, s.taught_ix(True), ix, {i: str(s.rows[i].get("term") or s.rows[i]["q"])[:60] for i in new}, rec["why"], joined=[i for i in own if i >= s.had])
+        rows = dict(i=[int(i) for i in own], lead=[RC._r(s.now[i]) for i in own], push=[RC._r(push.get(i, 0.), 6) for i in own], after=[RC._r(l[i]) for i in own], near=[int(i) for i in ix], fresh=[int(i) for i in s.taught_ix()], owed={str(i): RC._r(v) for i, v in s.owed.items()})
+        return [int(i) for i in new], dict(lost=lost, still=[int(i) for i in still], rows=rows)
+
+    def taught_ix(s, edited=False):
+        """The protected answers of this lesson, the latest last: the ones that joined the list since it started, and any older one an edit was
+        made for. With `edited`, only the ones an edit was made for."""
+        return [i for i in s.guarded if s.rows[i]["q"] in s.taught_q or not edited and i >= s.had]
+
+    def starts(s, b):
+        """For each answer, the block a read from block b would start at: the nearest stored state before the edit, or before the first edit that was kept without reading its batch."""
+        B = s.old; out = {}
+        for n, j in enumerate(B.B):
+            t = B.top[n]; c = max(c for c in B.keep if c <= (b if t is None else min(b, t)))
+            for i in j:
+                if i is not None: out[i] = c
+        return out
+
+    def kept_inputs(s, b, n, j, x):
+        """What block b's down matrix is fed for batch n, kept in 16-bit for the targeted check. Only the blocks used last keep theirs."""
+        s.X.setdefault(b, {})[n] = (j, x.detach().to(torch.bfloat16))
+        while len(s.X) > RC.KEPT: s.X.pop(next(k for k in s.X if k != b))
+
+    @torch.no_grad()
+    def inputs(s, b):
+        """What block b's down matrix is fed at every word position of the protected answers, batch by batch. It does not depend on that block's
+        own down matrix or on any later block, so it is read once and stays good until an edit before this block is kept."""
+        B = s.old; X = s.X.setdefault(b, {}); todo = [n for n, j in enumerate(B.B) if (n not in X or X[n][0] is not j) and any(i is not None and not B.rows[i]["quiet"] for i in j)]
+        if todo:
+            got = {}; hk = s.L.dp(b).register_forward_pre_hook(lambda m, a: got.__setitem__("x", a[0])); c0 = max(c for c in B.keep if c <= b)
+            try:
+                with s.fast():
+                    for n in todo:
+                        h = B.ready(n, c0)[c0]; B.count(n, b + 1 - c0, read=False)
+                        for c in range(c0, b + 1): h = s.L.layers[c](h, **B.kw[n][c]); h = h[0] if isinstance(h, tuple) else h
+                        s.kept_inputs(b, n, B.B[n], got["x"])
+            finally: hk.remove()
+        X = s.X.get(b, {}); return {n: X[n][1] for n, j in enumerate(B.B) if n in X and X[n][0] is j}
+
+    @torch.no_grad()
+    def pushes(s, b, was):
+        """How hard the edit now in block b pushes on each protected answer. At every word position the block's output changes by exactly
+        (the change in the weights) times (what the down matrix is fed there), and the length of that change is the push. No block is run for it
+        once the inputs are at hand. An answer is ranked by the hardest push on its own words, and before the last block by the hardest anywhere
+        in its row after the words every row starts with."""
+        W = s.L.dp(b).weight.detach(); at = (W != was).nonzero(); r, q = at[:, 0], at[:, 1]; d = (W - was)[r, q].float(); B = s.old; out = {}
+        skip = RC.shared([B.seqs[i] for i in s.guarded]); last = b == s.L.nb - 1
+        for n, x in s.inputs(b).items():
+            j = B.B[n]; v = torch.zeros(x.shape[0], x.shape[1], s.L.d_out).index_add_(2, r, x[:, :, q].float() * d).norm(dim=2)
+            spans = [None if i is None or B.rows[i]["quiet"] else (len(B.rows[i]["ids"]) - 1, len(B.seqs[i])) for i in j]; own, rest = RC.per_row(v.numpy(), spans, skip)
+            for k, i in enumerate(j):
+                if spans[k] is not None: out[i] = RC.push_of(own[k], rest[k], last)
+        return out
+
+    @torch.no_grad()
+    def before(s, b, was, ids):
+        """Of these moved answers, the ones this edit did not move. An answer that was not read after an earlier edit was kept may have moved then.
+        So each of those is asked once more with this block as it was before this edit. One that is already wrong there joins the answers waiting
+        to be adjusted, traced to the kept edit that pushed it hardest, and is not laid at this edit's door. Returns those."""
+        ids = [i for i in ids if i in s.unread and i not in s.out]
+        if not ids: return []
+        p = s.L.dp(b).weight; now = p.detach().clone(); p.data.copy_(was)
+        try: rep = s.unseen(ids)
+        finally: p.data.copy_(now)
+        late = [i for i, r in zip(ids, rep) if not s.held(i, r)]; s.out |= set(late); s.traced(late); s.found_late(late); return late
+
+    def traced(s, ids):
+        """An answer that may have moved under an edit kept without reading it is traced to the kept edit that pushed it hardest: that block, with
+        its weights from just before, is the nearest thing there is to its own right path."""
+        for i in ids:
+            if i in s.blame: moved_by(s, [i], s.blame[i][1])
+
+    def found_late(s, ids):
+        """These had moved under an edit that was kept without reading them. It is said, in the log and for the record."""
+        if ids: s.log(f"{many(len(ids))} had moved under an edit that was kept without reading {'it' if len(ids) == 1 else 'them'}. Found now, and adjusted next: " + ", ".join(str(s.rows[i].get("term") or s.rows[i]["q"])[:40] for i in ids[:6]))
+        if ids and s.told: s.told(dict(kind="late", late=[int(i) for i in ids], at=round(time.time() - s.began, 1)))
+
+    def behind(s):
+        """Whether any protected answer has not been read since an edit was kept."""
+        return bool(s.unread)
+
+    @timed("reading old answers an edit was kept without")
+    def catch_up(s, ask=True):
+        """Every protected answer that was not read after an edit was kept is read now, in one pass from the first block an unread edit touched,
+        and what is read is stored. Before an exam, and before any old answer is adjusted, nothing is left unread. With `ask`, one whose lead is
+        gone is asked in full here and joins the answers waiting to be adjusted when its reply is wrong. Without it the caller asks.
+        Returns the ones that may have moved: the wrong ones with `ask`, and without it every one whose lead is gone."""
+        if not s.unread: return []
+        t0 = time.time(); s.partly = None; B = s.old; own = set(s.guarded); last = s.L.nb - 1
+        want = {i for n, j in enumerate(B.B) if B.top[n] is not None or s.unread.intersection(j) for i in j if i in own}; raw = B.leads(last, store=True, only=want); l = list(s.now)
+        for i in want: l[i] = raw[i]
+        l = s._now(l, last, among=want, store=True); s.now = l; s.near = None; low = [i for i in sorted(want) if l[i] <= 0 and i not in s.out]; late = s._really(low) if ask and low else []
+        if ask: s.out |= set(late); s.found_late(late)
+        s.traced(late if ask else low); n = len(s.unread); s.unread, s.owed, s.blame, s.known = set(), {}, {}, set()
+        if s.told: s.told(dict(kind="catch_up", read=len(want), unread=n, low=[int(i) for i in low], asked=bool(ask), seconds=round(time.time() - t0, 3), at=round(time.time() - s.began, 1)))
+        return late if ask else low
+
+    def _sig(s, b):
+        """A short mark of block b's weights as they are, to tell later which check an edit that is kept went through."""
+        w = s.L.dp(b).weight.detach().double(); return int(b), float(w.sum()), float(w.abs().sum())
+
+    def settled(s, b, part):
+        """The books after an edit is kept. `part`: it was kept on the targeted check, so some answers were not read. Those are noted, with the
+        lead this edit may have cost each by what was measured, and the edit itself in case one of them turns out to have moved."""
+        s.settles += 1; s.asked = None; p = s.partly; s.partly = None; s.X = {k: v for k, v in s.X.items() if k <= b}   # what enters this block and the ones before it hasn't moved
+        if part:
+            read, info = p[3], p[4]; own = set(s.guarded); s.unread = {i for i in own if i not in read}
+            s.owed = RC.owed_after(s.owed, own, read, info["push"], info["gain"], info["drift"]); s.blame = RC.blamed({i: e for i, e in s.blame.items() if i not in read}, s.unread, info["push"], s.last, info["n"]); s.known = set(info.get("carry") or ())
+        else: s.unread, s.owed, s.blame, s.known = set(), {}, {}, set()   # every answer was read on these weights
+        if s.told: s.told(dict(kind="kept", n=s.settles, check=s.sigs.get(s._sig(b)), block=int(b), part=bool(part), unread=len(s.unread), at=round(time.time() - s.began, 1)))
+        s.sigs = {}
 
     def asking(s, how, items):
         """Names what the questions are for, so the page can show the words as they come."""
@@ -439,6 +687,18 @@ class Desk:
         out = []; maxnew = maxnew or most(items, LONGEST); mark(s.L, items)
         with s.fast(), s.asking(how, items):
             for x, r in zip(items, s.L.reply_many([x["q"] for x in items], maxnew=maxnew)): out.append(dict(x, text=r["text"], stop=r["stop"], tokens=r["tokens"], **score(r, x)))
+        return s.alone(items, out, maxnew, how)
+
+    def alone(s, items, out, maxnew, how=None):
+        """Questions read side by side can come out a hair different from one read by itself, enough to tip a thin right answer.
+        So a miss met in a group is asked once more alone, the way it will be used, and that reply counts."""
+        for i, x in enumerate(items if len(items) > 1 else ()):
+            if out[i]["sure"]: continue
+            with s.fast():
+                if how is None: r = type(s.L).reply_many(s.L, [x["q"]], maxnew=maxnew)[0]
+                else:
+                    with s.asking(how, [x]): r = s.L.reply_many([x["q"]], maxnew=maxnew)[0]
+            out[i] = dict(x, text=r["text"], stop=r["stop"], tokens=r["tokens"], **score(r, x))
         return out
 
     @timed("asking questions")
@@ -446,7 +706,7 @@ class Desk:
         """The same as ask, without a word on the page: a look ahead, so that one call can read many replies."""
         mark(s.L, items)
         with s.fast(): rep = type(s.L).reply_many(s.L, [x["q"] for x in items], maxnew=most(items, LONGEST))
-        return [dict(x, text=r["text"], stop=r["stop"], tokens=r["tokens"], **score(r, x)) for x, r in zip(items, rep)]
+        return s.alone(items, [dict(x, text=r["text"], stop=r["stop"], tokens=r["tokens"], **score(r, x)) for x, r in zip(items, rep)], most(items, LONGEST))
 
     @timed("trying the answer with no help")
     def said(s, row, upto=12):
@@ -973,6 +1233,9 @@ def tiny_edit(D, rows, choose=(), hold=(), sizes=SIZES, rounds=4, blocks=None, s
     unlikely ones are tested. A clean edit ends the search. Without one the other blocks are tested too, so nothing is lost."""
     long_ = any(r.get("long") for r in rows)
     if long_ and sizes[-1] > LONG_FROM: sizes = tuple(x for x in sizes if x >= LONG_FROM)
+    if getattr(D, "recheck", "full") != "full":   # the targeted check: what is taught is noted, and an old answer is only adjusted once every answer has been read
+        if old: D.spare = None; D.catch_up()
+        else: D.taught_q.update(r.get("q") for r in rows)
     t0 = began or time.time(); L = D.L; tried = []; D.spare = None; D.can = None; T0 = None; spots = list(blocks or D.trial); mapped = quick and len(spots) > TOP and D.pick == "map" and bool(D.old.rows); bank = Bank(L, D.fast, rows, spots); near, nb = D.risky(); was = [D.now[i] for i in near]
     lo = int(LATER * L.nb) if mapped and late_first else 0; lo = lo if any(b >= lo and b not in skip for b in spots) else 0   # the later blocks are mapped first: every check there runs through a few blocks. The earlier ones are mapped when none of those can do it
     easy = first_try = pre_cut = None; near_miss = False   # pre_cut: the block whose edit was already cut down to what carries it
@@ -1022,7 +1285,7 @@ def tiny_edit(D, rows, choose=(), hold=(), sizes=SIZES, rounds=4, blocks=None, s
     def look(b):
         """The small edit found on the map, put in for a moment: does it hold, and which old answers does it move?"""
         size, low, ix, d = won[b]; p = L.dp(b).weight; r, c = ix // L.d_in, ix % L.d_in; was_w = p.data[r, c].clone(); p.data[r, c] = L.round_w(was_w + d)
-        try: ok = min(bank.leads(b, exact=True)) > 0; after = nb.leads(b) if ok else []; moved = sum(v <= 0 < w for v, w in zip(after, was)); close = sum(0 < v <= .1 < w for v, w in zip(after, was))
+        try: ok = min(bank.leads(b, exact=True)) > 0; after = D.near_leads(b, nb) if ok else []; moved = sum(v <= 0 < w for v, w in zip(after, was)); close = sum(0 < v <= .1 < w for v, w in zip(after, was))
         finally: p.data[r, c] = was_w
         D.tick()
         if not ok: failed.add(b); D.can = [x for x in D.can or () if x[0] != b]
@@ -1103,7 +1366,7 @@ def tiny_edit(D, rows, choose=(), hold=(), sizes=SIZES, rounds=4, blocks=None, s
                 if short: pass
                 elif right and (right == len(rows) or D.spare is None or len(rows) - right < D.spare["wrong"]):
                     bad = [i for i in D.slips(b) if i not in D.out]
-                    if not bad or right == len(rows) and len(bad) <= TOO_MANY and not old and not choose or r == rounds or right < len(rows) or not new_ones(bad) or r and not first and len(bad) <= TOO_MANY: bad = [i for i in D.broken(b)[0] if i not in D.out]; full = True   # nothing is kept without the full check
+                    if not bad or right == len(rows) and len(bad) <= TOO_MANY and not old and not choose or r == rounds or right < len(rows) or not new_ones(bad) or r and not first and len(bad) <= TOO_MANY: bad = [i for i in (D.check(b, old, T.snap) if hasattr(D, "check") else D.broken(b))[0] if i not in D.out]; full = True   # nothing is kept without the full check (or, when it is asked for, the targeted one: see Desk.check)
                     look()
                 elif not right: bad = None
                 if old and right == len(rows) and bad and not full and may_move(bad): bad = [i for i in D.broken(b)[0] if i not in D.out]; full = True
@@ -1221,6 +1484,7 @@ def adjust(D, ids, hold=(), blocks=(), sizes=ADJUST, see=lambda *a: None, clock=
     move is held once in the same solve. When that doesn't fit, it is kept as it is if it moves at most SOON others and none of `firm`, and those come next (`broke`).
     `clock`: seconds after which it gives up."""
     if D.last is None: return None
+    if getattr(D, "recheck", "full") != "full": D.catch_up()
     t0 = time.time(); rows = [D.rows[i] for i in ids]; out0 = set(D.out); hist = []; name = name or f"adjusting {many(len(ids))}"; seen = {}
     def show(b, size, text=""): D.tick(f"{name}: " + (text or f"trying {size} weights in block {b}")); D.work(dict(step="adjust", tried=[[n, v] for n, v in seen.items()], now=size, block=b, all=list(sizes), line=name[0].upper() + name[1:], cut=text, since=time.time()))
     refs = [right_before(D, i) for i in ids]; at = [x[0] for x in refs]
@@ -1277,6 +1541,7 @@ def pull_back(D, i, widths=(64, 256, 1024), firm=None):
     a quarter of the way back, then half, then all of it, with the fewest weights that carry the pull. Kept when it comes back and nothing else moves,
     or at most SOON others and none of `firm`: those come next (`broke`)."""
     if D.last is None: return None
+    if getattr(D, "recheck", "full") != "full": D.catch_up()
     L = D.L; b, W0 = right_before(D, i); t0 = time.time(); p = L.dp(b); W = p.weight.detach().clone(); row = D.rows[i]; back = W0 - W
     if not bool((back != 0).any()): return None
     bank = Bank(L, D.fast, [row], [b]); got = {}; hk = p.register_forward_pre_hook(lambda m, a: got.__setitem__("x", a[0][0].clone()))
@@ -1345,6 +1610,7 @@ def own_words(L, r, item, most=10):
 @timed("group lesson")
 def family_lesson(D, *a, **k):
     """The group lesson, with its parts shown while it runs and timed when it ends."""
+    if getattr(D, "recheck", "full") != "full": D.catch_up(); D.taught_q.update(x.get("q") for x in (a[0] if a else k.get("items") or ()))
     try: r = _family_lesson(D, *a, **k)
     finally: took = D.together()
     if took: r["parts"] = took; D.log("group lesson by part: " + ", ".join(f"{n.lower()} {x} s" for n, x in zip(D.TEAM, took)))

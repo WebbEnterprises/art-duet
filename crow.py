@@ -7,7 +7,7 @@ the agent writes complete chapters itself (see docs/PROCESS.md, sections 1 and 6
   python crow.py status [RUN_ID]            where a run stands (newest if no id)
   python crow.py settings                   every setting with its default and a plain explanation
 
-CHAPTERS is a folder of chapter files (.json or .md, see the chapters in art_server/duet_trainer_v10/chapters/ for the format) or one file.
+CHAPTERS is a folder of chapter files (.json or .md, see the chapters in art_server/duet_trainer_v11/chapters/ for the format) or one file.
 Runs live in ./crow-data/runs/<id>/ (set ART_DATA_DIR to move it). API roles are optional: set
 ART_ROLE_<ROLE>_PROVIDER/_MODEL/_API_KEY only if you want the script to write missing parts or grade by meaning itself."""
 import argparse, json, os, sys

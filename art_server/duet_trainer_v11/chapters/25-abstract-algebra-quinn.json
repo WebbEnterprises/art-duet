@@ -1,0 +1,1624 @@
+{
+ "title": "MMLU 25: Abstract Algebra",
+ "level": "second grade",
+ "concepts": [
+  {
+   "id": "set",
+   "term": "set",
+   "forms": [
+    "set",
+    "sets"
+   ],
+   "rivals": [
+    "element",
+    "subset",
+    "group"
+   ],
+   "meaning": "In math, a collection of distinct objects is called what?",
+   "statements": [
+    "In math, a collection of distinct objects is called what?",
+    "Curly braces can be used to write down what?",
+    "Which math collection counts each of its members just once?"
+   ],
+   "teach": [
+    [
+     "In math, a collection of distinct objects is called what?",
+     "What is the math word for different objects kept together?",
+     "Name the math collection made of distinct objects."
+    ],
+    [
+     "Curly braces can be used to write down what?",
+     "What math thing can we write using curly braces?",
+     "Name what curly braces are used to show in math."
+    ],
+    [
+     "Which math collection counts each of its members just once?",
+     "What never counts the same member twice?",
+     "Name the collection in math where each member is counted one time."
+    ]
+   ],
+   "lessons": [
+    [
+     "In maths, what do we call a collection of things, like {1, 2, 3}, put together in curly brackets?",
+     "{red, blue, green} is a collection of colors in curly brackets. What is it called in maths?",
+     "What is the maths word for a well-defined collection of objects?"
+    ],
+    [
+     "Your toy box holds a ball, a doll and a car. In maths, a collection like that is called what?",
+     "A teacher lists the names of the class's kids inside curly brackets. What is that collection called in maths?",
+     "The days of the week, gathered into one collection, make what in maths?"
+    ],
+    [
+     "{cat, dog, fish} names three pets in one collection. What do we call that collection?",
+     "In maths, a bag of marbles where we just list which marbles are inside is called what?",
+     "What maths word means a collection of things where order and repeats do not matter?"
+    ],
+    [
+     "An element is one thing inside. The whole collection holding the things is called what?",
+     "In {2, 4, 6}, the 4 is an element. What is the whole {2, 4, 6} called?",
+     "A subset sits inside a bigger collection. What is that bigger collection itself called?"
+    ]
+   ],
+   "practice": [
+    "What do we call distinct objects gathered together in math?",
+    "A math collection lists each member only once. What is it?"
+   ],
+   "sealed": [
+    [
+     "Different objects gathered into one collection in math make a what?",
+     "What math collection uses curly braces when it is written?"
+    ],
+    [
+     "In a math collection, repeats are not counted again. What is the collection called?",
+     "Which word names a math collection of objects that are all different?"
+    ],
+    [
+     "What is written as {1, 2, 3} in math?",
+     "Each member is counted once in what kind of collection?"
+    ],
+    [
+     "We put distinct objects into one math collection. Name it.",
+     "Curly braces hold the members of what?"
+    ],
+    [
+     "A math collection where a member is never counted twice is called what?",
+     "What is the name for a collection of distinct things in math?"
+    ],
+    [
+     "With curly braces, we can write a what?",
+     "What counts every member only one time?"
+    ],
+    [
+     "Which math word means a collection of distinct objects?",
+     "{red, blue} is an example of what in math?"
+    ],
+    [
+     "Writing {a, b} shows one of these. What is it?",
+     "Name the collection that lists each member a single time."
+    ],
+    [
+     "What do mathematicians call a collection of distinct objects?",
+     "Members of this collection are listed between curly braces. Name the collection."
+    ]
+   ]
+  },
+  {
+   "id": "element",
+   "term": "element",
+   "forms": [
+    "element",
+    "elements",
+    "member",
+    "members"
+   ],
+   "rivals": [
+    "set",
+    "subset",
+    "cardinality"
+   ],
+   "meaning": "One single thing that belongs to a set is called what?",
+   "statements": [
+    "One single thing that belongs to a set is called what?",
+    "What do we call a thing that belongs to a collection in math?",
+    "In {4, 7, 9}, the number 7 is called what?"
+   ],
+   "teach": [
+    [
+     "One single thing that belongs to a set is called what?",
+     "What is each single item in a set called?",
+     "Name one item that is in a set."
+    ],
+    [
+     "What do we call a thing that belongs to a collection in math?",
+     "Which word names an item belonging to a math collection?",
+     "An item belongs to a math collection. What is that item called?"
+    ],
+    [
+     "In {4, 7, 9}, the number 7 is called what?",
+     "A number written inside curly braces is one what of the set?",
+     "Name what the 4 is in the set {4, 5}."
+    ]
+   ],
+   "lessons": [
+    [
+     "In maths, what is one thing that belongs to a set called?",
+     "In the set {1, 2, 3}, what is the number 2 called?",
+     "What do we call each single object inside a set?"
+    ],
+    [
+     "Your crayon box is a set. One red crayon in it is called what?",
+     "A class is a set of kids. One kid in the class is called what in maths?",
+     "The set of fruits in a bowl has an apple. In maths, the apple is called what?"
+    ],
+    [
+     "The sign ∈ means 'is in'. If 3 ∈ {1, 2, 3}, then 3 is a what of the set?",
+     "The letter a belongs to the set {a, b, c}. What is a called?",
+     "What is something that belongs to a set, like Monday in the set of days?"
+    ],
+    [
+     "A set is the whole collection. One thing inside it is called what?",
+     "{dog, cat} is a set. The dog by itself is called what?",
+     "A subset is a smaller set inside. A single thing inside a set is called what?"
+    ]
+   ],
+   "practice": [
+    "What is one item in a set called?",
+    "In {cat, dog}, what is the word cat called?"
+   ],
+   "sealed": [
+    [
+     "Each item inside a set has a name. What is it?",
+     "The 2 in {1, 2, 3} is called what?"
+    ],
+    [
+     "Which word names a single item that is part of a set?",
+     "Something belonging to a math collection is called a what?"
+    ],
+    [
+     "Inside curly braces, every number listed is a what?",
+     "What is a single thing in a set called?"
+    ],
+    [
+     "Name one thing that belongs to a set.",
+     "In {a, b, c}, what is b called?"
+    ],
+    [
+     "An item that is part of a collection in math is called what?",
+     "What do we call each number listed in {5, 6}?"
+    ],
+    [
+     "A set is made of these items. What are they called?",
+     "Which word means one item in a math collection?"
+    ],
+    [
+     "What is the name for one thing inside a set?",
+     "The number 8 sits inside curly braces in {8, 9}. What is 8 called?"
+    ],
+    [
+     "Pick one item from a set. What is that item called?",
+     "Every item in a math collection is called a what?"
+    ],
+    [
+     "What are the items of a set called?",
+     "In {sun, moon}, what is the word moon called?"
+    ]
+   ]
+  },
+  {
+   "id": "empty_set",
+   "term": "empty set",
+   "forms": [
+    "empty set",
+    "null set",
+    "empty"
+   ],
+   "rivals": [
+    "set",
+    "subset",
+    "complement"
+   ],
+   "meaning": "What do we call a set that has no members?",
+   "statements": [
+    "What do we call a set that has no members?",
+    "What does the symbol ∅ stand for?",
+    "Which set has a size of zero?"
+   ],
+   "teach": [
+    [
+     "What do we call a set that has no members?",
+     "Which set has nothing in it at all?",
+     "Name the set that holds no members."
+    ],
+    [
+     "What does the symbol ∅ stand for?",
+     "Which set is written with the symbol ∅?",
+     "The symbol ∅ is used to write what?"
+    ],
+    [
+     "Which set has a size of zero?",
+     "What set has zero as its size?",
+     "A set's size is zero. What kind of set is it?"
+    ]
+   ],
+   "lessons": [
+    [
+     "What do we call a set with nothing in it?",
+     "The set { } has no things inside. What is it called?",
+     "What is the set with zero things in it called?"
+    ],
+    [
+     "The set of dogs that can fly has nothing in it. What set is that?",
+     "List the purple elephants in your classroom. There are none. What set is that?",
+     "The set of kids in class who are 100 feet tall has no one in it. What is it called?"
+    ],
+    [
+     "The sign ∅ stands for which set?",
+     "A set whose count is zero is called what?",
+     "Which set has no elements at all?"
+    ],
+    [
+     "{0} has one thing, the number zero. { } has nothing. What is { } called?",
+     "A set with one thing is not this. A set with no things at all is called what?",
+     "The universal set holds everything. The set holding nothing is called what?"
+    ]
+   ],
+   "practice": [
+    "A set holds nothing at all. What is it called?",
+    "What set is shown by ∅?"
+   ],
+   "sealed": [
+    [
+     "What set has no members at all?",
+     "The sign ∅ names which set?"
+    ],
+    [
+     "If a set has a size of zero, what is it called?",
+     "A set with not one member is called what?"
+    ],
+    [
+     "When you see ∅, which set does it mean?",
+     "Which set has zero for its size?"
+    ],
+    [
+     "What do we call {} with nothing between the braces?",
+     "Name the set that ∅ stands for."
+    ],
+    [
+     "A box with nothing inside is like which set?",
+     "Which set has no items inside it?"
+    ],
+    [
+     "What set do we write as ∅?",
+     "Its size is zero. Which set is it?"
+    ],
+    [
+     "A set has no elements. What do we call it?",
+     "Which set is drawn with the symbol ∅?"
+    ],
+    [
+     "Name the set whose size is zero.",
+     "What set has nothing in it?"
+    ],
+    [
+     "∅ is the symbol for what set?",
+     "How do we name a set of size zero?"
+    ]
+   ]
+  },
+  {
+   "id": "subset",
+   "term": "subset",
+   "forms": [
+    "subset",
+    "subsets"
+   ],
+   "rivals": [
+    "set",
+    "union",
+    "intersection",
+    "element"
+   ],
+   "meaning": "A set whose members all sit in another set is called what?",
+   "statements": [
+    "A set whose members all sit in another set is called what?",
+    "Keep only some items of a set. What new set do you get?",
+    "Which kind of set can be equal to the whole set it comes from?"
+   ],
+   "teach": [
+    [
+     "A set whose members all sit in another set is called what?",
+     "Every member of set A is also in set B. What is A to B?",
+     "Name a set that has all its members inside another set."
+    ],
+    [
+     "Keep only some items of a set. What new set do you get?",
+     "What do you make by picking just some items from a set?",
+     "Name the set made by keeping a few of a set's items."
+    ],
+    [
+     "Which kind of set can be equal to the whole set it comes from?",
+     "A set taken from {1, 2} can even be {1, 2}. What is it called?",
+     "Name the set that may be the same as the set it came from."
+    ]
+   ],
+   "lessons": [
+    [
+     "If every thing in set A is also in set B, what is A called?",
+     "{1, 2} sits inside {1, 2, 3}. What is {1, 2} called?",
+     "What do we call a set whose things all belong to another set?"
+    ],
+    [
+     "All the red crayons are in the crayon box. The red crayons make a what of the box set?",
+     "The girls in a class are all in the class. In maths, the girls make a what of the class?",
+     "Every apple in the basket is a fruit in the basket. The apples form a what?"
+    ],
+    [
+     "The sign ⊆ means one set is a what of another?",
+     "{cat} is inside {cat, dog}. What is {cat} called?",
+     "A smaller set tucked inside a bigger set is called what?"
+    ],
+    [
+     "An element is one thing. A whole set that fits inside another set is called what?",
+     "3 is an element of {1, 2, 3}. {3} is a what of {1, 2, 3}?",
+     "A union joins sets. A set that is all inside another set is called what?"
+    ]
+   ],
+   "practice": [
+    "All the members of {1, 2} are in {1, 2, 3}. What is {1, 2}?",
+    "What set is made of only some items from a bigger set?"
+   ],
+   "sealed": [
+    [
+     "{a} has all its members in {a, b}. What is {a} called?",
+     "You keep only some items from a set. What is the result called?"
+    ],
+    [
+     "Which set can match the whole set it comes from?",
+     "What is a set called when each of its members is in another set?"
+    ],
+    [
+     "Choose a few items from a set. Those items form a what?",
+     "The whole set can be one of its own what?"
+    ],
+    [
+     "Name the set made of items all found in another set.",
+     "From {red, blue, green} we keep {red}. What is {red}?"
+    ],
+    [
+     "A set can be this for itself. What is it?",
+     "Which word names a set inside another set?"
+    ],
+    [
+     "Pick some items out of a set. Name the set you made.",
+     "Which kind of set may equal its parent set?"
+    ],
+    [
+     "All members of the small set are in the big set. What is the small set?",
+     "What do we call a set taken by keeping some items of another set?"
+    ],
+    [
+     "Which set can be the same as the set it was taken from?",
+     "Every member of set B is found in set C. What is B?"
+    ],
+    [
+     "What do we get when we keep just part of a set's items?",
+     "Even the full set counts as one of these for itself. What is it?"
+    ]
+   ]
+  },
+  {
+   "id": "union",
+   "term": "union",
+   "forms": [
+    "union",
+    "unions"
+   ],
+   "rivals": [
+    "intersection",
+    "complement",
+    "subset"
+   ],
+   "meaning": "What set holds everything found in at least one of two sets?",
+   "statements": [
+    "What set holds everything found in at least one of two sets?",
+    "What keeps all the different members from two collections?",
+    "What joins two sets but counts shared members just once?"
+   ],
+   "teach": [
+    [
+     "What set holds everything found in at least one of two sets?",
+     "Which set has every item from set A and every item from set B?",
+     "Name the set of all things in either of two sets."
+    ],
+    [
+     "What keeps all the different members from two collections?",
+     "Which set brings together all distinct items of two sets?",
+     "Name the set that keeps every distinct member of both sets."
+    ],
+    [
+     "What joins two sets but counts shared members just once?",
+     "Which way of joining sets does not count a shared item twice?",
+     "Name the joining of sets that lists a shared member one time."
+    ]
+   ],
+   "lessons": [
+    [
+     "What do we call joining two sets into one set with everything from both?",
+     "{1, 2} and {2, 3} joined together make {1, 2, 3}. What is that joining called?",
+     "The set of all things that are in A or in B is called what?"
+    ],
+    [
+     "Ann's toys and Ben's toys are put in one big box. In maths, joining the two sets is called what?",
+     "Kids who like cats and kids who like dogs all come to one party. The joined set is called what?",
+     "Two shopping lists are put together into one list with no repeats. What is that called in maths?"
+    ],
+    [
+     "The sign ∪ looks like a cup. What does it stand for?",
+     "A ∪ B means the set of things in A or B or both. What is it called?",
+     "What is the set made by putting all things of two sets together?"
+    ],
+    [
+     "The intersection keeps only shared things. What keeps everything from both sets?",
+     "Shared things only is the intersection. All things from both sets is called what?",
+     "{1, 2} and {2, 3}: the intersection is {2}. What is {1, 2, 3} called?"
+    ]
+   ],
+   "practice": [
+    "{1, 2} and {2, 3} join to make {1, 2, 3}. What is {1, 2, 3}?",
+    "What do we call putting two sets together into one?"
+   ],
+   "sealed": [
+    [
+     "Everything in set A and everything in set B makes one set. What is it?",
+     "Joining {a} and {b} gives {a, b}. What is {a, b} called?"
+    ],
+    [
+     "Which set keeps every item from both sets?",
+     "Two sets share the item 5. Joined, 5 appears once. What is the joined set?"
+    ],
+    [
+     "What do we call all the items from two sets put together?",
+     "Which set gathers every distinct member from two sets?"
+    ],
+    [
+     "Name the set you get by combining two sets.",
+     "A shared item is listed only once when two sets combine. What is this combined set?"
+    ],
+    [
+     "What set holds all members of A, all of B, and those in both?",
+     "Join {cat} with {dog}. What is the new set called?"
+    ],
+    [
+     "What combines two sets into one big set?",
+     "Which set has all items that belong to one of two sets?"
+    ],
+    [
+     "Put all distinct members of two sets together. What is that set?",
+     "{4, 5} and {5, 6} make {4, 5, 6}. Name that set."
+    ],
+    [
+     "What is the name for joining two sets without repeats?",
+     "Anything in either set goes into which set?"
+    ],
+    [
+     "In a Venn diagram, both whole circles together show what?",
+     "Name the set holding every item from two sets."
+    ]
+   ]
+  },
+  {
+   "id": "intersection",
+   "term": "intersection",
+   "forms": [
+    "intersection",
+    "intersections",
+    "overlap"
+   ],
+   "rivals": [
+    "union",
+    "complement",
+    "subset"
+   ],
+   "meaning": "What set holds only the members two sets share?",
+   "statements": [
+    "What set holds only the members two sets share?",
+    "Which set throws out items that are not in both collections?",
+    "In a Venn diagram, the part where two circles cross shows what?"
+   ],
+   "teach": [
+    [
+     "What set holds only the members two sets share?",
+     "Which set has the items that are in both sets?",
+     "Name the set of things two sets have in common."
+    ],
+    [
+     "Which set throws out items that are not in both collections?",
+     "Items in just one collection are dropped. Which set is left?",
+     "Name the set made only of items both collections have."
+    ],
+    [
+     "In a Venn diagram, the part where two circles cross shows what?",
+     "Two circles in a Venn diagram meet in the middle. What does that middle part show?",
+     "Name the shared middle part of two Venn circles."
+    ]
+   ],
+   "lessons": [
+    [
+     "What do we call the set of things that are in both A and B?",
+     "Sam has a red, a blue and a green crayon. Ana has a blue, a green and a pink crayon. The colors both kids have form what set?",
+     "The things two sets have in common make what set?"
+    ],
+    [
+     "Some kids like pizza and some like tacos. The kids who like both are the what of the two sets?",
+     "In a Venn diagram, the middle part where two circles cross is called what?",
+     "Mia's stickers and Leo's stickers both have a star sticker. The shared stickers form what set?"
+    ],
+    [
+     "Which set does the sign ∩, shaped like an upside-down U, stand for?",
+     "A ∩ B is the set of things in A and in B. What is it called?",
+     "What is the set of only the shared things of two sets?"
+    ],
+    [
+     "The union takes everything from both sets. What takes only the shared things?",
+     "{a, b} and {b, c}: the union is {a, b, c}. What is {b} called?",
+     "All things from two sets is the union. Things in both sets at once is called what?"
+    ]
+   ],
+   "practice": [
+    "{1, 2} and {2, 3} share {2}. What is {2} called?",
+    "What do we call the set of items common to two sets?"
+   ],
+   "sealed": [
+    [
+     "What set has only the items both sets have?",
+     "{a, b} and {b, c} give {b}. What is {b}?"
+    ],
+    [
+     "The middle where two Venn circles cross is called what?",
+     "Which set keeps just the shared members?"
+    ],
+    [
+     "Name the set of members found in both of two sets.",
+     "The set of common members of two sets is called what?"
+    ],
+    [
+     "Shade only where two Venn circles cross. What set is shaded?",
+     "What do you get when you keep only items in both sets?"
+    ],
+    [
+     "Which set leaves out items that only one set has?",
+     "{red, blue} and {blue, green} give {blue}. Name that set."
+    ],
+    [
+     "What is the name for the common part of two sets?",
+     "Which set is the shared part of two Venn circles?"
+    ],
+    [
+     "Things in both collections, and nothing else, form what set?",
+     "What set has members that belong to both sets at once?"
+    ],
+    [
+     "Two circles cross in a Venn diagram. Name the set in the crossing part.",
+     "Keep the items both sets share. What is that set called?"
+    ],
+    [
+     "Which set has items that are in set A and also in set B?",
+     "Name the set that holds what two sets have in common."
+    ]
+   ]
+  },
+  {
+   "id": "complement",
+   "term": "complement",
+   "forms": [
+    "complement",
+    "complements"
+   ],
+   "rivals": [
+    "intersection",
+    "union",
+    "empty set",
+    "subset"
+   ],
+   "meaning": "What set holds every item in the universe that is not in a given set?",
+   "statements": [
+    "What set holds every item in the universe that is not in a given set?",
+    "What set keeps just the objects a set leaves out?",
+    "Shade everything in the box outside one circle. What set is shaded?"
+   ],
+   "teach": [
+    [
+     "What set holds every item in the universe that is not in a given set?",
+     "Which set has all things in the universe outside set A?",
+     "Name the set of items in the universe left outside a set."
+    ],
+    [
+     "What set keeps just the objects a set leaves out?",
+     "Which set is made of everything a set leaves out of its universe?",
+     "Name the set of objects left out of a set."
+    ],
+    [
+     "Shade everything in the box outside one circle. What set is shaded?",
+     "Which set is drawn by shading outside a circle but inside the box?",
+     "Name the set shown when all of the box except one circle is shaded."
+    ]
+   ],
+   "lessons": [
+    [
+     "What is the set of everything not in A called?",
+     "All the things outside set A, but still in the whole universal set, are called A's what?",
+     "If the whole set is {1, 2, 3, 4} and A is {1, 2}, what is {3, 4} called?"
+    ],
+    [
+     "The whole class is the big set. The kids not wearing hats are the what of the hat set?",
+     "In a bag of fruit, the apples are set A. All the fruit that is not apples is called A's what?",
+     "The days that are not weekend days are the what of the weekend set?"
+    ],
+    [
+     "A with a little line on top, or A with a small c, stands for which set?",
+     "The part of a Venn picture outside circle A is called what?",
+     "What do we call the things left out of a set, but still inside the whole?"
+    ],
+    [
+     "The intersection is what A and B share. What is everything that is not in A?",
+     "A subset is inside A. Everything outside A is called A's what?",
+     "The union adds sets together. What is the set of all things missing from A?"
+    ]
+   ],
+   "practice": [
+    "The universe is {1, 2, 3} and A is {1}. What is {2, 3} to A?",
+    "What set has all things not in a set, within its universe?"
+   ],
+   "sealed": [
+    [
+     "Everything in the universe except set A forms what set?",
+     "In a Venn box, the shaded area is all outside one circle. What set is that?"
+    ],
+    [
+     "Which set holds what A leaves out of the universe?",
+     "Universe {a, b, c}, set {a}. What is {b, c} called?"
+    ],
+    [
+     "What do we call the items outside a set but inside its universe?",
+     "Which set covers the box except for one circle?"
+    ],
+    [
+     "Name the set of all items not in A.",
+     "Objects left out of a set make up what set?"
+    ],
+    [
+     "Inside the box, outside the circle. What set is this?",
+     "What set has exactly the things a set does not have?"
+    ],
+    [
+     "The universe is the days of the week and the set is {Monday}. The other six days are its what?",
+     "Which set is everything else in the universe?"
+    ],
+    [
+     "What is shaded when only the space outside one circle is colored?",
+     "Name the set made of the universe minus a given set."
+    ],
+    [
+     "Which set contains all items missing from set B?",
+     "Things in the universe but not in a set belong to its what?"
+    ],
+    [
+     "What is the name for the rest of the universe outside a set?",
+     "Shading around one circle, but not in it, shows which set?"
+    ]
+   ]
+  },
+  {
+   "id": "cardinality",
+   "term": "cardinality",
+   "forms": [
+    "cardinality",
+    "size",
+    "set size",
+    "number of elements"
+   ],
+   "rivals": [
+    "element",
+    "set",
+    "empty set"
+   ],
+   "meaning": "What is the number of distinct members in a set called?",
+   "statements": [
+    "What is the number of distinct members in a set called?",
+    "For {a, b, c}, what is 3 called?",
+    "What is zero for the empty set?"
+   ],
+   "teach": [
+    [
+     "What is the number of distinct members in a set called?",
+     "Which word means how many different members a set has?",
+     "Name how many distinct members a set holds."
+    ],
+    [
+     "For {a, b, c}, what is 3 called?",
+     "{a, b, c} has 3 members. The number 3 is its what?",
+     "Name what equals three for the set {x, y, z}."
+    ],
+    [
+     "What is zero for the empty set?",
+     "The empty set has 0 as its what?",
+     "Name what the empty set has that equals zero."
+    ]
+   ],
+   "lessons": [
+    [
+     "What do we call how many things are in a set?",
+     "The set {a, b, c} has 3 things. What is the 3 called?",
+     "What is the count of things in a set called?"
+    ],
+    [
+     "A box holds 5 crayons. In maths, 5 is the what of the crayon set?",
+     "Your class has 20 kids. The number 20 is the what of the class set?",
+     "There are 7 days in a week. 7 is the what of the set of days?"
+    ],
+    [
+     "Two bars on each side, like |A|, stand for what?",
+     "The empty set has 0 things. What is that 0 called?",
+     "How many things a set holds is called its what?"
+    ],
+    [
+     "An element is one thing in a set. How many things the set holds is called what?",
+     "A subset is a part. The count of all things in a set is called what?",
+     "{1, 2} and {x, y} both have two things. They have the same what?"
+    ]
+   ],
+   "practice": [
+    "How many distinct members a set has is called what?",
+    "{1, 2} has 2 members. What is 2 called?"
+   ],
+   "sealed": [
+    [
+     "{p, q, r} has three members. What is that 3 called?",
+     "Which word names how many members are in a set?"
+    ],
+    [
+     "The empty set's number of members is zero. Name that number.",
+     "What do we call how many distinct things a set holds?"
+    ],
+    [
+     "For {red, blue}, the number 2 is the set's what?",
+     "Name the number of distinct members in a set."
+    ],
+    [
+     "The set {a, b, c} has what equal to three?",
+     "Zero is the what of the empty set?"
+    ],
+    [
+     "How many members a set has is known as its what?",
+     "Which property of ∅ is zero?"
+    ],
+    [
+     "Name the property of {a, b, c} that equals 3.",
+     "What is the math word for the number of members?"
+    ],
+    [
+     "A set's number of distinct members is called what?",
+     "For {1, 2, 3}, what does the number 3 tell?"
+    ],
+    [
+     "In {dog, cat, cow}, three is the what?",
+     "What is zero for a set with no members?"
+    ],
+    [
+     "Which word tells how many different items a set has?",
+     "The empty set has nothing in it, so its what is zero?"
+    ]
+   ]
+  },
+  {
+   "id": "binary_operation",
+   "term": "binary operation",
+   "forms": [
+    "binary operation",
+    "binary operations",
+    "operation"
+   ],
+   "rivals": [
+    "closure",
+    "identity",
+    "inverse"
+   ],
+   "meaning": "What is a rule that combines two members of a set into one member?",
+   "statements": [
+    "What is a rule that combines two members of a set into one member?",
+    "Which rule turns two inputs into one answer?",
+    "Adding whole numbers is an example of what?"
+   ],
+   "teach": [
+    [
+     "What is a rule that combines two members of a set into one member?",
+     "Which rule takes two items of a set and gives one item of that set?",
+     "Name the rule that joins two members of a set into one member of the same set."
+    ],
+    [
+     "Which rule turns two inputs into one answer?",
+     "Two numbers go in and one answer comes out. What is this rule called?",
+     "Name the rule with two inputs and a single result."
+    ],
+    [
+     "Adding whole numbers is an example of what?",
+     "Addition on whole numbers is one kind of what?",
+     "Name what addition of whole numbers is an example of."
+    ]
+   ],
+   "lessons": [
+    [
+     "What is a rule that takes two things and gives back one thing called?",
+     "Adding takes 2 and 3 and gives 5. What do we call a rule like that in algebra?",
+     "In algebra, what is a way of combining two numbers to make one number called?"
+    ],
+    [
+     "A machine takes two blocks and snaps them into one block. In algebra, a rule like that is called what?",
+     "Mixing two paint colors into one new color is like what kind of rule in algebra?",
+     "Times takes 4 and 2 and gives 8. What is a two-in, one-out rule called?"
+    ],
+    [
+     "Plus, minus and times each combine two numbers. What are rules like these called?",
+     "A rule written a * b that gives one answer from a and b is called what?",
+     "What is the name for a two-input rule on a set, like adding?"
+    ],
+    [
+     "An identity is a special thing that changes nothing. What is the two-input rule itself called?",
+     "Closure is a property. The rule that combines two things into one is called what?",
+     "Commutativity is about order. The combining rule it talks about is called what?"
+    ]
+   ],
+   "practice": [
+    "A rule puts two items of a set together to get one item. What is it?",
+    "Multiplying two whole numbers is an example of what?"
+   ],
+   "sealed": [
+    [
+     "Which rule needs exactly two inputs to give one output?",
+     "Adding 2 and 3 to get 5 is an example of what?"
+    ],
+    [
+     "What do we call a rule that pairs two set members into one set member?",
+     "Addition of whole numbers is what kind of rule?"
+    ],
+    [
+     "Name the rule that takes two items and returns one item.",
+     "Two members in, one member out. What is the rule called?"
+    ],
+    [
+     "Plus on whole numbers is an example of a what?",
+     "What rule combines two things from a set into one thing in that set?"
+    ],
+    [
+     "Which rule gives one result from two inputs?",
+     "Adding two whole numbers shows what kind of rule?"
+    ],
+    [
+     "Name a rule that uses two inputs to make one answer.",
+     "What rule mixes two members of a set into one member of it?"
+    ],
+    [
+     "Multiplication of whole numbers is also an example of what?",
+     "A rule takes a pair of set members and gives back one member. Name it."
+    ],
+    [
+     "What is the name for a two-input rule giving one result?",
+     "Whole number addition is a good example of which idea?"
+    ],
+    [
+     "What kind of rule gives back a single member from two members?",
+     "Two inputs make one output under what rule?"
+    ]
+   ]
+  },
+  {
+   "id": "closure",
+   "term": "closure",
+   "forms": [
+    "closure",
+    "closed",
+    "closure property"
+   ],
+   "rivals": [
+    "commutativity",
+    "associativity",
+    "identity"
+   ],
+   "meaning": "Which property means the answers never leave the set?",
+   "statements": [
+    "Which property means the answers never leave the set?",
+    "Adding whole numbers always gives a whole number. Which property is this?",
+    "Subtracting 5 from 3 gives a negative. Which property fails for whole numbers?"
+   ],
+   "teach": [
+    [
+     "Which property means the answers never leave the set?",
+     "What do we call it when every answer stays inside the same set?",
+     "Name the property that keeps answers in the same set."
+    ],
+    [
+     "Adding whole numbers always gives a whole number. Which property is this?",
+     "Which property holds when whole numbers are added together?",
+     "Name the property that adding two whole numbers has."
+    ],
+    [
+     "Subtracting 5 from 3 gives a negative. Which property fails for whole numbers?",
+     "Which property breaks when subtracting whole numbers gives a negative answer?",
+     "Name the property that subtraction of whole numbers can fail."
+    ]
+   ],
+   "lessons": [
+    [
+     "When combining any two things from a set always gives a thing in the same set, what property is that?",
+     "Adding two whole numbers always gives a whole number. What property is that?",
+     "What property says the answer always stays inside the set?"
+    ],
+    [
+     "Mixing any two red paints always makes red paint. In algebra, staying red is like what property?",
+     "Snapping two Lego bricks together always gives a Lego thing. Staying in the Lego family is like what property?",
+     "Even plus even always gives even. What property does that show?"
+    ],
+    [
+     "Taking 5 away from 3 gives -2, which is not a counting number. Counting numbers fail which property for subtracting?",
+     "If an answer ever falls outside the set, the set lacks what property?",
+     "Odd times odd is always odd. What property is that?"
+    ],
+    [
+     "Commutativity is about order. What property is about the answer staying in the set?",
+     "Associativity is about grouping. Which property says the answer stays inside the set?",
+     "The identity changes nothing. Which property means you never leave the set?"
+    ]
+   ],
+   "practice": [
+    "Answers stay inside the same set. What property is this?",
+    "3 + 4 = 7 is still a whole number. What property does that show?"
+   ],
+   "sealed": [
+    [
+     "What property says the answer is still in the set?",
+     "Whole numbers added together stay whole numbers. Name this property."
+    ],
+    [
+     "2 minus 6 is not a whole number. Which property fails here?",
+     "Which property is about answers not leaving the set?"
+    ],
+    [
+     "Adding whole numbers has which property?",
+     "Subtraction of whole numbers can lose which property?"
+    ],
+    [
+     "Name the property where results stay in the same set.",
+     "Which property does whole number addition always keep?"
+    ],
+    [
+     "Negative answers break which property for whole numbers?",
+     "An answer stays in the same set as the inputs. What property is this?"
+    ],
+    [
+     "What property do we see when 5 + 5 gives the whole number 10?",
+     "Which property is missing when 1 minus 4 leaves the whole numbers?"
+    ],
+    [
+     "What do we call answers staying inside their set?",
+     "Name the property whole numbers have under adding."
+    ],
+    [
+     "Subtracting can give a negative, so whole numbers lack which property under subtraction?",
+     "Which property means you never land outside the set?"
+    ],
+    [
+     "Whole numbers plus whole numbers show what property?",
+     "What property fails if a subtraction answer is negative?"
+    ]
+   ]
+  },
+  {
+   "id": "commutativity",
+   "term": "commutativity",
+   "forms": [
+    "commutativity",
+    "commutative",
+    "commutative property",
+    "commute",
+    "commuting"
+   ],
+   "rivals": [
+    "associativity",
+    "closure",
+    "identity"
+   ],
+   "meaning": "Which rule says swapping two inputs keeps the answer the same?",
+   "statements": [
+    "Which rule says swapping two inputs keeps the answer the same?",
+    "Which property lets you add in either order?",
+    "4 × 2 = 2 × 4 shows which property?"
+   ],
+   "teach": [
+    [
+     "Which rule says swapping two inputs keeps the answer the same?",
+     "What property lets you switch two inputs without changing the answer?",
+     "Name the rule where trading places of two inputs gives the same answer."
+    ],
+    [
+     "Which property lets you add in either order?",
+     "3 + 5 = 5 + 3. What property is this?",
+     "Name the property that makes the order of adding not matter."
+    ],
+    [
+     "4 × 2 = 2 × 4 shows which property?",
+     "Which property holds when we multiply ordinary numbers in any order?",
+     "Name the property ordinary multiplication has when inputs are swapped."
+    ]
+   ],
+   "lessons": [
+    [
+     "What property says a + b is the same as b + a?",
+     "Swapping the order does not change the answer. What property is that?",
+     "What is it called when order does not matter, like 2 × 3 = 3 × 2?"
+    ],
+    [
+     "Three apples and then two apples, or two apples and then three, both make five. Which property is that?",
+     "Putting on a hat then a scarf ends the same as scarf then hat. In maths, what property is that like?",
+     "4 + 1 and 1 + 4 both give 5. What property is shown?"
+    ],
+    [
+     "Subtraction fails this property: 5 - 2 is not 2 - 5. What property is it?",
+     "Socks then shoes is not the same as shoes then socks. Which property does that fail?",
+     "What property lets you swap the two numbers in a sum?"
+    ],
+    [
+     "Associativity is about moving brackets. What is about swapping the order?",
+     "(1 + 2) + 3 = 1 + (2 + 3) is associativity. What is 1 + 2 = 2 + 1?",
+     "An identity leaves things alone. What property says swapping gives the same answer?"
+    ]
+   ],
+   "practice": [
+    "Swapping two numbers does not change the answer. What property is this?",
+    "1 + 9 = 9 + 1. Which property does this show?"
+   ],
+   "sealed": [
+    [
+     "What property means swapping inputs gives the same result?",
+     "7 × 3 equals 3 × 7. Name the property."
+    ],
+    [
+     "Adding in any order gives the same sum. What property is this?",
+     "Which property is about switching the two inputs?"
+    ],
+    [
+     "2 + 6 = 6 + 2. Which property is shown?",
+     "Ordinary multiplication lets inputs trade places. Which property is that?"
+    ],
+    [
+     "Name the rule that says a + b = b + a.",
+     "What property lets 5 × 8 become 8 × 5 with no change?"
+    ],
+    [
+     "Which property lets you swap two numbers in a sum?",
+     "Name the property that says a × b = b × a."
+    ],
+    [
+     "Turning the inputs around keeps the answer. What property is this?",
+     "Multiplying ordinary numbers in swapped order works. Which property is that?"
+    ],
+    [
+     "What lets you add 10 + 1 as 1 + 10?",
+     "Which rule keeps the answer when the two inputs switch places?"
+    ],
+    [
+     "The order of two inputs does not matter. Name this property.",
+     "What property says flipping the inputs keeps the answer?"
+    ],
+    [
+     "Which property lets you multiply in either order?",
+     "Name the property where a sum stays the same when its parts swap."
+    ]
+   ]
+  },
+  {
+   "id": "associativity",
+   "term": "associativity",
+   "forms": [
+    "associativity",
+    "associative",
+    "associative property"
+   ],
+   "rivals": [
+    "commutativity",
+    "closure",
+    "identity"
+   ],
+   "meaning": "What property means regrouping does not change the answer?",
+   "statements": [
+    "What property means regrouping does not change the answer?",
+    "Which property lets you move parentheses in an addition?",
+    "(2 × 3) × 4 = 2 × (3 × 4). Which property is shown?"
+   ],
+   "teach": [
+    [
+     "What property means regrouping does not change the answer?",
+     "Which rule lets you group numbers a new way and get the same answer?",
+     "Name the property where grouping can change but the answer stays."
+    ],
+    [
+     "Which property lets you move parentheses in an addition?",
+     "(1 + 2) + 3 = 1 + (2 + 3). What property is this?",
+     "Name the property that lets parentheses shift in a sum."
+    ],
+    [
+     "(2 × 3) × 4 = 2 × (3 × 4). Which property is shown?",
+     "Which property holds when three numbers are multiplied in different groupings?",
+     "Name the property for grouping three factors two ways with the same product."
+    ]
+   ],
+   "lessons": [
+    [
+     "What property says (a + b) + c equals a + (b + c)?",
+     "Moving the brackets does not change the answer. What property is that?",
+     "What property lets you add three numbers in any bracketing and get the same sum?"
+    ],
+    [
+     "(2 + 3) + 4 and 2 + (3 + 4) both give 9. What property is that?",
+     "Stick blocks one and two together first, then add three, or two and three first, then add one. Same tower. What property?",
+     "(2 × 5) × 3 and 2 × (5 × 3) both make 30. What property is shown?"
+    ],
+    [
+     "Subtraction fails this: (8 - 4) - 2 is not 8 - (4 - 2). What property is it?",
+     "Which property is about where the brackets go?",
+     "What property is about which pair you combine first in a row of three?"
+    ],
+    [
+     "Commutativity is about swapping order. What is about moving brackets?",
+     "3 + 4 = 4 + 3 is commutativity. What is (3 + 4) + 5 = 3 + (4 + 5)?",
+     "Closure keeps answers in the set. Which property says the bracket spot does not matter?"
+    ]
+   ],
+   "practice": [
+    "Moving the parentheses does not change the answer. What property is this?",
+    "(5 + 1) + 4 = 5 + (1 + 4). Which property is shown?"
+   ],
+   "sealed": [
+    [
+     "What property lets you regroup numbers without changing the answer?",
+     "(a + b) + c = a + (b + c). Name the property."
+    ],
+    [
+     "Which property is about moving parentheses?",
+     "(1 × 2) × 5 = 1 × (2 × 5). What property is this?"
+    ],
+    [
+     "Changing which pair you add first keeps the sum. What property is that?",
+     "Name the property for regrouping three numbers being multiplied."
+    ],
+    [
+     "Which rule says (a × b) × c = a × (b × c)?",
+     "Shifting parentheses in a sum keeps the answer. Which property is that?"
+    ],
+    [
+     "What property is about grouping, not order?",
+     "Name the rule that lets parentheses move without changing a sum."
+    ],
+    [
+     "Which property lets you multiply three numbers grouped two ways?",
+     "(4 + 4) + 2 = 4 + (4 + 2). Which property is shown?"
+    ],
+    [
+     "What do we call the rule that regrouping keeps the answer?",
+     "Which property says it does not matter which two numbers you combine first?"
+    ],
+    [
+     "Name the property that lets the parentheses go anywhere in a sum.",
+     "Grouping three factors differently keeps the product. Which property is this?"
+    ],
+    [
+     "What property is shown by (6 × 1) × 3 = 6 × (1 × 3)?",
+     "Which rule says you may regroup a sum?"
+    ]
+   ]
+  },
+  {
+   "id": "identity",
+   "term": "identity",
+   "forms": [
+    "identity",
+    "identity element",
+    "identities",
+    "neutral element"
+   ],
+   "rivals": [
+    "inverse",
+    "closure",
+    "group"
+   ],
+   "meaning": "What element leaves every value unchanged when combined with it?",
+   "statements": [
+    "What element leaves every value unchanged when combined with it?",
+    "Zero is what for addition?",
+    "One is what for multiplication?"
+   ],
+   "teach": [
+    [
+     "What element leaves every value unchanged when combined with it?",
+     "Which element changes nothing, on either side?",
+     "Name the element that keeps other values the same from either side."
+    ],
+    [
+     "Zero is what for addition?",
+     "For addition, what role does 0 play?",
+     "Name what zero is for adding."
+    ],
+    [
+     "One is what for multiplication?",
+     "Under multiplication, what role does 1 play?",
+     "Name what the number 1 is when we multiply."
+    ]
+   ],
+   "lessons": [
+    [
+     "What is the special thing that leaves others unchanged when you combine with it?",
+     "For adding, 0 changes nothing: 5 + 0 = 5. What is 0 called?",
+     "For times, 1 changes nothing: 7 × 1 = 7. What is 1 called?"
+    ],
+    [
+     "Adding zero cookies to your plate leaves the same number. What is zero for adding?",
+     "Turning around zero times leaves you facing the same way. In algebra, a do-nothing move like that is called what?",
+     "A move that leaves every picture just as it was is called what in algebra?"
+    ],
+    [
+     "The letter e often stands for which special element in a group?",
+     "a combined with e gives a, and e combined with a gives a. What is e called?",
+     "Which element does nothing when you combine with it?"
+    ],
+    [
+     "An inverse undoes a thing. What is the thing that does nothing at all?",
+     "3 and -3 are inverses for adding. What is 0 called for adding?",
+     "An inverse brings you back to it. What is that do-nothing thing called?"
+    ]
+   ],
+   "practice": [
+    "5 + 0 = 5. What is 0 here?",
+    "7 × 1 = 7. What is 1 called here?"
+   ],
+   "sealed": [
+    [
+     "Which element changes nothing when combined with another?",
+     "Adding 0 keeps a number the same. What is 0 for addition?"
+    ],
+    [
+     "Multiplying by 1 keeps a number the same. What is 1 for multiplication?",
+     "What element leaves values as they were?"
+    ],
+    [
+     "0 + 9 = 9 and 9 + 0 = 9. What is 0?",
+     "1 × 4 = 4 and 4 × 1 = 4. What is 1?"
+    ],
+    [
+     "Name the element that does nothing when combined on either side.",
+     "For adding, zero plays which role?"
+    ],
+    [
+     "For multiplying, one plays which role?",
+     "What do we call an element that keeps other values unchanged?"
+    ],
+    [
+     "What is zero called in addition?",
+     "What is one called in multiplication?"
+    ],
+    [
+     "Which element, combined with x, just gives back x?",
+     "Zero added to any number changes nothing. Name zero's role."
+    ],
+    [
+     "One times any number changes nothing. Name one's role.",
+     "An element leaves others alone from both sides. What is it?"
+    ],
+    [
+     "Which special element of a group changes nothing?",
+     "What element gives back the same value you started with?"
+    ]
+   ]
+  },
+  {
+   "id": "inverse",
+   "term": "inverse",
+   "forms": [
+    "inverse",
+    "inverses",
+    "inverse element"
+   ],
+   "rivals": [
+    "identity",
+    "group",
+    "closure"
+   ],
+   "meaning": "What element combines with another to give the identity?",
+   "statements": [
+    "What element combines with another to give the identity?",
+    "What undoes the effect of its matching element in a group?",
+    "Under addition, what is −3 to 3?"
+   ],
+   "teach": [
+    [
+     "What element combines with another to give the identity?",
+     "Which element, put with a matching one, gives the identity?",
+     "Name the element that pairs with another to make the identity."
+    ],
+    [
+     "What undoes the effect of its matching element in a group?",
+     "Which element cancels out its partner in a group?",
+     "Name the element in a group that undoes another."
+    ],
+    [
+     "Under addition, what is −3 to 3?",
+     "5 + (−5) = 0. What is −5 to 5?",
+     "Name what the opposite of a number is under addition."
+    ]
+   ],
+   "lessons": [
+    [
+     "What do we call the thing that undoes another and gets back to the identity?",
+     "For adding, 5 + (-5) = 0. What is -5 called for 5?",
+     "For times, 2 × 1/2 = 1. What is 1/2 called for 2?"
+    ],
+    [
+     "Walking three steps forward, then three steps back, puts you where you began. What is the backward walk called in algebra?",
+     "Turning a doorknob right, then left the same amount, undoes it. The left turn is the right turn's what?",
+     "Tying a knot and then untying it undoes it. In algebra, the undo move is called what?"
+    ],
+    [
+     "a combined with b gives the identity. What is b called for a?",
+     "Which element cancels another to give the identity?",
+     "What is an undo move in a group called?"
+    ],
+    [
+     "The identity does nothing. What is the thing that undoes a?",
+     "0 is the identity for adding. What is -7 for 7?",
+     "Closure keeps answers in the set. What brings any element back to the identity?"
+    ]
+   ],
+   "practice": [
+    "What is the undo partner of an element called?",
+    "Under addition, what is −8 for 8?"
+   ],
+   "sealed": [
+    [
+     "Which element brings another back to the identity?",
+     "4 + (−4) = 0. What is −4 called?"
+    ],
+    [
+     "What cancels the effect of an element in a group?",
+     "For addition, −10 is the what of 10?"
+    ],
+    [
+     "Name the element that combines with x to give the identity.",
+     "Which element is the undo partner in a group?"
+    ],
+    [
+     "Under multiplication, 1/2 is the what of 2?",
+     "Adding the opposite of a number gives zero. What is that opposite called?"
+    ],
+    [
+     "What element undoes a matching element?",
+     "Name the partner that makes an element give back the identity."
+    ],
+    [
+     "−7 and 7 add to zero. What is −7 for 7?",
+     "In a group, every member has its own one of these. What is it?"
+    ],
+    [
+     "Which element reverses what another element did?",
+     "Name what −2 is to 2 under addition."
+    ],
+    [
+     "Combine an element with this and you get the identity. What is this?",
+     "What is the opposite of 6, which is −6, called under addition?"
+    ],
+    [
+     "Which element is paired with another to undo it?",
+     "What partner element takes you back to the identity?"
+    ]
+   ]
+  },
+  {
+   "id": "group",
+   "term": "group",
+   "forms": [
+    "group",
+    "groups"
+   ],
+   "rivals": [
+    "abelian group",
+    "set",
+    "binary operation"
+   ],
+   "meaning": "A set with an associative operation, an identity and inverses is called what?",
+   "statements": [
+    "A set with an associative operation, an identity and inverses is called what?",
+    "What has an undo partner for every member and a neutral element?",
+    "The integers under addition form what?"
+   ],
+   "teach": [
+    [
+     "A set with an associative operation, an identity and inverses is called what?",
+     "Which structure has an associative rule, an identity and an inverse for every member?",
+     "Name the set with associativity, an identity and inverses for all members."
+    ],
+    [
+     "What has an undo partner for every member and a neutral element?",
+     "Every member has an undo partner, and there is a neutral element. What is it?",
+     "Name the structure with a neutral element and undo partners for all members."
+    ],
+    [
+     "The integers under addition form what?",
+     "What do integers make with the rule of addition?",
+     "Name what the integers form under addition."
+    ]
+   ],
+   "lessons": [
+    [
+     "What is a set with a combining rule that has closure, associativity, an identity and inverses?",
+     "A set and a rule with four things: closure, associativity, identity, inverses. What is it called?",
+     "In abstract algebra, what is the main structure with an identity and inverses for every element?"
+    ],
+    [
+     "All integers, the minus ones too, with adding make what algebra structure?",
+     "Turning a square by quarter turns, with the do-nothing turn and undo turns, makes what algebra structure?",
+     "The hours on a clock with adding around the clock form what algebra structure?"
+    ],
+    [
+     "What do we call a set plus a rule where every element has an undo element?",
+     "Counting numbers 1, 2, 3 with adding have no 0 and no undo numbers. So they are not a what?",
+     "Which algebra structure needs four rules to hold?"
+    ],
+    [
+     "If swapping order must work too, it is abelian. Without that need, what is the structure called?",
+     "A set is just a collection. A set with a rule that has closure, an identity, inverses and grouping that works either way is called what?",
+     "Commutativity is not needed. Closure, associativity, identity and inverses are enough for what?"
+    ]
+   ],
+   "practice": [
+    "What structure needs associativity, an identity and inverses?",
+    "Integers with addition are an example of what?"
+   ],
+   "sealed": [
+    [
+     "What is a set with an identity, inverses and an associative rule?",
+     "Integers with plus form a what?"
+    ],
+    [
+     "Which structure gives every member an undo partner?",
+     "Name the structure built from integers and addition."
+    ],
+    [
+     "A set has associativity, an identity and inverses. Name what it forms.",
+     "What needs a neutral element and an inverse for each member?"
+    ],
+    [
+     "Under addition, the integers make which structure?",
+     "Which math structure has three rules: associative, identity, inverses?"
+    ],
+    [
+     "What structure has a neutral element and undo partners?",
+     "Integers and adding together give an example of what?"
+    ],
+    [
+     "Name the structure where every member can be undone.",
+     "What do we call a set with an associative operation, an identity and inverses?"
+    ],
+    [
+     "Which structure do the integers form when we add?",
+     "Associative operation, identity, inverses for all. What is it?"
+    ],
+    [
+     "Name the structure that has a neutral element and inverses for all.",
+     "What is the integers' structure under addition called?"
+    ],
+    [
+     "Which structure lets each member be undone by a partner?",
+     "A set with an associative rule, a neutral element and inverses makes what?"
+    ]
+   ]
+  },
+  {
+   "id": "abelian_group",
+   "term": "abelian group",
+   "forms": [
+    "abelian group",
+    "abelian",
+    "commutative group"
+   ],
+   "rivals": [
+    "group",
+    "commutativity",
+    "associativity"
+   ],
+   "meaning": "What is a group where swapping two members keeps the result?",
+   "statements": [
+    "What is a group where swapping two members keeps the result?",
+    "Which kind of group has a commutative operation?",
+    "Integers under addition are an example of which special group?"
+   ],
+   "teach": [
+    [
+     "What is a group where swapping two members keeps the result?",
+     "Which kind of group gives the same result when two members swap?",
+     "Name the group in which the order of members does not matter."
+    ],
+    [
+     "Which kind of group has a commutative operation?",
+     "A group's operation is commutative. What kind of group is it?",
+     "Name the group whose operation is commutative."
+    ],
+    [
+     "Integers under addition are an example of which special group?",
+     "Adding integers in any order works, so they form which kind of group?",
+     "Name the special kind of group the integers make under addition."
+    ]
+   ],
+   "lessons": [
+    [
+     "What do we call a group where a * b always equals b * a?",
+     "A group where the order never matters is called what?",
+     "What kind of group has commutativity for every pair?"
+    ],
+    [
+     "The integers with adding are a group, and 3 + 4 = 4 + 3. What special kind of group is that?",
+     "Clock hours with adding form a group where order does not matter. What kind is it?",
+     "Quarter turns of a square can be done in any order with the same result. What kind of group do they make?"
+    ],
+    [
+     "This kind of group is named after the mathematician Niels Abel. What is it?",
+     "Which kind of group lets you swap any two things being combined?",
+     "Swapping always gives the same answer in this group. What is it called?"
+    ],
+    [
+     "A plain group may care about order. A group where order never matters is called what?",
+     "Moves of a Rubik's cube form a group where order matters. A group where order never matters is called what?",
+     "Associativity is in every group. A group that also has commutativity is called what?"
+    ]
+   ],
+   "practice": [
+    "In which kind of group does a × b always equal b × a?",
+    "What kind of group lets you swap members freely?"
+   ],
+   "sealed": [
+    [
+     "What group keeps the same answer when two members trade places?",
+     "Which group has an operation that is commutative?"
+    ],
+    [
+     "The integers with addition form which special group?",
+     "Name the group where swapping never changes the result."
+    ],
+    [
+     "A group whose rule works in any order is called what?",
+     "Which kind of group are integers under addition?"
+    ],
+    [
+     "In this group, a + b = b + a for all members. Name it.",
+     "What is a group with a commutative rule called?"
+    ],
+    [
+     "Integers under addition are a group and more. Which kind?",
+     "Name a group where order of combining does not matter."
+    ],
+    [
+     "Which group lets every pair of members swap?",
+     "What group has the commutative property?"
+    ],
+    [
+     "Name the group type of the integers under addition.",
+     "What kind of group gives x + y = y + x?"
+    ],
+    [
+     "A group with swap-friendly members is called what?",
+     "Which group is also commutative?"
+    ],
+    [
+     "The group of integers under addition is what kind of group?",
+     "Name the group whose members can combine in either order."
+    ]
+   ]
+  }
+ ]
+}

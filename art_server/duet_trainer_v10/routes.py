@@ -106,7 +106,7 @@ def register(router, load_data):
         return out
 
     def agent_list():
-        a = V.public_assignment(); more = V.models_cache(); return [dict(id=x["id"], name=x["name"], service=V.AIS[x["ai"]]["label"], model=x["model"], models=list(dict.fromkeys([x["model"]] + list(more.get(x["ai"]) or []))), ready=bool(x["key_set"]) or any(os.environ.get(f"ART_ROLE_{v[0]}_PROVIDER") for v in A.JOBS.values())) for x in a["agents"]]
+        a = V.public_assignment(); more = V.models_cache(); return [dict(id=x["id"], name=x["name"], service=V.AIS[x["ai"]]["label"], model=x["model"], models=list(dict.fromkeys([x["model"]] + list(more.get(x["ai"]) or []))), ready=bool(x["key_set"]) or A.on_server()) for x in a["agents"]]
 
     def reads(who): return any(x["ready"] and x["id"] in (who.get("grader"), who.get("reviewer")) for x in agent_list())   # someone can read an explanation
 
@@ -154,6 +154,10 @@ def register(router, load_data):
         """The most helper calls one lesson may make, as set under Admin. Nothing set there: no limit."""
         n = (RU.read_json(RU.root(ADMIN), {}) or {}).get("max_calls"); return n if isinstance(n, int) and not isinstance(n, bool) and 0 < n < SE.NO_LIMIT else SE.NO_LIMIT
 
+    def finish_mark():
+        """What an exam must get for a lesson to finish, as set under Admin. Nothing set there: every question right."""
+        n = (RU.read_json(RU.root(ADMIN), {}) or {}).get("finish"); return n if n in SE.MARKS and not isinstance(n, bool) else 100
+
     def spent_on(d): return RU.read_json(os.path.join(d, "calls.json"), {}) or {}, RU.read_json(os.path.join(d, "calls-kinds.json"), {}) or {}
 
     @router.get(api + "/admin")
@@ -162,14 +166,15 @@ def register(router, load_data):
         for r in RU.list_runs():
             if r.get("engine") != ENGINE or len(out) == 12: continue
             by, kinds = spent_on(RU.run_dir(r["id"])); out.append(dict(id=r["id"], name=r["name"], created=r["created"], calls=sum(by.values()), kinds=kinds))
-        return dict(max_calls=None if n >= SE.NO_LIMIT else n, lessons=out)
+        return dict(max_calls=None if n >= SE.NO_LIMIT else n, finish=finish_mark(), marks=SE.MARKS, lessons=out)
 
     @router.post(api + "/admin")
     async def set_admin(req: Request):
         """A new limit counts from the next lesson on. One that is under way keeps what it started with."""
-        same_site(req); b = await body(req, {"max_calls"}); n = b.get("max_calls")
-        if "max_calls" not in b or n is not None and (isinstance(n, bool) or not isinstance(n, int) or not 12 <= n < SE.NO_LIMIT): raise HTTPException(400, "Pick no limit, or a whole number of 12 or more. With fewer, a lesson can end before its exam is graded.")
-        with lock: RU.ensure(); RU.write_json(RU.root(ADMIN), dict(max_calls=n))
+        same_site(req); b = await body(req, {"max_calls", "finish"}); n = b.get("max_calls"); now = RU.read_json(RU.root(ADMIN), {}) or {}
+        if not b or "finish" in b and (isinstance(b["finish"], bool) or b["finish"] not in SE.MARKS): raise HTTPException(400, "Pick 100, 95, 90, 85 or 80 percent.")
+        if "max_calls" in b and n is not None and (isinstance(n, bool) or not isinstance(n, int) or not 12 <= n < SE.NO_LIMIT): raise HTTPException(400, "Pick no limit, or a whole number of 12 or more. With fewer, a lesson can end before its exam is graded.")
+        with lock: RU.ensure(); RU.write_json(RU.root(ADMIN), dict(now, **b))
         return admin()
 
     def prefs(fork):
@@ -177,7 +182,7 @@ def register(router, load_data):
         old = raw.get("settings"); old = dict(old, exam_questions=SE.DEFAULTS["exam_questions"]) if isinstance(old, dict) and old.get("exam_questions") in (1, 2) else old   # saved before exams grew
         try: cfg = SE.merge(old, fork)
         except ValueError: cfg = SE.merge(None, fork)
-        cfg["max_calls"] = call_limit()
+        cfg["max_calls"] = call_limit(); cfg["finish"] = finish_mark()
         try: who = who_for(raw.get("agents"))
         except ValueError: who = who_for(None)
         try: ex = extras(raw, who)
@@ -253,7 +258,7 @@ def register(router, load_data):
                 bad = D.blocking(D.check(ch))
                 if bad: raise ValueError(f"{ch['title']}: {bad[0]}")
             others = other_questions(names)
-            given = b.get("settings"); cfg, who = SE.merge(dict(given, max_calls=given.get("max_calls", call_limit())) if isinstance(given, dict) else dict(max_calls=call_limit()) if given is None else given, fork), who_for(b.get("agents")); ex = extras(b, who); name = b.get("name") or f"{F.FORKS[fork]['name']}: {library.GROUP if len(chs) > 1 and set(names) <= library.names() else chs[0]['title'] + (f' and {len(chs) - 1} more' if len(chs) > 1 else '')}"
+            given = b.get("settings"); cfg, who = SE.merge(dict(given, max_calls=given.get("max_calls", call_limit()), finish=given.get("finish", finish_mark())) if isinstance(given, dict) else dict(max_calls=call_limit(), finish=finish_mark()) if given is None else given, fork), who_for(b.get("agents")); ex = extras(b, who); name = b.get("name") or f"{F.FORKS[fork]['name']}: {library.GROUP if len(chs) > 1 and set(names) <= library.names() else chs[0]['title'] + (f' and {len(chs) - 1} more' if len(chs) > 1 else '')}"
             if not isinstance(name, str): raise ValueError("Give the run a plain name.")
             if cfg["answers"] != "short" and not reads(who): raise ValueError("Long answers have to be read, so choose a grader with a saved key, or go back to short answers.")
         except ValueError as e: raise HTTPException(400, str(e))
@@ -272,7 +277,7 @@ def register(router, load_data):
         for n, ch in [(subject(d), RU.read_json(os.path.join(d, "chapters", f"{subject(d):02d}.json")))] if subjects else [(n, ch) for n, (_, ch) in enumerate(RU.chapters(rid), 1)]:
             r = RU.read_json(os.path.join(d, f"ch{n:02d}", "record.json")) or {}
             terms = {c["id"]: c["term"] for c in ch["concepts"]}
-            recs.append(dict(number=n, title=ch["title"], ideas=r.get("ideas") or [dict(id=c["id"], term=c["term"]) for c in ch["concepts"]], status=r.get("status") or "waiting", stage=r.get("stage"), round=r.get("round", 0), more_to_do=bool(r.get("more_to_do")), passed={k: r["passed"][k] for k in ("exam", "score", "of")} if r.get("passed") else None, before=r.get("old_score"),
+            recs.append(dict(number=n, title=ch["title"], ideas=r.get("ideas") or [dict(id=c["id"], term=c["term"]) for c in ch["concepts"]], status=r.get("status") or "waiting", stage=r.get("stage"), round=r.get("round", 0), more_to_do=bool(r.get("more_to_do")), closed=bool(r.get("closed")), mark=r.get("mark"), passed={k: r["passed"][k] for k in ("exam", "score", "of")} if r.get("passed") else None, before=r.get("old_score"),
                              after=r.get("new_score"), held=r.get("held", 0), protected=r.get("protected", 0), open_repairs=(r.get("carried") or [])[:50], changed=r.get("changed_weights"), moved=r.get("moved"), same=r.get("same_score"), note=r.get("note"), end=r.get("end"), review=(r.get("review") or [])[:60], unread=[dict(q=x["q"], reply=(x.get("text") or "").strip()[:200], idea=x.get("term")) for x in (r.get("unread") or [])[:60]], reason=dict(zip(("before", "after", "of"), r["reason"])) if isinstance(r.get("reason"), list) else r.get("reason"), everyday=r.get("everyday"), steps=(r.get("steps") or [])[-60:],
                              unseen=[sum(v[0] for v in (r.get("unseen") or {}).values()), sum(v[1] for v in (r.get("unseen") or {}).values())], exams=[dict(before=e.get("before"), score=e.get("score"), of=e.get("of"), round=e.get("round"), kept=e.get("old_kept"), kept_of=e.get("old_of"), rows=[dict(q=q, was=w, reply=t, hit=h, answer=terms.get(base(i)), aside=(e.get("aside") or {}).get(q)) for q, w, t, h, i in zip(e["qs"], e.get("was") or [None] * len(e["qs"]), e.get("replies", []), e.get("hits", []), e.get("cids") or [None] * len(e["qs"]))]) for e in r.get("exams") or []]))
         log = ""
@@ -281,7 +286,7 @@ def register(router, load_data):
             with open(p, "rb") as f: f.seek(0, 2); f.seek(max(0, f.tell() - 12000)); log = f.read().decode("utf8", "replace")
         b = RU.read_json(os.path.join(d, "live.json"), {}) or {}
         return dict(id=rid, subjects=subjects, last_minutes=usual(dict(run, id=rid)), name=run["name"], created=run["created"], asked_at=clock(d, run), board=dict(rows=(b.get("rows") or [])[-400:], now=b.get("now"), old=b.get("old"), unasked=b.get("unasked"), came_back=b.get("came_back"), events=(b.get("events") or [])[-60:], stage=b.get("stage"), done=(b.get("done") or [])[-60:], done_n=len(b.get("done") or []), deep=b.get("deep") or [], sit=b.get("sit")), fork=run.get("fork") or "art", now=round(time.time()), model=taught(rid, own=False), settings=RU.read_json(os.path.join(d, "settings.json"), {}), status=RU.status(rid), chapters=recs, log=log, calls=RU.read_json(os.path.join(d, "calls.json"), {}) or {}, calls_kinds=spent_on(d)[1], calls_most=most_calls(d), can_go_on=can_go_on(rid), carry_adds=adds(rid), stages=STAGES,
-                    agents=RU.read_json(os.path.join(d, "roles.json"), {}) or {}, metrics=(lambda m: dict(m, wall_hours=SE.hours(m, RU.status(rid))))(RU.read_json(os.path.join(d, "metrics.json"), {}) or {}), has_model=os.path.isfile(os.path.join(d, "export", "taught-model", "config.json")), passed_model=RU.read_json(os.path.join(d, "export", "passed-model.json")))
+                    agents=RU.read_json(os.path.join(d, "roles.json"), {}) or {}, metrics=(lambda m: dict(m, wall_hours=SE.hours(m, RU.status(rid))))(RU.read_json(os.path.join(d, "metrics.json"), {}) or {}), has_model=os.path.isfile(os.path.join(d, "export", "taught-model", "config.json")), passed_model=RU.read_json(os.path.join(d, "export", "passed-model.json")), file_check=RU.read_json(os.path.join(d, "file-check.json")))
 
     @router.get(api + "/runs/{rid}/passed-model")
     def passed_model(rid: str):
@@ -313,7 +318,7 @@ def register(router, load_data):
     def scores(r):
         """The exam that passed, and a later one that came out below 90%. Neither hides the other."""
         p = r.get("passed"); last = next((e for e in reversed(r.get("exams") or []) if e.get("score") is not None), None)
-        return dict(score=f'{p["score"]}/{p["of"]}' if p else r.get("new_score"), later=f'{last["score"]}/{last["of"]}' if p and last and last["score"] < .9 * last["of"] else None)
+        return dict(score=f'{p["score"]}/{p["of"]}' if p else r.get("new_score"), later=f'{last["score"]}/{last["of"]}' if p and last and last["score"] < SE.reach(last["of"], min(90, r.get("mark", 100))) else None)
 
     def outcome(rid):
         """How a lesson ended, for the list: passed or still open, and its newest exam."""

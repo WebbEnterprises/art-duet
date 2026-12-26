@@ -223,7 +223,7 @@
   function label(it) { return it.title + (it.long ? " · long questions" : "") + (day(it.day) ? " · " + day(it.day) : "") + " · " + it.minutes + " min" + (it.score != null && it.of ? " · exam " + it.score + " of " + it.of : ""); }
   function drawPick() {
     var row = $("pickrow"), sel = $("pick"), items = S.items || [], show = items.length > 1 || (S.liveNow && items.length > 0);
-    row.hidden = !show; $("menuBtn").hidden = !show && $("how").hidden; if (!show) return;
+    row.hidden = !show; if (!show) return;
     var want = S.pick || (S.liveNow ? "" : S.first || ""), key = (S.liveNow ? "L" : "-") + items.map(function (it) { return it.k; }).join(",");
     if (sel.getAttribute("data-key") !== key) {
       sel.setAttribute("data-key", key); clear(sel);
@@ -245,7 +245,6 @@
   POPS.forEach(function (p) { $(p[0]).addEventListener("click", function (e) { e.stopPropagation(); openPop($(p[1]).hidden ? p[1] : null); }); $(p[1]).addEventListener("click", function (e) { e.stopPropagation(); }); });
   document.addEventListener("click", function () { openPop(null); });
   document.addEventListener("keydown", function (e) { if (e.key === "Escape") openPop(null); });
-  $("menuBtn").hidden = $("pickrow").hidden && $("how").hidden;
   $("pick").addEventListener("change", function () {
     var v = this.value; S.pick = v && !(v === S.first && !S.liveNow) ? v : null; S.v = null;
     getFeed().catch(function () { });
